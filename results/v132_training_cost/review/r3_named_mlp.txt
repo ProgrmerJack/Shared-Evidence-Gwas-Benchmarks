@@ -1,0 +1,31 @@
+label gene has a QTL (any H4>=.8) 42.6
+locus has a gene with a QTL 60.8  mean genes with QTL 1.33
+nearest body right 62.85
+
+LITTLE minus QTL: differ 42.6%  won 22.1  lost 5.1
+   label gene is the only one with a QTL      share  21.0%  right  93.4 vs  99.0  contribution -1.18
+   label gene and others have a QTL           share  21.6%  right  57.2 vs  55.8  contribution +0.32
+   only other genes have a QTL                share  18.2%  right  19.4 vs   1.3  contribution +3.31
+   no gene has a QTL                          share  39.2%  right  70.8 vs  33.5  contribution +14.62
+
+LITTLE_noQ minus QTL_noQ: differ 5.7%  won 1.5  lost 1.5
+   label gene is the only one with a QTL      share  21.0%  right  89.5 vs  89.8  contribution -0.05
+   label gene and others have a QTL           share  21.6%  right  57.0 vs  56.8  contribution +0.06
+   only other genes have a QTL                share  18.2%  right  25.8 vs  25.0  contribution +0.15
+   no gene has a QTL                          share  39.2%  right  71.0 vs  71.3  contribution -0.11
+
+SL_L minus SL_Q: differ 43.2%  won 23.7  lost 4.8
+   label gene is the only one with a QTL      share  21.0%  right  94.7 vs  99.9  contribution -1.11
+   label gene and others have a QTL           share  21.6%  right  58.5 vs  56.4  contribution +0.46
+   only other genes have a QTL                share  18.2%  right  18.1 vs   1.0  contribution +3.13
+   no gene has a QTL                          share  39.2%  right  70.4 vs  28.6  contribution +16.37
+LITTLE right 63.2 names the nearest body 78.9% names a gene with a QTL 51.4%
+QTL right 46.2 names the nearest body 50.6% names a gene with a QTL 60.0%
+LITTLE_noQ right 63.6 names the nearest body 82.7% names a gene with a QTL 48.0%
+QTL_noQ right 63.6 names the nearest body 81.4% names a gene with a QTL 48.2%
+SL_L right 63.4 names the nearest body 78.5% names a gene with a QTL 52.9%
+SL_Q right 44.5 names the nearest body 48.9% names a gene with a QTL 60.2%
+
+loci with both judges 1574 genes 383 rows where the QTL judge names the little-shared gene 57.3%
+genes once 58.7%
+QTL labels: nearest 66.1% loci with exactly one QTL gene over all types 70.6%

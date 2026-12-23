@@ -1,0 +1,7 @@
+method	same_subset_LOLO_prec	same_subset_LOGO_prec	same_subset_inflation_pp	note
+distance	0.5	0.5	0.0	LOLO=LOGO on any fixed locus subset (no label learning)
+ABC	0.3542	0.3542	0.0	LOLO=LOGO on any fixed locus subset (no label learning)
+PoPS	0.4412	0.4412	0.0	LOLO=LOGO on any fixed locus subset (no label learning)
+MAGMA	0.5	0.5	0.0	LOLO=LOGO on any fixed locus subset (no label learning)
+L2G_2025	0.5	0.5	0.0	LOLO=LOGO on any fixed locus subset (no label learning)
+XGBoost_ensemble_4feat	0.735	0.422	31.3	bootstrap LOLO N=381 vs LOGO N=45 (cross-subset; see v52 for N=31 true same-subset +3.3 pp NS, and v61 matched-paired primary N=381 +15.7 pp P=7.1e-10)

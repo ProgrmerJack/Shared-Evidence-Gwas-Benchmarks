@@ -1,0 +1,389 @@
+{
+ "trait_map": {
+  "erythrocyte count": {
+   "efo": [
+    "EFO_0004305"
+   ],
+   "mouse_genes": 479,
+   "loci": 1110
+  },
+  "mean corpuscular hemoglobin": {
+   "efo": [
+    "EFO_0004527"
+   ],
+   "mouse_genes": 520,
+   "loci": 641
+  },
+  "mean corpuscular hemoglobin concentration": {
+   "efo": [
+    "EFO_0004528"
+   ],
+   "mouse_genes": 284,
+   "loci": 766
+  },
+  "erythrocyte volume": {
+   "efo": [
+    "OBA_0003460"
+   ],
+   "mouse_genes": 555,
+   "loci": 1259
+  },
+  "hematocrit": {
+   "efo": [
+    "EFO_0004348"
+   ],
+   "mouse_genes": 465,
+   "loci": 745
+  },
+  "hemoglobin measurement": {
+   "efo": [
+    "EFO_0004509"
+   ],
+   "mouse_genes": 442,
+   "loci": 810
+  },
+  "platelet count": {
+   "efo": [
+    "EFO_0004309"
+   ],
+   "mouse_genes": 3,
+   "loci": 1023
+  },
+  "platelet volume": {
+   "efo": [
+    "OBA_0003277"
+   ],
+   "mouse_genes": 280,
+   "loci": 1100
+  },
+  "neutrophil count": {
+   "efo": [
+    "EFO_0004833"
+   ],
+   "mouse_genes": 519,
+   "loci": 819
+  },
+  "lymphocyte count": {
+   "efo": [
+    "EFO_0004587"
+   ],
+   "mouse_genes": 522,
+   "loci": 935
+  },
+  "monocyte count": {
+   "efo": [
+    "EFO_0005091"
+   ],
+   "mouse_genes": 311,
+   "loci": 1177
+  },
+  "eosinophil count": {
+   "efo": [
+    "EFO_0004842"
+   ],
+   "mouse_genes": 296,
+   "loci": 895
+  },
+  "basophil count": {
+   "efo": [
+    "EFO_0005090"
+   ],
+   "mouse_genes": 173,
+   "loci": 209
+  },
+  "leukocyte count": {
+   "efo": [],
+   "mouse_genes": 652,
+   "loci": 0
+  },
+  "Red cell distribution width": {
+   "efo": [
+    "EFO_0009188"
+   ],
+   "mouse_genes": 310,
+   "loci": 902
+  },
+  "reticulocyte count": {
+   "efo": [
+    "EFO_0007986"
+   ],
+   "mouse_genes": 5,
+   "loci": 733
+  },
+  "reticulocyte amount": {
+   "efo": [
+    "OBA_0002272"
+   ],
+   "mouse_genes": 5,
+   "loci": 604
+  },
+  "high density lipoprotein cholesterol measurement": {
+   "efo": [
+    "EFO_0004612"
+   ],
+   "mouse_genes": 497,
+   "loci": 1307
+  },
+  "low density lipoprotein cholesterol measurement": {
+   "efo": [
+    "EFO_0004611"
+   ],
+   "mouse_genes": 170,
+   "loci": 601
+  },
+  "total cholesterol measurement": {
+   "efo": [
+    "EFO_0004574"
+   ],
+   "mouse_genes": 719,
+   "loci": 539
+  },
+  "triglyceride measurement": {
+   "efo": [
+    "EFO_0004530"
+   ],
+   "mouse_genes": 546,
+   "loci": 977
+  },
+  "alkaline phosphatase measurement": {
+   "efo": [
+    "EFO_0004533"
+   ],
+   "mouse_genes": 707,
+   "loci": 550
+  },
+  "bilirubin measurement": {
+   "efo": [
+    "EFO_0004570"
+   ],
+   "mouse_genes": 279,
+   "loci": 243
+  },
+  "calcium measurement": {
+   "efo": [
+    "EFO_0004838"
+   ],
+   "mouse_genes": 359,
+   "loci": 285
+  },
+  "serum albumin amount": {
+   "efo": [
+    "OBA_2050068"
+   ],
+   "mouse_genes": 395,
+   "loci": 408
+  },
+  "serum creatinine amount": {
+   "efo": [
+    "OBA_2050096"
+   ],
+   "mouse_genes": 365,
+   "loci": 904
+  },
+  "urate measurement": {
+   "efo": [
+    "EFO_0004531"
+   ],
+   "mouse_genes": 41,
+   "loci": 417
+  },
+  "glucose measurement": {
+   "efo": [
+    "EFO_0004468"
+   ],
+   "mouse_genes": 1114,
+   "loci": 569
+  },
+  "IGF-1 measurement": {
+   "efo": [
+    "EFO_0004627"
+   ],
+   "mouse_genes": 73,
+   "loci": 647
+  },
+  "heel bone mineral density": {
+   "efo": [
+    "EFO_0009270"
+   ],
+   "mouse_genes": 694,
+   "loci": 437
+  },
+  "body height": {
+   "efo": [
+    "OBA_VT0001253"
+   ],
+   "mouse_genes": 520,
+   "loci": 1969
+  },
+  "lean body mass": {
+   "efo": [
+    "EFO_0004995"
+   ],
+   "mouse_genes": 770,
+   "loci": 1273
+  },
+  "serum alanine aminotransferase amount": {
+   "efo": [
+    "OBA_2050062"
+   ],
+   "mouse_genes": 513,
+   "loci": 354
+  },
+  "aspartate aminotransferase measurement": {
+   "efo": [
+    "EFO_0004736"
+   ],
+   "mouse_genes": 403,
+   "loci": 324
+  },
+  "systolic blood pressure": {
+   "efo": [
+    "EFO_0006335"
+   ],
+   "mouse_genes": 183,
+   "loci": 978
+  },
+  "diastolic blood pressure": {
+   "efo": [
+    "EFO_0006336"
+   ],
+   "mouse_genes": 143,
+   "loci": 882
+  }
+ },
+ "unmatched_trait_names": [
+  "leukocyte count"
+ ],
+ "gate": ">=50% agreement with burden at >=50 loci, lower bound >30%",
+ "mouse_mp": {
+  "single_call_loci": 4259,
+  "any_call_loci": 5363,
+  "vs_burden": {
+   "n": 286,
+   "clusters": 186,
+   "agree": 0.5105,
+   "ci95": [
+    0.4259,
+    0.586
+   ],
+   "chance_1_over_n": 0.1176
+  },
+  "vs_coding_ind": {
+   "n": 178,
+   "clusters": 134,
+   "agree": 0.382,
+   "ci95": [
+    0.2971,
+    0.4696
+   ],
+   "chance_1_over_n": 0.0846
+  },
+  "passes_gate": true
+ },
+ "mouse_impc": {
+  "single_call_loci": 840,
+  "any_call_loci": 1022,
+  "vs_burden": {
+   "n": 54,
+   "clusters": 37,
+   "agree": 0.7963,
+   "ci95": [
+    0.6346,
+    0.94
+   ],
+   "chance_1_over_n": 0.1444
+  },
+  "vs_coding_ind": {
+   "n": 18,
+   "clusters": 15,
+   "agree": 0.4444,
+   "ci95": [
+    0.1998,
+    0.7222
+   ],
+   "chance_1_over_n": 0.0921
+  },
+  "passes_gate": true
+ },
+ "mouse_mp_sys": {
+  "single_call_loci": 3159,
+  "any_call_loci": 3753,
+  "vs_burden": {
+   "n": 187,
+   "clusters": 128,
+   "agree": 0.3048,
+   "ci95": [
+    0.2147,
+    0.3967
+   ],
+   "chance_1_over_n": 0.0859
+  },
+  "vs_coding_ind": {
+   "n": 133,
+   "clusters": 99,
+   "agree": 0.2256,
+   "ci95": [
+    0.1333,
+    0.3191
+   ],
+   "chance_1_over_n": 0.0731
+  },
+  "passes_gate": false
+ },
+ "crispri": {
+  "single_call_loci": 261,
+  "any_call_loci": 318,
+  "vs_burden": {
+   "n": 3,
+   "clusters": 2,
+   "agree": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "chance_1_over_n": 0.0985
+  },
+  "vs_coding_ind": {
+   "n": 0
+  }
+ },
+ "crispri_ho": {
+  "single_call_loci": 377,
+  "any_call_loci": 528,
+  "vs_burden": {
+   "n": 8,
+   "clusters": 4,
+   "agree": 0.75,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "chance_1_over_n": 0.0859
+  },
+  "vs_coding_ind": {
+   "n": 4,
+   "clusters": 3,
+   "agree": 0.5,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "chance_1_over_n": 0.0604
+  }
+ },
+ "coding_ind": {
+  "single_call_loci": 2191,
+  "any_call_loci": 2257,
+  "vs_burden": {
+   "n": 525,
+   "clusters": 200,
+   "agree": 0.8743,
+   "ci95": [
+    0.7949,
+    0.9318
+   ],
+   "chance_1_over_n": 0.1347
+  },
+  "vs_coding_ind": null
+ }
+}

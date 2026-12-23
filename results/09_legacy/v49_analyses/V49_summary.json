@@ -1,0 +1,48 @@
+{
+  "screen": "K562_GenomeWide",
+  "axis_orientation": "cols_are_perturbations",
+  "n_perturbations": 9866,
+  "rescued_tested": 25,
+  "rescued_fraction_in_screen": 1.0,
+  "n_sig_p05": {
+    "rescued_median": 1461.0,
+    "background_median": 1453.0,
+    "rescued_mean": 1554.44,
+    "background_mean": 1643.1533380753988,
+    "mannwhitney_P_greater": 0.4347844500157012,
+    "rescued_median_rank_pct_top": 0.48033650922359616
+  },
+  "n_medium_lfc05": {
+    "rescued_median": 245.0,
+    "background_median": 238.0,
+    "rescued_mean": 304.8,
+    "background_mean": 378.0235748399553,
+    "mannwhitney_P_greater": 0.7908253983847434,
+    "rescued_median_rank_pct_top": 0.48961078451246703
+  },
+  "n_strong_lfc1": {
+    "rescued_median": 10.0,
+    "background_median": 9.0,
+    "rescued_mean": 25.56,
+    "background_mean": 49.199065135656944,
+    "mannwhitney_P_greater": 0.7313118578663046,
+    "rescued_median_rank_pct_top": 0.4778025542266369
+  },
+  "max_abs_lfc": {
+    "rescued_median": 1.81269669608858,
+    "background_median": 2.1485386047694304,
+    "rescued_mean": 1.9884532181077454,
+    "background_mean": 2.2646189411550948,
+    "mannwhitney_P_greater": NaN,
+    "rescued_median_rank_pct_top": 0.6510189597485552
+  },
+  "top1pct_mean_lfc": {
+    "rescued_median": 0.830361159962854,
+    "background_median": 0.811964251142473,
+    "rescued_mean": 0.8386723696425823,
+    "background_mean": 0.884975885539559,
+    "mannwhitney_P_greater": NaN,
+    "rescued_median_rank_pct_top": 0.4683102208525937
+  },
+  "interpretation": "25/25 rescued genes are perturbed in Replogle 2022 K562 Perturb-seq (different laboratory, different guide library, different readout than Gasperini). If strong-effect metrics (n_strong_lfc1, max_abs_lfc) show P<0.05 and rescued medians exceed background, the rescued-gene class has large transcriptional footprints in an entirely non-Gasperini K562 screen, directly rebutting the 'Gasperini artifact' concern."
+}

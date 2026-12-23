@@ -1,0 +1,102 @@
+{
+  "n_loci": 31,
+  "methods": [
+    "distance",
+    "ABC",
+    "PoPS",
+    "MAGMA",
+    "Ensemble_4feat"
+  ],
+  "pairwise": [
+    {
+      "method_a": "distance",
+      "method_b": "ABC",
+      "n_a_only_correct": 9,
+      "n_b_only_correct": 2,
+      "n_both_correct": 10,
+      "n_neither_correct": 10,
+      "mcnemar_exact_p": 0.0654296875
+    },
+    {
+      "method_a": "distance",
+      "method_b": "PoPS",
+      "n_a_only_correct": 8,
+      "n_b_only_correct": 4,
+      "n_both_correct": 11,
+      "n_neither_correct": 8,
+      "mcnemar_exact_p": 0.3876953125
+    },
+    {
+      "method_a": "distance",
+      "method_b": "MAGMA",
+      "n_a_only_correct": 6,
+      "n_b_only_correct": 4,
+      "n_both_correct": 13,
+      "n_neither_correct": 8,
+      "mcnemar_exact_p": 0.75390625
+    },
+    {
+      "method_a": "distance",
+      "method_b": "Ensemble_4feat",
+      "n_a_only_correct": 9,
+      "n_b_only_correct": 3,
+      "n_both_correct": 10,
+      "n_neither_correct": 9,
+      "mcnemar_exact_p": 0.14599609375
+    },
+    {
+      "method_a": "ABC",
+      "method_b": "PoPS",
+      "n_a_only_correct": 2,
+      "n_b_only_correct": 5,
+      "n_both_correct": 10,
+      "n_neither_correct": 14,
+      "mcnemar_exact_p": 0.453125
+    },
+    {
+      "method_a": "ABC",
+      "method_b": "MAGMA",
+      "n_a_only_correct": 1,
+      "n_b_only_correct": 6,
+      "n_both_correct": 11,
+      "n_neither_correct": 13,
+      "mcnemar_exact_p": 0.125
+    },
+    {
+      "method_a": "ABC",
+      "method_b": "Ensemble_4feat",
+      "n_a_only_correct": 5,
+      "n_b_only_correct": 6,
+      "n_both_correct": 7,
+      "n_neither_correct": 13,
+      "mcnemar_exact_p": 1.0
+    },
+    {
+      "method_a": "PoPS",
+      "method_b": "MAGMA",
+      "n_a_only_correct": 2,
+      "n_b_only_correct": 4,
+      "n_both_correct": 13,
+      "n_neither_correct": 12,
+      "mcnemar_exact_p": 0.6875
+    },
+    {
+      "method_a": "PoPS",
+      "method_b": "Ensemble_4feat",
+      "n_a_only_correct": 6,
+      "n_b_only_correct": 4,
+      "n_both_correct": 9,
+      "n_neither_correct": 12,
+      "mcnemar_exact_p": 0.75390625
+    },
+    {
+      "method_a": "MAGMA",
+      "method_b": "Ensemble_4feat",
+      "n_a_only_correct": 8,
+      "n_b_only_correct": 4,
+      "n_both_correct": 9,
+      "n_neither_correct": 10,
+      "mcnemar_exact_p": 0.3876953125
+    }
+  ]
+}

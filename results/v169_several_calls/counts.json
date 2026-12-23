@@ -1,0 +1,46 @@
+{
+ "called genes recounted equal to the stored number, share of loci": 1.0,
+ "loci with a tie for the highest h4": 41,
+ "all": {
+  "loci": 1638,
+  "genes": 384,
+  "blocks": 246
+ },
+ "E": {
+  "loci": 1112,
+  "genes": 288,
+  "blocks": 201
+ },
+ "N": {
+  "loci": 526,
+  "genes": 150,
+  "blocks": 122
+ },
+ "genes in no single-call test": {
+  "loci": 851,
+  "genes": 283,
+  "blocks": 192
+ },
+ "carried to 26.12": {
+  "loci": 1638,
+  "genes": 384,
+  "blocks": 246
+ },
+ "without a pQTL call": {
+  "loci": 1386,
+  "genes": 332,
+  "blocks": 225
+ },
+ "forecast": {
+  "top-1 accuracy": {
+   "earlier estimate (F63/F87)": 3.13,
+   "expected half-width": 2.23,
+   "ratio": 1.41
+  },
+  "reciprocal rank x 100": {
+   "earlier estimate (F63/F87)": 4.44,
+   "expected half-width": 1.68,
+   "ratio": 2.64
+  }
+ }
+}

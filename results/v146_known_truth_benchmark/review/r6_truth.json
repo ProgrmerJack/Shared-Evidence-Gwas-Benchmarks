@@ -1,0 +1,134 @@
+{
+ "baseline": {
+  "rho A1": 0.441,
+  "D": 0.601
+ },
+ "drop altering variant in another candidate (cod_other > .01)": {
+  "A1 loci left": 7272,
+  "rho A1": 0.392,
+  "D": 0.552,
+  "gains": {
+   "L2G eQTL": 0.24,
+   "L2G sQTL": -0.15,
+   "L2G eQTL+sQTL": 0.7,
+   "L2G position": 0.39,
+   "L2G variant effect": 1.25,
+   "cS2G Exon": 4.13,
+   "cS2G Promoter": 0.52,
+   "cS2G GTeX_Finemapped": -0.07,
+   "cS2G eQTLGen_Finemapped": -0.23,
+   "cS2G EpiMap": -0.44,
+   "cS2G ABC": 0.21,
+   "cS2G Cicero": -0.16
+  }
+ },
+ "drop paralogue among candidates": {
+  "A1 loci left": 5187,
+  "rho A1": 0.287,
+  "D": 0.448,
+  "gains": {
+   "L2G eQTL": 0.02,
+   "L2G sQTL": -0.04,
+   "L2G eQTL+sQTL": 1.01,
+   "L2G position": -0.08,
+   "L2G variant effect": 1.36,
+   "cS2G Exon": 4.23,
+   "cS2G Promoter": 0.55,
+   "cS2G GTeX_Finemapped": 0.17,
+   "cS2G eQTLGen_Finemapped": -0.17,
+   "cS2G EpiMap": -0.51,
+   "cS2G ABC": 0.21,
+   "cS2G Cicero": -0.18
+  }
+ },
+ "drop altering variant in encoding gene (cod_true > .01, epitope risk)": {
+  "A1 loci left": 6360,
+  "rho A1": 0.329,
+  "D": 0.49,
+  "gains": {
+   "L2G eQTL": 0.19,
+   "L2G sQTL": -0.29,
+   "L2G eQTL+sQTL": 0.82,
+   "L2G position": 0.94,
+   "L2G variant effect": 0.01,
+   "cS2G Exon": 1.44,
+   "cS2G Promoter": 0.58,
+   "cS2G GTeX_Finemapped": 0.07,
+   "cS2G eQTLGen_Finemapped": -0.15,
+   "cS2G EpiMap": -0.36,
+   "cS2G ABC": 0.26,
+   "cS2G Cicero": -0.15
+  }
+ },
+ "drop all three": {
+  "A1 loci left": 4334,
+  "rho A1": 0.301,
+  "D": 0.462,
+  "gains": {
+   "L2G eQTL": 0.15,
+   "L2G sQTL": -0.19,
+   "L2G eQTL+sQTL": 0.8,
+   "L2G position": 0.26,
+   "L2G variant effect": 0.42,
+   "cS2G Exon": 1.54,
+   "cS2G Promoter": 0.83,
+   "cS2G GTeX_Finemapped": 0.55,
+   "cS2G eQTLGen_Finemapped": -0.36,
+   "cS2G EpiMap": -0.62,
+   "cS2G ABC": 0.14,
+   "cS2G Cicero": -0.09
+  }
+ },
+ "relabel 10% of wrong A1 loci to BASE pick": {
+  "eligible loci": 3139,
+  "rho A1 2.5/50/97.5": [
+   0.377,
+   0.441,
+   0.517
+  ],
+  "D 2.5/50/97.5": [
+   0.538,
+   0.601,
+   0.678
+  ]
+ },
+ "relabel 10% of wrong A1 loci to nearest gene": {
+  "eligible loci": 2950,
+  "rho A1 2.5/50/97.5": [
+   0.37,
+   0.434,
+   0.511
+  ],
+  "D 2.5/50/97.5": [
+   0.531,
+   0.594,
+   0.672
+  ]
+ },
+ "relabel 20% of wrong A1 loci to BASE pick": {
+  "eligible loci": 3139,
+  "rho A1 2.5/50/97.5": [
+   0.349,
+   0.399,
+   0.49
+  ],
+  "D 2.5/50/97.5": [
+   0.51,
+   0.559,
+   0.651
+  ]
+ },
+ "relabel 20% of wrong A1 loci to nearest gene": {
+  "eligible loci": 2950,
+  "rho A1 2.5/50/97.5": [
+   0.329,
+   0.423,
+   0.497
+  ],
+  "D 2.5/50/97.5": [
+   0.49,
+   0.584,
+   0.657
+  ]
+ }
+}

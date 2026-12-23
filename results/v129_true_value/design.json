@@ -1,0 +1,5 @@
+{
+ "tau": 0.25,
+ "pics": true,
+ "reason": "lowest coincidental share whose forecast half-width for ES, after correction, is at most 1.2 points (counts.json)"
+}

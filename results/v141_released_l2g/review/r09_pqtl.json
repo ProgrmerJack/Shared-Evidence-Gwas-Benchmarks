@@ -1,0 +1,1089 @@
+{
+ "A metabolite + B (non-protein traits)": {
+  "pQTL-driven (registered DP)": {
+   "loci/genes": [
+    165,
+    48
+   ],
+   "prec": 37.5,
+   "stated": "71.0",
+   "nearest share": 0.05,
+   "nearest-standardised": {
+    "Delta raw": [
+     -33.8,
+     [
+      -47.0,
+      -19.6
+     ]
+    ],
+    "Delta standardised": [
+     -12.2,
+     [
+      -30.5,
+      5.3
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -12.8,
+    [
+     -32.3,
+     4.1
+    ]
+   ]
+  },
+  "noPQTL refit changes the pick": {
+   "loci/genes": [
+    180,
+    55
+   ],
+   "prec": 37.3,
+   "stated": "70.1",
+   "nearest share": 0.08,
+   "nearest-standardised": {
+    "Delta raw": [
+     -34.1,
+     [
+      -46.9,
+      -21.0
+     ]
+    ],
+    "Delta standardised": [
+     -14.7,
+     [
+      -32.8,
+      2.0
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -14.8,
+    [
+     -33.1,
+     1.6
+    ]
+   ]
+  },
+  "eQTL/sQTL refit changes the pick": {
+   "loci/genes": [
+    31,
+    25
+   ],
+   "prec": 28.0,
+   "stated": "61.3",
+   "nearest share": 0.29,
+   "nearest-standardised": {
+    "Delta raw": [
+     -42.7,
+     [
+      -59.3,
+      -23.4
+     ]
+    ],
+    "Delta standardised": [
+     -22.5,
+     [
+      -41.5,
+      -1.8
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -17.5,
+    [
+     -36.4,
+     2.8
+    ]
+   ]
+  },
+  "DIST": {
+   "loci/genes": [
+    133,
+    52
+   ],
+   "prec": 38.4,
+   "stated": "68.7",
+   "nearest share": 0.56,
+   "nearest-standardised": {
+    "Delta raw": [
+     -32.6,
+     [
+      -44.9,
+      -18.5
+     ]
+    ],
+    "Delta standardised": [
+     -21.4,
+     [
+      -35.1,
+      -7.8
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -14.3,
+    [
+     -27.5,
+     -0.2
+    ]
+   ]
+  },
+  "VEP": {
+   "loci/genes": [
+    54,
+    34
+   ],
+   "prec": 45.6,
+   "stated": "67.0",
+   "nearest share": 0.56,
+   "nearest-standardised": {
+    "Delta raw": [
+     -24.6,
+     [
+      -40.9,
+      -6.9
+     ]
+    ],
+    "Delta standardised": [
+     -12.1,
+     [
+      -29.2,
+      4.2
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -9.3,
+    [
+     -26.4,
+     6.8
+    ]
+   ]
+  },
+  "E2G": {
+   "loci/genes": [
+    53,
+    36
+   ],
+   "prec": 37.5,
+   "stated": "61.4",
+   "nearest share": 0.15,
+   "nearest-standardised": {
+    "Delta raw": [
+     -33.1,
+     [
+      -49.3,
+      -17.9
+     ]
+    ],
+    "Delta standardised": [
+     -8.9,
+     [
+      -27.2,
+      9.0
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -5.3,
+    [
+     -23.0,
+     11.8
+    ]
+   ]
+  },
+  "CONTEXT": {
+   "loci/genes": [
+    37,
+    24
+   ],
+   "prec": 32.1,
+   "stated": "62.3",
+   "nearest share": 0.22,
+   "nearest-standardised": {
+    "Delta raw": [
+     -38.4,
+     [
+      -57.1,
+      -18.7
+     ]
+    ],
+    "Delta standardised": [
+     -14.8,
+     [
+      -34.3,
+      7.4
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -12.5,
+    [
+     -32.3,
+     8.3
+    ]
+   ]
+  }
+ },
+ "A metabolite": {
+  "pQTL-driven (registered DP)": {
+   "loci/genes": [
+    49,
+    21
+   ],
+   "prec": 33.3,
+   "stated": "68.3",
+   "nearest share": 0.02,
+   "nearest-standardised": {
+    "Delta raw": [
+     -27.9,
+     [
+      -47.6,
+      -8.7
+     ]
+    ],
+    "Delta standardised": [
+     -8.9,
+     [
+      -39.6,
+      20.0
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -2.7,
+    [
+     -35.1,
+     24.7
+    ]
+   ]
+  },
+  "noPQTL refit changes the pick": {
+   "loci/genes": [
+    59,
+    24
+   ],
+   "prec": 35.4,
+   "stated": "67.4",
+   "nearest share": 0.07,
+   "nearest-standardised": {
+    "Delta raw": [
+     -25.8,
+     [
+      -45.8,
+      -7.1
+     ]
+    ],
+    "Delta standardised": [
+     -8.6,
+     [
+      -38.7,
+      18.6
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -3.0,
+    [
+     -32.5,
+     21.8
+    ]
+   ]
+  },
+  "eQTL/sQTL refit changes the pick": {
+   "loci/genes": [
+    13,
+    11
+   ],
+   "prec": 27.3,
+   "stated": "59.9",
+   "nearest share": 0.15,
+   "nearest-standardised": {
+    "Delta raw": [
+     -32.8,
+     [
+      -58.0,
+      -3.7
+     ]
+    ],
+    "Delta standardised": [
+     -10.7,
+     [
+      -41.8,
+      23.2
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    3.2,
+    [
+     -29.4,
+     36.2
+    ]
+   ]
+  },
+  "DIST": {
+   "loci/genes": [
+    60,
+    25
+   ],
+   "prec": 31.9,
+   "stated": "61.9",
+   "nearest share": 0.72,
+   "nearest-standardised": {
+    "Delta raw": [
+     -29.2,
+     [
+      -45.6,
+      -10.8
+     ]
+    ],
+    "Delta standardised": [
+     -20.3,
+     [
+      -37.7,
+      -1.7
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -9.7,
+    [
+     -27.4,
+     10.3
+    ]
+   ]
+  },
+  "VEP": {
+   "loci/genes": [
+    24,
+    15
+   ],
+   "prec": 36.7,
+   "stated": "69.5",
+   "nearest share": 0.58,
+   "nearest-standardised": {
+    "Delta raw": [
+     -23.3,
+     [
+      -48.4,
+      0.8
+     ]
+    ],
+    "Delta standardised": [
+     -8.6,
+     [
+      -35.1,
+      18.6
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -5.6,
+    [
+     -32.9,
+     22.1
+    ]
+   ]
+  },
+  "E2G": {
+   "loci/genes": [
+    25,
+    18
+   ],
+   "prec": 36.1,
+   "stated": "60.8",
+   "nearest share": 0.2,
+   "nearest-standardised": {
+    "Delta raw": [
+     -24.1,
+     [
+      -46.4,
+      1.0
+     ]
+    ],
+    "Delta standardised": [
+     -4.5,
+     [
+      -30.4,
+      23.0
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    5.8,
+    [
+     -17.6,
+     30.7
+    ]
+   ]
+  },
+  "CONTEXT": {
+   "loci/genes": [
+    22,
+    13
+   ],
+   "prec": 28.5,
+   "stated": "59.6",
+   "nearest share": 0.09,
+   "nearest-standardised": {
+    "Delta raw": [
+     -31.4,
+     [
+      -54.1,
+      -7.0
+     ]
+    ],
+    "Delta standardised": [
+     -6.0,
+     [
+      -33.3,
+      22.4
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    4.9,
+    [
+     -20.2,
+     29.8
+    ]
+   ]
+  }
+ },
+ "B": {
+  "pQTL-driven (registered DP)": {
+   "loci/genes": [
+    116,
+    27
+   ],
+   "prec": 40.7,
+   "stated": "72.1",
+   "nearest share": 0.06,
+   "nearest-standardised": {
+    "Delta raw": [
+     -35.3,
+     [
+      -53.3,
+      -18.2
+     ]
+    ],
+    "Delta standardised": [
+     -13.1,
+     [
+      -35.0,
+      7.3
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -14.4,
+    [
+     -39.0,
+     8.3
+    ]
+   ]
+  },
+  "noPQTL refit changes the pick": {
+   "loci/genes": [
+    121,
+    31
+   ],
+   "prec": 38.7,
+   "stated": "71.5",
+   "nearest share": 0.08,
+   "nearest-standardised": {
+    "Delta raw": [
+     -37.5,
+     [
+      -53.2,
+      -21.6
+     ]
+    ],
+    "Delta standardised": [
+     -17.3,
+     [
+      -35.8,
+      1.8
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -17.6,
+    [
+     -39.0,
+     2.5
+    ]
+   ]
+  },
+  "eQTL/sQTL refit changes the pick": {
+   "loci/genes": [
+    18,
+    14
+   ],
+   "prec": 28.6,
+   "stated": "62.3",
+   "nearest share": 0.39,
+   "nearest-standardised": {
+    "Delta raw": [
+     -46.9,
+     [
+      -69.1,
+      -21.1
+     ]
+    ],
+    "Delta standardised": [
+     -29.4,
+     [
+      -54.0,
+      -1.6
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -26.3,
+    [
+     -51.3,
+     4.0
+    ]
+   ]
+  },
+  "DIST": {
+   "loci/genes": [
+    73,
+    27
+   ],
+   "prec": 44.4,
+   "stated": "74.3",
+   "nearest share": 0.42,
+   "nearest-standardised": {
+    "Delta raw": [
+     -31.2,
+     [
+      -49.4,
+      -11.4
+     ]
+    ],
+    "Delta standardised": [
+     -18.9,
+     [
+      -39.2,
+      2.3
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -12.7,
+    [
+     -34.3,
+     10.3
+    ]
+   ]
+  },
+  "VEP": {
+   "loci/genes": [
+    30,
+    19
+   ],
+   "prec": 52.6,
+   "stated": "65.0",
+   "nearest share": 0.53,
+   "nearest-standardised": {
+    "Delta raw": [
+     -22.4,
+     [
+      -45.1,
+      0.6
+     ]
+    ],
+    "Delta standardised": [
+     -12.5,
+     [
+      -33.1,
+      11.0
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -8.8,
+    [
+     -29.3,
+     14.6
+    ]
+   ]
+  },
+  "E2G": {
+   "loci/genes": [
+    28,
+    18
+   ],
+   "prec": 38.9,
+   "stated": "61.9",
+   "nearest share": 0.11,
+   "nearest-standardised": {
+    "Delta raw": [
+     -36.4,
+     [
+      -59.6,
+      -11.8
+     ]
+    ],
+    "Delta standardised": [
+     -8.7,
+     [
+      -35.4,
+      16.3
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -7.8,
+    [
+     -33.9,
+     17.8
+    ]
+   ]
+  },
+  "CONTEXT": {
+   "loci/genes": [
+    15,
+    11
+   ],
+   "prec": 36.4,
+   "stated": "66.3",
+   "nearest share": 0.4,
+   "nearest-standardised": {
+    "Delta raw": [
+     -39.1,
+     [
+      -65.7,
+      -7.2
+     ]
+    ],
+    "Delta standardised": [
+     -20.0,
+     [
+      -49.0,
+      12.8
+     ]
+    ],
+    "coverage of flagged weight": 1.0
+   },
+   "score bin x nearest standardised": [
+    -19.6,
+    [
+     -47.1,
+     11.7
+    ]
+   ]
+  }
+ },
+ "pQTL-driven picks on non-protein traits: wrong": {
+  "loci": 138,
+  "genes(label)": 30,
+  "pick cis-pQTL H4 >= 0.8": 0.94,
+  "pick trans-pQTL H4 >= 0.8": 0.29,
+  "label cis-pQTL H4 >= 0.8": 0.0,
+  "label cis-pQTL H4 == 0": 1.0,
+  "label eQTL H4 >= 0.8": 0.14,
+  "pick is nearest": 0.04,
+  "label is nearest-or-tied?": null
+ },
+ "pQTL-driven picks on non-protein traits: right": {
+  "loci": 27,
+  "genes(label)": 18,
+  "pick cis-pQTL H4 >= 0.8": 0.78,
+  "pick trans-pQTL H4 >= 0.8": 0.22,
+  "label cis-pQTL H4 >= 0.8": 0.78,
+  "label cis-pQTL H4 == 0": 0.19,
+  "label eQTL H4 >= 0.8": 0.19,
+  "pick is nearest": 0.11,
+  "label is nearest-or-tied?": null
+ },
+ "all non-protein panel loci: labelled gene has cis-pQTL H4 >= 0.8": 0.106,
+ "wrong pQTL-driven pairs (label, pick)": [
+  {
+   "sub": "burden",
+   "trait": "EFO_0004838",
+   "gene": "ENSG00000010327",
+   "pick": "ENSG00000247596",
+   "score": 0.6870108246803284,
+   "pick_pH4": 0.9813629984855652,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "glycine",
+   "gene": "ENSG00000023330",
+   "pick": "ENSG00000247596",
+   "score": 0.8130446076393127,
+   "pick_pH4": 0.9908871054649353,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0004312",
+   "gene": "ENSG00000065665",
+   "pick": "ENSG00000165609",
+   "score": 0.7238069772720337,
+   "pick_pH4": 0.9659242630004883,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "glucose",
+   "gene": "ENSG00000086062",
+   "pick": "ENSG00000122711",
+   "score": 0.5520778298377991,
+   "pick_pH4": 0.9495072364807129,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "alanine",
+   "gene": "ENSG00000090861",
+   "pick": "ENSG00000157368",
+   "score": 0.8292260766029358,
+   "pick_pH4": 0.9885280728340149,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "leucine",
+   "gene": "ENSG00000103064",
+   "pick": "ENSG00000167261",
+   "score": 0.5755787491798401,
+   "pick_pH4": 0.9918569326400757,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0000729",
+   "gene": "ENSG00000108691",
+   "pick": "ENSG00000108688",
+   "score": 0.5125196576118469,
+   "pick_pH4": 0.8241406679153442,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": true
+  },
+  {
+   "sub": "metabolite",
+   "trait": "testosterone",
+   "gene": "ENSG00000108786",
+   "pick": "ENSG00000131471",
+   "score": 0.5196544528007507,
+   "pick_pH4": 0.9938940405845642,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "burden",
+   "trait": "EFO_0008595",
+   "gene": "ENSG00000110245",
+   "pick": "ENSG00000110243",
+   "score": 0.9248809218406677,
+   "pick_pH4": 1.0,
+   "pick_tpH4": 1.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "burden",
+   "trait": "EFO_0022166",
+   "gene": "ENSG00000110245",
+   "pick": "ENSG00000109917",
+   "score": 0.6533148288726807,
+   "pick_pH4": 0.0,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": true
+  },
+  {
+   "sub": "burden",
+   "trait": "EFO_0022332",
+   "gene": "ENSG00000110245",
+   "pick": "ENSG00000118137",
+   "score": 0.5790046453475952,
+   "pick_pH4": 0.9842422604560852,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0004509",
+   "gene": "ENSG00000112365",
+   "pick": "ENSG00000135535",
+   "score": 0.6025935411453247,
+   "pick_pH4": 0.9333558082580566,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "creatinine",
+   "gene": "ENSG00000112499",
+   "pick": "ENSG00000197081",
+   "score": 0.6626866459846497,
+   "pick_pH4": 0.9844661355018616,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "burden",
+   "trait": "OBA_1001011",
+   "gene": "ENSG00000118137",
+   "pick": "ENSG00000110243",
+   "score": 0.9248809218406677,
+   "pick_pH4": 1.0,
+   "pick_tpH4": 1.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "uric acid",
+   "gene": "ENSG00000118777",
+   "pick": "ENSG00000118785",
+   "score": 0.650807797908783,
+   "pick_pH4": 0.9748770594596863,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0004980",
+   "gene": "ENSG00000127399",
+   "pick": "ENSG00000106538",
+   "score": 0.5714958310127258,
+   "pick_pH4": 0.7764170169830322,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "burden",
+   "trait": "OBA_VT0010046",
+   "gene": "ENSG00000131482",
+   "pick": "ENSG00000131471",
+   "score": 0.7270163297653198,
+   "pick_pH4": 0.9961614012718201,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "creatinine",
+   "gene": "ENSG00000137204",
+   "pick": "ENSG00000124713",
+   "score": 0.6069120168685913,
+   "pick_pH4": 0.9176771640777588,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "creatinine",
+   "gene": "ENSG00000137204",
+   "pick": "ENSG00000137221",
+   "score": 0.6078507900238037,
+   "pick_pH4": 0.9948065876960754,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "pantothenate",
+   "gene": "ENSG00000138074",
+   "pick": "ENSG00000138085",
+   "score": 0.6913595199584961,
+   "pick_pH4": 0.9596954584121704,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0010701",
+   "gene": "ENSG00000140395",
+   "pick": "ENSG00000140403",
+   "score": 0.7468445897102356,
+   "pick_pH4": 0.9666525721549988,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "burden",
+   "trait": "EFO_0022281",
+   "gene": "ENSG00000141505",
+   "pick": "ENSG00000161955",
+   "score": 0.5569514632225037,
+   "pick_pH4": 1.0,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "phenylalanine",
+   "gene": "ENSG00000149150",
+   "pick": "ENSG00000134809",
+   "score": 0.5124804973602295,
+   "pick_pH4": 0.8052911162376404,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0007985",
+   "gene": "ENSG00000151366",
+   "pick": "ENSG00000033327",
+   "score": 0.6430279016494751,
+   "pick_pH4": 0.0,
+   "pick_tpH4": 0.823843777179718,
+   "label_pH4": 0.0,
+   "nearest": true
+  },
+  {
+   "sub": "burden",
+   "trait": "MONDO_0004625",
+   "gene": "ENSG00000157613",
+   "pick": "ENSG00000180210",
+   "score": 0.5862113237380981,
+   "pick_pH4": 0.9979687929153442,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "valine",
+   "gene": "ENSG00000160785",
+   "pick": "ENSG00000242252",
+   "score": 0.5259843468666077,
+   "pick_pH4": 0.8769546151161194,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "betaine",
+   "gene": "ENSG00000163817",
+   "pick": "ENSG00000183625",
+   "score": 0.5644246339797974,
+   "pick_pH4": 0.0,
+   "pick_tpH4": 0.7907349467277527,
+   "label_pH4": 0.0,
+   "nearest": true
+  },
+  {
+   "sub": "mendelian",
+   "trait": "HP_0012219",
+   "gene": "ENSG00000163823",
+   "pick": "ENSG00000160791",
+   "score": 0.8537898063659668,
+   "pick_pH4": 0.0,
+   "pick_tpH4": 0.996482789516449,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "n-acetylhistidine",
+   "gene": "ENSG00000167011",
+   "pick": "ENSG00000128564",
+   "score": 0.7207713723182678,
+   "pick_pH4": 0.9825299978256226,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "mendelian",
+   "trait": "MONDO_0005012",
+   "gene": "ENSG00000170734",
+   "pick": "ENSG00000137221",
+   "score": 0.6025674939155579,
+   "pick_pH4": 0.9955129027366638,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "crispri",
+   "trait": "EFO_0006807",
+   "gene": "ENSG00000197142",
+   "pick": "ENSG00000151532",
+   "score": 0.676635205745697,
+   "pick_pH4": 0.9844427108764648,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "metabolite",
+   "trait": "guanosine",
+   "gene": "ENSG00000198805",
+   "pick": "ENSG00000100823",
+   "score": 0.6985734701156616,
+   "pick_pH4": 0.9948874711990356,
+   "pick_tpH4": 0.0,
+   "label_pH4": 0.0,
+   "nearest": false
+  },
+  {
+   "sub": "mendelian",
+   "trait": "MONDO_0009387",
+   "gene": "ENSG00000234906",
+   "pick": "ENSG00000130203",
+   "score": 0.6182205677032471,
+   "pick_pH4": 0.0,
+   "pick_tpH4": 0.996688723564148,
+   "label_pH4": 0.0,
+   "nearest": false
+  }
+ ]
+}

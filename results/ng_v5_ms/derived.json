@@ -1,0 +1,363 @@
+{
+ "coverage": {
+  "UKB": {
+   "n_loci": 70669,
+   "labelled_any_call": 10554,
+   "labelled_single_call": 10072,
+   "unlabelled": 60115,
+   "unlabelled_share": 0.8506558745701793,
+   "no_single_call_share": 0.8574764040809973,
+   "share_labelled_by_distance_kb": {
+    "any": {
+     "<=5": 0.261665,
+     "5-25": 0.196926,
+     "25-100": 0.119217,
+     "100-250": 0.066157,
+     ">250": 0.022391
+    },
+    "pqtl_coloc": {
+     "<=5": 0.154948,
+     "5-25": 0.106722,
+     "25-100": 0.048117,
+     "100-250": 0.021663,
+     ">250": 0.004565
+    },
+    "coding_ind": {
+     "<=5": 0.051372,
+     "5-25": 0.04831,
+     "25-100": 0.029524,
+     "100-250": 0.013034,
+     ">250": 0.005652
+    },
+    "coding_own": {
+     "<=5": 0.107918,
+     "5-25": 0.062769,
+     "25-100": 0.038821,
+     "100-250": 0.023551,
+     ">250": 0.006087
+    },
+    "burden": {
+     "<=5": 0.027626,
+     "5-25": 0.023892,
+     "25-100": 0.016269,
+     "100-250": 0.009079,
+     ">250": 0.006087
+    },
+    "crispri": {
+     "<=5": 0.003326,
+     "5-25": 0.003447,
+     "25-100": 0.00241,
+     "100-250": 0.002607,
+     ">250": 0.0
+    },
+    "clingen": {
+     "<=5": 0.002957,
+     "5-25": 0.001053,
+     "25-100": 0.00099,
+     "100-250": 0.001079,
+     ">250": 0.000435
+    },
+    "chembl": {
+     "<=5": 0.002495,
+     "5-25": 0.002059,
+     "25-100": 0.00142,
+     "100-250": 0.001079,
+     ">250": 0.00087
+    }
+   },
+   "n_by_distance_kb": {
+    "<=5": 10823,
+    "5-25": 20886,
+    "25-100": 23235,
+    "100-250": 11125,
+    ">250": 4600
+   }
+  },
+  "FinnGen": {
+   "n_loci": 14935,
+   "labelled_any_call": 1712,
+   "labelled_single_call": 1623,
+   "unlabelled": 13223,
+   "unlabelled_share": 0.8853699363910278,
+   "no_single_call_share": 0.8913290927351858,
+   "share_labelled_by_distance_kb": {
+    "any": {
+     "<=5": 0.227545,
+     "5-25": 0.149307,
+     "25-100": 0.098059,
+     "100-250": 0.046638,
+     ">250": 0.017872
+    },
+    "pqtl_coloc": {
+     "<=5": 0.113273,
+     "5-25": 0.069995,
+     "25-100": 0.040824,
+     "100-250": 0.009328,
+     ">250": 0.010213
+    },
+    "coding_ind": {
+     "<=5": 0.02495,
+     "5-25": 0.007883,
+     "25-100": 0.005603,
+     "100-250": 0.007773,
+     ">250": 0.000851
+    },
+    "coding_own": {
+     "<=5": 0.092315,
+     "5-25": 0.048734,
+     "25-100": 0.031819,
+     "100-250": 0.019433,
+     ">250": 0.001702
+    },
+    "burden": {
+     "<=5": 0.006986,
+     "5-25": 0.007406,
+     "25-100": 0.001801,
+     "100-250": 0.002721,
+     ">250": 0.0
+    },
+    "crispri": {
+     "<=5": 0.003493,
+     "5-25": 0.002628,
+     "25-100": 0.002802,
+     "100-250": 0.000389,
+     ">250": 0.0
+    },
+    "clingen": {
+     "<=5": 0.026946,
+     "5-25": 0.016961,
+     "25-100": 0.009406,
+     "100-250": 0.003498,
+     ">250": 0.002553
+    },
+    "chembl": {
+     "<=5": 0.028942,
+     "5-25": 0.019111,
+     "25-100": 0.01661,
+     "100-250": 0.008162,
+     ">250": 0.002553
+    }
+   },
+   "n_by_distance_kb": {
+    "<=5": 2004,
+    "5-25": 4186,
+    "25-100": 4997,
+    "100-250": 2573,
+    ">250": 1175
+   }
+  }
+ },
+ "matched_panel": {
+  "UKB": {
+   "pairs": 6146,
+   "loci": 5324,
+   "credible_sets": 5240
+  },
+  "FinnGen": {
+   "pairs": 604,
+   "loci": 566,
+   "credible_sets": 524
+  }
+ },
+ "pooling": {
+  "UKB": {
+   "weights": {
+    "pqtl_coloc": 0.1885,
+    "coding_ind": 0.2395,
+    "coding_own": 0.1448,
+    "burden": 0.3272,
+    "crispri": 0.022,
+    "clingen": 0.0602,
+    "chembl": 0.0178
+   },
+   "pooled_from_weights": 0.5349842016703117,
+   "equal_weight_all": 0.5617142857142857,
+   "equal_weight_positivity_ok": 0.58472,
+   "spread_positivity_ok": 0.22230000000000005
+  },
+  "FinnGen": {
+   "weights": {
+    "pqtl_coloc": 0.3999,
+    "coding_ind": 0.0555,
+    "coding_own": 0.0828,
+    "burden": 0.0548,
+    "clingen": 0.2528,
+    "chembl": 0.1542
+   },
+   "pooled_from_weights": 0.4804447140575125,
+   "equal_weight_all": 0.5071333333333333,
+   "equal_weight_positivity_ok": 0.61985,
+   "spread_positivity_ok": 0.09830000000000005
+  }
+ },
+ "same_locus_UKB": {
+  "n": 310,
+  "n_labels_name_same_gene": 166,
+  "share_same_gene": 0.535483870967742,
+  "L2G": {
+   "vs_pqtl_pp": 16.13,
+   "vs_pqtl_ci95_pp": [
+    9.74,
+    26.5
+   ],
+   "vs_independent_pp": 6.29,
+   "vs_independent_ci95_pp": [
+    2.56,
+    11.65
+   ],
+   "D_pp": 9.84,
+   "D_ci95_pp": [
+    5.16,
+    17.38
+   ]
+  },
+  "cS2G": {
+   "vs_pqtl_pp": -3.23,
+   "vs_pqtl_ci95_pp": [
+    -19.78,
+    12.55
+   ],
+   "vs_independent_pp": 1.61,
+   "vs_independent_ci95_pp": [
+    -5.98,
+    10.25
+   ],
+   "D_pp": -4.84,
+   "D_ci95_pp": [
+    -14.56,
+    4.49
+   ]
+  }
+ },
+ "matrix_means": {
+  "UKB": {
+   "shared": 6.403829657792514,
+   "partly": 0.22365759604466973,
+   "disjoint": -0.1341459948833179,
+   "n_shared": 4,
+   "n_partly": 9,
+   "n_disjoint": 29
+  },
+  "FinnGen": {
+   "shared": 5.903593972201179,
+   "partly": 0.0965204790922089,
+   "disjoint": -0.2748999044818376,
+   "n_shared": 4,
+   "n_partly": 8,
+   "n_disjoint": 24
+  }
+ },
+ "a16_overlap_UKB": {
+  "pairs": 6146,
+  "called_gene_training_negative": 1948,
+  "shares_variant_with_training": 345
+ },
+ "finngen_label_locality": {
+  "positive_rows": 500,
+  "with_element_in_credible_set_span": 77
+ },
+ "l2g_training": {
+  "positive_genes": 340,
+  "outside_exclusion_set": 8,
+  "exclusion_set": 3227
+ },
+ "ensemble_25_12": {
+  "UKB": {
+   "shared": 6.024673763977236,
+   "partly": 0.07914478469398462,
+   "disjoint": -0.18225942298285952,
+   "n_shared": 4,
+   "n_partly": 9,
+   "n_disjoint": 29
+  },
+  "FinnGen": {
+   "shared": 6.937903734047978,
+   "partly": 0.5273721404560678,
+   "disjoint": -0.06865161310916827,
+   "n_shared": 4,
+   "n_partly": 8,
+   "n_disjoint": 24
+  }
+ },
+ "release_26_12": {
+  "UKB": {
+   "shared": 7.9191032060051185,
+   "partly": 0.005848421670879161,
+   "disjoint": -0.27101486088290605,
+   "n_shared": 4,
+   "n_partly": 13,
+   "n_disjoint": 39
+  },
+  "FinnGen": {
+   "shared": 7.357734923737111,
+   "partly": 0.6933188652417192,
+   "disjoint": -0.06391090836696535,
+   "n_shared": 4,
+   "n_partly": 12,
+   "n_disjoint": 32
+  }
+ },
+ "pops_origin": {
+  "genes_with_score": 2056,
+  "equal_to_mean_over_flames_training_loci": 2056,
+  "max_abs_diff": 4.440892098500626e-16,
+  "genes_averaged_over_several_rows": 1572,
+  "flames_loci": 1181,
+  "file": "Data/flames/paper_analyses/annotated_loci/all_FLAMES.csv",
+  "code": "archive/legacy_pipeline/workflow/scripts/s04_score_benchmark.py"
+ },
+ "swap": {
+  "finngen_reference_rows": 86,
+  "finngen_reference_rows_changed_pqtl": 6,
+  "coverage_share_sqtl": 0.5862674303311325,
+  "coverage_share_eqtl": 0.5039425872074415,
+  "coverage_share_pqtl": 1.0420240530411111,
+  "coverage_share_pqtl_matched": 1.7698502881240707,
+  "burden_share_of_reference": 0.8846153846153846,
+  "largest_gain_allowed_one_type": 0.69777536093617,
+  "largest_gain_allowed_one_type_crispri": 5.59839357429719,
+  "changed_pct_min": 1.244343891402715,
+  "changed_pct_max": 2.088989441930618,
+  "changed_pct_all": 3.8650075414781297,
+  "contrasts_per_cohort": 17
+ },
+ "heldout_top_genes": [
+  "LCAT",
+  "LIPC",
+  "APOE"
+ ],
+ "seeds": {
+  "ensemble_n": 20,
+  "new_n": 20,
+  "new_claimA_UKB": 16,
+  "new_agree_UKB": 20,
+  "new_agree_FinnGen": 11,
+  "swap_confirm_n": 20
+ },
+ "cs2g": {
+  "eqtlgen_changed_pct_min": 2.785408547882195,
+  "eqtlgen_changed_pct_max": 3.43143554813006
+ },
+ "recurrence": {
+  "L2G_int": {
+   "features": 4,
+   "constant_per_gene": 3,
+   "names": [
+    "PoPS_Score",
+    "MAGMA_Z",
+    "l2g_2025_score"
+   ]
+  },
+  "logistic_L2G": {
+   "features": 4,
+   "constant_per_gene": 3,
+   "names": [
+    "PoPS_Score",
+    "MAGMA_Z",
+    "l2g_2025_score"
+   ]
+  },
+  "genes_at_two_or_more_loci": 459,
+  "distance_constant": 8
+ }
+}

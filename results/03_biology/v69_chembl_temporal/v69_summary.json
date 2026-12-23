@@ -1,0 +1,102 @@
+{
+  "n_approved_targets_total": 991,
+  "n_post2020_targets": 82,
+  "n_pre2020_targets": 909,
+  "canonical_vs_universe_post2020": {
+    "a": 0,
+    "b": 31,
+    "c": 6,
+    "d": 560,
+    "OR": 0.0,
+    "p": 1.0,
+    "rescue_size": 31,
+    "bg_size": 566,
+    "hit_rate_rescue": 0.0,
+    "hit_rate_bg": 0.01060070671378092
+  },
+  "canonical_vs_universe_pre2020": {
+    "a": 3,
+    "b": 28,
+    "c": 48,
+    "d": 518,
+    "OR": 1.15625,
+    "p": 0.5047052724393475,
+    "rescue_size": 31,
+    "bg_size": 566,
+    "hit_rate_rescue": 0.0967741935483871,
+    "hit_rate_bg": 0.08480565371024736
+  },
+  "L2Gsub_vs_universe_post2020": {
+    "a": 0,
+    "b": 44,
+    "c": 6,
+    "d": 557,
+    "OR": 0.0,
+    "p": 1.0,
+    "rescue_size": 44,
+    "bg_size": 563,
+    "hit_rate_rescue": 0.0,
+    "hit_rate_bg": 0.010657193605683837
+  },
+  "shared_vs_universe_post2020": {
+    "a": 0,
+    "b": 19,
+    "c": 6,
+    "d": 560,
+    "OR": 0.0,
+    "p": 1.0,
+    "rescue_size": 19,
+    "bg_size": 566,
+    "hit_rate_rescue": 0.0,
+    "hit_rate_bg": 0.01060070671378092
+  },
+  "rescue_union_vs_universe_post2020": {
+    "a": 0,
+    "b": 56,
+    "c": 6,
+    "d": 557,
+    "OR": 0.0,
+    "p": 1.0,
+    "rescue_size": 56,
+    "bg_size": 563,
+    "hit_rate_rescue": 0.0,
+    "hit_rate_bg": 0.010657193605683837
+  },
+  "rescue_union_vs_universe_all": {
+    "a": 8,
+    "b": 48,
+    "c": 48,
+    "d": 515,
+    "OR": 1.7881944444444444,
+    "p": 0.12003605446527489,
+    "rescue_size": 56,
+    "bg_size": 563,
+    "hit_rate_rescue": 0.14285714285714285,
+    "hit_rate_bg": 0.0852575488454707
+  },
+  "distance_correct_vs_universe_post2020": {
+    "a": 2,
+    "b": 133,
+    "c": 4,
+    "d": 429,
+    "OR": 1.612781954887218,
+    "p": 0.43699593140010545,
+    "rescue_size": 135,
+    "bg_size": 433,
+    "hit_rate_rescue": 0.014814814814814815,
+    "hit_rate_bg": 0.009237875288683603,
+    "note": "distance-only baseline"
+  },
+  "post2020_targets_in_rescue": [],
+  "post2020_targets_in_canonical": [],
+  "pre2020_targets_in_rescue": [
+    "ATP1B3",
+    "CD33",
+    "CDK6",
+    "COL18A1",
+    "FGFR3",
+    "IL6",
+    "POLD4",
+    "RPLP0"
+  ]
+}

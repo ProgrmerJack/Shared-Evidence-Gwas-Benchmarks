@@ -1,0 +1,444 @@
+{
+  "feature_summary": {
+    "n_rows": 14016,
+    "n_loci": 569,
+    "n_traits": 31,
+    "features": {
+      "PoPS_Score": {
+        "frac_nonnull": 0.9534103881278538,
+        "frac_nonzero": 0.9534103881278538
+      },
+      "MAGMA_Z": {
+        "frac_nonnull": 0.9534103881278538,
+        "frac_nonzero": 0.9534103881278538
+      },
+      "XGB_score_mean": {
+        "frac_nonnull": 0.653966894977169,
+        "frac_nonzero": 0.653966894977169
+      },
+      "distance_score": {
+        "frac_nonnull": 1.0,
+        "frac_nonzero": 1.0
+      }
+    }
+  },
+  "primary": {
+    "label": "primary_heme_lipid",
+    "n_loci": 271,
+    "ensemble_precision": 0.05904059040590406,
+    "distance_precision": 0.5129151291512916,
+    "delta_precision": -0.4538745387453875,
+    "bootstrap": {
+      "delta_point": -0.4538745387453875,
+      "ci_low": -0.5129151291512916,
+      "ci_high": -0.3948339483394834,
+      "boot_p_twosided": 0.0,
+      "n_loci": 271,
+      "n_boot": 10000
+    },
+    "mcnemar": {
+      "a_only": 2,
+      "b_only": 125,
+      "n_discordant": 127,
+      "p_twosided": 9.555593577834375e-35
+    },
+    "per_trait_wilcoxon": {
+      "stat": 0.0,
+      "p_twosided": 0.00043680902321148305,
+      "n_traits_total": 16,
+      "n_traits_evaluable": 16,
+      "n_traits_ensemble_wins": 0,
+      "frac_ensemble_wins": 0.0
+    },
+    "per_trait": [
+      {
+        "trait": "ApoA",
+        "n": 18,
+        "ensemble_prec": 0.1111111111111111,
+        "distance_prec": 0.7777777777777778,
+        "delta": -0.6666666666666667
+      },
+      {
+        "trait": "ApoB",
+        "n": 9,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.6666666666666666,
+        "delta": -0.6666666666666666
+      },
+      {
+        "trait": "Eosino",
+        "n": 26,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.5384615384615384
+      },
+      {
+        "trait": "HDLC",
+        "n": 20,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.6,
+        "delta": -0.6
+      },
+      {
+        "trait": "Hb",
+        "n": 7,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.5714285714285714,
+        "delta": -0.5714285714285714
+      },
+      {
+        "trait": "HbA1c",
+        "n": 41,
+        "ensemble_prec": 0.04878048780487805,
+        "distance_prec": 0.5365853658536586,
+        "delta": -0.48780487804878053
+      },
+      {
+        "trait": "Lym",
+        "n": 11,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.6363636363636364,
+        "delta": -0.6363636363636364
+      },
+      {
+        "trait": "MCH",
+        "n": 15,
+        "ensemble_prec": 0.2,
+        "distance_prec": 0.26666666666666666,
+        "delta": -0.06666666666666665
+      },
+      {
+        "trait": "MCHC",
+        "n": 9,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.4444444444444444,
+        "delta": -0.4444444444444444
+      },
+      {
+        "trait": "MCV",
+        "n": 13,
+        "ensemble_prec": 0.07692307692307693,
+        "distance_prec": 0.46153846153846156,
+        "delta": -0.38461538461538464
+      },
+      {
+        "trait": "Mono",
+        "n": 18,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.3888888888888889,
+        "delta": -0.3888888888888889
+      },
+      {
+        "trait": "Neutro",
+        "n": 13,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.5384615384615384
+      },
+      {
+        "trait": "Plt",
+        "n": 34,
+        "ensemble_prec": 0.14705882352941177,
+        "distance_prec": 0.47058823529411764,
+        "delta": -0.32352941176470584
+      },
+      {
+        "trait": "RBC",
+        "n": 11,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.36363636363636365,
+        "delta": -0.36363636363636365
+      },
+      {
+        "trait": "TC",
+        "n": 10,
+        "ensemble_prec": 0.2,
+        "distance_prec": 0.6,
+        "delta": -0.39999999999999997
+      },
+      {
+        "trait": "TG",
+        "n": 16,
+        "ensemble_prec": 0.0625,
+        "distance_prec": 0.375,
+        "delta": -0.3125
+      }
+    ]
+  },
+  "primary_gene_collapsed": {
+    "n_unique_genes": 102,
+    "ensemble_gene_mean": 0.07434640522875817,
+    "distance_gene_mean": 0.498502886002886,
+    "delta_gene_mean": -0.4241564807741278,
+    "wilcoxon_stat": 13.0,
+    "wilcoxon_p": 8.72118014547088e-12,
+    "sign_matches_primary": false
+  },
+  "primary_acceptance": {
+    "c1_bootstrap_delta_ge_8pp": false,
+    "c2_bootstrap_ci_excludes_0": true,
+    "c3_mcnemar_p_lt_0.05": true,
+    "c4_per_trait_wilcoxon_and_win_fraction": false,
+    "c5_gene_collapsed_sign_matches": false,
+    "all_five_pass": false
+  },
+  "secondary_all31": {
+    "label": "secondary_all31",
+    "n_loci": 569,
+    "ensemble_precision": 0.14411247803163443,
+    "distance_precision": 0.5043936731107206,
+    "delta_precision": -0.3602811950790862,
+    "bootstrap": {
+      "delta_point": -0.3602811950790862,
+      "ci_low": -0.4007029876977153,
+      "ci_high": -0.31985940246045697,
+      "boot_p_twosided": 0.0,
+      "n_loci": 569,
+      "n_boot": 10000
+    },
+    "mcnemar": {
+      "a_only": 5,
+      "b_only": 210,
+      "n_discordant": 215,
+      "p_twosided": 1.4210634389288696e-55
+    },
+    "per_trait_wilcoxon": {
+      "stat": 0.0,
+      "p_twosided": 1.7322162331441136e-06,
+      "n_traits_total": 31,
+      "n_traits_evaluable": 30,
+      "n_traits_ensemble_wins": 0,
+      "frac_ensemble_wins": 0.0
+    },
+    "per_trait": [
+      {
+        "trait": "AG",
+        "n": 12,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.4166666666666667,
+        "delta": -0.4166666666666667
+      },
+      {
+        "trait": "ALP",
+        "n": 29,
+        "ensemble_prec": 0.034482758620689655,
+        "distance_prec": 0.5172413793103449,
+        "delta": -0.4827586206896552
+      },
+      {
+        "trait": "AST",
+        "n": 11,
+        "ensemble_prec": 0.09090909090909091,
+        "distance_prec": 0.36363636363636365,
+        "delta": -0.2727272727272727
+      },
+      {
+        "trait": "Alb",
+        "n": 6,
+        "ensemble_prec": 0.16666666666666666,
+        "distance_prec": 0.5,
+        "delta": -0.33333333333333337
+      },
+      {
+        "trait": "ApoA",
+        "n": 18,
+        "ensemble_prec": 0.1111111111111111,
+        "distance_prec": 0.7777777777777778,
+        "delta": -0.6666666666666667
+      },
+      {
+        "trait": "ApoB",
+        "n": 9,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.6666666666666666,
+        "delta": -0.6666666666666666
+      },
+      {
+        "trait": "CRP",
+        "n": 17,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.7647058823529411,
+        "delta": -0.7647058823529411
+      },
+      {
+        "trait": "Ca",
+        "n": 16,
+        "ensemble_prec": 0.25,
+        "distance_prec": 0.4375,
+        "delta": -0.1875
+      },
+      {
+        "trait": "Eosino",
+        "n": 26,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.5384615384615384
+      },
+      {
+        "trait": "FEV1FVC",
+        "n": 10,
+        "ensemble_prec": 0.4,
+        "distance_prec": 0.6,
+        "delta": -0.19999999999999996
+      },
+      {
+        "trait": "GGT",
+        "n": 28,
+        "ensemble_prec": 0.14285714285714285,
+        "distance_prec": 0.4642857142857143,
+        "delta": -0.32142857142857145
+      },
+      {
+        "trait": "HDLC",
+        "n": 20,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.6,
+        "delta": -0.6
+      },
+      {
+        "trait": "Hb",
+        "n": 7,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.5714285714285714,
+        "delta": -0.5714285714285714
+      },
+      {
+        "trait": "HbA1c",
+        "n": 41,
+        "ensemble_prec": 0.04878048780487805,
+        "distance_prec": 0.5365853658536586,
+        "delta": -0.48780487804878053
+      },
+      {
+        "trait": "Height",
+        "n": 72,
+        "ensemble_prec": 0.2361111111111111,
+        "distance_prec": 0.4861111111111111,
+        "delta": -0.25
+      },
+      {
+        "trait": "IGF1",
+        "n": 17,
+        "ensemble_prec": 0.35294117647058826,
+        "distance_prec": 0.4117647058823529,
+        "delta": -0.05882352941176466
+      },
+      {
+        "trait": "Lym",
+        "n": 11,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.6363636363636364,
+        "delta": -0.6363636363636364
+      },
+      {
+        "trait": "MCH",
+        "n": 15,
+        "ensemble_prec": 0.2,
+        "distance_prec": 0.26666666666666666,
+        "delta": -0.06666666666666665
+      },
+      {
+        "trait": "MCHC",
+        "n": 9,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.4444444444444444,
+        "delta": -0.4444444444444444
+      },
+      {
+        "trait": "MCV",
+        "n": 13,
+        "ensemble_prec": 0.07692307692307693,
+        "distance_prec": 0.46153846153846156,
+        "delta": -0.38461538461538464
+      },
+      {
+        "trait": "Mono",
+        "n": 18,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.3888888888888889,
+        "delta": -0.3888888888888889
+      },
+      {
+        "trait": "Neutro",
+        "n": 13,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.5384615384615384
+      },
+      {
+        "trait": "Plt",
+        "n": 34,
+        "ensemble_prec": 0.14705882352941177,
+        "distance_prec": 0.47058823529411764,
+        "delta": -0.32352941176470584
+      },
+      {
+        "trait": "RBC",
+        "n": 11,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.36363636363636365,
+        "delta": -0.36363636363636365
+      },
+      {
+        "trait": "SHBG",
+        "n": 22,
+        "ensemble_prec": 0.45454545454545453,
+        "distance_prec": 0.5454545454545454,
+        "delta": -0.09090909090909088
+      },
+      {
+        "trait": "TC",
+        "n": 10,
+        "ensemble_prec": 0.2,
+        "distance_prec": 0.6,
+        "delta": -0.39999999999999997
+      },
+      {
+        "trait": "TG",
+        "n": 16,
+        "ensemble_prec": 0.0625,
+        "distance_prec": 0.375,
+        "delta": -0.3125
+      },
+      {
+        "trait": "TP",
+        "n": 11,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.0,
+        "delta": 0.0
+      },
+      {
+        "trait": "UA",
+        "n": 13,
+        "ensemble_prec": 0.6153846153846154,
+        "distance_prec": 0.7692307692307693,
+        "delta": -0.15384615384615385
+      },
+      {
+        "trait": "eBMD",
+        "n": 20,
+        "ensemble_prec": 0.4,
+        "distance_prec": 0.6,
+        "delta": -0.19999999999999996
+      },
+      {
+        "trait": "eGFRcys",
+        "n": 14,
+        "ensemble_prec": 0.14285714285714285,
+        "distance_prec": 0.42857142857142855,
+        "delta": -0.2857142857142857
+      }
+    ]
+  },
+  "l2g_dual_version_sensitivity": {
+    "skipped": true,
+    "reason": "L2G 2025 predictions (ot_25_12_l2g_prediction/) are keyed by OT studyLocusId with no trivial mapping to ENCODE-E2G credible sets (E2G uses chr:start-end keys and UKBB trait codes; OT uses studyLocusId tied to FinnGen r8+ and GCST accessions). Building the join requires walking OT study metadata to identify UKBB-Neale-v3 or equivalent studies for each of the 31 E2G traits and resolving credible-set overlap at the variant level. We computed a best-effort per-gene L2G 2022 proxy \u2014 coverage = 92.6% of E2G rows \u2014 but this does not break circularity (L2G 2022 is trained on OT gold standard, not temporally distinct from L2G 2025 at feature level). A proper dual-version sensitivity requires a FinnGen-vs-UKBB mapping table that is not on disk.",
+    "l2g_2022_gene_level_coverage": 0.9261558219178082
+  },
+  "feature_importances": {
+    "PoPS_Score": 0.27139636874198914,
+    "MAGMA_Z": 0.25165680050849915,
+    "XGB_score_mean": 0.2624398469924927,
+    "distance_score": 0.21450699865818024
+  }
+}

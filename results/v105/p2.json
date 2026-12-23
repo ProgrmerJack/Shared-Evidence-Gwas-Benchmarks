@@ -1,0 +1,344 @@
+{
+ "n_ti_in_clinic": 13022,
+ "placed_loci": 242283,
+ "otg_loci": 244640,
+ "pairs": {
+  "L2G_vs_TSS": {
+   "disc_loci": 34576,
+   "conc_loci": 133898,
+   "n_in_clinic": {
+    "L_only": 44,
+    "N_only": 33,
+    "C_only": 249,
+    "U": 12416
+   },
+   "success": {
+    "L_only": {
+     "p": 0.3182,
+     "ci95": [
+      0.186,
+      0.4667
+     ],
+     "x_launched": 14
+    },
+    "N_only": {
+     "p": 0.1818,
+     "ci95": [
+      0.0588,
+      0.3235
+     ],
+     "x_launched": 6
+    },
+    "C_only": {
+     "p": 0.1888,
+     "ci95": [
+      0.1395,
+      0.24
+     ],
+     "x_launched": 47
+    },
+    "U": {
+     "p": 0.1103,
+     "ci95": [
+      0.1047,
+      0.1159
+     ],
+     "x_launched": 1369
+    }
+   },
+   "D_obs": {
+    "est": 0.1364,
+    "ci95": [
+     -0.0563,
+     0.3333
+    ]
+   },
+   "RS_vs_U": {
+    "L_only": 2.886,
+    "N_only": 1.649,
+    "C_only": 1.712
+   },
+   "prediction": {
+    "NC": {
+     "label": "registered: coding_ind, burden, crispri",
+     "a_L_disc": 0.3845,
+     "a_other_disc": 0.14,
+     "a_conc": 0.6366,
+     "Delta": 0.1233,
+     "D_pred": 0.0301,
+     "D_pred_ci95": [
+      0.0089,
+      0.0545
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.0789,
+      0.3156
+     ],
+     "decidability_ratio_observed_hw": 0.155,
+     "verdict": "undetermined"
+    },
+    "all5": {
+     "label": "sensitivity: 5 positivity-ok sources",
+     "a_L_disc": 0.7314,
+     "a_other_disc": 0.0538,
+     "a_conc": 0.8102,
+     "Delta": 0.0969,
+     "D_pred": 0.0656,
+     "D_pred_ci95": [
+      0.0255,
+      0.1106
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.1225,
+      0.28
+     ],
+     "decidability_ratio_observed_hw": 0.337,
+     "verdict": "undetermined"
+    },
+    "S2": {
+     "label": "sensitivity: pqtl_coloc, burden, crispri",
+     "a_L_disc": 0.7129,
+     "a_other_disc": 0.0602,
+     "a_conc": 0.7612,
+     "Delta": 0.1031,
+     "D_pred": 0.0673,
+     "D_pred_ci95": [
+      0.0263,
+      0.1168
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.1266,
+      0.2771
+     ],
+     "decidability_ratio_observed_hw": 0.346,
+     "verdict": "undetermined"
+    }
+   }
+  },
+  "L2G_vs_body": {
+   "disc_loci": 12845,
+   "conc_loci": 155629,
+   "n_in_clinic": {
+    "L_only": 16,
+    "N_only": 8,
+    "C_only": 290,
+    "U": 12445
+   },
+   "success": {
+    "L_only": {
+     "p": 0.125,
+     "ci95": [
+      0.0,
+      0.3
+     ],
+     "x_launched": 2
+    },
+    "N_only": {
+     "p": 0.25,
+     "ci95": [
+      0.0,
+      0.6667
+     ],
+     "x_launched": 2
+    },
+    "C_only": {
+     "p": 0.2379,
+     "ci95": [
+      0.1887,
+      0.2899
+     ],
+     "x_launched": 69
+    },
+    "U": {
+     "p": 0.1109,
+     "ci95": [
+      0.1054,
+      0.1165
+     ],
+     "x_launched": 1380
+    }
+   },
+   "D_obs": {
+    "est": -0.125,
+    "ci95": [
+     -0.5455,
+     0.1923
+    ]
+   },
+   "RS_vs_U": {
+    "L_only": 1.127,
+    "N_only": 2.255,
+    "C_only": 2.146
+   },
+   "prediction": {
+    "NC": {
+     "label": "registered: coding_ind, burden, crispri",
+     "a_L_disc": 0.3616,
+     "a_other_disc": 0.1423,
+     "a_conc": 0.6062,
+     "Delta": 0.2096,
+     "D_pred": 0.046,
+     "D_pred_ci95": [
+      0.0057,
+      0.0877
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.6022,
+      0.1553
+     ],
+     "decidability_ratio_observed_hw": 0.125,
+     "verdict": "undetermined"
+    },
+    "all5": {
+     "label": "sensitivity: 5 positivity-ok sources",
+     "a_L_disc": 0.6962,
+     "a_other_disc": 0.0678,
+     "a_conc": 0.8033,
+     "Delta": 0.1582,
+     "D_pred": 0.0994,
+     "D_pred_ci95": [
+      0.0616,
+      0.1435
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.6552,
+      0.1021
+     ],
+     "decidability_ratio_observed_hw": 0.269,
+     "verdict": "undetermined"
+    },
+    "S2": {
+     "label": "sensitivity: pqtl_coloc, burden, crispri",
+     "a_L_disc": 0.7867,
+     "a_other_disc": 0.0569,
+     "a_conc": 0.7397,
+     "Delta": 0.1717,
+     "D_pred": 0.1253,
+     "D_pred_ci95": [
+      0.0816,
+      0.1814
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.6806,
+      0.0733
+     ],
+     "decidability_ratio_observed_hw": 0.34,
+     "verdict": "undetermined"
+    }
+   }
+  },
+  "L2G_vs_cS2G": {
+   "disc_loci": 15505,
+   "conc_loci": 66875,
+   "n_in_clinic": {
+    "L_only": 33,
+    "N_only": 19,
+    "C_only": 84,
+    "U": 12453
+   },
+   "success": {
+    "L_only": {
+     "p": 0.2424,
+     "ci95": [
+      0.0938,
+      0.394
+     ],
+     "x_launched": 8
+    },
+    "N_only": {
+     "p": 0.1053,
+     "ci95": [
+      0.0,
+      0.2667
+     ],
+     "x_launched": 2
+    },
+    "C_only": {
+     "p": 0.1071,
+     "ci95": [
+      0.0455,
+      0.1781
+     ],
+     "x_launched": 9
+    },
+    "U": {
+     "p": 0.1111,
+     "ci95": [
+      0.1055,
+      0.1167
+     ],
+     "x_launched": 1383
+    }
+   },
+   "D_obs": {
+    "est": 0.1372,
+    "ci95": [
+     -0.0693,
+     0.3408
+    ]
+   },
+   "RS_vs_U": {
+    "L_only": 2.183,
+    "N_only": 0.948,
+    "C_only": 0.965
+   },
+   "prediction": {
+    "NC": {
+     "label": "registered: coding_ind, burden, crispri",
+     "a_L_disc": 0.3141,
+     "a_other_disc": 0.1717,
+     "a_conc": 0.6547,
+     "Delta": -0.006,
+     "D_pred": -0.0009,
+     "D_pred_ci95": [
+      -0.0152,
+      0.0174
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.0585,
+      0.3481
+     ],
+     "decidability_ratio_observed_hw": -0.004,
+     "verdict": "undetermined"
+    },
+    "all5": {
+     "label": "sensitivity: 5 positivity-ok sources",
+     "a_L_disc": 0.5723,
+     "a_other_disc": 0.1238,
+     "a_conc": 0.8424,
+     "Delta": -0.0046,
+     "D_pred": -0.0021,
+     "D_pred_ci95": [
+      -0.035,
+      0.036
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.0639,
+      0.3489
+     ],
+     "decidability_ratio_observed_hw": -0.01,
+     "verdict": "undetermined"
+    },
+    "S2": {
+     "label": "sensitivity: pqtl_coloc, burden, crispri",
+     "a_L_disc": 0.626,
+     "a_other_disc": 0.1129,
+     "a_conc": 0.7857,
+     "Delta": -0.005,
+     "D_pred": -0.0026,
+     "D_pred_ci95": [
+      -0.0438,
+      0.0444
+     ],
+     "D_obs_minus_D_pred_ci95": [
+      -0.0632,
+      0.3513
+     ],
+     "decidability_ratio_observed_hw": -0.012,
+     "verdict": "undetermined"
+    }
+   }
+  }
+ },
+ "verdict_primary": "undetermined"
+}

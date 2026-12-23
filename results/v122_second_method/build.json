@@ -1,0 +1,32 @@
+{
+ "weights": {
+  "Exon": 100.0,
+  "Promoter": 100.0,
+  "GTeX_Finemapped": 7.5,
+  "eQTLGen_Finemapped": 25.0,
+  "EpiMap": 1.9,
+  "ABC": 1.0,
+  "Cicero": 1.0
+ },
+ "gate1": {
+  "rows": 4350059,
+  "rows_off_by_more_than_rounding": 0,
+  "max_abs_diff": 0.0005000000000000004,
+  "passes": true
+ },
+ "link_rows": 1190386,
+ "loci_with_links": 67443,
+ "gate2": {
+  "UKB": {
+   "loci": 70669,
+   "with_pick": 55570,
+   "identical": 70669
+  },
+  "FinnGen": {
+   "loci": 14935,
+   "with_pick": 11150,
+   "identical": 14935
+  },
+  "passes": true
+ }
+}

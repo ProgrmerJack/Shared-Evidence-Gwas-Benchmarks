@@ -1,0 +1,16 @@
+gene	sting_trait	sting_fdr	in_benchmark	is_positive_in_benchmark	n_loci
+MAPKAPK2	MCV	5e-08	False		0
+CD52	Monocyte_count	3e-13	True	True	5
+ZNF593	Monocyte_count	2.1e-05	True	True	5
+ATP1A1	Neutrophil_count	5e-08	False		0
+APOE	HLS_Ret_pct	3e-16	False		0
+APOC1	HLS_Ret_pct	8.8e-10	False		0
+GFI1B	Monocyte_pct	2.5e-23	True	True	11
+NFE2	RBC_traits	8e-13	True	True	7
+HHEX	Hematocrit	3.8e-10	False		0
+IKZF1	Lymphocyte_pct	1.4e-08	False		0
+APPBP2	MCH	5.3e-14	False		0
+MIR142HG	Platelet_count	5.5e-14	False		0
+PTPRC	Blood_traits	4.5e-12	False		0
+LTBR	WBC_count	7.8e-05	True	True	8
+RUNX1	RBC_traits	1.1e-10	False		0

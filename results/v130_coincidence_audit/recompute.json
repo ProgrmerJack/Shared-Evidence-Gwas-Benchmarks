@@ -1,0 +1,1957 @@
+{
+ "gate": [
+  {
+   "result": "F7",
+   "quantity": "L2G-body",
+   "stored": 11.81,
+   "now": 11.81,
+   "stored_ci": [
+    8.96,
+    15.04
+   ],
+   "now_ci": [
+    8.96,
+    15.04
+   ],
+   "ok": true
+  },
+  {
+   "result": "F7",
+   "quantity": "cS2G-body",
+   "stored": 1.72,
+   "now": 1.72,
+   "stored_ci": [
+    -0.97,
+    4.42
+   ],
+   "now_ci": [
+    -0.97,
+    4.42
+   ],
+   "ok": true
+  },
+  {
+   "result": "F6 matched panel",
+   "quantity": "body-TSS",
+   "stored": 12.2,
+   "now": 12.2,
+   "stored_ci": [
+    8.69,
+    16.26
+   ],
+   "now_ci": [
+    8.69,
+    16.26
+   ],
+   "ok": true
+  },
+  {
+   "result": "F2",
+   "quantity": "difference",
+   "stored": 9.84,
+   "now": 9.84,
+   "stored_ci": [
+    5.16,
+    17.38
+   ],
+   "now_ci": [
+    5.16,
+    17.38
+   ],
+   "ok": true
+  },
+  {
+   "result": "F2",
+   "quantity": "lead vs independent label",
+   "stored": 6.29,
+   "now": 6.29,
+   "stored_ci": null,
+   "now_ci": [
+    2.56,
+    11.65
+   ],
+   "ok": true
+  },
+  {
+   "result": "F3",
+   "quantity": "lead, full model",
+   "stored": 1.55,
+   "now": 1.55,
+   "stored_ci": [
+    0.06,
+    3.1
+   ],
+   "now_ci": [
+    0.06,
+    3.1
+   ],
+   "ok": true
+  },
+  {
+   "result": "F3",
+   "quantity": "lead, no pQTL features",
+   "stored": 1.03,
+   "now": 1.03,
+   "stored_ci": [
+    -0.26,
+    2.45
+   ],
+   "now_ci": [
+    -0.26,
+    2.45
+   ],
+   "ok": true
+  },
+  {
+   "result": "F3",
+   "quantity": "loss",
+   "stored": 0.51,
+   "now": 0.51,
+   "stored_ci": [
+    -0.19,
+    1.28
+   ],
+   "now_ci": [
+    -0.19,
+    1.28
+   ],
+   "ok": true
+  },
+  {
+   "result": "F5",
+   "quantity": "L2G-body",
+   "stored": 0.67,
+   "now": 0.67,
+   "stored_ci": [
+    -1.65,
+    2.81
+   ],
+   "now_ci": [
+    -1.65,
+    2.81
+   ],
+   "ok": true
+  },
+  {
+   "result": "F5",
+   "quantity": "cS2G-body",
+   "stored": -2.58,
+   "now": -2.58,
+   "stored_ci": [
+    -5.66,
+    0.93
+   ],
+   "now_ci": [
+    -5.66,
+    0.93
+   ],
+   "ok": true
+  },
+  {
+   "result": "F6 independent labels",
+   "quantity": "body-TSS",
+   "stored": 6.97,
+   "now": 6.97,
+   "stored_ci": [
+    3.47,
+    10.61
+   ],
+   "now_ci": [
+    3.47,
+    10.61
+   ],
+   "ok": true
+  },
+  {
+   "result": "F5 independent coding labels",
+   "quantity": "L2G-body",
+   "stored": 3.01,
+   "now": 3.01,
+   "stored_ci": [
+    1.25,
+    4.95
+   ],
+   "now_ci": [
+    1.25,
+    4.95
+   ],
+   "ok": true
+  },
+  {
+   "result": "F35",
+   "quantity": "all 12",
+   "stored": 0.18,
+   "now": 0.18,
+   "stored_ci": null,
+   "now_ci": [
+    -0.96,
+    1.44
+   ],
+   "ok": true
+  },
+  {
+   "result": "F36",
+   "quantity": "gap to TSS",
+   "stored": 17.6,
+   "now": 17.6,
+   "stored_ci": [
+    9.78,
+    24.84
+   ],
+   "now_ci": [
+    9.78,
+    24.84
+   ],
+   "ok": true
+  },
+  {
+   "result": "F36",
+   "quantity": "naming, TSS",
+   "stored": 8.84,
+   "now": 8.84,
+   "stored_ci": [
+    1.82,
+    17.17
+   ],
+   "now_ci": [
+    1.82,
+    17.17
+   ],
+   "ok": true
+  },
+  {
+   "result": "F36",
+   "quantity": "naming, gene body",
+   "stored": 2.49,
+   "now": 2.49,
+   "stored_ci": [
+    -2.03,
+    7.26
+   ],
+   "now_ci": [
+    -2.03,
+    7.26
+   ],
+   "ok": true
+  },
+  {
+   "result": "F41",
+   "quantity": "loss on burden labels",
+   "stored": 2.22,
+   "now": 2.22,
+   "stored_ci": [
+    0.62,
+    4.11
+   ],
+   "now_ci": [
+    0.62,
+    4.11
+   ],
+   "ok": true
+  },
+  {
+   "result": "F41",
+   "quantity": "extra loss on its own labels",
+   "stored": 7.62,
+   "now": 7.62,
+   "stored_ci": [
+    6.1,
+    9.49
+   ],
+   "now_ci": [
+    6.1,
+    9.49
+   ],
+   "ok": true
+  }
+ ],
+ "results": {
+  "F7": {
+   "old": {
+    "rows": 6146,
+    "clusters": 1021,
+    "L2G-body": {
+     "est": 11.81,
+     "ci95": [
+      8.96,
+      15.04
+     ],
+     "exact": [
+      8.957986327709422,
+      15.03939505127037
+     ]
+    },
+    "cS2G-body": {
+     "est": 1.72,
+     "ci95": [
+      -0.97,
+      4.42
+     ],
+     "exact": [
+      -0.9671564283785838,
+      4.421418007432513
+     ]
+    },
+    "L2G-TSS": {
+     "est": 24.01,
+     "ci95": [
+      19.57,
+      28.71
+     ],
+     "exact": [
+      19.569346038641257,
+      28.709888643707547
+     ]
+    },
+    "cS2G-TSS": {
+     "est": 13.92,
+     "ci95": [
+      10.18,
+      17.9
+     ],
+     "exact": [
+      10.178585266550968,
+      17.90061339271347
+     ]
+    },
+    "word": "L2G beats both baselines; cS2G beats TSS only"
+   },
+   "filter_central": {
+    "rows": 5848,
+    "clusters": 992,
+    "L2G-body": {
+     "est": 12.41,
+     "ci95": [
+      9.45,
+      15.84
+     ],
+     "exact": [
+      9.447078425037693,
+      15.836965067999238
+     ]
+    },
+    "cS2G-body": {
+     "est": 1.8,
+     "ci95": [
+      -1.11,
+      4.68
+     ],
+     "exact": [
+      -1.1093500653550854,
+      4.677902650836268
+     ]
+    },
+    "L2G-TSS": {
+     "est": 24.79,
+     "ci95": [
+      20.18,
+      29.83
+     ],
+     "exact": [
+      20.17903889370634,
+      29.82519952713509
+     ]
+    },
+    "cS2G-TSS": {
+     "est": 14.18,
+     "ci95": [
+      10.26,
+      18.67
+     ],
+     "exact": [
+      10.263239699285451,
+      18.67299549575778
+     ]
+    },
+    "word": "L2G beats both baselines; cS2G beats TSS only"
+   },
+   "filter_strict": {
+    "rows": 4832,
+    "clusters": 884,
+    "L2G-body": {
+     "est": 14.43,
+     "ci95": [
+      10.66,
+      18.25
+     ],
+     "exact": [
+      10.662151316918322,
+      18.24844189491122
+     ]
+    },
+    "cS2G-body": {
+     "est": 2.59,
+     "ci95": [
+      -0.36,
+      6.1
+     ],
+     "exact": [
+      -0.363409494927278,
+      6.104017856957059
+     ]
+    },
+    "L2G-TSS": {
+     "est": 28.06,
+     "ci95": [
+      22.26,
+      34.2
+     ],
+     "exact": [
+      22.257601744146974,
+      34.20321396463889
+     ]
+    },
+    "cS2G-TSS": {
+     "est": 16.23,
+     "ci95": [
+      11.59,
+      21.49
+     ],
+     "exact": [
+      11.585208003980691,
+      21.491728936674118
+     ]
+    },
+    "word": "L2G beats both baselines; cS2G beats TSS only"
+   },
+   "corrected_central": {
+    "rows": 6146,
+    "clusters": 1021,
+    "L2G-body": {
+     "est": 12.19,
+     "ci95": [
+      9.25,
+      15.51
+     ],
+     "exact": [
+      9.248163871413084,
+      15.51333888795416
+     ]
+    },
+    "cS2G-body": {
+     "est": 1.78,
+     "ci95": [
+      -1.0,
+      4.56
+     ],
+     "exact": [
+      -1.0013574734108321,
+      4.562357416810983
+     ]
+    },
+    "L2G-TSS": {
+     "est": 24.78,
+     "ci95": [
+      20.19,
+      29.68
+     ],
+     "exact": [
+      20.19013808077168,
+      29.68073077312231
+     ]
+    },
+    "cS2G-TSS": {
+     "est": 14.37,
+     "ci95": [
+      10.5,
+      18.48
+     ],
+     "exact": [
+      10.50259121968184,
+      18.47952272986668
+     ]
+    },
+    "word": "L2G beats both baselines; cS2G beats TSS only"
+   },
+   "corrected_upper": {
+    "rows": 6146,
+    "clusters": 1021,
+    "L2G-body": {
+     "est": 13.83,
+     "ci95": [
+      10.48,
+      17.62
+     ],
+     "exact": [
+      10.483655115486142,
+      17.62267948598575
+     ]
+    },
+    "cS2G-body": {
+     "est": 2.02,
+     "ci95": [
+      -1.14,
+      5.15
+     ],
+     "exact": [
+      -1.1383595461327307,
+      5.154314807860603
+     ]
+    },
+    "L2G-TSS": {
+     "est": 28.12,
+     "ci95": [
+      22.86,
+      33.82
+     ],
+     "exact": [
+      22.857046585919697,
+      33.81958048839103
+     ]
+    },
+    "cS2G-TSS": {
+     "est": 16.31,
+     "ci95": [
+      12.02,
+      21.03
+     ],
+     "exact": [
+      12.02087959314722,
+      21.030599583060685
+     ]
+    },
+    "word": "L2G beats both baselines; cS2G beats TSS only"
+   }
+  },
+  "F6 matched panel": {
+   "old": {
+    "rows": 6146,
+    "clusters": 1021,
+    "body-TSS": {
+     "est": 12.2,
+     "ci95": [
+      8.69,
+      16.26
+     ],
+     "exact": [
+      8.6923287577676,
+      16.263734721877167
+     ]
+    },
+    "word": "gene body better"
+   },
+   "filter_central": {
+    "rows": 5848,
+    "clusters": 992,
+    "body-TSS": {
+     "est": 12.38,
+     "ci95": [
+      8.74,
+      16.8
+     ],
+     "exact": [
+      8.73541351517044,
+      16.797543355705987
+     ]
+    },
+    "word": "gene body better"
+   },
+   "filter_strict": {
+    "rows": 4832,
+    "clusters": 884,
+    "body-TSS": {
+     "est": 13.63,
+     "ci95": [
+      9.26,
+      18.81
+     ],
+     "exact": [
+      9.25916131913593,
+      18.805589563986945
+     ]
+    },
+    "word": "gene body better"
+   },
+   "corrected_central": {
+    "rows": 6146,
+    "clusters": 1021,
+    "body-TSS": {
+     "est": 12.59,
+     "ci95": [
+      8.98,
+      16.76
+     ],
+     "exact": [
+      8.979734077294653,
+      16.76439509430604
+     ]
+    },
+    "word": "gene body better"
+   },
+   "corrected_upper": {
+    "rows": 6146,
+    "clusters": 1021,
+    "body-TSS": {
+     "est": 14.29,
+     "ci95": [
+      10.2,
+      19.13
+     ],
+     "exact": [
+      10.199375964814315,
+      19.130197146036945
+     ]
+    },
+    "word": "gene body better"
+   }
+  },
+  "F2": {
+   "old": {
+    "rows": 310,
+    "independent_labels": 339,
+    "clusters": 107,
+    "lead vs pQTL label": {
+     "est": 16.13,
+     "ci95": [
+      9.74,
+      26.5
+     ]
+    },
+    "lead vs independent label": {
+     "est": 6.29,
+     "ci95": [
+      2.56,
+      11.65
+     ]
+    },
+    "difference": {
+     "est": 9.84,
+     "ci95": [
+      5.16,
+      17.38
+     ]
+    },
+    "word": "advantage depends on the label source"
+   },
+   "filter_central": {
+    "rows": 284,
+    "independent_labels": 309,
+    "clusters": 94,
+    "lead vs pQTL label": {
+     "est": 16.02,
+     "ci95": [
+      9.0,
+      26.44
+     ]
+    },
+    "lead vs independent label": {
+     "est": 6.16,
+     "ci95": [
+      2.23,
+      11.7
+     ]
+    },
+    "difference": {
+     "est": 9.86,
+     "ci95": [
+      4.98,
+      17.86
+     ]
+    },
+    "word": "advantage depends on the label source"
+   },
+   "filter_strict": {
+    "rows": 96,
+    "independent_labels": 98,
+    "clusters": 22,
+    "lead vs pQTL label": {
+     "est": 8.33,
+     "ci95": [
+      2.66,
+      25.86
+     ]
+    },
+    "lead vs independent label": {
+     "est": 4.17,
+     "ci95": [
+      0.0,
+      13.89
+     ]
+    },
+    "difference": {
+     "est": 4.17,
+     "ci95": [
+      0.0,
+      16.67
+     ]
+    },
+    "word": "difference not shown"
+   },
+   "corrected_central": {
+    "rows": 310,
+    "independent_labels": 339,
+    "clusters": 107,
+    "lead vs pQTL label": {
+     "est": 16.13,
+     "ci95": [
+      9.74,
+      26.5
+     ]
+    },
+    "lead vs independent label": {
+     "est": 6.89,
+     "ci95": [
+      2.82,
+      12.86
+     ]
+    },
+    "difference": {
+     "est": 9.24,
+     "ci95": [
+      4.61,
+      16.55
+     ]
+    },
+    "word": "advantage depends on the label source"
+   },
+   "corrected_upper": {
+    "rows": 310,
+    "independent_labels": 339,
+    "clusters": 107,
+    "lead vs pQTL label": {
+     "est": 16.13,
+     "ci95": [
+      9.74,
+      26.5
+     ]
+    },
+    "lead vs independent label": {
+     "est": 11.57,
+     "ci95": [
+      4.59,
+      23.31
+     ]
+    },
+    "difference": {
+     "est": 4.56,
+     "ci95": [
+      -1.96,
+      11.78
+     ]
+    },
+    "word": "difference not shown"
+   }
+  },
+  "F3": {
+   "old": {
+    "rows": 1554,
+    "clusters": 510,
+    "lead, full model": {
+     "est": 1.55,
+     "ci95": [
+      0.06,
+      3.1
+     ],
+     "exact": [
+      0.06455682316805617,
+      3.0963057153731572
+     ]
+    },
+    "lead, no pQTL features": {
+     "est": 1.03,
+     "ci95": [
+      -0.26,
+      2.45
+     ],
+     "exact": [
+      -0.2616823934076445,
+      2.446447738544673
+     ]
+    },
+    "loss": {
+     "est": 0.51,
+     "ci95": [
+      -0.19,
+      1.28
+     ],
+     "exact": [
+      -0.186686148339933,
+      1.2771757346988235
+     ]
+    },
+    "word": "shared evidence confirmed"
+   },
+   "filter_central": {
+    "rows": 1256,
+    "clusters": 436,
+    "lead, full model": {
+     "est": 1.92,
+     "ci95": [
+      0.12,
+      3.75
+     ],
+     "exact": [
+      0.12403157938387983,
+      3.752331776328552
+     ]
+    },
+    "lead, no pQTL features": {
+     "est": 1.36,
+     "ci95": [
+      -0.21,
+      2.88
+     ],
+     "exact": [
+      -0.20585269700665426,
+      2.879343822804226
+     ]
+    },
+    "loss": {
+     "est": 0.56,
+     "ci95": [
+      -0.3,
+      1.5
+     ],
+     "exact": [
+      -0.3018867924528302,
+      1.4972558086251964
+     ]
+    },
+    "word": "shared evidence confirmed"
+   },
+   "filter_strict": {
+    "rows": 240,
+    "clusters": 86,
+    "lead, full model": {
+     "est": -1.88,
+     "ci95": [
+      -6.41,
+      1.77
+     ],
+     "exact": [
+      -6.410891089108911,
+      1.771806649168853
+     ]
+    },
+    "lead, no pQTL features": {
+     "est": -1.46,
+     "ci95": [
+      -6.13,
+      2.3
+     ],
+     "exact": [
+      -6.132119309812723,
+      2.303205324357402
+     ]
+    },
+    "loss": {
+     "est": -0.42,
+     "ci95": [
+      -2.91,
+      1.66
+     ],
+     "exact": [
+      -2.90575094547626,
+      1.6579215407882935
+     ]
+    },
+    "word": "mixed"
+   },
+   "corrected_central": {
+    "rows": 1554,
+    "clusters": 510,
+    "lead, full model": {
+     "est": 1.77,
+     "ci95": [
+      0.07,
+      3.53
+     ],
+     "exact": [
+      0.07403938588111145,
+      3.527277724692605
+     ]
+    },
+    "lead, no pQTL features": {
+     "est": 1.18,
+     "ci95": [
+      -0.3,
+      2.78
+     ],
+     "exact": [
+      -0.3002968879698037,
+      2.776948713451035
+     ]
+    },
+    "loss": {
+     "est": 0.59,
+     "ci95": [
+      -0.21,
+      1.46
+     ],
+     "exact": [
+      -0.21366900825764143,
+      1.4628490783403032
+     ]
+    },
+    "word": "shared evidence confirmed"
+   },
+   "corrected_upper": {
+    "rows": 1554,
+    "clusters": 510,
+    "lead, full model": {
+     "est": 3.68,
+     "ci95": [
+      0.15,
+      7.41
+     ],
+     "exact": [
+      0.15205510476249987,
+      7.410834244589233
+     ]
+    },
+    "lead, no pQTL features": {
+     "est": 2.46,
+     "ci95": [
+      -0.63,
+      5.79
+     ],
+     "exact": [
+      -0.6262870703177481,
+      5.792919054876162
+     ]
+    },
+    "loss": {
+     "est": 1.22,
+     "ci95": [
+      -0.44,
+      3.07
+     ],
+     "exact": [
+      -0.4443397567739939,
+      3.073984963120396
+     ]
+    },
+    "word": "mixed"
+   }
+  },
+  "F5": {
+   "old": {
+    "rows": 1061,
+    "clusters": 403,
+    "L2G-body": {
+     "est": 0.67,
+     "ci95": [
+      -1.65,
+      2.81
+     ],
+     "exact": [
+      -1.6511431260032328,
+      2.8076669835046237
+     ]
+    },
+    "cS2G-body": {
+     "est": -2.58,
+     "ci95": [
+      -5.66,
+      0.93
+     ],
+     "exact": [
+      -5.662990889098334,
+      0.9254033519582806
+     ]
+    },
+    "word": "L2G undecided; cS2G undecided"
+   },
+   "filter_central": {
+    "rows": 733,
+    "clusters": 308,
+    "L2G-body": {
+     "est": 0.63,
+     "ci95": [
+      -2.58,
+      3.44
+     ],
+     "exact": [
+      -2.581289955677676,
+      3.4446334887642247
+     ]
+    },
+    "cS2G-body": {
+     "est": -3.47,
+     "ci95": [
+      -7.87,
+      0.76
+     ],
+     "exact": [
+      -7.871133360294517,
+      0.7580096790002426
+     ]
+    },
+    "word": "L2G undecided; cS2G undecided"
+   },
+   "filter_strict": {
+    "rows": 324,
+    "clusters": 124,
+    "L2G-body": {
+     "est": -2.98,
+     "ci95": [
+      -9.59,
+      2.47
+     ],
+     "exact": [
+      -9.58630421865716,
+      2.4663563014304235
+     ]
+    },
+    "cS2G-body": {
+     "est": -6.38,
+     "ci95": [
+      -15.11,
+      1.48
+     ],
+     "exact": [
+      -15.114545971481057,
+      1.4842032778327259
+     ]
+    },
+    "word": "L2G undecided; cS2G undecided"
+   },
+   "corrected_central": {
+    "rows": 1061,
+    "clusters": 403,
+    "L2G-body": {
+     "est": 0.8,
+     "ci95": [
+      -1.94,
+      3.35
+     ],
+     "exact": [
+      -1.941848957524059,
+      3.3508277276846923
+     ]
+    },
+    "cS2G-body": {
+     "est": -3.08,
+     "ci95": [
+      -6.77,
+      1.09
+     ],
+     "exact": [
+      -6.766639708725455,
+      1.0911696012042713
+     ]
+    },
+    "word": "L2G undecided; cS2G undecided"
+   },
+   "corrected_upper": {
+    "rows": 1061,
+    "clusters": 403,
+    "L2G-body": {
+     "est": 1.18,
+     "ci95": [
+      -2.93,
+      4.99
+     ],
+     "exact": [
+      -2.933271273608875,
+      4.989439704163462
+     ]
+    },
+    "cS2G-body": {
+     "est": -4.55,
+     "ci95": [
+      -10.14,
+      1.62
+     ],
+     "exact": [
+      -10.135121625608633,
+      1.6247928751399254
+     ]
+    },
+    "word": "L2G undecided; cS2G undecided"
+   }
+  },
+  "F6 independent labels": {
+   "old": {
+    "rows": 1061,
+    "clusters": 403,
+    "body-TSS": {
+     "est": 6.97,
+     "ci95": [
+      3.47,
+      10.61
+     ],
+     "exact": [
+      3.4686347804990136,
+      10.613481756338897
+     ]
+    },
+    "word": "gene body better"
+   },
+   "filter_central": {
+    "rows": 733,
+    "clusters": 308,
+    "body-TSS": {
+     "est": 7.01,
+     "ci95": [
+      3.46,
+      11.04
+     ],
+     "exact": [
+      3.459200821330942,
+      11.040206184531842
+     ]
+    },
+    "word": "gene body better"
+   },
+   "filter_strict": {
+    "rows": 324,
+    "clusters": 124,
+    "body-TSS": {
+     "est": 8.23,
+     "ci95": [
+      2.94,
+      14.88
+     ],
+     "exact": [
+      2.9368669625583252,
+      14.877067119645965
+     ]
+    },
+    "word": "gene body better"
+   },
+   "corrected_central": {
+    "rows": 1061,
+    "clusters": 403,
+    "body-TSS": {
+     "est": 8.31,
+     "ci95": [
+      4.17,
+      12.67
+     ],
+     "exact": [
+      4.168878136930777,
+      12.67176887515924
+     ]
+    },
+    "word": "gene body better"
+   },
+   "corrected_upper": {
+    "rows": 1061,
+    "clusters": 403,
+    "body-TSS": {
+     "est": 12.28,
+     "ci95": [
+      6.13,
+      18.99
+     ],
+     "exact": [
+      6.126675919176103,
+      18.98805042639743
+     ]
+    },
+    "word": "gene body better"
+   }
+  },
+  "F5 independent coding labels": {
+   "old": {
+    "rows": 893,
+    "clusters": 397,
+    "L2G-body": {
+     "est": 3.01,
+     "ci95": [
+      1.25,
+      4.95
+     ],
+     "exact": [
+      1.2534768009627268,
+      4.948857029706509
+     ]
+    },
+    "cS2G-body": {
+     "est": -1.8,
+     "ci95": [
+      -4.87,
+      1.1
+     ],
+     "exact": [
+      -4.87050914978254,
+      1.1034125188536927
+     ]
+    },
+    "word": "L2G real gain; cS2G undecided"
+   },
+   "filter_central": {
+    "rows": 762,
+    "clusters": 360,
+    "L2G-body": {
+     "est": 3.34,
+     "ci95": [
+      1.32,
+      5.53
+     ],
+     "exact": [
+      1.3229855462578266,
+      5.527127665904978
+     ]
+    },
+    "cS2G-body": {
+     "est": -2.18,
+     "ci95": [
+      -5.41,
+      1.26
+     ],
+     "exact": [
+      -5.414113562091503,
+      1.2632688342575276
+     ]
+    },
+    "word": "L2G real gain; cS2G undecided"
+   },
+   "filter_strict": {
+    "rows": 167,
+    "clusters": 111,
+    "L2G-body": {
+     "est": 3.29,
+     "ci95": [
+      -0.29,
+      7.6
+     ],
+     "exact": [
+      -0.28575533661740554,
+      7.596320121740326
+     ]
+    },
+    "cS2G-body": {
+     "est": -3.89,
+     "ci95": [
+      -10.65,
+      2.07
+     ],
+     "exact": [
+      -10.651469317199654,
+      2.071678321678318
+     ]
+    },
+    "word": "L2G undecided; cS2G undecided"
+   },
+   "corrected_central": {
+    "rows": 893,
+    "clusters": 397,
+    "L2G-body": {
+     "est": 3.47,
+     "ci95": [
+      1.44,
+      5.67
+     ],
+     "exact": [
+      1.4386146019928023,
+      5.668294702107042
+     ]
+    },
+    "cS2G-body": {
+     "est": -2.08,
+     "ci95": [
+      -5.58,
+      1.26
+     ],
+     "exact": [
+      -5.581288475986514,
+      1.2608264641751101
+     ]
+    },
+    "word": "L2G real gain; cS2G undecided"
+   },
+   "corrected_upper": {
+    "rows": 893,
+    "clusters": 397,
+    "L2G-body": {
+     "est": 10.0,
+     "ci95": [
+      4.04,
+      16.39
+     ],
+     "exact": [
+      4.038717509460941,
+      16.387845943838656
+     ]
+    },
+    "cS2G-body": {
+     "est": -5.98,
+     "ci95": [
+      -15.97,
+      3.71
+     ],
+     "exact": [
+      -15.968168651984852,
+      3.708019109958332
+     ]
+    },
+    "word": "L2G real gain; cS2G undecided"
+   }
+  },
+  "F35": {
+   "old": {
+    "rows": 1326,
+    "all 12": {
+     "est": 0.18,
+     "ci95": [
+      -0.96,
+      1.44
+     ]
+    },
+    "clusters": 558.0,
+    "all 12, each gene once": {
+     "est": -0.48,
+     "ci95": [
+      -1.71,
+      0.73
+     ]
+    },
+    "eQTL + sQTL": {
+     "est": 0.23,
+     "ci95": [
+      -0.76,
+      1.28
+     ]
+    },
+    "eQTL + sQTL, each gene once": {
+     "est": -0.57,
+     "ci95": [
+      -1.67,
+      0.45
+     ]
+    },
+    "word": "no material gain"
+   },
+   "filter_central": {
+    "rows": 904,
+    "all 12": {
+     "est": -0.14,
+     "ci95": [
+      -1.31,
+      1.1
+     ]
+    },
+    "clusters": 391.0,
+    "all 12, each gene once": {
+     "est": -0.13,
+     "ci95": [
+      -1.68,
+      1.5
+     ]
+    },
+    "eQTL + sQTL": {
+     "est": 0.17,
+     "ci95": [
+      -0.87,
+      1.26
+     ]
+    },
+    "eQTL + sQTL, each gene once": {
+     "est": -0.16,
+     "ci95": [
+      -1.47,
+      1.11
+     ]
+    },
+    "word": "no material gain"
+   },
+   "filter_strict": {
+    "rows": 240,
+    "all 12": {
+     "est": -0.27,
+     "ci95": [
+      -2.48,
+      1.98
+     ]
+    },
+    "clusters": 116.0,
+    "all 12, each gene once": {
+     "est": -0.97,
+     "ci95": [
+      -2.79,
+      0.57
+     ]
+    },
+    "eQTL + sQTL": {
+     "est": 0.31,
+     "ci95": [
+      -1.75,
+      2.7
+     ]
+    },
+    "eQTL + sQTL, each gene once": {
+     "est": -0.91,
+     "ci95": [
+      -3.14,
+      0.96
+     ]
+    },
+    "word": "no material gain"
+   },
+   "corrected_central": {
+    "rows": 1326,
+    "all 12": {
+     "est": 0.23,
+     "ci95": [
+      -1.18,
+      1.76
+     ]
+    },
+    "clusters": 558.0,
+    "all 12, each gene once": {
+     "est": -0.59,
+     "ci95": [
+      -2.12,
+      0.91
+     ]
+    },
+    "eQTL + sQTL": {
+     "est": 0.28,
+     "ci95": [
+      -0.93,
+      1.56
+     ]
+    },
+    "eQTL + sQTL, each gene once": {
+     "est": -0.71,
+     "ci95": [
+      -2.07,
+      0.55
+     ]
+    },
+    "word": "no material gain"
+   },
+   "corrected_upper": {
+    "rows": 1326,
+    "all 12": {
+     "est": 0.33,
+     "ci95": [
+      -1.74,
+      2.63
+     ]
+    },
+    "clusters": 558.0,
+    "all 12, each gene once": {
+     "est": -0.9,
+     "ci95": [
+      -3.24,
+      1.38
+     ]
+    },
+    "eQTL + sQTL": {
+     "est": 0.42,
+     "ci95": [
+      -1.36,
+      2.32
+     ]
+    },
+    "eQTL + sQTL, each gene once": {
+     "est": -1.08,
+     "ci95": [
+      -3.17,
+      0.84
+     ]
+    },
+    "word": "undecided"
+   }
+  },
+  "F36": {
+   "old": {
+    "rows": 583,
+    "confident_loci": 353,
+    "clusters": 266,
+    "gap to TSS": {
+     "est": 17.6,
+     "ci95": [
+      9.78,
+      24.84
+     ]
+    },
+    "naming, TSS": {
+     "est": 8.84,
+     "ci95": [
+      1.82,
+      17.17
+     ]
+    },
+    "gap to gene body": {
+     "est": 12.62,
+     "ci95": [
+      6.02,
+      18.39
+     ]
+    },
+    "naming, gene body": {
+     "est": 2.49,
+     "ci95": [
+      -2.03,
+      7.26
+     ]
+    },
+    "word": "TSS: published claim holds; gene body: holds as published, better naming not shown"
+   },
+   "filter_central": {
+    "rows": 470,
+    "confident_loci": 279,
+    "clusters": 212,
+    "gap to TSS": {
+     "est": 20.48,
+     "ci95": [
+      11.1,
+      29.05
+     ]
+    },
+    "naming, TSS": {
+     "est": 10.3,
+     "ci95": [
+      1.81,
+      20.31
+     ]
+    },
+    "gap to gene body": {
+     "est": 14.85,
+     "ci95": [
+      6.84,
+      21.63
+     ]
+    },
+    "naming, gene body": {
+     "est": 2.91,
+     "ci95": [
+      -2.81,
+      8.63
+     ]
+    },
+    "word": "TSS: published claim holds; gene body: holds as published, better naming not shown"
+   },
+   "filter_strict": {
+    "rows": 248,
+    "confident_loci": 149,
+    "clusters": 95,
+    "gap to TSS": {
+     "est": 22.97,
+     "ci95": [
+      6.48,
+      36.72
+     ]
+    },
+    "naming, TSS": {
+     "est": 10.94,
+     "ci95": [
+      -3.66,
+      28.42
+     ]
+    },
+    "gap to gene body": {
+     "est": 15.58,
+     "ci95": [
+      1.37,
+      26.56
+     ]
+    },
+    "naming, gene body": {
+     "est": 2.39,
+     "ci95": [
+      -6.87,
+      12.38
+     ]
+    },
+    "word": "TSS: holds as published, better naming not shown; gene body: holds as published, better naming not shown"
+   },
+   "corrected_central": {
+    "rows": 583,
+    "confident_loci": 353,
+    "clusters": 266,
+    "gap to TSS": {
+     "est": 20.08,
+     "ci95": [
+      11.19,
+      28.07
+     ]
+    },
+    "naming, TSS": {
+     "est": 10.14,
+     "ci95": [
+      2.13,
+      19.63
+     ]
+    },
+    "gap to gene body": {
+     "est": 14.37,
+     "ci95": [
+      6.88,
+      20.73
+     ]
+    },
+    "naming, gene body": {
+     "est": 2.84,
+     "ci95": [
+      -2.31,
+      8.27
+     ]
+    },
+    "word": "TSS: published claim holds; gene body: holds as published, better naming not shown"
+   },
+   "corrected_upper": {
+    "rows": 583,
+    "confident_loci": 353,
+    "clusters": 266,
+    "gap to TSS": {
+     "est": 26.65,
+     "ci95": [
+      14.51,
+      37.6
+     ]
+    },
+    "naming, TSS": {
+     "est": 14.12,
+     "ci95": [
+      3.2,
+      26.87
+     ]
+    },
+    "gap to gene body": {
+     "est": 18.07,
+     "ci95": [
+      7.76,
+      27.03
+     ]
+    },
+    "naming, gene body": {
+     "est": 3.25,
+     "ci95": [
+      -3.71,
+      10.43
+     ]
+    },
+    "word": "TSS: published claim holds; gene body: holds as published, better naming not shown"
+   }
+  },
+  "F41": {
+   "old": {
+    "rows": 56400,
+    "burden rows": 925,
+    "clusters": 2998,
+    "loss on burden labels": {
+     "est": 2.22,
+     "ci95": [
+      0.62,
+      4.11
+     ]
+    },
+    "loss on independent coding labels": {
+     "est": 2.75,
+     "ci95": [
+      0.63,
+      5.32
+     ]
+    },
+    "loss on GTEx labels": {
+     "est": 8.2,
+     "ci95": [
+      7.0,
+      9.54
+     ]
+    },
+    "extra loss on its own labels": {
+     "est": 7.62,
+     "ci95": [
+      6.1,
+      9.49
+     ]
+    },
+    "word": "holds"
+   },
+   "filter_central": {
+    "rows": 55947,
+    "burden rows": 623,
+    "clusters": 3037,
+    "loss on burden labels": {
+     "est": 2.01,
+     "ci95": [
+      0.07,
+      4.22
+     ]
+    },
+    "loss on independent coding labels": {
+     "est": 2.59,
+     "ci95": [
+      0.37,
+      5.21
+     ]
+    },
+    "loss on GTEx labels": {
+     "est": 8.2,
+     "ci95": [
+      6.93,
+      9.53
+     ]
+    },
+    "extra loss on its own labels": {
+     "est": 7.71,
+     "ci95": [
+      6.06,
+      9.52
+     ]
+    },
+    "word": "holds"
+   },
+   "filter_strict": {
+    "rows": 54150,
+    "burden rows": 70,
+    "clusters": 3217,
+    "loss on burden labels": {
+     "est": 2.86,
+     "ci95": [
+      -2.56,
+      9.23
+     ]
+    },
+    "loss on independent coding labels": {
+     "est": 6.02,
+     "ci95": [
+      1.08,
+      12.84
+     ]
+    },
+    "loss on GTEx labels": {
+     "est": 8.2,
+     "ci95": [
+      6.99,
+      9.48
+     ]
+    },
+    "extra loss on its own labels": {
+     "est": 6.64,
+     "ci95": [
+      4.0,
+      9.25
+     ]
+    },
+    "word": "holds"
+   },
+   "corrected_central": {
+    "rows": 56400,
+    "burden rows": 925,
+    "clusters": 2998,
+    "loss on burden labels": {
+     "est": 2.6,
+     "ci95": [
+      0.63,
+      4.89
+     ]
+    },
+    "loss on independent coding labels": {
+     "est": 2.92,
+     "ci95": [
+      0.66,
+      5.66
+     ]
+    },
+    "loss on GTEx labels": {
+     "est": 8.2,
+     "ci95": [
+      7.0,
+      9.54
+     ]
+    },
+    "extra loss on its own labels": {
+     "est": 7.48,
+     "ci95": [
+      5.93,
+      9.39
+     ]
+    },
+    "word": "holds"
+   },
+   "corrected_upper": {
+    "rows": 56400,
+    "burden rows": 925,
+    "clusters": 2998,
+    "loss on burden labels": {
+     "est": 3.85,
+     "ci95": [
+      0.72,
+      7.32
+     ]
+    },
+    "loss on independent coding labels": {
+     "est": 5.59,
+     "ci95": [
+      1.01,
+      11.11
+     ]
+    },
+    "loss on GTEx labels": {
+     "est": 8.2,
+     "ci95": [
+      7.0,
+      9.54
+     ]
+    },
+    "extra loss on its own labels": {
+     "est": 6.5,
+     "ci95": [
+      4.43,
+      8.73
+     ]
+    },
+    "word": "holds"
+   }
+  }
+ },
+ "verdicts": {
+  "F7": {
+   "decision": "stands",
+   "words": {
+    "old": "L2G beats both baselines; cS2G beats TSS only",
+    "filter_central": "L2G beats both baselines; cS2G beats TSS only",
+    "filter_strict": "L2G beats both baselines; cS2G beats TSS only",
+    "corrected_central": "L2G beats both baselines; cS2G beats TSS only",
+    "corrected_upper": "L2G beats both baselines; cS2G beats TSS only"
+   },
+   "claim_supported_by": "a larger value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "hurt",
+   "shift_central": 0.38,
+   "shift_upper": 2.02,
+   "quantity": "L2G-body"
+  },
+  "F6 matched panel": {
+   "decision": "stands",
+   "words": {
+    "old": "gene body better",
+    "filter_central": "gene body better",
+    "filter_strict": "gene body better",
+    "corrected_central": "gene body better",
+    "corrected_upper": "gene body better"
+   },
+   "claim_supported_by": "a larger value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "hurt",
+   "shift_central": 0.39,
+   "shift_upper": 2.09,
+   "quantity": "body-TSS"
+  },
+  "F2": {
+   "decision": "stands at the central estimate, not at the limits",
+   "words": {
+    "old": "advantage depends on the label source",
+    "filter_central": "advantage depends on the label source",
+    "filter_strict": "difference not shown",
+    "corrected_central": "advantage depends on the label source",
+    "corrected_upper": "difference not shown"
+   },
+   "claim_supported_by": "a larger value",
+   "effect_of_coincidental_labels_on_the_claim": "helped",
+   "at_the_upper_limit": "helped",
+   "shift_central": -0.6,
+   "shift_upper": -5.28,
+   "quantity": "difference"
+  },
+  "F3": {
+   "decision": "stands at the central estimate, not at the limits",
+   "words": {
+    "old": "shared evidence confirmed",
+    "filter_central": "shared evidence confirmed",
+    "filter_strict": "mixed",
+    "corrected_central": "shared evidence confirmed",
+    "corrected_upper": "mixed"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "helped",
+   "shift_central": 0.08,
+   "shift_upper": 0.71,
+   "quantity": "loss"
+  },
+  "F5": {
+   "decision": "stands",
+   "words": {
+    "old": "L2G undecided; cS2G undecided",
+    "filter_central": "L2G undecided; cS2G undecided",
+    "filter_strict": "L2G undecided; cS2G undecided",
+    "corrected_central": "L2G undecided; cS2G undecided",
+    "corrected_upper": "L2G undecided; cS2G undecided"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "helped",
+   "shift_central": 0.13,
+   "shift_upper": 0.51,
+   "quantity": "L2G-body"
+  },
+  "F6 independent labels": {
+   "decision": "stands",
+   "words": {
+    "old": "gene body better",
+    "filter_central": "gene body better",
+    "filter_strict": "gene body better",
+    "corrected_central": "gene body better",
+    "corrected_upper": "gene body better"
+   },
+   "claim_supported_by": "a larger value",
+   "effect_of_coincidental_labels_on_the_claim": "hurt",
+   "at_the_upper_limit": "hurt",
+   "shift_central": 1.34,
+   "shift_upper": 5.31,
+   "quantity": "body-TSS"
+  },
+  "F5 independent coding labels": {
+   "decision": "stands at the central estimate, not at the limits",
+   "words": {
+    "old": "L2G real gain; cS2G undecided",
+    "filter_central": "L2G real gain; cS2G undecided",
+    "filter_strict": "L2G undecided; cS2G undecided",
+    "corrected_central": "L2G real gain; cS2G undecided",
+    "corrected_upper": "L2G real gain; cS2G undecided"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "helped",
+   "shift_central": 0.46,
+   "shift_upper": 6.99,
+   "quantity": "L2G-body"
+  },
+  "F35": {
+   "decision": "stands at the central estimate, not at the limits",
+   "words": {
+    "old": "no material gain",
+    "filter_central": "no material gain",
+    "filter_strict": "no material gain",
+    "corrected_central": "no material gain",
+    "corrected_upper": "undecided"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "little affected",
+   "shift_central": 0.05,
+   "shift_upper": 0.15,
+   "quantity": "all 12"
+  },
+  "F36": {
+   "decision": "stands at the central estimate, not at the limits",
+   "words": {
+    "old": "TSS: published claim holds; gene body: holds as published, better naming not shown",
+    "filter_central": "TSS: published claim holds; gene body: holds as published, better naming not shown",
+    "filter_strict": "TSS: holds as published, better naming not shown; gene body: holds as published, better naming not shown",
+    "corrected_central": "TSS: published claim holds; gene body: holds as published, better naming not shown",
+    "corrected_upper": "TSS: published claim holds; gene body: holds as published, better naming not shown"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "helped",
+   "shift_central": 0.35,
+   "shift_upper": 0.76,
+   "quantity": "naming, gene body"
+  },
+  "F41": {
+   "decision": "stands",
+   "words": {
+    "old": "holds",
+    "filter_central": "holds",
+    "filter_strict": "holds",
+    "corrected_central": "holds",
+    "corrected_upper": "holds"
+   },
+   "claim_supported_by": "a larger value",
+   "effect_of_coincidental_labels_on_the_claim": "little affected",
+   "at_the_upper_limit": "helped",
+   "shift_central": -0.14,
+   "shift_upper": -1.12,
+   "quantity": "extra loss on its own labels"
+  }
+ }
+}

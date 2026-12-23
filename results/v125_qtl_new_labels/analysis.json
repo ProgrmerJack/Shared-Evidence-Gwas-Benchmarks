@@ -1,0 +1,2760 @@
+{
+ "script_sha256": "f372056f564fcdb88913035ae80337f475a6c4bb47cb202ecbf715a3ed4373c9",
+ "n_boot": 5000,
+ "seed": 20261232,
+ "margin": 2.0,
+ "sets": {
+  "pooled": {
+   "all loci": {
+    "loci": 749,
+    "clusters": 647,
+    "ALL": {
+     "est": 2.59,
+     "ci95": [
+      1.22,
+      4.05
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.8,
+     "ci95": [
+      -0.11,
+      1.76
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 0.82,
+     "ci95": [
+      -0.11,
+      1.82
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.25,
+     "ci95": [
+      1.78,
+      4.73
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 5.35,
+     "ci95": [
+      3.62,
+      7.18
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.73,
+     "ci95": [
+      0.03,
+      1.47
+     ],
+     "word": "QTL features add, by less than the margin"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.31,
+     "ci95": [
+      -0.57,
+      1.26
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.35,
+     "ci95": [
+      3.3,
+      7.4
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.76,
+     "ci95": [
+      0.87,
+      4.59
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.75,
+     "ci95": [
+      0.89,
+      4.56
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.37,
+     "ci95": [
+      0.73,
+      4.01
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.6,
+     "ci95": [
+      1.21,
+      4.07
+     ]
+    },
+    "accuracy": {
+     "FULL": 75.93,
+     "no_P": 72.68,
+     "no_E": 75.21,
+     "no_S": 75.62,
+     "no_PE": 72.05,
+     "no_PS": 72.32,
+     "no_Q": 70.58,
+     "GEOMVEP": 70.57,
+     "GEOM": 70.19,
+     "body": 67.82
+    },
+    "per_seed_ALL_sd": 0.35
+   },
+   "each gene once": {
+    "loci": 749,
+    "clusters": 647,
+    "ALL": {
+     "est": 2.9,
+     "ci95": [
+      1.46,
+      4.44
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.78,
+     "ci95": [
+      -0.2,
+      1.79
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 0.76,
+     "ci95": [
+      -0.1,
+      1.68
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.52,
+     "ci95": [
+      1.9,
+      5.16
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 5.95,
+     "ci95": [
+      4.13,
+      7.9
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.74,
+     "ci95": [
+      0.0,
+      1.52
+     ],
+     "word": "QTL features add, by less than the margin"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.23,
+     "ci95": [
+      -0.58,
+      1.02
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.5,
+     "ci95": [
+      3.43,
+      7.59
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.6,
+     "ci95": [
+      0.69,
+      4.49
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.59,
+     "ci95": [
+      0.68,
+      4.46
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.41,
+     "ci95": [
+      0.73,
+      4.11
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.92,
+     "ci95": [
+      1.46,
+      4.42
+     ]
+    }
+   },
+   "scores averaged over seeds": {
+    "loci": 749,
+    "clusters": 647,
+    "ALL": {
+     "est": 2.6,
+     "ci95": [
+      1.17,
+      4.17
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.27,
+     "ci95": [
+      -0.81,
+      1.39
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 0.8,
+     "ci95": [
+      -0.27,
+      1.97
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.34,
+     "ci95": [
+      1.74,
+      4.96
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 5.41,
+     "ci95": [
+      3.53,
+      7.31
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.53,
+     "ci95": [
+      -0.52,
+      1.51
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.13,
+     "ci95": [
+      -0.92,
+      1.21
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.35,
+     "ci95": [
+      3.29,
+      7.42
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.74,
+     "ci95": [
+      0.89,
+      4.61
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.74,
+     "ci95": [
+      0.88,
+      4.59
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.28,
+     "ci95": [
+      0.55,
+      4.0
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.6,
+     "ci95": [
+      1.1,
+      4.21
+     ]
+    }
+   },
+   "coding variant in the set": {
+    "loci": 180,
+    "clusters": 163,
+    "ALL": {
+     "est": 0.56,
+     "ci95": [
+      -1.46,
+      2.74
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.0,
+     "ci95": [
+      -1.45,
+      1.38
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 0.53,
+     "ci95": [
+      -0.98,
+      2.03
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 2.89,
+     "ci95": [
+      0.31,
+      5.66
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 3.11,
+     "ci95": [
+      0.27,
+      6.23
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.03,
+     "ci95": [
+      -1.3,
+      1.26
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.5,
+     "ci95": [
+      -0.58,
+      1.74
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 4.31,
+     "ci95": [
+      1.46,
+      7.47
+     ]
+    },
+    "no QTL - body": {
+     "est": 3.75,
+     "ci95": [
+      1.31,
+      6.51
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.81,
+     "ci95": [
+      1.4,
+      6.6
+     ]
+    },
+    "GEOM - body": {
+     "est": 0.81,
+     "ci95": [
+      -2.51,
+      3.82
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 0.5,
+     "ci95": [
+      -1.46,
+      2.54
+     ]
+    }
+   },
+   "no coding variant": {
+    "loci": 569,
+    "clusters": 500,
+    "ALL": {
+     "est": 3.23,
+     "ci95": [
+      1.48,
+      5.11
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 1.05,
+     "ci95": [
+      -0.04,
+      2.19
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.91,
+     "ci95": [
+      -0.23,
+      2.17
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 3.37,
+     "ci95": [
+      1.59,
+      5.21
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.06,
+     "ci95": [
+      3.93,
+      8.33
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.95,
+     "ci95": [
+      0.12,
+      1.84
+     ],
+     "word": "QTL features add, by less than the margin"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.25,
+     "ci95": [
+      -0.84,
+      1.47
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.69,
+     "ci95": [
+      3.22,
+      8.26
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.45,
+     "ci95": [
+      0.13,
+      4.84
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.42,
+     "ci95": [
+      0.07,
+      4.76
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.87,
+     "ci95": [
+      0.86,
+      4.92
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 3.27,
+     "ci95": [
+      1.53,
+      5.19
+     ]
+    }
+   },
+   "gene not a training positive": {
+    "loci": 497,
+    "clusters": 454,
+    "ALL": {
+     "est": 2.58,
+     "ci95": [
+      0.94,
+      4.34
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.82,
+     "ci95": [
+      -0.35,
+      2.01
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.32,
+     "ci95": [
+      -0.61,
+      1.27
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.92,
+     "ci95": [
+      1.93,
+      5.92
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.31,
+     "ci95": [
+      4.1,
+      8.55
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.67,
+     "ci95": [
+      -0.11,
+      1.54
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.05,
+     "ci95": [
+      -0.81,
+      0.9
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.21,
+     "ci95": [
+      2.77,
+      7.71
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.64,
+     "ci95": [
+      0.3,
+      4.99
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.65,
+     "ci95": [
+      0.35,
+      5.01
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.89,
+     "ci95": [
+      0.67,
+      5.07
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.57,
+     "ci95": [
+      0.95,
+      4.31
+     ]
+    }
+   }
+  },
+  "metabolite": {
+   "all loci": {
+    "loci": 180,
+    "clusters": 118,
+    "ALL": {
+     "est": 2.56,
+     "ci95": [
+      -0.28,
+      5.79
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.56,
+     "ci95": [
+      -0.57,
+      1.71
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 1.78,
+     "ci95": [
+      -0.53,
+      4.71
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 2.03,
+     "ci95": [
+      0.08,
+      4.52
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 2.56,
+     "ci95": [
+      -0.28,
+      5.79
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.56,
+     "ci95": [
+      -0.57,
+      1.71
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 1.78,
+     "ci95": [
+      -0.53,
+      4.71
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 6.33,
+     "ci95": [
+      1.94,
+      11.05
+     ]
+    },
+    "no QTL - body": {
+     "est": 3.78,
+     "ci95": [
+      0.09,
+      7.54
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.94,
+     "ci95": [
+      0.27,
+      7.76
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.69,
+     "ci95": [
+      -1.41,
+      6.73
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.39,
+     "ci95": [
+      -0.43,
+      5.61
+     ]
+    },
+    "accuracy": {
+     "FULL": 76.61,
+     "no_P": 74.58,
+     "no_E": 76.06,
+     "no_S": 74.83,
+     "no_PE": 74.69,
+     "no_PS": 74.69,
+     "no_Q": 74.06,
+     "GEOMVEP": 74.22,
+     "GEOM": 72.97,
+     "body": 70.28
+    },
+    "per_seed_ALL_sd": 0.89
+   },
+   "each gene once": {
+    "loci": 180,
+    "clusters": 118,
+    "ALL": {
+     "est": 4.51,
+     "ci95": [
+      0.9,
+      8.63
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.3,
+     "ci95": [
+      -1.0,
+      1.59
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 1.94,
+     "ci95": [
+      -0.17,
+      4.34
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 3.09,
+     "ci95": [
+      0.25,
+      6.55
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 4.51,
+     "ci95": [
+      0.9,
+      8.63
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.3,
+     "ci95": [
+      -1.0,
+      1.59
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 1.94,
+     "ci95": [
+      -0.17,
+      4.34
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 7.37,
+     "ci95": [
+      2.18,
+      12.81
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.86,
+     "ci95": [
+      -1.05,
+      7.01
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.11,
+     "ci95": [
+      -0.65,
+      7.17
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.24,
+     "ci95": [
+      -2.11,
+      6.63
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 4.26,
+     "ci95": [
+      0.73,
+      8.29
+     ]
+    }
+   },
+   "scores averaged over seeds": {
+    "loci": 180,
+    "clusters": 118,
+    "ALL": {
+     "est": 2.22,
+     "ci95": [
+      -0.57,
+      5.62
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": -0.56,
+     "ci95": [
+      -1.79,
+      0.0
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 1.67,
+     "ci95": [
+      -0.98,
+      4.86
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 2.22,
+     "ci95": [
+      0.52,
+      4.71
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 2.22,
+     "ci95": [
+      -0.57,
+      5.62
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": -0.56,
+     "ci95": [
+      -1.79,
+      0.0
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 1.67,
+     "ci95": [
+      -0.98,
+      4.86
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 6.39,
+     "ci95": [
+      1.89,
+      11.14
+     ]
+    },
+    "no QTL - body": {
+     "est": 4.17,
+     "ci95": [
+      0.54,
+      8.01
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 4.17,
+     "ci95": [
+      0.54,
+      8.01
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.5,
+     "ci95": [
+      -1.64,
+      6.65
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.22,
+     "ci95": [
+      -0.57,
+      5.62
+     ]
+    }
+   },
+   "coding variant in the set": {
+    "loci": 49,
+    "clusters": 35,
+    "ALL": {
+     "est": 0.2,
+     "ci95": [
+      -4.12,
+      5.1
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 1.53,
+     "ci95": [
+      -1.78,
+      4.9
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 2.04,
+     "ci95": [
+      -0.4,
+      5.71
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 1.22,
+     "ci95": [
+      -2.5,
+      6.12
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 0.2,
+     "ci95": [
+      -4.12,
+      5.1
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 1.53,
+     "ci95": [
+      -1.78,
+      4.9
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 2.04,
+     "ci95": [
+      -0.4,
+      5.71
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 5.71,
+     "ci95": [
+      0.48,
+      12.04
+     ]
+    },
+    "no QTL - body": {
+     "est": 5.51,
+     "ci95": [
+      -1.04,
+      12.55
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 5.92,
+     "ci95": [
+      -0.22,
+      12.74
+     ]
+    },
+    "GEOM - body": {
+     "est": 0.51,
+     "ci95": [
+      -11.11,
+      10.98
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": -0.2,
+     "ci95": [
+      -4.29,
+      3.98
+     ]
+    }
+   },
+   "no coding variant": {
+    "loci": 131,
+    "clusters": 90,
+    "ALL": {
+     "est": 3.44,
+     "ci95": [
+      -0.48,
+      7.86
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.19,
+     "ci95": [
+      -0.66,
+      1.07
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 1.68,
+     "ci95": [
+      -1.36,
+      5.49
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 2.33,
+     "ci95": [
+      -0.81,
+      6.03
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 3.44,
+     "ci95": [
+      -0.48,
+      7.86
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.19,
+     "ci95": [
+      -0.66,
+      1.07
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 1.68,
+     "ci95": [
+      -1.36,
+      5.49
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 6.56,
+     "ci95": [
+      0.74,
+      12.61
+     ]
+    },
+    "no QTL - body": {
+     "est": 3.13,
+     "ci95": [
+      -1.78,
+      8.15
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.21,
+     "ci95": [
+      -1.62,
+      8.22
+     ]
+    },
+    "GEOM - body": {
+     "est": 3.51,
+     "ci95": [
+      -0.68,
+      7.91
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 3.36,
+     "ci95": [
+      -0.58,
+      7.76
+     ]
+    }
+   },
+   "gene not a training positive": {
+    "loci": 60,
+    "clusters": 46,
+    "ALL": {
+     "est": 2.0,
+     "ci95": [
+      -0.17,
+      5.67
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.67,
+     "ci95": [
+      0.0,
+      2.45
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.67,
+     "ci95": [
+      0.0,
+      2.04
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 1.58,
+     "ci95": [
+      -0.32,
+      5.46
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 2.0,
+     "ci95": [
+      -0.17,
+      5.67
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.67,
+     "ci95": [
+      0.0,
+      2.45
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 0.67,
+     "ci95": [
+      0.0,
+      2.04
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 2.42,
+     "ci95": [
+      -3.1,
+      7.14
+     ]
+    },
+    "no QTL - body": {
+     "est": 0.42,
+     "ci95": [
+      -6.58,
+      6.0
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 0.92,
+     "ci95": [
+      -5.56,
+      6.23
+     ]
+    },
+    "GEOM - body": {
+     "est": -2.25,
+     "ci95": [
+      -12.25,
+      5.54
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 1.5,
+     "ci95": [
+      -0.17,
+      4.42
+     ]
+    }
+   }
+  },
+  "protein": {
+   "all loci": {
+    "loci": 569,
+    "clusters": 541,
+    "ALL": {
+     "est": 2.6,
+     "ci95": [
+      1.06,
+      4.25
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.87,
+     "ci95": [
+      -0.23,
+      2.04
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.52,
+     "ci95": [
+      -0.39,
+      1.51
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.64,
+     "ci95": [
+      1.84,
+      5.5
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.24,
+     "ci95": [
+      4.2,
+      8.39
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.78,
+     "ci95": [
+      -0.03,
+      1.67
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.15,
+     "ci95": [
+      -1.0,
+      0.67
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.04,
+     "ci95": [
+      2.83,
+      7.25
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.44,
+     "ci95": [
+      0.25,
+      4.51
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.37,
+     "ci95": [
+      0.22,
+      4.43
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.27,
+     "ci95": [
+      0.5,
+      4.09
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.67,
+     "ci95": [
+      1.14,
+      4.32
+     ]
+    },
+    "accuracy": {
+     "FULL": 75.72,
+     "no_P": 72.08,
+     "no_E": 74.94,
+     "no_S": 75.87,
+     "no_PE": 71.21,
+     "no_PS": 71.56,
+     "no_Q": 69.48,
+     "GEOMVEP": 69.41,
+     "GEOM": 69.31,
+     "body": 67.04
+    },
+    "per_seed_ALL_sd": 0.4
+   },
+   "each gene once": {
+    "loci": 569,
+    "clusters": 541,
+    "ALL": {
+     "est": 2.64,
+     "ci95": [
+      1.08,
+      4.31
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.89,
+     "ci95": [
+      -0.24,
+      2.08
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.53,
+     "ci95": [
+      -0.39,
+      1.54
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.66,
+     "ci95": [
+      1.82,
+      5.51
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.3,
+     "ci95": [
+      4.24,
+      8.49
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.78,
+     "ci95": [
+      -0.04,
+      1.68
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.14,
+     "ci95": [
+      -1.0,
+      0.69
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.13,
+     "ci95": [
+      2.91,
+      7.32
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.48,
+     "ci95": [
+      0.28,
+      4.52
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.41,
+     "ci95": [
+      0.25,
+      4.46
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.39,
+     "ci95": [
+      0.63,
+      4.2
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.71,
+     "ci95": [
+      1.16,
+      4.38
+     ]
+    }
+   },
+   "scores averaged over seeds": {
+    "loci": 569,
+    "clusters": 541,
+    "ALL": {
+     "est": 2.72,
+     "ci95": [
+      1.06,
+      4.53
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.53,
+     "ci95": [
+      -0.88,
+      1.95
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 0.53,
+     "ci95": [
+      -0.69,
+      1.76
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.69,
+     "ci95": [
+      1.75,
+      5.65
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.41,
+     "ci95": [
+      4.25,
+      8.68
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.88,
+     "ci95": [
+      -0.35,
+      2.14
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.35,
+     "ci95": [
+      -1.42,
+      0.7
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.02,
+     "ci95": [
+      2.75,
+      7.31
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.29,
+     "ci95": [
+      0.07,
+      4.41
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.29,
+     "ci95": [
+      0.07,
+      4.41
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.21,
+     "ci95": [
+      0.43,
+      4.02
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.72,
+     "ci95": [
+      1.02,
+      4.59
+     ]
+    }
+   },
+   "coding variant in the set": {
+    "loci": 131,
+    "clusters": 129,
+    "ALL": {
+     "est": 0.69,
+     "ci95": [
+      -1.6,
+      3.26
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": -0.57,
+     "ci95": [
+      -2.18,
+      0.6
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": -0.04,
+     "ci95": [
+      -1.79,
+      1.59
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.51,
+     "ci95": [
+      0.23,
+      7.25
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 4.2,
+     "ci95": [
+      0.65,
+      8.33
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": -0.53,
+     "ci95": [
+      -1.79,
+      0.42
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.08,
+     "ci95": [
+      -1.21,
+      1.1
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 3.78,
+     "ci95": [
+      0.6,
+      7.5
+     ]
+    },
+    "no QTL - body": {
+     "est": 3.09,
+     "ci95": [
+      0.91,
+      5.95
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.02,
+     "ci95": [
+      0.69,
+      5.91
+     ]
+    },
+    "GEOM - body": {
+     "est": 0.92,
+     "ci95": [
+      -0.35,
+      2.37
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 0.76,
+     "ci95": [
+      -1.5,
+      3.31
+     ]
+    }
+   },
+   "no coding variant": {
+    "loci": 438,
+    "clusters": 417,
+    "ALL": {
+     "est": 3.17,
+     "ci95": [
+      1.34,
+      5.14
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 1.31,
+     "ci95": [
+      -0.03,
+      2.79
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.68,
+     "ci95": [
+      -0.39,
+      1.83
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 3.68,
+     "ci95": [
+      1.6,
+      5.87
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.85,
+     "ci95": [
+      4.39,
+      9.47
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 1.18,
+     "ci95": [
+      0.17,
+      2.31
+     ],
+     "word": "QTL features add"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.17,
+     "ci95": [
+      -1.24,
+      0.86
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.42,
+     "ci95": [
+      2.72,
+      8.23
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.25,
+     "ci95": [
+      -0.37,
+      4.93
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.18,
+     "ci95": [
+      -0.41,
+      4.82
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.67,
+     "ci95": [
+      0.41,
+      5.03
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 3.24,
+     "ci95": [
+      1.41,
+      5.26
+     ]
+    }
+   },
+   "gene not a training positive": {
+    "loci": 437,
+    "clusters": 412,
+    "ALL": {
+     "est": 2.65,
+     "ci95": [
+      0.83,
+      4.55
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL": {
+     "est": 0.85,
+     "ci95": [
+      -0.5,
+      2.24
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 0.27,
+     "ci95": [
+      -0.77,
+      1.36
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 4.24,
+     "ci95": [
+      2.15,
+      6.54
+     ],
+     "word": "QTL features add"
+    },
+    "ALL_with_pQTL": {
+     "est": 6.9,
+     "ci95": [
+      4.44,
+      9.54
+     ],
+     "word": "QTL features add"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.68,
+     "ci95": [
+      -0.19,
+      1.62
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.03,
+     "ci95": [
+      -0.99,
+      0.9
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 5.6,
+     "ci95": [
+      2.88,
+      8.36
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.94,
+     "ci95": [
+      0.44,
+      5.6
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.89,
+     "ci95": [
+      0.4,
+      5.54
+     ]
+    },
+    "GEOM - body": {
+     "est": 3.6,
+     "ci95": [
+      1.51,
+      5.73
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 2.71,
+     "ci95": [
+      0.9,
+      4.57
+     ]
+    }
+   }
+  },
+  "metabolite_ext": {
+   "all loci": {
+    "loci": 296,
+    "clusters": 191,
+    "ALL": {
+     "est": 0.91,
+     "ci95": [
+      -0.86,
+      2.7
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 1.27,
+     "ci95": [
+      0.09,
+      2.74
+     ],
+     "word": "QTL features add"
+    },
+    "SQTL": {
+     "est": 1.66,
+     "ci95": [
+      0.39,
+      3.33
+     ],
+     "word": "QTL features add"
+    },
+    "PQTL": {
+     "est": 1.0,
+     "ci95": [
+      -0.34,
+      2.42
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 0.91,
+     "ci95": [
+      -0.86,
+      2.7
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 1.27,
+     "ci95": [
+      0.09,
+      2.74
+     ],
+     "word": "QTL features add"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 1.66,
+     "ci95": [
+      0.39,
+      3.33
+     ],
+     "word": "QTL features add"
+    },
+    "L2G - body": {
+     "est": 4.95,
+     "ci95": [
+      1.95,
+      7.94
+     ]
+    },
+    "no QTL - body": {
+     "est": 4.03,
+     "ci95": [
+      1.53,
+      6.61
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 4.07,
+     "ci95": [
+      1.51,
+      6.67
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.09,
+     "ci95": [
+      -0.45,
+      4.65
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 0.88,
+     "ci95": [
+      -0.95,
+      2.7
+     ]
+    },
+    "accuracy": {
+     "FULL": 62.75,
+     "no_P": 61.76,
+     "no_E": 61.49,
+     "no_S": 61.1,
+     "no_PE": 62.15,
+     "no_PS": 61.93,
+     "no_Q": 61.84,
+     "GEOMVEP": 61.88,
+     "GEOM": 59.9,
+     "body": 57.81
+    },
+    "per_seed_ALL_sd": 0.67
+   },
+   "each gene once": {
+    "loci": 296,
+    "clusters": 191,
+    "ALL": {
+     "est": 0.97,
+     "ci95": [
+      -1.31,
+      3.28
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.82,
+     "ci95": [
+      -0.27,
+      2.08
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 1.62,
+     "ci95": [
+      0.43,
+      3.1
+     ],
+     "word": "QTL features add"
+    },
+    "PQTL": {
+     "est": 1.44,
+     "ci95": [
+      -0.36,
+      3.27
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 0.97,
+     "ci95": [
+      -1.31,
+      3.28
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.82,
+     "ci95": [
+      -0.27,
+      2.08
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 1.62,
+     "ci95": [
+      0.43,
+      3.1
+     ],
+     "word": "QTL features add"
+    },
+    "L2G - body": {
+     "est": 3.93,
+     "ci95": [
+      0.55,
+      7.29
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.97,
+     "ci95": [
+      0.29,
+      5.69
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 2.92,
+     "ci95": [
+      0.22,
+      5.64
+     ]
+    },
+    "GEOM - body": {
+     "est": 1.09,
+     "ci95": [
+      -1.57,
+      3.67
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 1.02,
+     "ci95": [
+      -1.28,
+      3.36
+     ]
+    }
+   },
+   "scores averaged over seeds": {
+    "loci": 296,
+    "clusters": 191,
+    "ALL": {
+     "est": 1.01,
+     "ci95": [
+      -0.7,
+      2.82
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 2.03,
+     "ci95": [
+      0.0,
+      4.24
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 2.03,
+     "ci95": [
+      0.35,
+      4.14
+     ],
+     "word": "QTL features add"
+    },
+    "PQTL": {
+     "est": 1.69,
+     "ci95": [
+      0.0,
+      3.54
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 1.01,
+     "ci95": [
+      -0.7,
+      2.82
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 2.03,
+     "ci95": [
+      0.0,
+      4.24
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 2.03,
+     "ci95": [
+      0.35,
+      4.14
+     ],
+     "word": "QTL features add"
+    },
+    "L2G - body": {
+     "est": 5.37,
+     "ci95": [
+      2.3,
+      8.44
+     ]
+    },
+    "no QTL - body": {
+     "est": 4.35,
+     "ci95": [
+      1.81,
+      6.96
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 4.02,
+     "ci95": [
+      1.36,
+      6.78
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.33,
+     "ci95": [
+      -0.17,
+      4.85
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 1.35,
+     "ci95": [
+      -0.36,
+      3.3
+     ]
+    }
+   },
+   "coding variant in the set": {
+    "loci": 74,
+    "clusters": 62,
+    "ALL": {
+     "est": -0.14,
+     "ci95": [
+      -4.17,
+      3.4
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 2.84,
+     "ci95": [
+      0.0,
+      7.36
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": -0.34,
+     "ci95": [
+      -1.27,
+      0.0
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 0.95,
+     "ci95": [
+      -1.1,
+      4.11
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": -0.14,
+     "ci95": [
+      -4.17,
+      3.4
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 2.84,
+     "ci95": [
+      0.0,
+      7.36
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.34,
+     "ci95": [
+      -1.27,
+      0.0
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 3.72,
+     "ci95": [
+      -1.45,
+      9.06
+     ]
+    },
+    "no QTL - body": {
+     "est": 3.85,
+     "ci95": [
+      -1.18,
+      9.04
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 4.46,
+     "ci95": [
+      -0.28,
+      9.72
+     ]
+    },
+    "GEOM - body": {
+     "est": 1.22,
+     "ci95": [
+      -4.66,
+      6.86
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": -0.74,
+     "ci95": [
+      -4.45,
+      2.32
+     ]
+    }
+   },
+   "no coding variant": {
+    "loci": 222,
+    "clusters": 144,
+    "ALL": {
+     "est": 1.26,
+     "ci95": [
+      -1.07,
+      3.7
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.74,
+     "ci95": [
+      -0.32,
+      1.98
+     ],
+     "word": "no material gain"
+    },
+    "SQTL": {
+     "est": 2.32,
+     "ci95": [
+      0.66,
+      4.5
+     ],
+     "word": "QTL features add"
+    },
+    "PQTL": {
+     "est": 1.01,
+     "ci95": [
+      -1.11,
+      3.12
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 1.26,
+     "ci95": [
+      -1.07,
+      3.7
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.74,
+     "ci95": [
+      -0.32,
+      1.98
+     ],
+     "word": "no material gain"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 2.32,
+     "ci95": [
+      0.66,
+      4.5
+     ],
+     "word": "QTL features add"
+    },
+    "L2G - body": {
+     "est": 5.36,
+     "ci95": [
+      1.88,
+      9.12
+     ]
+    },
+    "no QTL - body": {
+     "est": 4.09,
+     "ci95": [
+      1.05,
+      7.43
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.94,
+     "ci95": [
+      0.89,
+      7.25
+     ]
+    },
+    "GEOM - body": {
+     "est": 2.38,
+     "ci95": [
+      -0.58,
+      5.42
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 1.42,
+     "ci95": [
+      -0.92,
+      3.93
+     ]
+    }
+   },
+   "gene not a training positive": {
+    "loci": 122,
+    "clusters": 91,
+    "ALL": {
+     "est": -0.74,
+     "ci95": [
+      -3.49,
+      1.81
+     ],
+     "word": "no material gain"
+    },
+    "EQTL": {
+     "est": 1.68,
+     "ci95": [
+      -0.09,
+      4.47
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": -0.04,
+     "ci95": [
+      -0.69,
+      0.59
+     ],
+     "word": "no material gain"
+    },
+    "PQTL": {
+     "est": 0.45,
+     "ci95": [
+      -2.1,
+      3.2
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": -0.74,
+     "ci95": [
+      -3.49,
+      1.81
+     ],
+     "word": "no material gain"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 1.68,
+     "ci95": [
+      -0.09,
+      4.47
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": -0.04,
+     "ci95": [
+      -0.69,
+      0.59
+     ],
+     "word": "no material gain"
+    },
+    "L2G - body": {
+     "est": 2.62,
+     "ci95": [
+      -2.05,
+      7.05
+     ]
+    },
+    "no QTL - body": {
+     "est": 3.36,
+     "ci95": [
+      -0.99,
+      7.5
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.69,
+     "ci95": [
+      -0.54,
+      7.77
+     ]
+    },
+    "GEOM - body": {
+     "est": 0.78,
+     "ci95": [
+      -3.56,
+      4.73
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": -1.07,
+     "ci95": [
+      -3.75,
+      1.27
+     ]
+    }
+   },
+   "SuSiE loci only": {
+    "loci": 76,
+    "clusters": 60,
+    "ALL": {
+     "est": 3.82,
+     "ci95": [
+      -0.13,
+      8.87
+     ],
+     "word": "undecided"
+    },
+    "EQTL": {
+     "est": 0.59,
+     "ci95": [
+      -0.6,
+      2.34
+     ],
+     "word": "undecided"
+    },
+    "SQTL": {
+     "est": 2.7,
+     "ci95": [
+      0.0,
+      7.64
+     ],
+     "word": "undecided"
+    },
+    "PQTL": {
+     "est": 2.7,
+     "ci95": [
+      -0.53,
+      7.22
+     ],
+     "word": "undecided"
+    },
+    "ALL_with_pQTL": {
+     "est": 3.82,
+     "ci95": [
+      -0.13,
+      8.87
+     ],
+     "word": "undecided"
+    },
+    "EQTL_next_to_pQTL": {
+     "est": 0.59,
+     "ci95": [
+      -0.6,
+      2.34
+     ],
+     "word": "undecided"
+    },
+    "SQTL_next_to_pQTL": {
+     "est": 2.7,
+     "ci95": [
+      0.0,
+      7.64
+     ],
+     "word": "undecided"
+    },
+    "L2G - body": {
+     "est": 6.64,
+     "ci95": [
+      0.54,
+      13.08
+     ]
+    },
+    "no QTL - body": {
+     "est": 2.83,
+     "ci95": [
+      -3.0,
+      8.55
+     ]
+    },
+    "GEOMVEP - body": {
+     "est": 3.09,
+     "ci95": [
+      -2.46,
+      8.57
+     ]
+    },
+    "GEOM - body": {
+     "est": 1.38,
+     "ci95": [
+      -4.23,
+      6.25
+     ]
+    },
+    "L2G - GEOMVEP": {
+     "est": 3.55,
+     "ci95": [
+      -0.21,
+      8.33
+     ]
+    }
+   }
+  }
+ },
+ "loci_that_decide_ALL": [
+  {
+   "set": "protein",
+   "studyLocusId": "ec50cee59b2ec0630a20fcfc6207ba77",
+   "gene": "ENSG00000126088",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "bfee610544527d762eed91ccc2bca3ed",
+   "gene": "ENSG00000143774",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.95
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "1abac8c1ed56ae38c15c03e6fde0469a",
+   "gene": "ENSG00000122958",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.55
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "b75398c1645a31157394c23ffb80de95",
+   "gene": "ENSG00000149294",
+   "coding_in_set": false,
+   "has_E": false,
+   "has_S": true,
+   "d": 0.65
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "6293d9daf86d8d977b4f6cbf21840963",
+   "gene": "ENSG00000198178",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.8
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "246db0278d795093cbfc1b8d8dd7525d",
+   "gene": "ENSG00000119640",
+   "coding_in_set": true,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "12c12dc85cacf5b6d1627d952070017f",
+   "gene": "ENSG00000102924",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": false,
+   "d": 0.8
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "8f06637c7d391838349655bf5916e464",
+   "gene": "ENSG00000002919",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.8
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "e9c87ab635a19a8c4d628b3adfaf786a",
+   "gene": "ENSG00000172009",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.95
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "d088a616604716302aa642f326693aac",
+   "gene": "ENSG00000006016",
+   "coding_in_set": true,
+   "has_E": true,
+   "has_S": true,
+   "d": -0.8
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "e4824889ca18ff250601d784093b3c5e",
+   "gene": "ENSG00000171747",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": -0.85
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "541e137ce0e74600b5564d99fff05d04",
+   "gene": "ENSG00000104835",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.7
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "b8d9d8bcfb694f8b13d2fc0e90c5f4e3",
+   "gene": "ENSG00000105223",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "31e50f7ae9270c5638fbf070fb1a074f",
+   "gene": "ENSG00000155368",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.85
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "d406fff75d95d0f193d28d7019c64093",
+   "gene": "ENSG00000109743",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.95
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "029efe85fcd8da8951087acb774680c9",
+   "gene": "ENSG00000134962",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": -1.0
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "7bed0fd75ea5cd9dcb01ea11ee2a23c4",
+   "gene": "ENSG00000113600",
+   "coding_in_set": true,
+   "has_E": false,
+   "has_S": false,
+   "d": 0.7
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "e58eefbe63c9b81627e617efee87f377",
+   "gene": "ENSG00000213523",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.9
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "1148c6486342cfd2d2888b41a6b25acc",
+   "gene": "ENSG00000196743",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "6f228dc53e868126b47b31bdcada4710",
+   "gene": "ENSG00000112796",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.65
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "4f0d8cda7318a93d4ef3bc543933a37f",
+   "gene": "ENSG00000008018",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.65
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "8e3bb241a682f135aae3dc23095cf3b0",
+   "gene": "ENSG00000214253",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": -0.9
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "02ac65b60ab6ce67703b534d07ae2dd2",
+   "gene": "ENSG00000132541",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "f4fb9e43c1039613fbc270f7bea1a64d",
+   "gene": "ENSG00000130956",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": false,
+   "d": 0.95
+  },
+  {
+   "set": "protein",
+   "studyLocusId": "00bdedc07bbafacbf9c2f968d29c6f0d",
+   "gene": "ENSG00000176919",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "8d941b6b283e10b47b92263c96326ce4",
+   "gene": "ENSG00000167701",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.8
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "97075e6d236328eaac2a9031305854fc",
+   "gene": "ENSG00000126522",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "d4d17a8f2ba9e8a8777f68bf54c9b852",
+   "gene": "ENSG00000197208",
+   "coding_in_set": true,
+   "has_E": true,
+   "has_S": true,
+   "d": -0.55
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "040330421a047674fe6e289f34803702",
+   "gene": "ENSG00000087076",
+   "coding_in_set": true,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.85
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "b5157aad97a4dbc88c8fee9132666f6b",
+   "gene": "ENSG00000106633",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": -0.95
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "2669163d5073699bd6243b6eff36cd3f",
+   "gene": "ENSG00000105398",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 0.9
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "8370f040ccb25922aa36a82a7309234a",
+   "gene": "ENSG00000105552",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": false,
+   "d": -1.0
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "5b62666c0bf7e8252666e31499aacbb9",
+   "gene": "ENSG00000140263",
+   "coding_in_set": false,
+   "has_E": false,
+   "has_S": false,
+   "d": 1.0
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "f4b22f9400ad10c92272d6125fbe270d",
+   "gene": "ENSG00000100979",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  },
+  {
+   "set": "metabolite",
+   "studyLocusId": "eb697b9efc1f5b9486500575bdb5e4fc",
+   "gene": "ENSG00000025708",
+   "coding_in_set": false,
+   "has_E": true,
+   "has_S": true,
+   "d": 1.0
+  }
+ ]
+}

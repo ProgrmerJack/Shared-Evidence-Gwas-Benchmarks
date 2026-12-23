@@ -1,0 +1,41 @@
+{
+ "rows": {
+  "labels built from QTL calls | trained on QTL-built labels": [
+   88.9,
+   87.9,
+   89.89
+  ],
+  "labels built from QTL calls | trained on labels without QTL evidence": [
+   62.99,
+   60.98,
+   65.05
+  ],
+  "labels built from QTL calls | difference": [
+   25.91,
+   24.37,
+   27.28
+  ],
+  "labels without QTL evidence | trained on QTL-built labels": [
+   57.04,
+   53.37,
+   60.77
+  ],
+  "labels without QTL evidence | trained on labels without QTL evidence": [
+   62.74,
+   58.96,
+   66.42
+  ],
+  "labels without QTL evidence | difference": [
+   -5.7,
+   -7.86,
+   -3.47
+  ]
+ },
+ "largest difference in an estimate": 0.0,
+ "largest difference in an interval end": 0.27,
+ "stored without an interval in F59 (own_benchmark)": [
+  90.69,
+  65.19
+ ],
+ "VERIFIED": true
+}

@@ -1,0 +1,597 @@
+{
+ "n_loci": 70669,
+ "n_boot": 500,
+ "n_clusters": 3086,
+ "covariate_dummies": [
+  "dist_bin_25-100kb",
+  "dist_bin_5-25kb",
+  "dist_bin_<=5kb",
+  "dist_bin_>250kb",
+  "ncand_bin_T2",
+  "ncand_bin_T3_many",
+  "loeuf_bin_>=0.35",
+  "loeuf_bin_missing",
+  "tau_bin_T2",
+  "tau_bin_T3_specific",
+  "tau_bin_low",
+  "tau_bin_missing",
+  "coding_in_cs_1",
+  "trait_class_measurement",
+  "trait_class_other",
+  "trait_class_phenotype"
+ ],
+ "labelled": {
+  "pqtl_coloc": 4926,
+  "coding_ind": 2279,
+  "coding_own": 3671,
+  "burden": 1173,
+  "crispri": 153,
+  "clingen": 79,
+  "chembl": 116
+ },
+ "tests": {
+  "S7_weighted_cond": {
+   "reference": "pqtl_coloc",
+   "coef": {
+    "coding_ind": -0.1878,
+    "coding_own": 0.8736,
+    "burden": -0.3182,
+    "crispri": 0.6482,
+    "clingen": -0.5765,
+    "chembl": 0.1973
+   },
+   "wald": 28.464,
+   "df": 6,
+   "p": 7.682617414808159e-05
+  },
+  "S7_weighted_uncond": {
+   "reference": "pqtl_coloc",
+   "coef": {
+    "coding_ind": -0.169,
+    "coding_own": 0.6152,
+    "burden": -0.319,
+    "crispri": 0.5585,
+    "clingen": -0.477,
+    "chembl": 0.0748
+   },
+   "wald": 18.728,
+   "df": 6,
+   "p": 0.004648062227558411
+  },
+  "S5_weighted_cond": {
+   "reference": "pqtl_coloc",
+   "coef": {
+    "coding_ind": -0.1867,
+    "coding_own": 0.8951,
+    "burden": -0.3214,
+    "crispri": 0.6342
+   },
+   "wald": 27.094,
+   "df": 4,
+   "p": 1.9030396382127017e-05
+  },
+  "S5_weighted_uncond": {
+   "reference": "pqtl_coloc",
+   "coef": {
+    "coding_ind": -0.169,
+    "coding_own": 0.6152,
+    "burden": -0.319,
+    "crispri": 0.5585
+   },
+   "wald": 17.935,
+   "df": 4,
+   "p": 0.0012704440717420254
+  },
+  "S7_unweighted_cond": {
+   "reference": "pqtl_coloc",
+   "coef": {
+    "coding_ind": -0.2248,
+    "coding_own": 0.8953,
+    "burden": -0.3477,
+    "crispri": 0.6018,
+    "clingen": -0.7095,
+    "chembl": -0.0621
+   },
+   "wald": 30.356,
+   "df": 6,
+   "p": 3.3639106310490346e-05
+  },
+  "S7_unweighted_uncond": {
+   "reference": "pqtl_coloc",
+   "coef": {
+    "coding_ind": -0.2433,
+    "coding_own": 0.7237,
+    "burden": -0.4481,
+    "crispri": 0.3896,
+    "clingen": -0.6765,
+    "chembl": -0.1317
+   },
+   "wald": 34.662,
+   "df": 6,
+   "p": 5.01120610018069e-06
+  }
+ },
+ "map": {
+  "dist_bin=100-250kb": {
+   "pooled_ipw": 0.7692,
+   "ci95": [
+    0.6164,
+    0.8547
+   ],
+   "pooled_raw": 0.6916,
+   "n_labelled": 762,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.7024,
+    "coding_ind": 0.6645,
+    "coding_own": 0.9049,
+    "burden": 0.6748,
+    "crispri": 0.9888
+   },
+   "per_source_n": {
+    "pqtl_coloc": 238,
+    "coding_ind": 144,
+    "coding_own": 262,
+    "burden": 97,
+    "crispri": 21
+   }
+  },
+  "dist_bin=25-100kb": {
+   "pooled_ipw": 0.5521,
+   "ci95": [
+    0.4712,
+    0.6134
+   ],
+   "pooled_raw": 0.51,
+   "n_labelled": 3045,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5155,
+    "coding_ind": 0.5175,
+    "coding_own": 0.6586,
+    "burden": 0.4504,
+    "crispri": 0.5999
+   },
+   "per_source_n": {
+    "pqtl_coloc": 1102,
+    "coding_ind": 649,
+    "coding_own": 902,
+    "burden": 349,
+    "crispri": 43
+   }
+  },
+  "dist_bin=5-25kb": {
+   "pooled_ipw": 0.4913,
+   "ci95": [
+    0.4219,
+    0.5666
+   ],
+   "pooled_raw": 0.4703,
+   "n_labelled": 4768,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.4677,
+    "coding_ind": 0.4758,
+    "coding_own": 0.5616,
+    "burden": 0.4164,
+    "crispri": 0.5299
+   },
+   "per_source_n": {
+    "pqtl_coloc": 1994,
+    "coding_ind": 951,
+    "coding_own": 1311,
+    "burden": 442,
+    "crispri": 70
+   }
+  },
+  "dist_bin=<=5kb": {
+   "pooled_ipw": 0.7011,
+   "ci95": [
+    0.6202,
+    0.7573
+   ],
+   "pooled_raw": 0.7074,
+   "n_labelled": 3506,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.7134,
+    "coding_ind": 0.4643,
+    "coding_own": 0.8422,
+    "burden": 0.4548
+   },
+   "per_source_n": {
+    "pqtl_coloc": 1571,
+    "coding_ind": 509,
+    "coding_own": 1168,
+    "burden": 258
+   }
+  },
+  "dist_bin=>250kb": {
+   "pooled_ipw": 0.5991,
+   "ci95": [
+    0.3295,
+    0.7729
+   ],
+   "pooled_raw": 0.549,
+   "n_labelled": 102,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.7383,
+    "coding_ind": 0.5165,
+    "coding_own": 0.6568,
+    "burden": 0.5105
+   },
+   "per_source_n": {
+    "pqtl_coloc": 21,
+    "coding_ind": 26,
+    "coding_own": 28,
+    "burden": 27
+   }
+  },
+  "ncand_bin=T1_few": {
+   "pooled_ipw": 0.7274,
+   "ci95": [
+    0.6206,
+    0.8174
+   ],
+   "pooled_raw": 0.7081,
+   "n_labelled": 1735,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.6809,
+    "coding_ind": 0.6991,
+    "coding_own": 0.7996,
+    "burden": 0.7303,
+    "crispri": 0.9849
+   },
+   "per_source_n": {
+    "pqtl_coloc": 714,
+    "coding_ind": 336,
+    "coding_own": 462,
+    "burden": 189,
+    "crispri": 34
+   }
+  },
+  "ncand_bin=T2": {
+   "pooled_ipw": 0.566,
+   "ci95": [
+    0.4783,
+    0.6337
+   ],
+   "pooled_raw": 0.5719,
+   "n_labelled": 3976,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5561,
+    "coding_ind": 0.5737,
+    "coding_own": 0.6364,
+    "burden": 0.4173,
+    "crispri": 0.385
+   },
+   "per_source_n": {
+    "pqtl_coloc": 1445,
+    "coding_ind": 877,
+    "coding_own": 1169,
+    "burden": 408,
+    "crispri": 77
+   }
+  },
+  "ncand_bin=T3_many": {
+   "pooled_ipw": 0.4725,
+   "ci95": [
+    0.401,
+    0.5271
+   ],
+   "pooled_raw": 0.5184,
+   "n_labelled": 6491,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.4286,
+    "coding_ind": 0.2576,
+    "coding_own": 0.6908,
+    "burden": 0.2956,
+    "crispri": 0.6402
+   },
+   "per_source_n": {
+    "pqtl_coloc": 2767,
+    "coding_ind": 1066,
+    "coding_own": 2040,
+    "burden": 576,
+    "crispri": 42
+   }
+  },
+  "loeuf_bin=<0.35": {
+   "pooled_ipw": 0.5496,
+   "ci95": [
+    0.4563,
+    0.6321
+   ],
+   "pooled_raw": 0.4902,
+   "n_labelled": 1430,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5406,
+    "coding_ind": 0.435,
+    "coding_own": 0.6778,
+    "burden": 0.4615,
+    "crispri": 0.8671
+   },
+   "per_source_n": {
+    "pqtl_coloc": 551,
+    "coding_ind": 314,
+    "coding_own": 316,
+    "burden": 194,
+    "crispri": 55
+   }
+  },
+  "loeuf_bin=>=0.35": {
+   "pooled_ipw": 0.606,
+   "ci95": [
+    0.5504,
+    0.6571
+   ],
+   "pooled_raw": 0.5867,
+   "n_labelled": 10437,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5654,
+    "coding_ind": 0.5373,
+    "coding_own": 0.7391,
+    "burden": 0.4893,
+    "crispri": 0.5146
+   },
+   "per_source_n": {
+    "pqtl_coloc": 4276,
+    "coding_ind": 1916,
+    "coding_own": 3196,
+    "burden": 954,
+    "crispri": 95
+   }
+  },
+  "loeuf_bin=missing": {
+   "pooled_ipw": 0.1071,
+   "ci95": [
+    0.0423,
+    0.2508
+   ],
+   "pooled_raw": 0.1295,
+   "n_labelled": 332,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.2045,
+    "coding_ind": 0.0125,
+    "coding_own": 0.0923,
+    "burden": 0.0
+   },
+   "per_source_n": {
+    "pqtl_coloc": 99,
+    "coding_ind": 49,
+    "coding_own": 159,
+    "burden": 25
+   }
+  },
+  "tau_bin=T1_broad": {
+   "pooled_ipw": 0.4669,
+   "ci95": [
+    0.3584,
+    0.5524
+   ],
+   "pooled_raw": 0.42,
+   "n_labelled": 2780,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5537,
+    "coding_ind": 0.2339,
+    "coding_own": 0.5863,
+    "burden": 0.2974,
+    "crispri": 0.4683
+   },
+   "per_source_n": {
+    "pqtl_coloc": 1182,
+    "coding_ind": 527,
+    "coding_own": 670,
+    "burden": 353,
+    "crispri": 48
+   }
+  },
+  "tau_bin=T2": {
+   "pooled_ipw": 0.6188,
+   "ci95": [
+    0.5087,
+    0.7132
+   ],
+   "pooled_raw": 0.5925,
+   "n_labelled": 3656,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5173,
+    "coding_ind": 0.6069,
+    "coding_own": 0.7575,
+    "burden": 0.5452,
+    "crispri": 0.9062
+   },
+   "per_source_n": {
+    "pqtl_coloc": 1454,
+    "coding_ind": 648,
+    "coding_own": 1145,
+    "burden": 335,
+    "crispri": 74
+   }
+  },
+  "tau_bin=T3_specific": {
+   "pooled_ipw": 0.6553,
+   "ci95": [
+    0.5891,
+    0.7055
+   ],
+   "pooled_raw": 0.6456,
+   "n_labelled": 5432,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5988,
+    "coding_ind": 0.6064,
+    "coding_own": 0.7807,
+    "burden": 0.5748,
+    "crispri": 0.5717
+   },
+   "per_source_n": {
+    "pqtl_coloc": 2206,
+    "coding_ind": 1049,
+    "coding_own": 1705,
+    "burden": 446,
+    "crispri": 26
+   }
+  },
+  "tau_bin=low": {
+   "pooled_ipw": 0.232,
+   "ci95": [
+    0.0871,
+    0.488
+   ],
+   "pooled_raw": 0.1898,
+   "n_labelled": 137,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.0958,
+    "coding_ind": 0.0996,
+    "coding_own": 0.3772,
+    "burden": 0.1582
+   },
+   "per_source_n": {
+    "pqtl_coloc": 23,
+    "coding_ind": 31,
+    "coding_own": 61,
+    "burden": 22
+   }
+  },
+  "tau_bin=missing": {
+   "pooled_ipw": 0.024,
+   "ci95": [
+    0.0,
+    0.0929
+   ],
+   "pooled_raw": 0.0057,
+   "n_labelled": 175,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.0689,
+    "coding_ind": 0.0,
+    "coding_own": 0.0
+   },
+   "per_source_n": {
+    "pqtl_coloc": 61,
+    "coding_ind": 24,
+    "coding_own": 90
+   }
+  },
+  "coding_in_cs=0": {
+   "pooled_ipw": 0.5474,
+   "ci95": [
+    0.4937,
+    0.5923
+   ],
+   "pooled_raw": 0.499,
+   "n_labelled": 5386,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5944,
+    "coding_ind": 0.485,
+    "burden": 0.4781,
+    "crispri": 0.7207
+   },
+   "per_source_n": {
+    "pqtl_coloc": 2836,
+    "coding_ind": 1626,
+    "burden": 791,
+    "crispri": 133
+   }
+  },
+  "coding_in_cs=1": {
+   "pooled_ipw": 0.6015,
+   "ci95": [
+    0.5227,
+    0.6705
+   ],
+   "pooled_raw": 0.6133,
+   "n_labelled": 6816,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.4666,
+    "coding_ind": 0.5895,
+    "coding_own": 0.6971,
+    "burden": 0.4649,
+    "crispri": 0.1678
+   },
+   "per_source_n": {
+    "pqtl_coloc": 2090,
+    "coding_ind": 653,
+    "coding_own": 3671,
+    "burden": 382,
+    "crispri": 20
+   }
+  },
+  "trait_class=cardiovascular disease": {
+   "pooled_ipw": 0.6958,
+   "ci95": [
+    0.5535,
+    0.8139
+   ],
+   "pooled_raw": 0.7049,
+   "n_labelled": 122,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.4893,
+    "coding_own": 0.9559
+   },
+   "per_source_n": {
+    "pqtl_coloc": 68,
+    "coding_own": 54
+   }
+  },
+  "trait_class=measurement": {
+   "pooled_ipw": 0.5836,
+   "ci95": [
+    0.5323,
+    0.6324
+   ],
+   "pooled_raw": 0.5625,
+   "n_labelled": 11362,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.5642,
+    "coding_ind": 0.513,
+    "coding_own": 0.6902,
+    "burden": 0.4716,
+    "crispri": 0.7007
+   },
+   "per_source_n": {
+    "pqtl_coloc": 4561,
+    "coding_ind": 2192,
+    "coding_own": 3325,
+    "burden": 1141,
+    "crispri": 143
+   }
+  },
+  "trait_class=other": {
+   "pooled_ipw": 0.5726,
+   "ci95": [
+    0.4663,
+    0.6626
+   ],
+   "pooled_raw": 0.5086,
+   "n_labelled": 409,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.4166,
+    "coding_ind": 0.3994,
+    "coding_own": 0.7665,
+    "burden": 0.5298
+   },
+   "per_source_n": {
+    "pqtl_coloc": 179,
+    "coding_ind": 30,
+    "coding_own": 176,
+    "burden": 24
+   }
+  },
+  "trait_class=phenotype": {
+   "pooled_ipw": 0.5796,
+   "ci95": [
+    0.4726,
+    0.6754
+   ],
+   "pooled_raw": 0.5761,
+   "n_labelled": 276,
+   "per_source_ipw": {
+    "pqtl_coloc": 0.4975,
+    "coding_ind": 0.497,
+    "coding_own": 0.6931
+   },
+   "per_source_n": {
+    "pqtl_coloc": 118,
+    "coding_ind": 42,
+    "coding_own": 116
+   }
+  }
+ },
+ "decision": "source-intrinsic differences remain"
+}

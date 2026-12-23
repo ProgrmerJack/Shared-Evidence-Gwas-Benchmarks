@@ -1,0 +1,422 @@
+{
+ "gate_released_coefficients_vs_published_scores_max_abs_diff": [
+  1.4432899320127035e-15,
+  9.992007221626409e-16
+ ],
+ "released_coefficients": {
+  "intercept": 3.962573083156648,
+  "pops": 1.6724703545151052,
+  "distance": 0.9856500517731066,
+  "coding": 7.999610711578155,
+  "prior": 2.415846986946022
+ },
+ "coefficients_of_the_version_with_gene_covariates": {
+  "(Intercept)": -1.980333887811036,
+  "pops_glo": 1.7818826893928355,
+  "dist_gene_glo": 0.9144016356506396,
+  "coding_glo": 8.155480278964248,
+  "prior_n_genes_locus": 2.309517156412632,
+  "pLI_lt_0.1": 1.1650813714703205,
+  "cds_bp_log10": 0.5118061088991315,
+  "roadmap_bp_log10": 0.9418632586371503
+ },
+ "rows": 205840,
+ "loci": 22244,
+ "training_rows": 2268,
+ "training_causal": 200,
+ "training_columns_missing": [],
+ "trait_names_absent": [
+  "alanine aminotransferase measurement",
+  "albumin measurement",
+  "blood albumin amount",
+  "coronary artery disease",
+  "dupuytren contracture",
+  "fev/fec ratio",
+  "insulin like growth factor measurement",
+  "insulin-like growth factor 1",
+  "insulin-like growth factor 1 measurement",
+  "leukocyte count",
+  "mean corpuscular volume",
+  "serum aspartate aminotransferase amount",
+  "vitamin d measurement"
+ ],
+ "set_sizes": {
+  "AFib": {
+   "BURDEN": 14,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "AG": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "ALP": {
+   "BURDEN": 48,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "ALT": {
+   "BURDEN": 25,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "AST": {
+   "BURDEN": 25,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Age_at_Menarche": {
+   "BURDEN": 2,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Age_at_Menopause": {
+   "BURDEN": 8,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Alb": {
+   "BURDEN": 18,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Alzheimer_LTFH": {
+   "BURDEN": 1,
+   "MENDEL": 9,
+   "METAB": 0
+  },
+  "ApoA": {
+   "BURDEN": 9,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "ApoB": {
+   "BURDEN": 28,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Asthma": {
+   "BURDEN": 5,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "BFP": {
+   "BURDEN": 52,
+   "MENDEL": 33,
+   "METAB": 0
+  },
+  "BMI": {
+   "BURDEN": 29,
+   "MENDEL": 33,
+   "METAB": 0
+  },
+  "BW": {
+   "BURDEN": 24,
+   "MENDEL": 33,
+   "METAB": 0
+  },
+  "Balding_Type4": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Baso": {
+   "BURDEN": 2,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "BrC": {
+   "BURDEN": 8,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "CAD": {
+   "BURDEN": 9,
+   "MENDEL": 47,
+   "METAB": 0
+  },
+  "CRC": {
+   "BURDEN": 5,
+   "MENDEL": 17,
+   "METAB": 0
+  },
+  "CRP": {
+   "BURDEN": 17,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Ca": {
+   "BURDEN": 14,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Cholelithiasis": {
+   "BURDEN": 6,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "DBP": {
+   "BURDEN": 10,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "DVT": {
+   "BURDEN": 11,
+   "MENDEL": 22,
+   "METAB": 0
+  },
+  "Eosino": {
+   "BURDEN": 27,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "FEV1FVC": {
+   "BURDEN": 8,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Fibroblastic_Disorders": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "GGT": {
+   "BURDEN": 29,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Glaucoma_Combined": {
+   "BURDEN": 5,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Glucose": {
+   "BURDEN": 10,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "HDLC": {
+   "BURDEN": 51,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Hb": {
+   "BURDEN": 40,
+   "MENDEL": 30,
+   "METAB": 0
+  },
+  "HbA1c": {
+   "BURDEN": 49,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Height": {
+   "BURDEN": 290,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Ht": {
+   "BURDEN": 33,
+   "MENDEL": 33,
+   "METAB": 0
+  },
+  "Hypothyroidism": {
+   "BURDEN": 10,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "IBD": {
+   "BURDEN": 2,
+   "MENDEL": 9,
+   "METAB": 0
+  },
+  "IGF1": {
+   "BURDEN": 36,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Inguinal_Hernia": {
+   "BURDEN": 2,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "LDLC": {
+   "BURDEN": 36,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "LOY": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "LipoA": {
+   "BURDEN": 8,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Lym": {
+   "BURDEN": 54,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "MAP": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "MCH": {
+   "BURDEN": 93,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "MCHC": {
+   "BURDEN": 53,
+   "MENDEL": 35,
+   "METAB": 0
+  },
+  "MCV": {
+   "BURDEN": 114,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Mono": {
+   "BURDEN": 38,
+   "MENDEL": 29,
+   "METAB": 0
+  },
+  "Neutro": {
+   "BURDEN": 38,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "PP": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "Plt": {
+   "BURDEN": 67,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "PrC": {
+   "BURDEN": 7,
+   "MENDEL": 35,
+   "METAB": 0
+  },
+  "RBC": {
+   "BURDEN": 56,
+   "MENDEL": 33,
+   "METAB": 0
+  },
+  "SBP": {
+   "BURDEN": 11,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "SHBG": {
+   "BURDEN": 31,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "T2D": {
+   "BURDEN": 23,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "T2D_BMI": {
+   "BURDEN": 23,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "TBil": {
+   "BURDEN": 40,
+   "MENDEL": 0,
+   "METAB": 26
+  },
+  "TC": {
+   "BURDEN": 42,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "TG": {
+   "BURDEN": 37,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "TP": {
+   "BURDEN": 16,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "UA": {
+   "BURDEN": 30,
+   "MENDEL": 50,
+   "METAB": 24
+  },
+  "Urea": {
+   "BURDEN": 14,
+   "MENDEL": 0,
+   "METAB": 17
+  },
+  "VitD": {
+   "BURDEN": 14,
+   "MENDEL": 39,
+   "METAB": 0
+  },
+  "WBC": {
+   "BURDEN": 0,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "WHRadjBMI": {
+   "BURDEN": 24,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "eBMD": {
+   "BURDEN": 20,
+   "MENDEL": 0,
+   "METAB": 0
+  },
+  "eGFR": {
+   "BURDEN": 43,
+   "MENDEL": 0,
+   "METAB": 4
+  },
+  "eGFRcys": {
+   "BURDEN": 32,
+   "MENDEL": 0,
+   "METAB": 0
+  }
+ },
+ "counts": {
+  "BURDEN": {
+   "coding PIP above 0.5": 137,
+   "coding PIP up to 0.5": 139,
+   "no coding variant": 447
+  },
+  "CRISPRI": {
+   "coding PIP above 0.5": 0,
+   "coding PIP up to 0.5": 8,
+   "no coding variant": 72
+  },
+  "CRISPRI_ANY": {
+   "coding PIP above 0.5": 15,
+   "coding PIP up to 0.5": 46,
+   "no coding variant": 165
+  },
+  "MENDEL": {
+   "coding PIP above 0.5": 14,
+   "coding PIP up to 0.5": 12,
+   "no coding variant": 60
+  },
+  "METAB": {
+   "coding PIP above 0.5": 4,
+   "coding PIP up to 0.5": 3,
+   "no coding variant": 10
+  }
+ }
+}

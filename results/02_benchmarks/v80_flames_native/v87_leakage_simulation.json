@@ -1,0 +1,71 @@
+{
+  "design": {
+    "n_loci": 500,
+    "genes_per_locus": 6,
+    "signal": 1.3,
+    "geneid_sd": 2.0
+  },
+  "conditions": [
+    {
+      "pool_size": 1000,
+      "pct_genes_reused": 24.6,
+      "mean_loci_per_pos_gene": 0.5,
+      "LOLO": 0.564,
+      "LOGO": 0.566,
+      "inflation_pp": -0.2
+    },
+    {
+      "pool_size": 400,
+      "pct_genes_reused": 49.5,
+      "mean_loci_per_pos_gene": 1.25,
+      "LOLO": 0.514,
+      "LOGO": 0.49,
+      "inflation_pp": 2.4
+    },
+    {
+      "pool_size": 200,
+      "pct_genes_reused": 78.6,
+      "mean_loci_per_pos_gene": 2.5,
+      "LOLO": 0.568,
+      "LOGO": 0.55,
+      "inflation_pp": 1.8
+    },
+    {
+      "pool_size": 100,
+      "pct_genes_reused": 97.0,
+      "mean_loci_per_pos_gene": 5.0,
+      "LOLO": 0.598,
+      "LOGO": 0.534,
+      "inflation_pp": 6.4
+    },
+    {
+      "pool_size": 60,
+      "pct_genes_reused": 100.0,
+      "mean_loci_per_pos_gene": 8.33,
+      "LOLO": 0.616,
+      "LOGO": 0.502,
+      "inflation_pp": 11.4
+    },
+    {
+      "pool_size": 40,
+      "pct_genes_reused": 100.0,
+      "mean_loci_per_pos_gene": 12.5,
+      "LOLO": 0.678,
+      "LOGO": 0.532,
+      "inflation_pp": 14.6
+    },
+    {
+      "pool_size": 25,
+      "pct_genes_reused": 100.0,
+      "mean_loci_per_pos_gene": 20.0,
+      "LOLO": 0.756,
+      "LOGO": 0.422,
+      "inflation_pp": 33.4
+    }
+  ],
+  "spearman_reuse_vs_inflation": {
+    "rho": 0.964,
+    "p": 0.0004541491691941689
+  },
+  "interpretation": "With a fixed genuine signal, LOLO-LOGO inflation is ~0 at low reuse and rises monotonically as reuse density increases; the gene-identity feature is exploitable only when the same positive gene recurs across train/test (LOLO), not under gene-blocking (LOGO)."
+}

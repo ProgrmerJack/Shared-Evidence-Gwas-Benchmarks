@@ -1,0 +1,30 @@
+x_d2 units {'burden': 354, 'crispri': 252, 'mendelian': 222, 'metabolite': 141} lost {'burden': 15, 'mendelian': 1} sec 16
+tied % {'LITTLE': 0.03, 'QTL': 0.27, 'LITTLE_noQ': 0.07, 'QTL_noQ': 0.21}
+
+PRIMARY genes 747 windows 396 | nearest body 62.9 | LITTLE 63.5  QTL 58.5  LITTLE_noQ 63.6  QTL_noQ 63.7
+   cost             +5.00 None seed sd 0.56
+   cost_noQ         -0.15 None seed sd 0.38
+   shared           +5.16 None seed sd 0.72
+   cost LITTLE_noQ  -0.06 None seed sd 0.21
+   cost QTL_noQ     -0.22 None seed sd 0.46
+
+burden genes 354 windows 256 | nearest body 65.1 | LITTLE 66.1  QTL 61.2  LITTLE_noQ 66.4  QTL_noQ 67.3
+   cost             +4.88 None seed sd 0.91
+   cost_noQ         -0.81 None seed sd 0.52
+   shared           +5.69 None seed sd 1.06
+
+crispri genes 252 windows 200 | nearest body 53.2 | LITTLE 53.5  QTL 49.1  LITTLE_noQ 53.2  QTL_noQ 52.6
+   cost             +4.40 None seed sd 0.9
+   cost_noQ         +0.64 None seed sd 0.58
+   shared           +3.76 None seed sd 0.95
+
+metabolite genes 141 windows 121 | nearest body 74.3 | LITTLE 74.9  QTL 68.5  LITTLE_noQ 74.9  QTL_noQ 74.8
+   cost             +6.39 None seed sd 1.28
+   cost_noQ         +0.08 None seed sd 1.04
+   shared           +6.32 None seed sd 1.89
+
+mendelian genes 222 windows 192 | nearest body 61.6 | LITTLE 64.0  QTL 60.3  LITTLE_noQ 64.5  QTL_noQ 63.6
+   cost             +3.69 None seed sd 0.97
+   cost_noQ         +0.97 None seed sd 0.7
+   shared           +2.72 None seed sd 0.91
+done 16 s

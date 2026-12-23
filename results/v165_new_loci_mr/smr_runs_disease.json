@@ -1,0 +1,18 @@
+{
+ "outcome_files": 486,
+ "outcome_tissue_runs (tissues with an instrumented candidate)": 18184,
+ "runs_without_output": 4851,
+ "without_output_by_last_message": {
+  "ERROR: the analysis stopped because more than 5.00% of the SNPs were removed by the allele frequency difference check. You can change the proportion threshold by the flag --diff-freq-prop.": 2889,
+  "Error: no SNPs in common.": 887,
+  "ERROR: no data are included in the analysis.": 726,
+  "Error: no SNPs in common  between reference data and GWAS data.": 333,
+  "Error: No SNP is retained for analysis.": 16
+ },
+ "rows (outcome, gene, tissue)": 52507,
+ "outcome_files_with_rows": 403,
+ "distinct_genes_tested": 1801,
+ "rows_where_heidi_could_not_be_computed": 5862,
+ "share_where_heidi_could_not_be_computed": 0.1116,
+ "runtime_s": 221
+}

@@ -1,0 +1,96 @@
+{
+ "result": "VERIFIED",
+ "differences": [],
+ "recomputed": {
+  "top-1 accuracy | M0": [
+   4.34,
+   2.37,
+   6.39
+  ],
+  "top-1 accuracy | M0s": [
+   3.89,
+   2.01,
+   5.83
+  ],
+  "top-1 accuracy | M1": [
+   1.81,
+   0.3,
+   3.29
+  ],
+  "top-1 accuracy | M3": [
+   2.16,
+   0.48,
+   3.85
+  ],
+  "top-1 accuracy | M4": [
+   1.23,
+   -0.92,
+   3.32
+  ],
+  "top-1 accuracy | software (M0s - M0)": [
+   -0.45,
+   -1.35,
+   0.45
+  ],
+  "top-1 accuracy | training table (M1 - M0s)": [
+   -2.08,
+   -3.81,
+   -0.36
+  ],
+  "top-1 accuracy | settings on the new table (M3 - M1)": [
+   0.35,
+   -0.68,
+   1.39
+  ],
+  "top-1 accuracy | new features (M4 - M3)": [
+   -0.92,
+   -2.71,
+   0.82
+  ],
+  "reciprocal rank x 100 | M0": [
+   4.34,
+   2.98,
+   5.75
+  ],
+  "reciprocal rank x 100 | M0s": [
+   3.86,
+   2.59,
+   5.17
+  ],
+  "reciprocal rank x 100 | M1": [
+   2.33,
+   1.28,
+   3.39
+  ],
+  "reciprocal rank x 100 | M3": [
+   2.62,
+   1.42,
+   3.9
+  ],
+  "reciprocal rank x 100 | M4": [
+   1.87,
+   0.53,
+   3.18
+  ],
+  "reciprocal rank x 100 | software (M0s - M0)": [
+   -0.47,
+   -0.94,
+   0.02
+  ],
+  "reciprocal rank x 100 | training table (M1 - M0s)": [
+   -1.53,
+   -2.6,
+   -0.46
+  ],
+  "reciprocal rank x 100 | settings on the new table (M3 - M1)": [
+   0.29,
+   -0.35,
+   0.98
+  ],
+  "reciprocal rank x 100 | new features (M4 - M3)": [
+   -0.75,
+   -1.73,
+   0.22
+  ]
+ }
+}

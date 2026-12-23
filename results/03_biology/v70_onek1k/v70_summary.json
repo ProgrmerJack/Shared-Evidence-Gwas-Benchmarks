@@ -1,0 +1,65 @@
+{
+  "per_class": {
+    "canonical_v61": {
+      "n_assayed": 25,
+      "n_total": 31,
+      "frac_ge_0.5": 0.6,
+      "frac_ge_0.8": 0.48,
+      "frac_top_quartile": 0.52,
+      "median": 0.75416023068285
+    },
+    "L2Gsub_44": {
+      "n_assayed": 38,
+      "n_total": 44,
+      "frac_ge_0.5": 0.7368421052631579,
+      "frac_ge_0.8": 0.6578947368421053,
+      "frac_top_quartile": 0.7105263157894737,
+      "median": 0.9484370278940439
+    },
+    "shared_core": {
+      "n_assayed": 15,
+      "n_total": 19,
+      "frac_ge_0.5": 0.6666666666666666,
+      "frac_ge_0.8": 0.6,
+      "frac_top_quartile": 0.6666666666666666,
+      "median": 0.939931425576453
+    },
+    "distance_correct_ctrl": {
+      "n_assayed": 120,
+      "n_total": 133,
+      "frac_ge_0.5": 0.8083333333333333,
+      "frac_ge_0.8": 0.6916666666666667,
+      "frac_top_quartile": 0.7083333333333334,
+      "median": 0.982650930526838
+    }
+  },
+  "comparisons": {
+    "canonical_v61_vs_distance_correct_ctrl": {
+      "U": 1159.0,
+      "p": 0.07467278808884478,
+      "n_t": 25,
+      "n_c": 120,
+      "median_t": 0.75416023068285,
+      "median_c": 0.982650930526838
+    },
+    "L2Gsub_44_vs_distance_correct_ctrl": {
+      "U": 2114.0,
+      "p": 0.5007183222866518,
+      "n_t": 38,
+      "n_c": 120,
+      "median_t": 0.9484370278940439,
+      "median_c": 0.982650930526838
+    },
+    "shared_core_vs_distance_correct_ctrl": {
+      "U": 832.0,
+      "p": 0.6364531305524519,
+      "n_t": 15,
+      "n_c": 120,
+      "median_t": 0.939931425576453,
+      "median_c": 0.982650930526838
+    }
+  },
+  "note": "Class-level cell-type-specific eQTL proxy via max PP.H4 across all eQTL Catalogue datasets (includes OneK1K 14 immune cell types). Full per-cell-type breakdown deferred to SI per eQTL Catalogue REST API.",
+  "n_per_gene": 56,
+  "n_rescue_with_cell_type_specific_eqtl_0.8": 28
+}

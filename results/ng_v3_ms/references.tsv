@@ -1,0 +1,20 @@
+key	doi	title	year	read_for_this_manuscript	access_date	status	url
+mountjoy2021	10.1038/s41588-021-00945-5	An open approach to systematically prioritize causal variants and genes at all published human GWAS trait-associated loci	2021	full text	2026-12-12	Europe PMC record	
+weeks2023	10.1038/s41588-023-01443-6	Leveraging polygenic enrichments of gene features to predict genes underlying complex traits and diseases	2023	full text	2026-12-12	Europe PMC record	
+stacey2019	10.1093/nar/gky837	ProGeM: a framework for the prioritization of candidate causal genes at molecular quantitative trait loci	2019	full text	2026-12-12	Europe PMC record	
+nasser2021	10.1038/s41586-021-03446-x	Genome-wide enhancer maps link risk variants to disease genes	2021	full text	2026-12-12	Europe PMC record	
+gazal2022	10.1038/s41588-022-01087-y	Combining SNP-to-gene linking strategies to identify disease genes and assess disease omnigenicity	2022	full text	2026-12-12	Europe PMC record	
+schipper2025	10.1038/s41588-025-02084-7	Prioritizing effector genes at trait-associated loci using multimodal evidence	2025	abstract, figure legends, released code	2026-12-12	Europe PMC record	
+gschwind2026	10.1038/s41586-026-10781-4	An encyclopedia of human enhancer-gene regulatory interactions	2026	full text	2026-12-12	Europe PMC record	
+wang2024	10.1038/s42003-024-06482-1	Imperfect gold standard gene sets yield inaccurate evaluation of causal gene identification methods	2024	abstract	2026-12-12	Europe PMC record	
+ji2026	10.1038/s44386-026-00091-0	Benchmarking genome-wide association study causal gene prioritization for drug discovery	2026	full text	2026-12-12	Europe PMC record	
+kohleick2026	10.64898/2026.11.17.766419	Domain-informed effector gene assignment exposes training-data dependence of drug target prioritisation from GWAS	2026	full text (bioRxiv PDF, v1)	2026-12-12	Europe PMC record	
+costanzo2025	10.1038/s41588-025-02210-5	Realizing the promise of genome-wide association studies for effector gene prediction	2025	author manuscript, relevant sections	2026-12-12	Europe PMC record	
+aragam2022	10.1038/s41588-022-01233-6	Discovery and systematic characterization of risk variants and genes for coronary artery disease in over a million participants	2022	gene-prioritization results and methods	2026-12-12	Europe PMC record	
+otgentropy				web page	2026-12-12	200	https://platform-docs.opentargets.org/gentropy/locus-to-gene-l2g
+otmodel				web page	2026-12-12	200	https://huggingface.co/opentargets/locus_to_gene
+otrelease				web page	2026-12-12	200	https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/25.12/output/
+otburden				web page	2026-12-12	200	https://blog.opentargets.org/how-open-targets-integrates-gene-burden/
+clingen				web page	2026-12-12	200	https://search.clinicalgenome.org/kb/gene-validity/download
+crisprcomp				web page	2026-12-12	200	https://github.com/EngreitzLab/CRISPR_comparison
+npai				web page	2026-12-12	200	https://www.nature.com/nature-portfolio/editorial-policies/ai

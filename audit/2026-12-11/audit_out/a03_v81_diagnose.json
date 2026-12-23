@@ -1,0 +1,272 @@
+{
+ "as_shipped_run1": {
+  "LOLO": 0.2768839966130398,
+  "LOCO": 0.25994919559695173,
+  "LOGO": 0.275190516511431,
+  "LOLO_minus_LOGO_pp": 0.17,
+  "LOCO_minus_LOGO_pp": -1.52
+ },
+ "as_shipped_run2": {
+  "LOLO": 0.2768839966130398,
+  "LOCO": 0.25994919559695173,
+  "LOGO": 0.275190516511431,
+  "LOLO_minus_LOGO_pp": 0.17,
+  "LOCO_minus_LOGO_pp": -1.52
+ },
+ "as_shipped_njobs1": {
+  "LOLO": 0.2768839966130398,
+  "LOCO": 0.25994919559695173,
+  "LOGO": 0.275190516511431,
+  "LOLO_minus_LOGO_pp": 0.17,
+  "LOCO_minus_LOGO_pp": -1.52
+ },
+ "colsample_1.0": {
+  "LOLO": 0.279424216765453,
+  "LOCO": 0.26502963590177814,
+  "LOGO": 0.2574089754445385,
+  "LOLO_minus_LOGO_pp": 2.2,
+  "LOCO_minus_LOGO_pp": 0.76
+ },
+ "seed_grid_25": {
+  "LOLO_minus_LOGO_pp": {
+   "mean": 1.28,
+   "sd": 1.11,
+   "min": -0.59,
+   "max": 3.64
+  },
+  "LOCO_minus_LOGO_pp": {
+   "mean": -0.31,
+   "sd": 0.83,
+   "min": -2.29,
+   "max": 1.02
+  },
+  "abs_LOCO_minus_LOGO_le_0.4_count": 10,
+  "runs": [
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26841659610499574,
+    "LOGO": 0.26672311600338694,
+    "LOLO_minus_LOGO_pp": 1.1,
+    "LOCO_minus_LOGO_pp": 0.17,
+    "model_seed": 0,
+    "fold_seed": 0
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26841659610499574,
+    "LOGO": 0.26926333615580017,
+    "LOLO_minus_LOGO_pp": 0.85,
+    "LOCO_minus_LOGO_pp": -0.08,
+    "model_seed": 0,
+    "fold_seed": 1
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26841659610499574,
+    "LOGO": 0.26672311600338694,
+    "LOLO_minus_LOGO_pp": 1.1,
+    "LOCO_minus_LOGO_pp": 0.17,
+    "model_seed": 0,
+    "fold_seed": 2
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26841659610499574,
+    "LOGO": 0.28281117696867064,
+    "LOLO_minus_LOGO_pp": -0.51,
+    "LOCO_minus_LOGO_pp": -1.44,
+    "model_seed": 0,
+    "fold_seed": 3
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26841659610499574,
+    "LOGO": 0.26248941574936496,
+    "LOLO_minus_LOGO_pp": 1.52,
+    "LOCO_minus_LOGO_pp": 0.59,
+    "model_seed": 0,
+    "fold_seed": 42
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26926333615580017,
+    "LOGO": 0.25910245554614736,
+    "LOLO_minus_LOGO_pp": 1.86,
+    "LOCO_minus_LOGO_pp": 1.02,
+    "model_seed": 1,
+    "fold_seed": 0
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26926333615580017,
+    "LOGO": 0.25910245554614736,
+    "LOLO_minus_LOGO_pp": 1.86,
+    "LOCO_minus_LOGO_pp": 1.02,
+    "model_seed": 1,
+    "fold_seed": 1
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26926333615580017,
+    "LOGO": 0.2734970364098222,
+    "LOLO_minus_LOGO_pp": 0.42,
+    "LOCO_minus_LOGO_pp": -0.42,
+    "model_seed": 1,
+    "fold_seed": 2
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26926333615580017,
+    "LOGO": 0.2760372565622354,
+    "LOLO_minus_LOGO_pp": 0.17,
+    "LOCO_minus_LOGO_pp": -0.68,
+    "model_seed": 1,
+    "fold_seed": 3
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26926333615580017,
+    "LOGO": 0.26333615580016934,
+    "LOLO_minus_LOGO_pp": 1.44,
+    "LOCO_minus_LOGO_pp": 0.59,
+    "model_seed": 1,
+    "fold_seed": 42
+   },
+   {
+    "LOLO": 0.29297205757832345,
+    "LOCO": 0.25825571549534293,
+    "LOGO": 0.25656223539373413,
+    "LOLO_minus_LOGO_pp": 3.64,
+    "LOCO_minus_LOGO_pp": 0.17,
+    "model_seed": 2,
+    "fold_seed": 0
+   },
+   {
+    "LOLO": 0.29297205757832345,
+    "LOCO": 0.25825571549534293,
+    "LOGO": 0.26418289585097376,
+    "LOLO_minus_LOGO_pp": 2.88,
+    "LOCO_minus_LOGO_pp": -0.59,
+    "model_seed": 2,
+    "fold_seed": 1
+   },
+   {
+    "LOLO": 0.29297205757832345,
+    "LOCO": 0.25825571549534293,
+    "LOGO": 0.26587637595258257,
+    "LOLO_minus_LOGO_pp": 2.71,
+    "LOCO_minus_LOGO_pp": -0.76,
+    "model_seed": 2,
+    "fold_seed": 2
+   },
+   {
+    "LOLO": 0.29297205757832345,
+    "LOCO": 0.25825571549534293,
+    "LOGO": 0.2734970364098222,
+    "LOLO_minus_LOGO_pp": 1.95,
+    "LOCO_minus_LOGO_pp": -1.52,
+    "model_seed": 2,
+    "fold_seed": 3
+   },
+   {
+    "LOLO": 0.29297205757832345,
+    "LOCO": 0.25825571549534293,
+    "LOGO": 0.25825571549534293,
+    "LOLO_minus_LOGO_pp": 3.47,
+    "LOCO_minus_LOGO_pp": 0.0,
+    "model_seed": 2,
+    "fold_seed": 42
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26756985605419137,
+    "LOGO": 0.26502963590177814,
+    "LOLO_minus_LOGO_pp": 1.27,
+    "LOCO_minus_LOGO_pp": 0.25,
+    "model_seed": 3,
+    "fold_seed": 0
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26756985605419137,
+    "LOGO": 0.26672311600338694,
+    "LOLO_minus_LOGO_pp": 1.1,
+    "LOCO_minus_LOGO_pp": 0.08,
+    "model_seed": 3,
+    "fold_seed": 1
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26756985605419137,
+    "LOGO": 0.2701100762066046,
+    "LOLO_minus_LOGO_pp": 0.76,
+    "LOCO_minus_LOGO_pp": -0.25,
+    "model_seed": 3,
+    "fold_seed": 2
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26756985605419137,
+    "LOGO": 0.28111769686706184,
+    "LOLO_minus_LOGO_pp": -0.34,
+    "LOCO_minus_LOGO_pp": -1.35,
+    "model_seed": 3,
+    "fold_seed": 3
+   },
+   {
+    "LOLO": 0.2777307366638442,
+    "LOCO": 0.26756985605419137,
+    "LOGO": 0.26672311600338694,
+    "LOLO_minus_LOGO_pp": 1.1,
+    "LOCO_minus_LOGO_pp": 0.08,
+    "model_seed": 3,
+    "fold_seed": 42
+   },
+   {
+    "LOLO": 0.2768839966130398,
+    "LOCO": 0.25994919559695173,
+    "LOGO": 0.26418289585097376,
+    "LOLO_minus_LOGO_pp": 1.27,
+    "LOCO_minus_LOGO_pp": -0.42,
+    "model_seed": 42,
+    "fold_seed": 0
+   },
+   {
+    "LOLO": 0.2768839966130398,
+    "LOCO": 0.25994919559695173,
+    "LOGO": 0.25910245554614736,
+    "LOLO_minus_LOGO_pp": 1.78,
+    "LOCO_minus_LOGO_pp": 0.08,
+    "model_seed": 42,
+    "fold_seed": 1
+   },
+   {
+    "LOLO": 0.2768839966130398,
+    "LOCO": 0.25994919559695173,
+    "LOGO": 0.26756985605419137,
+    "LOLO_minus_LOGO_pp": 0.93,
+    "LOCO_minus_LOGO_pp": -0.76,
+    "model_seed": 42,
+    "fold_seed": 2
+   },
+   {
+    "LOLO": 0.2768839966130398,
+    "LOCO": 0.25994919559695173,
+    "LOGO": 0.28281117696867064,
+    "LOLO_minus_LOGO_pp": -0.59,
+    "LOCO_minus_LOGO_pp": -2.29,
+    "model_seed": 42,
+    "fold_seed": 3
+   },
+   {
+    "LOLO": 0.2768839966130398,
+    "LOCO": 0.25994919559695173,
+    "LOGO": 0.275190516511431,
+    "LOLO_minus_LOGO_pp": 0.17,
+    "LOCO_minus_LOGO_pp": -1.52,
+    "model_seed": 42,
+    "fold_seed": 42
+   }
+  ]
+ }
+}

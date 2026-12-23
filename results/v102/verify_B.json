@@ -1,0 +1,126 @@
+{
+ "UKB": {
+  "nearest1_identical_share": 1.0,
+  "sources": {
+   "pqtl_coloc": {
+    "raw_indep": 0.5329,
+    "raw_pipeline": 0.5329,
+    "ipw_indep": 0.5542,
+    "ipw_pipeline": 0.5544,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "coding_ind": {
+    "raw_indep": 0.4721,
+    "raw_pipeline": 0.4721,
+    "ipw_indep": 0.5127,
+    "ipw_pipeline": 0.5123,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "coding_own": {
+    "raw_indep": 0.7017,
+    "raw_pipeline": 0.7017,
+    "ipw_indep": 0.697,
+    "ipw_pipeline": 0.6971,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "burden": {
+    "raw_indep": 0.4216,
+    "raw_pipeline": 0.4216,
+    "ipw_indep": 0.4736,
+    "ipw_pipeline": 0.4748,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "crispri": {
+    "raw_indep": 0.6275,
+    "raw_pipeline": 0.6275,
+    "ipw_indep": 0.6862,
+    "ipw_pipeline": 0.685,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "clingen": {
+    "raw_indep": 0.3671,
+    "raw_pipeline": 0.3671,
+    "ipw_indep": 0.4371,
+    "ipw_pipeline": 0.4357,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "chembl": {
+    "raw_indep": 0.5,
+    "raw_pipeline": 0.5,
+    "ipw_indep": 0.5753,
+    "ipw_pipeline": 0.5727,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   }
+  },
+  "all_pass": true
+ },
+ "FinnGen": {
+  "nearest1_identical_share": 1.0,
+  "sources": {
+   "pqtl_coloc": {
+    "raw_indep": 0.5345,
+    "raw_pipeline": 0.5345,
+    "ipw_indep": 0.5709,
+    "ipw_pipeline": 0.5707,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "coding_ind": {
+    "raw_indep": 0.4923,
+    "raw_pipeline": 0.4923,
+    "ipw_indep": 0.4345,
+    "ipw_pipeline": 0.4351,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "coding_own": {
+    "raw_indep": 0.6567,
+    "raw_pipeline": 0.6567,
+    "ipw_indep": 0.6701,
+    "ipw_pipeline": 0.669,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "burden": {
+    "raw_indep": 0.5714,
+    "raw_pipeline": 0.5714,
+    "ipw_indep": 0.6487,
+    "ipw_pipeline": 0.6495,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "crispri": {
+    "raw_indep": 0.4,
+    "raw_pipeline": 0.4,
+    "ipw_indep": 0.1247,
+    "ipw_pipeline": 0.1663,
+    "raw_match": true,
+    "ipw_within_1pp": false
+   },
+   "clingen": {
+    "raw_indep": 0.2927,
+    "raw_pipeline": 0.2927,
+    "ipw_indep": 0.2662,
+    "ipw_pipeline": 0.2666,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   },
+   "chembl": {
+    "raw_indep": 0.4381,
+    "raw_pipeline": 0.4381,
+    "ipw_indep": 0.453,
+    "ipw_pipeline": 0.4519,
+    "raw_match": true,
+    "ipw_within_1pp": true
+   }
+  },
+  "all_pass": false
+ }
+}

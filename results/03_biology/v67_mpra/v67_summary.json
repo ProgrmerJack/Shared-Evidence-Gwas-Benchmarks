@@ -1,0 +1,992 @@
+{
+  "n_emVar_rows_S1": 744,
+  "n_eQTL_emVar_ENSGs": 743,
+  "n_allelic_emVar_ENSGs_S4": 503,
+  "n_union_MPRA_hits": 755,
+  "n_assayed_ENSGs_background": 750,
+  "fisher_tests": {
+    "canonical_v61": {
+      "vs_eQTL_emVar_S1": {
+        "a": 1,
+        "b": 0,
+        "c": 716,
+        "d": 33,
+        "OR": Infinity,
+        "p": 0.956,
+        "n_rescue_assayed": 1,
+        "class_size_total": 31
+      },
+      "vs_allelic_emVar_S4": {
+        "a": 0,
+        "b": 1,
+        "c": 503,
+        "d": 246,
+        "OR": 0.0,
+        "p": 1.0,
+        "n_rescue_assayed": 1,
+        "class_size_total": 31
+      },
+      "vs_union_MPRA_hits": {
+        "a": 1,
+        "b": 0,
+        "c": 728,
+        "d": 21,
+        "OR": Infinity,
+        "p": 0.972,
+        "n_rescue_assayed": 1,
+        "class_size_total": 31
+      }
+    },
+    "L2Gsub_44": {
+      "vs_eQTL_emVar_S1": {
+        "a": 2,
+        "b": 0,
+        "c": 715,
+        "d": 33,
+        "OR": Infinity,
+        "p": 0.9138798397863819,
+        "n_rescue_assayed": 2,
+        "class_size_total": 44
+      },
+      "vs_allelic_emVar_S4": {
+        "a": 0,
+        "b": 2,
+        "c": 503,
+        "d": 245,
+        "OR": 0.0,
+        "p": 1.0,
+        "n_rescue_assayed": 2,
+        "class_size_total": 44
+      },
+      "vs_union_MPRA_hits": {
+        "a": 2,
+        "b": 0,
+        "c": 727,
+        "d": 21,
+        "OR": Infinity,
+        "p": 0.9447476635514018,
+        "n_rescue_assayed": 2,
+        "class_size_total": 44
+      }
+    },
+    "shared_core": {
+      "vs_eQTL_emVar_S1": {
+        "a": 1,
+        "b": 0,
+        "c": 716,
+        "d": 33,
+        "OR": Infinity,
+        "p": 0.956,
+        "n_rescue_assayed": 1,
+        "class_size_total": 19
+      },
+      "vs_allelic_emVar_S4": {
+        "a": 0,
+        "b": 1,
+        "c": 503,
+        "d": 246,
+        "OR": 0.0,
+        "p": 1.0,
+        "n_rescue_assayed": 1,
+        "class_size_total": 19
+      },
+      "vs_union_MPRA_hits": {
+        "a": 1,
+        "b": 0,
+        "c": 728,
+        "d": 21,
+        "OR": Infinity,
+        "p": 0.972,
+        "n_rescue_assayed": 1,
+        "class_size_total": 19
+      }
+    },
+    "distance_correct_ctrl": {
+      "vs_eQTL_emVar_S1": {
+        "a": 5,
+        "b": 0,
+        "c": 712,
+        "d": 33,
+        "OR": Infinity,
+        "p": 0.7980348423837416,
+        "n_rescue_assayed": 5,
+        "class_size_total": 133
+      },
+      "vs_allelic_emVar_S4": {
+        "a": 2,
+        "b": 3,
+        "c": 501,
+        "d": 244,
+        "OR": 0.32468396540252825,
+        "p": 0.9572163212443623,
+        "n_rescue_assayed": 5,
+        "class_size_total": 133
+      },
+      "vs_union_MPRA_hits": {
+        "a": 5,
+        "b": 0,
+        "c": 724,
+        "d": 21,
+        "OR": Infinity,
+        "p": 0.8672889986740696,
+        "n_rescue_assayed": 5,
+        "class_size_total": 133
+      }
+    }
+  },
+  "per_gene_emVars": {
+    "canonical_v61": {
+      "CD9": {
+        "ensg": "ENSG00000010278",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CDK6": {
+        "ensg": "ENSG00000105810",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CSTB": {
+        "ensg": "ENSG00000160213",
+        "assayed_S4": true,
+        "eQTL_emVar_S1": true,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 1,
+        "min_fdr_S1": 5.7558493188395e-07,
+        "abs_max_beta_S1": 0.277095844280674
+      },
+      "DAZAP1": {
+        "ensg": "ENSG00000071626",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "DNAJC4": {
+        "ensg": "ENSG00000110011",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "E2F1": {
+        "ensg": "ENSG00000101412",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "EED": {
+        "ensg": "ENSG00000074266",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "ELAVL1": {
+        "ensg": "ENSG00000066044",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "EZH1": {
+        "ensg": "ENSG00000108799",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FGFR3": {
+        "ensg": "ENSG00000068078",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FUT1": {
+        "ensg": "ENSG00000174951",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "GATA2": {
+        "ensg": "ENSG00000179348",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "H1FX": {
+        "ensg": "ENSG00000184897",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "HMGA1": {
+        "ensg": "ENSG00000137309",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "JUP": {
+        "ensg": "ENSG00000173801",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "KRT10": {
+        "ensg": "ENSG00000186395",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "LIN28A": {
+        "ensg": "ENSG00000131914",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "LSM3": {
+        "ensg": "ENSG00000170860",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "LY6E": {
+        "ensg": "ENSG00000160932",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "MKNK2": {
+        "ensg": "ENSG00000099875",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "MRPS23": {
+        "ensg": "ENSG00000181610",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "NUCB1": {
+        "ensg": "ENSG00000104805",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PLA2G12A": {
+        "ensg": "ENSG00000123739",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PLIN3": {
+        "ensg": "ENSG00000105355",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "POLD4": {
+        "ensg": "ENSG00000175482",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PPP1R35": {
+        "ensg": "ENSG00000160813",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "SLC6A6": {
+        "ensg": "ENSG00000131389",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "ST3GAL5": {
+        "ensg": "ENSG00000115525",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "TEX15": {
+        "ensg": "ENSG00000133863",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "TGFBR1": {
+        "ensg": "ENSG00000106799",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "WDR3": {
+        "ensg": "ENSG00000065183",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      }
+    },
+    "L2Gsub_44": {
+      "ATP1B3": {
+        "ensg": "ENSG00000069849",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "BPGM": {
+        "ensg": "ENSG00000172331",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CD33": {
+        "ensg": "ENSG00000105383",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CD9": {
+        "ensg": "ENSG00000010278",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CDK6": {
+        "ensg": "ENSG00000105810",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CERS2": {
+        "ensg": "ENSG00000143418",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "COL18A1": {
+        "ensg": "ENSG00000182871",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "COPZ1": {
+        "ensg": "ENSG00000111481",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CSTB": {
+        "ensg": "ENSG00000160213",
+        "assayed_S4": true,
+        "eQTL_emVar_S1": true,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 1,
+        "min_fdr_S1": 5.7558493188395e-07,
+        "abs_max_beta_S1": 0.277095844280674
+      },
+      "DAZAP1": {
+        "ensg": "ENSG00000071626",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "DDX46": {
+        "ensg": "ENSG00000145833",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "DNAJC4": {
+        "ensg": "ENSG00000110011",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "E2F1": {
+        "ensg": "ENSG00000101412",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "ELAVL1": {
+        "ensg": "ENSG00000066044",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "EMID1": {
+        "ensg": "ENSG00000186998",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "EREG": {
+        "ensg": "ENSG00000124882",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "EZH1": {
+        "ensg": "ENSG00000108799",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FADS3": {
+        "ensg": "ENSG00000221968",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FAM102B": {
+        "ensg": "ENSG00000162636",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FGFR3": {
+        "ensg": "ENSG00000068078",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FHL2": {
+        "ensg": "ENSG00000115641",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FUT1": {
+        "ensg": "ENSG00000174951",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "GATA2": {
+        "ensg": "ENSG00000179348",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "GFI1B": {
+        "ensg": "ENSG00000165702",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "GNPDA1": {
+        "ensg": "ENSG00000113552",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "GSTP1": {
+        "ensg": "ENSG00000084207",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "HBZ": {
+        "ensg": "ENSG00000130656",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "HMGA1": {
+        "ensg": "ENSG00000137309",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "IL6": {
+        "ensg": "ENSG00000136244",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "JUP": {
+        "ensg": "ENSG00000173801",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "KRT10": {
+        "ensg": "ENSG00000186395",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "LY6E": {
+        "ensg": "ENSG00000160932",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "MKNK2": {
+        "ensg": "ENSG00000099875",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "MS4A4A": {
+        "ensg": "ENSG00000110079",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PLA2G12A": {
+        "ensg": "ENSG00000123739",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PLIN3": {
+        "ensg": "ENSG00000105355",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "RPLP0": {
+        "ensg": "ENSG00000089157",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "RPN1": {
+        "ensg": "ENSG00000163902",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "SLC25A39": {
+        "ensg": "ENSG00000013306",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "ST7": {
+        "ensg": null,
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "SYNGR1": {
+        "ensg": "ENSG00000100321",
+        "assayed_S4": true,
+        "eQTL_emVar_S1": true,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 1,
+        "min_fdr_S1": 4.63725149843521e-12,
+        "abs_max_beta_S1": 1.11525807903016
+      },
+      "TPST2": {
+        "ensg": "ENSG00000128294",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "WDR3": {
+        "ensg": "ENSG00000065183",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "ZFP36L2": {
+        "ensg": "ENSG00000152518",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      }
+    },
+    "shared_core": {
+      "CD9": {
+        "ensg": "ENSG00000010278",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CDK6": {
+        "ensg": "ENSG00000105810",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "CSTB": {
+        "ensg": "ENSG00000160213",
+        "assayed_S4": true,
+        "eQTL_emVar_S1": true,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 1,
+        "min_fdr_S1": 5.7558493188395e-07,
+        "abs_max_beta_S1": 0.277095844280674
+      },
+      "DAZAP1": {
+        "ensg": "ENSG00000071626",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "DNAJC4": {
+        "ensg": "ENSG00000110011",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "E2F1": {
+        "ensg": "ENSG00000101412",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "ELAVL1": {
+        "ensg": "ENSG00000066044",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "EZH1": {
+        "ensg": "ENSG00000108799",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FGFR3": {
+        "ensg": "ENSG00000068078",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "FUT1": {
+        "ensg": "ENSG00000174951",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "GATA2": {
+        "ensg": "ENSG00000179348",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "HMGA1": {
+        "ensg": "ENSG00000137309",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "JUP": {
+        "ensg": "ENSG00000173801",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "KRT10": {
+        "ensg": "ENSG00000186395",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "LY6E": {
+        "ensg": "ENSG00000160932",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "MKNK2": {
+        "ensg": "ENSG00000099875",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PLA2G12A": {
+        "ensg": "ENSG00000123739",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "PLIN3": {
+        "ensg": "ENSG00000105355",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      },
+      "WDR3": {
+        "ensg": "ENSG00000065183",
+        "assayed_S4": false,
+        "eQTL_emVar_S1": false,
+        "allelic_emVar_S4": false,
+        "n_emVar_rows_S1": 0,
+        "min_fdr_S1": null,
+        "abs_max_beta_S1": null
+      }
+    }
+  },
+  "note": "Abell 2022 Science GM12878 MPRA. S1=eQTL emVar FDR<0.05; S4=allelic emVar padj_allele<0.05. Background=assayed ENSG universe from S4."
+}

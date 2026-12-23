@@ -1,0 +1,1907 @@
+{
+ "n_boot": 2000,
+ "l2g_excluded_genes": 3227,
+ "UKB": {
+  "primary_with_L2G_exclusions": {
+   "POOLED": {
+    "n": 6146,
+    "n_clusters": 1021,
+    "top1": {
+     "TSS": 0.4793,
+     "body": 0.6012,
+     "L2G": 0.7193,
+     "cS2G": 0.6185
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 11.81,
+     "ci95_pp": [
+      8.96,
+      15.04
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 1.72,
+     "ci95_pp": [
+      -0.97,
+      4.42
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 24.01,
+     "ci95_pp": [
+      19.57,
+      28.71
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 13.92,
+     "ci95_pp": [
+      10.18,
+      17.9
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 12.2,
+     "ci95_pp": [
+      8.69,
+      16.26
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 10.09,
+     "ci95_pp": [
+      7.4,
+      13.61
+     ]
+    }
+   },
+   "pqtl_coloc": {
+    "n": 2881,
+    "n_clusters": 479,
+    "top1": {
+     "TSS": 0.4526,
+     "body": 0.4876,
+     "L2G": 0.6991,
+     "cS2G": 0.5408
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 21.15,
+     "ci95_pp": [
+      15.23,
+      27.63
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 5.32,
+     "ci95_pp": [
+      0.76,
+      10.39
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 24.64,
+     "ci95_pp": [
+      18.04,
+      32.32
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 8.82,
+     "ci95_pp": [
+      4.36,
+      13.98
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 3.49,
+     "ci95_pp": [
+      0.94,
+      6.39
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 15.83,
+     "ci95_pp": [
+      10.84,
+      21.83
+     ]
+    },
+    "circularity": "shares colocalisation features with L2G"
+   },
+   "coding_ind": {
+    "n": 932,
+    "n_clusters": 369,
+    "top1": {
+     "TSS": 0.3165,
+     "body": 0.3822,
+     "L2G": 0.4045,
+     "cS2G": 0.3573
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 2.24,
+     "ci95_pp": [
+      0.53,
+      4.24
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -2.49,
+     "ci95_pp": [
+      -5.61,
+      0.66
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 8.8,
+     "ci95_pp": [
+      5.4,
+      12.36
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 4.08,
+     "ci95_pp": [
+      0.23,
+      7.76
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 6.56,
+     "ci95_pp": [
+      3.44,
+      9.83
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 4.72,
+     "ci95_pp": [
+      1.93,
+      7.58
+     ]
+    },
+    "circularity": "shares coding-variant (VEP/exon) evidence with L2G and cS2G"
+   },
+   "coding_own": {
+    "n": 1711,
+    "n_clusters": 464,
+    "top1": {
+     "TSS": 0.6265,
+     "body": 0.9425,
+     "L2G": 0.9965,
+     "cS2G": 0.9357
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 5.4,
+     "ci95_pp": [
+      2.53,
+      9.39
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -0.68,
+     "ci95_pp": [
+      -4.64,
+      2.61
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 37.0,
+     "ci95_pp": [
+      26.15,
+      49.29
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 30.92,
+     "ci95_pp": [
+      21.18,
+      42.86
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 31.6,
+     "ci95_pp": [
+      21.38,
+      43.53
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 6.08,
+     "ci95_pp": [
+      1.74,
+      13.21
+     ]
+    },
+    "circularity": "shares VEP/exon evidence with L2G and cS2G; variant lies inside the called gene (favours gene-body distance)"
+   },
+   "burden": {
+    "n": 505,
+    "n_clusters": 258,
+    "top1": {
+     "TSS": 0.4149,
+     "body": 0.4926,
+     "L2G": 0.5129,
+     "cS2G": 0.4851
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 2.03,
+     "ci95_pp": [
+      -0.1,
+      4.3
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -0.74,
+     "ci95_pp": [
+      -4.26,
+      2.88
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 9.8,
+     "ci95_pp": [
+      5.4,
+      14.39
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 7.03,
+     "ci95_pp": [
+      1.62,
+      12.84
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 7.77,
+     "ci95_pp": [
+      3.65,
+      11.81
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 2.77,
+     "ci95_pp": [
+      -0.48,
+      6.16
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "crispri": {
+    "n": 117,
+    "n_clusters": 30,
+    "top1": {
+     "TSS": 0.5556,
+     "body": 0.6239,
+     "L2G": 0.5641,
+     "cS2G": 0.547
+    },
+    "ranking": [
+     "body",
+     "L2G",
+     "TSS",
+     "cS2G"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": -5.98,
+     "ci95_pp": [
+      -16.67,
+      0.76
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -7.69,
+     "ci95_pp": [
+      -25.0,
+      3.79
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 0.85,
+     "ci95_pp": [
+      -12.38,
+      13.73
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": -0.85,
+     "ci95_pp": [
+      -19.45,
+      13.34
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 6.84,
+     "ci95_pp": [
+      -1.42,
+      20.0
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 1.71,
+     "ci95_pp": [
+      -7.04,
+      13.99
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 3503,
+    "n_clusters": 700,
+    "top1": {
+     "TSS": 0.4506,
+     "body": 0.4928,
+     "L2G": 0.6677,
+     "cS2G": 0.533
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 17.49,
+     "ci95_pp": [
+      12.86,
+      22.69
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 4.01,
+     "ci95_pp": [
+      0.14,
+      8.54
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 21.71,
+     "ci95_pp": [
+      16.36,
+      27.77
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 8.24,
+     "ci95_pp": [
+      4.39,
+      12.73
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 4.22,
+     "ci95_pp": [
+      1.86,
+      6.98
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 13.47,
+     "ci95_pp": [
+      9.67,
+      18.58
+     ]
+    }
+   },
+   "decision": {
+    "L2G": "beats both baselines",
+    "cS2G": "beats TSS only"
+   }
+  },
+  "sensitivity_no_exclusions": {
+   "POOLED": {
+    "n": 11245,
+    "n_clusters": 1334,
+    "top1": {
+     "TSS": 0.5759,
+     "body": 0.6859,
+     "L2G": 0.7823,
+     "cS2G": 0.6946
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 9.64,
+     "ci95_pp": [
+      7.58,
+      12.12
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.87,
+     "ci95_pp": [
+      -2.8,
+      4.05
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 20.64,
+     "ci95_pp": [
+      16.74,
+      25.23
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 11.86,
+     "ci95_pp": [
+      6.78,
+      17.17
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 10.99,
+     "ci95_pp": [
+      7.6,
+      15.07
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 8.77,
+     "ci95_pp": [
+      5.83,
+      12.28
+     ]
+    }
+   },
+   "pqtl_coloc": {
+    "n": 4673,
+    "n_clusters": 633,
+    "top1": {
+     "TSS": 0.5427,
+     "body": 0.6055,
+     "L2G": 0.7822,
+     "cS2G": 0.6268
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 17.66,
+     "ci95_pp": [
+      13.49,
+      22.48
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 2.13,
+     "ci95_pp": [
+      -5.6,
+      8.27
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 23.95,
+     "ci95_pp": [
+      18.0,
+      30.76
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 8.41,
+     "ci95_pp": [
+      -0.57,
+      16.74
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 6.28,
+     "ci95_pp": [
+      2.55,
+      10.91
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 15.54,
+     "ci95_pp": [
+      10.06,
+      22.38
+     ]
+    },
+    "circularity": "shares colocalisation features with L2G"
+   },
+   "coding_ind": {
+    "n": 1905,
+    "n_clusters": 525,
+    "top1": {
+     "TSS": 0.4782,
+     "body": 0.5015,
+     "L2G": 0.5522,
+     "cS2G": 0.4837
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 5.08,
+     "ci95_pp": [
+      2.33,
+      9.13
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.77,
+     "ci95_pp": [
+      -7.81,
+      4.07
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 7.4,
+     "ci95_pp": [
+      4.58,
+      10.61
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 0.55,
+     "ci95_pp": [
+      -5.02,
+      5.81
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 2.33,
+     "ci95_pp": [
+      -2.39,
+      6.49
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 6.85,
+     "ci95_pp": [
+      2.71,
+      12.03
+     ]
+    },
+    "circularity": "shares coding-variant (VEP/exon) evidence with L2G and cS2G"
+   },
+   "coding_own": {
+    "n": 3423,
+    "n_clusters": 654,
+    "top1": {
+     "TSS": 0.7228,
+     "body": 0.9603,
+     "L2G": 0.998,
+     "cS2G": 0.9649
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 3.76,
+     "ci95_pp": [
+      1.93,
+      6.06
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.46,
+     "ci95_pp": [
+      -1.75,
+      2.56
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 27.52,
+     "ci95_pp": [
+      19.54,
+      36.86
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 24.22,
+     "ci95_pp": [
+      16.9,
+      33.02
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 23.76,
+     "ci95_pp": [
+      16.31,
+      32.66
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 3.3,
+     "ci95_pp": [
+      1.01,
+      7.12
+     ]
+    },
+    "circularity": "shares VEP/exon evidence with L2G and cS2G; variant lies inside the called gene (favours gene-body distance)"
+   },
+   "burden": {
+    "n": 924,
+    "n_clusters": 405,
+    "top1": {
+     "TSS": 0.4194,
+     "body": 0.5073,
+     "L2G": 0.54,
+     "cS2G": 0.5233
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 3.27,
+     "ci95_pp": [
+      0.98,
+      5.72
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 1.6,
+     "ci95_pp": [
+      -1.03,
+      4.28
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 12.07,
+     "ci95_pp": [
+      8.21,
+      15.96
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 10.39,
+     "ci95_pp": [
+      6.16,
+      14.79
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 8.79,
+     "ci95_pp": [
+      4.75,
+      12.82
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 1.68,
+     "ci95_pp": [
+      -0.47,
+      4.08
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "crispri": {
+    "n": 148,
+    "n_clusters": 41,
+    "top1": {
+     "TSS": 0.6149,
+     "body": 0.6622,
+     "L2G": 0.6284,
+     "cS2G": 0.6284
+    },
+    "ranking": [
+     "body",
+     "L2G",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [
+     "L2G",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": -3.38,
+     "ci95_pp": [
+      -11.43,
+      2.13
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -3.38,
+     "ci95_pp": [
+      -16.5,
+      6.76
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 1.35,
+     "ci95_pp": [
+      -9.38,
+      11.63
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 1.35,
+     "ci95_pp": [
+      -12.77,
+      12.7
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 4.73,
+     "ci95_pp": [
+      -2.9,
+      14.73
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -7.46,
+      8.85
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "clingen": {
+    "n": 66,
+    "n_clusters": 58,
+    "top1": {
+     "TSS": 0.3636,
+     "body": 0.3636,
+     "L2G": 0.3939,
+     "cS2G": 0.4394
+    },
+    "ranking": [
+     "cS2G",
+     "L2G",
+     "TSS",
+     "body"
+    ],
+    "ranking_ties": [
+     "TSS",
+     "body"
+    ],
+    "L2G-body": {
+     "diff_pp": 3.03,
+     "ci95_pp": [
+      -2.34,
+      8.34
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 7.58,
+     "ci95_pp": [
+      -1.59,
+      17.46
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 3.03,
+     "ci95_pp": [
+      -4.62,
+      12.12
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 7.58,
+     "ci95_pp": [
+      -2.99,
+      18.75
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -8.82,
+      9.68
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": -4.55,
+     "ci95_pp": [
+      -13.43,
+      3.03
+     ]
+    },
+    "circularity": "feeds the L2G gold standard"
+   },
+   "chembl": {
+    "n": 106,
+    "n_clusters": 53,
+    "top1": {
+     "TSS": 0.5,
+     "body": 0.4717,
+     "L2G": 0.5283,
+     "cS2G": 0.4858
+    },
+    "ranking": [
+     "L2G",
+     "TSS",
+     "cS2G",
+     "body"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 5.66,
+     "ci95_pp": [
+      1.09,
+      10.31
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 1.42,
+     "ci95_pp": [
+      -6.12,
+      9.91
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 2.83,
+     "ci95_pp": [
+      -3.77,
+      9.3
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": -1.42,
+     "ci95_pp": [
+      -12.0,
+      9.8
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -2.83,
+     "ci95_pp": [
+      -10.0,
+      5.56
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 4.25,
+     "ci95_pp": [
+      -6.05,
+      13.25
+     ]
+    },
+    "circularity": "feeds the L2G gold standard"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 5917,
+    "n_clusters": 980,
+    "top1": {
+     "TSS": 0.5225,
+     "body": 0.5865,
+     "L2G": 0.7316,
+     "cS2G": 0.6061
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 14.51,
+     "ci95_pp": [
+      11.24,
+      18.26
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 1.95,
+     "ci95_pp": [
+      -4.24,
+      6.77
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 20.91,
+     "ci95_pp": [
+      16.47,
+      26.43
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 8.36,
+     "ci95_pp": [
+      1.28,
+      14.84
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 6.4,
+     "ci95_pp": [
+      3.06,
+      10.7
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 12.56,
+     "ci95_pp": [
+      8.15,
+      18.02
+     ]
+    }
+   },
+   "decision": {
+    "L2G": "beats both baselines",
+    "cS2G": "beats TSS only"
+   }
+  }
+ },
+ "FinnGen": {
+  "primary_with_L2G_exclusions": {
+   "POOLED": {
+    "n": 604,
+    "n_clusters": 264,
+    "top1": {
+     "TSS": 0.5116,
+     "body": 0.6242,
+     "L2G": 0.7864,
+     "cS2G": 0.6242
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [
+     "body",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": 16.23,
+     "ci95_pp": [
+      11.69,
+      21.01
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -6.0,
+      5.55
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 27.48,
+     "ci95_pp": [
+      21.34,
+      34.43
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 11.26,
+     "ci95_pp": [
+      3.62,
+      18.98
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 11.26,
+     "ci95_pp": [
+      6.23,
+      16.78
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 16.23,
+     "ci95_pp": [
+      10.61,
+      22.51
+     ]
+    }
+   },
+   "pqtl_coloc": {
+    "n": 368,
+    "n_clusters": 167,
+    "top1": {
+     "TSS": 0.4266,
+     "body": 0.5,
+     "L2G": 0.7337,
+     "cS2G": 0.5027
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 23.37,
+     "ci95_pp": [
+      17.08,
+      30.21
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.27,
+     "ci95_pp": [
+      -9.25,
+      8.25
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 30.71,
+     "ci95_pp": [
+      23.06,
+      38.91
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 7.61,
+     "ci95_pp": [
+      -3.29,
+      17.32
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 7.34,
+     "ci95_pp": [
+      1.19,
+      14.16
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 23.1,
+     "ci95_pp": [
+      14.84,
+      32.34
+     ]
+    },
+    "circularity": "shares colocalisation features with L2G"
+   },
+   "coding_ind": {
+    "n": 34,
+    "n_clusters": 27,
+    "top1": {
+     "TSS": 0.2059,
+     "body": 0.3235,
+     "L2G": 0.4706,
+     "cS2G": 0.4118
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 14.71,
+     "ci95_pp": [
+      1.56,
+      32.26
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 8.82,
+     "ci95_pp": [
+      1.56,
+      18.75
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 26.47,
+     "ci95_pp": [
+      10.81,
+      43.75
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 20.59,
+     "ci95_pp": [
+      6.45,
+      37.93
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 11.76,
+     "ci95_pp": [
+      -1.61,
+      28.58
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 5.88,
+     "ci95_pp": [
+      -6.45,
+      20.51
+     ]
+    },
+    "circularity": "shares coding-variant (VEP/exon) evidence with L2G and cS2G"
+   },
+   "coding_own": {
+    "n": 177,
+    "n_clusters": 86,
+    "top1": {
+     "TSS": 0.7571,
+     "body": 0.9633,
+     "L2G": 1.0,
+     "cS2G": 0.9379
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 3.67,
+     "ci95_pp": [
+      0.56,
+      7.88
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -2.54,
+     "ci95_pp": [
+      -8.33,
+      2.54
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 24.29,
+     "ci95_pp": [
+      14.41,
+      36.91
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 18.08,
+     "ci95_pp": [
+      8.46,
+      30.0
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 20.62,
+     "ci95_pp": [
+      12.38,
+      31.45
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 6.21,
+     "ci95_pp": [
+      2.55,
+      11.41
+     ]
+    },
+    "circularity": "shares VEP/exon evidence with L2G and cS2G; variant lies inside the called gene (favours gene-body distance)"
+   },
+   "crispri": {
+    "n": 17,
+    "n_clusters": 10,
+    "top1": {
+     "TSS": 0.4706,
+     "body": 0.5,
+     "L2G": 0.4706,
+     "cS2G": 0.4706
+    },
+    "ranking": [
+     "body",
+     "L2G",
+     "TSS",
+     "cS2G"
+    ],
+    "ranking_ties": [
+     "L2G",
+     "TSS",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": -2.94,
+     "ci95_pp": [
+      -10.71,
+      0.0
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -2.94,
+     "ci95_pp": [
+      -10.71,
+      0.0
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 2.94,
+     "ci95_pp": [
+      0.0,
+      10.71
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 393,
+    "n_clusters": 180,
+    "top1": {
+     "TSS": 0.4275,
+     "body": 0.4975,
+     "L2G": 0.7176,
+     "cS2G": 0.5013
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 22.01,
+     "ci95_pp": [
+      16.14,
+      28.11
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.38,
+     "ci95_pp": [
+      -8.69,
+      8.15
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 29.01,
+     "ci95_pp": [
+      21.51,
+      36.59
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 7.38,
+     "ci95_pp": [
+      -2.7,
+      16.85
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 7.0,
+     "ci95_pp": [
+      1.42,
+      13.23
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 21.63,
+     "ci95_pp": [
+      13.98,
+      30.28
+     ]
+    }
+   },
+   "decision": {
+    "L2G": "beats both baselines",
+    "cS2G": "beats TSS only"
+   }
+  },
+  "sensitivity_no_exclusions": {
+   "POOLED": {
+    "n": 1529,
+    "n_clusters": 492,
+    "top1": {
+     "TSS": 0.5409,
+     "body": 0.6579,
+     "L2G": 0.7776,
+     "cS2G": 0.6763
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 11.97,
+     "ci95_pp": [
+      9.05,
+      15.25
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 1.83,
+     "ci95_pp": [
+      -1.92,
+      5.72
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 23.68,
+     "ci95_pp": [
+      18.42,
+      29.84
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 13.54,
+     "ci95_pp": [
+      7.37,
+      20.08
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 11.71,
+     "ci95_pp": [
+      6.98,
+      17.3
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 10.14,
+     "ci95_pp": [
+      6.95,
+      13.61
+     ]
+    }
+   },
+   "pqtl_coloc": {
+    "n": 648,
+    "n_clusters": 230,
+    "top1": {
+     "TSS": 0.5262,
+     "body": 0.5972,
+     "L2G": 0.8102,
+     "cS2G": 0.6281
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 21.3,
+     "ci95_pp": [
+      16.44,
+      27.24
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 3.09,
+     "ci95_pp": [
+      -2.98,
+      9.91
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 28.4,
+     "ci95_pp": [
+      22.38,
+      34.96
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 10.19,
+     "ci95_pp": [
+      2.63,
+      18.6
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 7.1,
+     "ci95_pp": [
+      2.53,
+      12.33
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 18.21,
+     "ci95_pp": [
+      12.18,
+      24.44
+     ]
+    },
+    "circularity": "shares colocalisation features with L2G"
+   },
+   "coding_ind": {
+    "n": 97,
+    "n_clusters": 59,
+    "top1": {
+     "TSS": 0.433,
+     "body": 0.6186,
+     "L2G": 0.7216,
+     "cS2G": 0.5567
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 10.31,
+     "ci95_pp": [
+      4.04,
+      18.35
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -6.19,
+     "ci95_pp": [
+      -16.02,
+      4.76
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 28.87,
+     "ci95_pp": [
+      16.35,
+      44.44
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 12.37,
+     "ci95_pp": [
+      -0.96,
+      26.67
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 18.56,
+     "ci95_pp": [
+      8.77,
+      30.11
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 16.49,
+     "ci95_pp": [
+      5.49,
+      26.92
+     ]
+    },
+    "circularity": "shares coding-variant (VEP/exon) evidence with L2G and cS2G"
+   },
+   "coding_own": {
+    "n": 399,
+    "n_clusters": 137,
+    "top1": {
+     "TSS": 0.7118,
+     "body": 0.9674,
+     "L2G": 1.0,
+     "cS2G": 0.9649
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 3.26,
+     "ci95_pp": [
+      1.11,
+      6.17
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -0.25,
+     "ci95_pp": [
+      -3.25,
+      2.64
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 28.82,
+     "ci95_pp": [
+      16.78,
+      44.41
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 25.31,
+     "ci95_pp": [
+      13.55,
+      40.77
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 25.56,
+     "ci95_pp": [
+      13.38,
+      41.28
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 3.51,
+     "ci95_pp": [
+      1.7,
+      6.05
+     ]
+    },
+    "circularity": "shares VEP/exon evidence with L2G and cS2G; variant lies inside the called gene (favours gene-body distance)"
+   },
+   "burden": {
+    "n": 43,
+    "n_clusters": 29,
+    "top1": {
+     "TSS": 0.5814,
+     "body": 0.5465,
+     "L2G": 0.6047,
+     "cS2G": 0.5814
+    },
+    "ranking": [
+     "L2G",
+     "TSS",
+     "cS2G",
+     "body"
+    ],
+    "ranking_ties": [
+     "TSS",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": 5.81,
+     "ci95_pp": [
+      -1.14,
+      14.29
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 3.49,
+     "ci95_pp": [
+      -6.67,
+      14.47
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 2.33,
+     "ci95_pp": [
+      -14.29,
+      20.94
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -12.0,
+      13.16
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -3.49,
+     "ci95_pp": [
+      -16.67,
+      11.71
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 2.33,
+     "ci95_pp": [
+      -8.7,
+      14.29
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "crispri": {
+    "n": 29,
+    "n_clusters": 16,
+    "top1": {
+     "TSS": 0.4138,
+     "body": 0.3966,
+     "L2G": 0.4483,
+     "cS2G": 0.5172
+    },
+    "ranking": [
+     "cS2G",
+     "L2G",
+     "TSS",
+     "body"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 5.17,
+     "ci95_pp": [
+      -10.71,
+      24.0
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 12.07,
+     "ci95_pp": [
+      -7.15,
+      33.33
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 3.45,
+     "ci95_pp": [
+      -10.34,
+      20.0
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 10.34,
+     "ci95_pp": [
+      -12.0,
+      31.44
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -1.72,
+     "ci95_pp": [
+      -11.43,
+      4.69
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": -6.9,
+     "ci95_pp": [
+      -23.53,
+      8.7
+     ]
+    },
+    "circularity": "no shared feature known"
+   },
+   "clingen": {
+    "n": 121,
+    "n_clusters": 93,
+    "top1": {
+     "TSS": 0.2975,
+     "body": 0.3554,
+     "L2G": 0.4298,
+     "cS2G": 0.438
+    },
+    "ranking": [
+     "cS2G",
+     "L2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 7.44,
+     "ci95_pp": [
+      0.44,
+      15.05
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 8.26,
+     "ci95_pp": [
+      0.0,
+      16.67
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 13.22,
+     "ci95_pp": [
+      5.83,
+      20.8
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 14.05,
+     "ci95_pp": [
+      5.55,
+      22.42
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 5.79,
+     "ci95_pp": [
+      -0.81,
+      12.71
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": -0.83,
+     "ci95_pp": [
+      -6.3,
+      4.31
+     ]
+    },
+    "circularity": "feeds the L2G gold standard"
+   },
+   "chembl": {
+    "n": 192,
+    "n_clusters": 76,
+    "top1": {
+     "TSS": 0.4531,
+     "body": 0.4948,
+     "L2G": 0.5417,
+     "cS2G": 0.4948
+    },
+    "ranking": [
+     "L2G",
+     "body",
+     "cS2G",
+     "TSS"
+    ],
+    "ranking_ties": [
+     "body",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": 4.69,
+     "ci95_pp": [
+      0.0,
+      11.17
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -7.76,
+      8.16
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 8.85,
+     "ci95_pp": [
+      1.14,
+      16.98
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 4.17,
+     "ci95_pp": [
+      -5.7,
+      13.85
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 4.17,
+     "ci95_pp": [
+      -2.74,
+      11.43
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 4.69,
+     "ci95_pp": [
+      -1.24,
+      11.17
+     ]
+    },
+    "circularity": "feeds the L2G gold standard"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 1033,
+    "n_clusters": 381,
+    "top1": {
+     "TSS": 0.485,
+     "body": 0.5421,
+     "L2G": 0.697,
+     "cS2G": 0.576
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "body",
+     "TSS"
+    ],
+    "ranking_ties": [],
+    "L2G-body": {
+     "diff_pp": 15.49,
+     "ci95_pp": [
+      11.64,
+      20.04
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 3.39,
+     "ci95_pp": [
+      -1.81,
+      8.55
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 21.2,
+     "ci95_pp": [
+      16.67,
+      26.59
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 9.1,
+     "ci95_pp": [
+      3.08,
+      15.26
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": 5.71,
+     "ci95_pp": [
+      2.16,
+      9.53
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 12.1,
+     "ci95_pp": [
+      7.9,
+      16.7
+     ]
+    }
+   },
+   "decision": {
+    "L2G": "beats both baselines",
+    "cS2G": "beats TSS only"
+   }
+  }
+ },
+ "primary_decision_UKB": {
+  "L2G": "beats both baselines",
+  "cS2G": "beats TSS only"
+ }
+}

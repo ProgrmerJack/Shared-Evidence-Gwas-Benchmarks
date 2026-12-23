@@ -1,0 +1,2936 @@
+{
+ "dry": false,
+ "named pairs known": 113,
+ "rows left out as named cases": 31,
+ "cS2G": {
+  "PRIMARY: all four studies, named cases left out": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 2224,
+    "genes": 983,
+    "wrong": 629,
+    "wrong, genes": 397,
+    "reported": {
+     "est": 4.8502720857756465,
+     "ci95": [
+      3.124905371107442,
+      6.716057319145696
+     ]
+    },
+    "true": {
+     "est": 1.2859484248090556,
+     "ci95": [
+      -0.0833144940974711,
+      2.750260328244758
+     ]
+    },
+    "overstatement": {
+     "est": 3.5643236609665907,
+     "ci95": [
+      1.8147888984653695,
+      5.312004535711646
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 7.283795130142737,
+     "ci95": [
+      3.8933348983945772,
+      10.7606153880846
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.262804366078925,
+     "ci95": [
+      -4.595774096640434,
+      0.012910693377502076
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.670048891567878,
+     "ci95": [
+      1.9256757264519153,
+      5.586713624607801
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 2224,
+    "genes": 983,
+    "wrong": 629,
+    "wrong, genes": 397,
+    "reported": {
+     "est": 11.552860782260577,
+     "ci95": [
+      9.828250486777458,
+      13.427691320412261
+     ]
+    },
+    "true": {
+     "est": 7.869287658199154,
+     "ci95": [
+      6.1978760451736745,
+      9.656462883183023
+     ]
+    },
+    "overstatement": {
+     "est": 3.6835731240614233,
+     "ci95": [
+      2.105158869286363,
+      5.265697466305925
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 11.066330814441645,
+     "ci95": [
+      7.8150445693032795,
+      14.55855818938343
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.3014273719563394,
+     "ci95": [
+      -1.087824694937779,
+      3.7744190379699654
+     ]
+    },
+    "right calls: gain": {
+     "est": 11.801444765579785,
+     "ci95": [
+      9.632668389529506,
+      14.195379662466713
+     ]
+    }
+   }
+  },
+  "nothing left out": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 2255,
+    "genes": 990,
+    "wrong": 660,
+    "wrong, genes": 407,
+    "reported": {
+     "est": 4.83617925284592,
+     "ci95": [
+      3.1512572672315056,
+      6.620065599789529
+     ]
+    },
+    "true": {
+     "est": 1.2297178130511464,
+     "ci95": [
+      -0.107506501858589,
+      2.648458553955119
+     ]
+    },
+    "overstatement": {
+     "est": 3.6064614397947734,
+     "ci95": [
+      1.8718606903794528,
+      5.3072772043140555
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 7.289107289107289,
+     "ci95": [
+      4.056808387756009,
+      10.517046411725065
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.4324324324324325,
+     "ci95": [
+      -4.60156067534511,
+      -0.18812806372549265
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.670048891567878,
+     "ci95": [
+      1.901370055869718,
+      5.539832647398503
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 2255,
+    "genes": 990,
+    "wrong": 660,
+    "wrong, genes": 407,
+    "reported": {
+     "est": 11.541880958547624,
+     "ci95": [
+      9.742856561585068,
+      13.493373361723116
+     ]
+    },
+    "true": {
+     "est": 7.716003132669799,
+     "ci95": [
+      6.02008250645091,
+      9.531467265028777
+     ]
+    },
+    "overstatement": {
+     "est": 3.825877825877825,
+     "ci95": [
+      2.2004233896751426,
+      5.398754621702767
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 11.1015561015561,
+     "ci95": [
+      7.986681433446142,
+      14.295573653783471
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.9213759213759214,
+     "ci95": [
+      -1.396794003637579,
+      3.3463893693809115
+     ]
+    },
+    "right calls: gain": {
+     "est": 11.801444765579785,
+     "ci95": [
+      9.614215243030873,
+      14.137250491867952
+     ]
+    }
+   }
+  },
+  "strict truth (no altering variant in either gene, no paralogue)": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1788,
+    "genes": 850,
+    "wrong": 419,
+    "wrong, genes": 291,
+    "reported": {
+     "est": 4.662278244631186,
+     "ci95": [
+      2.778215333287981,
+      6.472506868340199
+     ]
+    },
+    "true": {
+     "est": 2.765079365079365,
+     "ci95": [
+      1.0651646507387784,
+      4.450739936626239
+     ]
+    },
+    "overstatement": {
+     "est": 1.897198879551821,
+     "ci95": [
+      0.17228315744902656,
+      3.5056417732388545
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.105383734249713,
+     "ci95": [
+      2.1658499627176955,
+      9.887837108003707
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -0.6815578465063,
+     "ci95": [
+      -3.3560475037472615,
+      2.0407068768101304
+     ]
+    },
+    "right calls: gain": {
+     "est": 4.275091575091575,
+     "ci95": [
+      2.2692222241894053,
+      6.2643417278526465
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1788,
+    "genes": 850,
+    "wrong": 419,
+    "wrong, genes": 291,
+    "reported": {
+     "est": 12.719787402140344,
+     "ci95": [
+      10.720000882493668,
+      14.83098024094698
+     ]
+    },
+    "true": {
+     "est": 10.495137542196364,
+     "ci95": [
+      8.436462414256138,
+      12.654590483051102
+     ]
+    },
+    "overstatement": {
+     "est": 2.2246498599439803,
+     "ci95": [
+      0.5920839791916247,
+      3.795782463944479
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 10.309278350515465,
+     "ci95": [
+      6.411736111111113,
+      14.046862840853146
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 2.86368843069874,
+     "ci95": [
+      -0.0006038647342993948,
+      5.91791604197901
+     ]
+    },
+    "right calls: gain": {
+     "est": 13.749563257255566,
+     "ci95": [
+      11.29255600145085,
+      16.276404443378343
+     ]
+    }
+   }
+  },
+  "European ancestry only (EPIC, MESA European, ARIC European)": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1675,
+    "genes": 803,
+    "wrong": 441,
+    "wrong, genes": 282,
+    "reported": {
+     "est": 6.284024194983099,
+     "ci95": [
+      4.526658485363842,
+      8.131418607805825
+     ]
+    },
+    "true": {
+     "est": 1.8257427504002848,
+     "ci95": [
+      0.37515393344013104,
+      3.428656129608613
+     ]
+    },
+    "overstatement": {
+     "est": 4.458281444582814,
+     "ci95": [
+      2.9552603281141145,
+      6.014338003820213
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 9.68676122931442,
+     "ci95": [
+      6.24425667828107,
+      13.172199299824953
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -4.48581560283688,
+     "ci95": [
+      -6.884246025776039,
+      -2.09747089019657
+     ]
+    },
+    "right calls: gain": {
+     "est": 4.991928974979822,
+     "ci95": [
+      3.0172356839063523,
+      7.136793379739125
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1675,
+    "genes": 803,
+    "wrong": 441,
+    "wrong, genes": 282,
+    "reported": {
+     "est": 11.101919389590622,
+     "ci95": [
+      9.105373166224846,
+      13.245078518707425
+     ]
+    },
+    "true": {
+     "est": 6.425705192828481,
+     "ci95": [
+      4.707439704776797,
+      8.398454323454322
+     ]
+    },
+    "overstatement": {
+     "est": 4.676214196762141,
+     "ci95": [
+      3.2466109560896252,
+      6.20332679278952
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 13.717494089834515,
+     "ci95": [
+      10.28618108762218,
+      17.52362596553773
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -1.2706855791962175,
+     "ci95": [
+      -3.7389746773234007,
+      1.3108696079201696
+     ]
+    },
+    "right calls: gain": {
+     "est": 10.405098197471078,
+     "ci95": [
+      8.05790170526479,
+      12.999512407657278
+     ]
+    }
+   }
+  },
+  "genes never measured in UKB-PPP": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 539,
+    "genes": 273,
+    "wrong": 179,
+    "wrong, genes": 117,
+    "reported": {
+     "est": 4.026251526251525,
+     "ci95": [
+      0.8149879092261907,
+      7.341485507246376
+     ]
+    },
+    "true": {
+     "est": 0.7743182743182744,
+     "ci95": [
+      -1.9947947163936415,
+      3.456944680476091
+     ]
+    },
+    "overstatement": {
+     "est": 3.251933251933251,
+     "ci95": [
+      0.1514750681417347,
+      6.709766473125249
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.296296296296296,
+     "ci95": [
+      1.031701444622793,
+      12.70458906299968
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -1.1396011396011394,
+     "ci95": [
+      -4.9679854740061185,
+      2.546382669983415
+     ]
+    },
+    "right calls: gain": {
+     "est": 1.9214162348877373,
+     "ci95": [
+      -1.5097458068850487,
+      5.504628720432919
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 539,
+    "genes": 273,
+    "wrong": 179,
+    "wrong, genes": 117,
+    "reported": {
+     "est": 11.057183557183556,
+     "ci95": [
+      7.648251154878379,
+      14.964676959675897
+     ]
+    },
+    "true": {
+     "est": 7.430809930809931,
+     "ci95": [
+      4.260718027004538,
+      10.992401493890169
+     ]
+    },
+    "overstatement": {
+     "est": 3.626373626373625,
+     "ci95": [
+      0.26837978597586054,
+      7.271533792286623
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 10.569800569800568,
+     "ci95": [
+      4.71952353469283,
+      17.76673016584491
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 2.2792022792022792,
+     "ci95": [
+      -2.150717645929339,
+      7.080350945688
+     ]
+    },
+    "right calls: gain": {
+     "est": 10.617443868739205,
+     "ci95": [
+      6.694906806693158,
+      15.012523521505376
+     ]
+    }
+   }
+  },
+  "genes measured in UKB-PPP": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1685,
+    "genes": 710,
+    "wrong": 450,
+    "wrong, genes": 280,
+    "reported": {
+     "est": 5.167113793874357,
+     "ci95": [
+      3.1619034966573136,
+      7.162539887375151
+     ]
+    },
+    "true": {
+     "est": 1.4826738207019898,
+     "ci95": [
+      -0.20959773843221358,
+      3.303531010847883
+     ]
+    },
+    "overstatement": {
+     "est": 3.684439973172367,
+     "ci95": [
+      1.5649080666811868,
+      5.737688189364186
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 7.696428571428569,
+     "ci95": [
+      3.660333682739343,
+      11.673232995420104
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.732142857142857,
+     "ci95": [
+      -5.502912064699137,
+      0.18944836293974132
+     ]
+    },
+    "right calls: gain": {
+     "est": 4.321566464423607,
+     "ci95": [
+      2.210633397783003,
+      6.483548187783731
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1685,
+    "genes": 710,
+    "wrong": 450,
+    "wrong, genes": 280,
+    "reported": {
+     "est": 11.743452165987375,
+     "ci95": [
+      9.665776379897043,
+      13.975345854647097
+     ]
+    },
+    "true": {
+     "est": 8.03788543225163,
+     "ci95": [
+      5.92358720693278,
+      10.32929511681318
+     ]
+    },
+    "overstatement": {
+     "est": 3.705566733735745,
+     "ci95": [
+      1.8918654455683273,
+      5.469149481231581
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 11.273809523809524,
+     "ci95": [
+      7.620040987513107,
+      15.067614489489486
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.8928571428571429,
+     "ci95": [
+      -1.8547131748826289,
+      3.7891824287280675
+     ]
+    },
+    "right calls: gain": {
+     "est": 12.242587956873672,
+     "ci95": [
+      9.67183099386047,
+      15.056446493343458
+     ]
+    }
+   }
+  },
+  "full credible sets only (without ARIC)": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1141,
+    "genes": 621,
+    "wrong": 302,
+    "wrong, genes": 231,
+    "reported": {
+     "est": 4.707461084272678,
+     "ci95": [
+      2.6869082328194476,
+      6.663755729564553
+     ]
+    },
+    "true": {
+     "est": 1.6076221148684917,
+     "ci95": [
+      -0.4434585866235121,
+      3.554920554980975
+     ]
+    },
+    "overstatement": {
+     "est": 3.0998389694041864,
+     "ci95": [
+      0.8017453640496583,
+      5.389249382276339
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.854256854256855,
+     "ci95": [
+      2.5000000000000004,
+      11.1765727124183
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.9942279942279946,
+     "ci95": [
+      -6.844225124818479,
+      0.7917162698412692
+     ]
+    },
+    "right calls: gain": {
+     "est": 4.053362573099415,
+     "ci95": [
+      1.8668668918281537,
+      6.28362659318193
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1141,
+    "genes": 621,
+    "wrong": 302,
+    "wrong, genes": 231,
+    "reported": {
+     "est": 10.222758990874933,
+     "ci95": [
+      8.2077862394958,
+      12.396916240237005
+     ]
+    },
+    "true": {
+     "est": 7.4315619967793864,
+     "ci95": [
+      5.277266033290372,
+      9.689948297152577
+     ]
+    },
+    "overstatement": {
+     "est": 2.7911969940955466,
+     "ci95": [
+      0.6720253563828784,
+      4.871438230464597
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 8.766233766233766,
+     "ci95": [
+      4.602390227480403,
+      13.10499551971326
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.3246753246753247,
+     "ci95": [
+      -3.12052588105727,
+      4.003036840646009
+     ]
+    },
+    "right calls: gain": {
+     "est": 11.418128654970761,
+     "ci95": [
+      8.8300935925126,
+      14.127386468659399
+     ]
+    }
+   }
+  },
+  "best variant above 0.5": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1653,
+    "genes": 797,
+    "wrong": 454,
+    "wrong, genes": 292,
+    "reported": {
+     "est": 3.7012308059986867,
+     "ci95": [
+      1.8077342047930285,
+      5.646105742906444
+     ]
+    },
+    "true": {
+     "est": 0.734550198163749,
+     "ci95": [
+      -0.9416283984374488,
+      2.453630262139886
+     ]
+    },
+    "overstatement": {
+     "est": 2.9666806078349377,
+     "ci95": [
+      1.1001209734163666,
+      4.841378086898565
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.438356164383562,
+     "ci95": [
+      2.614312161544986,
+      10.426827144885104
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -1.8036529680365296,
+     "ci95": [
+      -4.508846172303559,
+      0.9431368679706372
+     ]
+    },
+    "right calls: gain": {
+     "est": 2.374643874643875,
+     "ci95": [
+      0.39532638860958047,
+      4.321290666957564
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1653,
+    "genes": 797,
+    "wrong": 454,
+    "wrong, genes": 292,
+    "reported": {
+     "est": 12.267834284772805,
+     "ci95": [
+      10.256222963767152,
+      14.480535606813339
+     ]
+    },
+    "true": {
+     "est": 9.239812536550303,
+     "ci95": [
+      7.132966390285429,
+      11.562478729243855
+     ]
+    },
+    "overstatement": {
+     "est": 3.0280217482225016,
+     "ci95": [
+      1.3752095443363161,
+      4.741482776509771
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 11.141552511415524,
+     "ci95": [
+      7.3321678120099625,
+      15.568270692360496
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 2.186073059360731,
+     "ci95": [
+      -0.5246392184594431,
+      5.258882575757574
+     ]
+    },
+    "right calls: gain": {
+     "est": 12.776427276427277,
+     "ci95": [
+      10.32161329388707,
+      15.376836349870693
+     ]
+    }
+   }
+  },
+  "nearest gene is the true one": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1667,
+    "genes": 772,
+    "wrong": 283,
+    "wrong, genes": 199,
+    "reported": {
+     "est": 1.831205280039477,
+     "ci95": [
+      0.17523572229083753,
+      3.5588112230182167
+     ]
+    },
+    "true": {
+     "est": -1.2788366641993585,
+     "ci95": [
+      -2.828694005430432,
+      0.23186941480803014
+     ]
+    },
+    "overstatement": {
+     "est": 3.1100419442388354,
+     "ci95": [
+      1.543004985579322,
+      4.738961265590426
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.700167504187604,
+     "ci95": [
+      3.456433939044826,
+      10.159861033454478
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -7.2445561139028465,
+     "ci95": [
+      -10.854857819905215,
+      -3.6323529411764732
+     ]
+    },
+    "right calls: gain": {
+     "est": 0.4990551776266061,
+     "ci95": [
+      -1.2000207180160742,
+      2.203620313616365
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1667,
+    "genes": 772,
+    "wrong": 283,
+    "wrong, genes": 199,
+    "reported": {
+     "est": 9.759077637963651,
+     "ci95": [
+      7.70836912254878,
+      11.88414399485013
+     ]
+    },
+    "true": {
+     "est": 8.403291800312527,
+     "ci95": [
+      6.445491613186088,
+      10.494350475998495
+     ]
+    },
+    "overstatement": {
+     "est": 1.3557858376511245,
+     "ci95": [
+      0.01269791574801021,
+      2.7001610287122353
+     ]
+    },
+    "word": "replicates in sign, at less than half the size",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.700167504187604,
+     "ci95": [
+      3.456433939044826,
+      10.159861033454478
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.172529313232831,
+     "ci95": [
+      -2.3817077592458307,
+      5.121867961711708
+     ]
+    },
+    "right calls: gain": {
+     "est": 10.396006550768455,
+     "ci95": [
+      8.083372579290765,
+      12.770191520708025
+     ]
+    }
+   }
+  },
+  "nearest gene is not the true one": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 557,
+    "genes": 366,
+    "wrong": 346,
+    "wrong, genes": 244,
+    "reported": {
+     "est": 12.668488160291437,
+     "ci95": [
+      8.57641834163132,
+      16.684716885592586
+     ]
+    },
+    "true": {
+     "est": 8.251366120218579,
+     "ci95": [
+      5.256172839506172,
+      11.508830409356722
+     ]
+    },
+    "overstatement": {
+     "est": 4.417122040072858,
+     "ci95": [
+      0.04425160697888053,
+      8.538571428571432
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 7.855191256830601,
+     "ci95": [
+      2.582133657401637,
+      13.137868536742761
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.0724043715846996,
+     "ci95": [
+      -1.4988455641135359,
+      3.8333879184861708
+     ]
+    },
+    "right calls: gain": {
+     "est": 19.6969696969697,
+     "ci95": [
+      13.693870091896406,
+      26.107421041399913
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 557,
+    "genes": 366,
+    "wrong": 346,
+    "wrong, genes": 244,
+    "reported": {
+     "est": 17.185792349726775,
+     "ci95": [
+      13.406818650997453,
+      21.060205754494547
+     ]
+    },
+    "true": {
+     "est": 8.251366120218579,
+     "ci95": [
+      5.256172839506172,
+      11.508830409356722
+     ]
+    },
+    "overstatement": {
+     "est": 8.934426229508196,
+     "ci95": [
+      4.874266167976518,
+      12.963475866537083
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 14.938524590163935,
+     "ci95": [
+      10.058822738289392,
+      19.976906342960202
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.0724043715846996,
+     "ci95": [
+      -1.4988455641135359,
+      3.8333879184861708
+     ]
+    },
+    "right calls: gain": {
+     "est": 19.6969696969697,
+     "ci95": [
+      13.693870091896406,
+      26.107421041399913
+     ]
+    }
+   }
+  },
+  "study EPIC": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 434,
+    "genes": 362,
+    "wrong": 92,
+    "wrong, genes": 89,
+    "reported": {
+     "est": 6.721915285451196,
+     "ci95": [
+      3.9434669239929376,
+      9.688259201643952
+     ]
+    },
+    "true": {
+     "est": 2.7163904235727436,
+     "ci95": [
+      0.0,
+      5.52561247483556
+     ]
+    },
+    "overstatement": {
+     "est": 4.0055248618784525,
+     "ci95": [
+      1.6482387475538156,
+      6.742047792372205
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 9.55056179775281,
+     "ci95": [
+      3.157072368421053,
+      16.666666666666668
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -6.179775280898877,
+     "ci95": [
+      -12.162595287595286,
+      -0.6097560975609756
+     ]
+    },
+    "right calls: gain": {
+     "est": 5.751173708920187,
+     "ci95": [
+      2.7243433852140084,
+      9.010910401689612
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 434,
+    "genes": 362,
+    "wrong": 92,
+    "wrong, genes": 89,
+    "reported": {
+     "est": 10.819521178637201,
+     "ci95": [
+      7.65765765765766,
+      14.113007935057418
+     ]
+    },
+    "true": {
+     "est": 6.813996316758748,
+     "ci95": [
+      3.6251842299189385,
+      10.122699386503067
+     ]
+    },
+    "overstatement": {
+     "est": 4.005524861878453,
+     "ci95": [
+      1.630390525421329,
+      6.638662613268222
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 12.359550561797754,
+     "ci95": [
+      6.25,
+      19.231770833333318
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -3.932584269662921,
+     "ci95": [
+      -10.204355935922756,
+      1.9811981198119666
+     ]
+    },
+    "right calls: gain": {
+     "est": 10.62206572769953,
+     "ci95": [
+      6.984904188948305,
+      14.50536112896426
+     ]
+    }
+   }
+  },
+  "study MESA_ALL": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 707,
+    "genes": 541,
+    "wrong": 210,
+    "wrong, genes": 189,
+    "reported": {
+     "est": 3.48120764017252,
+     "ci95": [
+      1.2798066881037773,
+      5.718954248366014
+     ]
+    },
+    "true": {
+     "est": 0.7393715341959333,
+     "ci95": [
+      -1.372965793735435,
+      2.9518297495737906
+     ]
+    },
+    "overstatement": {
+     "est": 2.741836105976587,
+     "ci95": [
+      0.26500598276216836,
+      5.228168952653643
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.613756613756614,
+     "ci95": [
+      1.5425084175084178,
+      11.956521739130437
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -1.9400352733686068,
+     "ci95": [
+      -6.122500204901239,
+      2.4729748221127466
+     ]
+    },
+    "right calls: gain": {
+     "est": 2.4111675126903553,
+     "ci95": [
+      0.04166406899418129,
+      4.773684382879783
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 707,
+    "genes": 541,
+    "wrong": 210,
+    "wrong, genes": 189,
+    "reported": {
+     "est": 10.227972889710413,
+     "ci95": [
+      7.831194342587741,
+      12.711428202933556
+     ]
+    },
+    "true": {
+     "est": 7.917436845348122,
+     "ci95": [
+      5.511739461678028,
+      10.382586793976198
+     ]
+    },
+    "overstatement": {
+     "est": 2.3105360443622915,
+     "ci95": [
+      0.08602211602027934,
+      4.634170394958386
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 8.641975308641975,
+     "ci95": [
+      3.858469117089806,
+      13.871714432848842
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.4991181657848323,
+     "ci95": [
+      -2.5478519433251017,
+      5.477400195355576
+     ]
+    },
+    "right calls: gain": {
+     "est": 11.294416243654823,
+     "ci95": [
+      8.332840819542946,
+      14.25606353389827
+     ]
+    }
+   }
+  },
+  "study ARIC_EA": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 757,
+    "genes": 485,
+    "wrong": 246,
+    "wrong, genes": 177,
+    "reported": {
+     "est": 5.625429553264604,
+     "ci95": [
+      3.095088264138607,
+      8.114649787347153
+     ]
+    },
+    "true": {
+     "est": 1.0034364261168387,
+     "ci95": [
+      -1.1624604406720602,
+      3.142636241615491
+     ]
+    },
+    "overstatement": {
+     "est": 4.621993127147766,
+     "ci95": [
+      2.3231628391913044,
+      6.971380528186438
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 8.88888888888889,
+     "ci95": [
+      3.906102341065292,
+      13.785475144232205
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -3.709981167608287,
+     "ci95": [
+      -6.810239491691104,
+      -0.5445592651475021
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.8424591738712772,
+     "ci95": [
+      1.0018585493269037,
+      6.565690876152831
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 757,
+    "genes": 485,
+    "wrong": 246,
+    "wrong, genes": 177,
+    "reported": {
+     "est": 13.072164948453608,
+     "ci95": [
+      10.231118312026513,
+      16.054733068002474
+     ]
+    },
+    "true": {
+     "est": 7.890034364261169,
+     "ci95": [
+      5.229944573892661,
+      10.608112218057471
+     ]
+    },
+    "overstatement": {
+     "est": 5.182130584192439,
+     "ci95": [
+      2.9432972990058923,
+      7.531575130052022
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 14.858757062146893,
+     "ci95": [
+      9.903409789693763,
+      20.000000000000004
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.2824858757062147,
+     "ci95": [
+      -2.9350376380877896,
+      3.8155079333728326
+     ]
+    },
+    "right calls: gain": {
+     "est": 12.324687800192123,
+     "ci95": [
+      9.031832168995344,
+      15.94555663186596
+     ]
+    }
+   }
+  },
+  "study ARIC_AA": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 326,
+    "genes": 269,
+    "wrong": 81,
+    "wrong, genes": 73,
+    "reported": {
+     "est": 2.323420074349442,
+     "ci95": [
+      -1.2967836257309941,
+      6.122500204901237
+     ]
+    },
+    "true": {
+     "est": 0.6505576208178439,
+     "ci95": [
+      -2.1875570255474455,
+      3.41796875
+     ]
+    },
+    "overstatement": {
+     "est": 1.6728624535315983,
+     "ci95": [
+      -1.136471655720705,
+      4.850880489638139
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.164383561643835,
+     "ci95": [
+      -1.9237012987012985,
+      15.441510695187164
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.0,
+     "ci95": [
+      -3.7974683544303796,
+      3.897385509227597
+     ]
+    },
+    "right calls: gain": {
+     "est": 0.8495145631067961,
+     "ci95": [
+      -2.6539148682755296,
+      4.2714381492957
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 326,
+    "genes": 269,
+    "wrong": 81,
+    "wrong, genes": 73,
+    "reported": {
+     "est": 15.33457249070632,
+     "ci95": [
+      11.175127128666036,
+      19.981877323420065
+     ]
+    },
+    "true": {
+     "est": 12.360594795539033,
+     "ci95": [
+      8.637700719822814,
+      16.72732399179767
+     ]
+    },
+    "overstatement": {
+     "est": 2.973977695167287,
+     "ci95": [
+      0.4950495049504989,
+      5.833943514644344
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 13.698630136986301,
+     "ci95": [
+      5.999253731343284,
+      22.78617752773869
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 2.73972602739726,
+     "ci95": [
+      0.0,
+      7.2470355731225204
+     ]
+    },
+    "right calls: gain": {
+     "est": 15.412621359223301,
+     "ci95": [
+      10.81081081081081,
+      20.652301490100015
+     ]
+    }
+   }
+  },
+  "study MESA_EUR": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 484,
+    "genes": 405,
+    "wrong": 103,
+    "wrong, genes": 97,
+    "reported": {
+     "est": 5.843621399176954,
+     "ci95": [
+      3.2755742521367517,
+      8.673993266082121
+     ]
+    },
+    "true": {
+     "est": 2.7160493827160495,
+     "ci95": [
+      0.07102471949509151,
+      5.456614235337787
+     ]
+    },
+    "overstatement": {
+     "est": 3.127572016460905,
+     "ci95": [
+      0.9523809523809534,
+      5.74090038314176
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 8.762886597938145,
+     "ci95": [
+      2.8030893042575284,
+      15.340909090909093
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -5.670103092783505,
+     "ci95": [
+      -11.688311688311686,
+      -0.5616416978776553
+     ]
+    },
+    "right calls: gain": {
+     "est": 5.108359133126935,
+     "ci95": [
+      2.2723327020202024,
+      8.20458314904909
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 484,
+    "genes": 405,
+    "wrong": 103,
+    "wrong, genes": 97,
+    "reported": {
+     "est": 9.732510288065845,
+     "ci95": [
+      6.7928519537081335,
+      12.986166560204406
+     ]
+    },
+    "true": {
+     "est": 5.987654320987654,
+     "ci95": [
+      2.9761564236678653,
+      9.235954675877574
+     ]
+    },
+    "overstatement": {
+     "est": 3.7448559670781902,
+     "ci95": [
+      1.5366430260047288,
+      6.35367558659444
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 11.34020618556701,
+     "ci95": [
+      5.4945054945054945,
+      18.181818181818183
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -5.670103092783505,
+     "ci95": [
+      -11.688311688311686,
+      -0.5616416978776553
+     ]
+    },
+    "right calls: gain": {
+     "est": 9.210526315789474,
+     "ci95": [
+      5.902700958702065,
+      12.859497268139098
+     ]
+    }
+   }
+  },
+  "study MESA_AFR": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 264,
+    "genes": 236,
+    "wrong": 53,
+    "wrong, genes": 50,
+    "reported": {
+     "est": 2.1186440677966103,
+     "ci95": [
+      -0.9346891316747838,
+      5.357360627177699
+     ]
+    },
+    "true": {
+     "est": 1.271186440677966,
+     "ci95": [
+      -1.8869711263579192,
+      4.484304932735426
+     ]
+    },
+    "overstatement": {
+     "est": 0.8474576271186443,
+     "ci95": [
+      -2.450980392156863,
+      4.16754201680671
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 2.0,
+     "ci95": [
+      -6.780624036979969,
+      11.11111111111111
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.0,
+     "ci95": [
+      -11.11111111111111,
+      6.666666666666667
+     ]
+    },
+    "right calls: gain": {
+     "est": 2.0833333333333335,
+     "ci95": [
+      -1.0257731958762886,
+      5.4730160174736024
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 264,
+    "genes": 236,
+    "wrong": 53,
+    "wrong, genes": 50,
+    "reported": {
+     "est": 5.084745762711864,
+     "ci95": [
+      1.4644351464435146,
+      8.91488951075943
+     ]
+    },
+    "true": {
+     "est": 3.8135593220338984,
+     "ci95": [
+      0.5998221343873518,
+      7.339495048784041
+     ]
+    },
+    "overstatement": {
+     "est": 1.2711864406779658,
+     "ci95": [
+      -2.1188694554633964,
+      4.7008547008547
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 4.0,
+     "ci95": [
+      -5.555555555555556,
+      13.636363636363637
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.0,
+     "ci95": [
+      -11.11111111111111,
+      6.666666666666667
+     ]
+    },
+    "right calls: gain": {
+     "est": 5.208333333333333,
+     "ci95": [
+      1.6990291262135921,
+      9.171597633136095
+     ]
+    }
+   }
+  },
+  "study MESA_HIS": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 274,
+    "genes": 250,
+    "wrong": 52,
+    "wrong, genes": 51,
+    "reported": {
+     "est": 6.6,
+     "ci95": [
+      3.5864258867239815,
+      10.0
+     ]
+    },
+    "true": {
+     "est": 6.2,
+     "ci95": [
+      3.294573643410853,
+      9.41182623677086
+     ]
+    },
+    "overstatement": {
+     "est": 0.39999999999999947,
+     "ci95": [
+      -0.8298755186721972,
+      1.8605952794168696
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 0.0,
+     "ci95": [
+      -5.555555555555555,
+      5.555555555555555
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -1.9607843137254901,
+     "ci95": [
+      -6.820141065830722,
+      0.0
+     ]
+    },
+    "right calls: gain": {
+     "est": 8.333333333333334,
+     "ci95": [
+      4.947765261627907,
+      12.368421052631579
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 274,
+    "genes": 250,
+    "wrong": 52,
+    "wrong, genes": 51,
+    "reported": {
+     "est": 11.2,
+     "ci95": [
+      7.4595208875976775,
+      15.52524387712744
+     ]
+    },
+    "true": {
+     "est": 11.2,
+     "ci95": [
+      7.488727926503256,
+      15.481269125085866
+     ]
+    },
+    "overstatement": {
+     "est": 0.0,
+     "ci95": [
+      -1.9230769230769251,
+      1.9158930150309437
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 1.9607843137254901,
+     "ci95": [
+      -4.4444444444444455,
+      8.928571428571429
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.9607843137254901,
+     "ci95": [
+      -4.545454545454547,
+      8.928571428571429
+     ]
+    },
+    "right calls: gain": {
+     "est": 13.480392156862745,
+     "ci95": [
+      9.068627450980392,
+      18.556892416045727
+     ]
+    }
+   }
+  },
+  "study MESA_CHN": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 169,
+    "genes": 162,
+    "wrong": 31,
+    "wrong, genes": 31,
+    "reported": {
+     "est": 6.172839506172839,
+     "ci95": [
+      2.739538887641291,
+      10.303030303030303
+     ]
+    },
+    "true": {
+     "est": 3.7037037037037037,
+     "ci95": [
+      0.0,
+      7.926829268292685
+     ]
+    },
+    "overstatement": {
+     "est": 2.4691358024691357,
+     "ci95": [
+      0.0,
+      6.451612903225807
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.451612903225806,
+     "ci95": [
+      0.0,
+      17.24137931034483
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -6.451612903225806,
+     "ci95": [
+      -17.24137931034483,
+      0.0
+     ]
+    },
+    "right calls: gain": {
+     "est": 6.0606060606060606,
+     "ci95": [
+      2.2900763358778624,
+      10.687022900763358
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 169,
+    "genes": 162,
+    "wrong": 31,
+    "wrong, genes": 31,
+    "reported": {
+     "est": 7.613168724279835,
+     "ci95": [
+      3.8214961757859456,
+      12.121212121212121
+     ]
+    },
+    "true": {
+     "est": 5.761316872427983,
+     "ci95": [
+      2.007831325301205,
+      10.136904070330345
+     ]
+    },
+    "overstatement": {
+     "est": 1.851851851851852,
+     "ci95": [
+      0.0,
+      5.095541401273888
+     ]
+    },
+    "word": "undecided",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.451612903225806,
+     "ci95": [
+      0.0,
+      17.24137931034483
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -3.225806451612903,
+     "ci95": [
+      -10.81081081081081,
+      0.0
+     ]
+    },
+    "right calls: gain": {
+     "est": 7.828282828282828,
+     "ci95": [
+      3.6452672101449273,
+      13.105413105413104
+     ]
+    }
+   }
+  },
+  "study UKB_INSAMPLE": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1889,
+    "genes": 1121,
+    "wrong": 716,
+    "wrong, genes": 539,
+    "reported": {
+     "est": 5.440083258994945,
+     "ci95": [
+      3.9636016386258994,
+      6.965401589501796
+     ]
+    },
+    "true": {
+     "est": 1.1150758251561106,
+     "ci95": [
+      -0.2365766199897953,
+      2.527309991655329
+     ]
+    },
+    "overstatement": {
+     "est": 4.3250074338388345,
+     "ci95": [
+      2.7907703387218645,
+      5.8999819853229365
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 8.803339517625234,
+     "ci95": [
+      6.158886777383347,
+      11.617281555870024
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -3.2312925170068025,
+     "ci95": [
+      -5.3059846381518625,
+      -1.2463700392794257
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.939779474130619,
+     "ci95": [
+      2.2524602140381766,
+      5.627564169328329
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1889,
+    "genes": 1121,
+    "wrong": 716,
+    "wrong, genes": 539,
+    "reported": {
+     "est": 9.13937385837475,
+     "ci95": [
+      7.426384563614172,
+      10.88591021767746
+     ]
+    },
+    "true": {
+     "est": 5.296716367189159,
+     "ci95": [
+      3.789908411338348,
+      6.79499893707483
+     ]
+    },
+    "overstatement": {
+     "est": 3.842657491185591,
+     "ci95": [
+      2.4452491637851215,
+      5.29470590141479
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 9.901051329622756,
+     "ci95": [
+      7.2806381354409915,
+      12.627614002261241
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -0.7884972170686456,
+     "ci95": [
+      -2.6169620849644777,
+      0.9670730179266585
+     ]
+    },
+    "right calls: gain": {
+     "est": 9.421119592875318,
+     "ci95": [
+      7.413721435006962,
+      11.427860048113208
+     ]
+    }
+   }
+  },
+  "without EPIC": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1790,
+    "genes": 926,
+    "wrong": 537,
+    "wrong, genes": 366,
+    "reported": {
+     "est": 4.252344427830389,
+     "ci95": [
+      2.388961149997043,
+      6.152860924157981
+     ]
+    },
+    "true": {
+     "est": 1.1319940558601467,
+     "ci95": [
+      -0.29898158736741426,
+      2.559139137165556
+     ]
+    },
+    "overstatement": {
+     "est": 3.1203503719702423,
+     "ci95": [
+      1.3443785497131169,
+      4.885324318387795
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 7.021857923497268,
+     "ci95": [
+      3.225058070767959,
+      10.905504214677904
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -1.5619307832422586,
+     "ci95": [
+      -3.8845132128971906,
+      0.7672063348993007
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.1435319066898013,
+     "ci95": [
+      1.1523174029351353,
+      5.116085764155048
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1790,
+    "genes": 926,
+    "wrong": 537,
+    "wrong, genes": 366,
+    "reported": {
+     "est": 11.857223949556563,
+     "ci95": [
+      9.912474108838433,
+      13.883540412170586
+     ]
+    },
+    "true": {
+     "est": 8.480694071946772,
+     "ci95": [
+      6.691083921761816,
+      10.395996227518275
+     ]
+    },
+    "overstatement": {
+     "est": 3.3765298776097907,
+     "ci95": [
+      1.718070730363871,
+      5.064946853257026
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 11.297814207650273,
+     "ci95": [
+      7.585472971123955,
+      15.096025411824796
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 1.9626593806921673,
+     "ci95": [
+      -0.47229058721934364,
+      4.4492245239544355
+     ]
+    },
+    "right calls: gain": {
+     "est": 12.204839020628494,
+     "ci95": [
+      9.844798191177176,
+      14.64193229305592
+     ]
+    }
+   }
+  },
+  "without MESA_ALL": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1517,
+    "genes": 793,
+    "wrong": 419,
+    "wrong, genes": 282,
+    "reported": {
+     "est": 5.205818771392542,
+     "ci95": [
+      3.188298437064885,
+      7.237794073425664
+     ]
+    },
+    "true": {
+     "est": 1.1064072539482375,
+     "ci95": [
+      -0.5198563800520207,
+      2.777024664304364
+     ]
+    },
+    "overstatement": {
+     "est": 4.099411517444304,
+     "ci95": [
+      2.311502369583007,
+      5.955535549094752
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 8.427895981087472,
+     "ci95": [
+      4.393740031897926,
+      12.570776347644426
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -3.24468085106383,
+     "ci95": [
+      -5.725576169234928,
+      -0.6358659549228948
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.6272004542873373,
+     "ci95": [
+      1.4948163603829525,
+      5.738077999146795
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1517,
+    "genes": 793,
+    "wrong": 419,
+    "wrong, genes": 282,
+    "reported": {
+     "est": 12.15952080706179,
+     "ci95": [
+      9.967356633200374,
+      14.462916489704437
+     ]
+    },
+    "true": {
+     "est": 7.6744430432955015,
+     "ci95": [
+      5.586604002460575,
+      9.869715467192101
+     ]
+    },
+    "overstatement": {
+     "est": 4.485077763766289,
+     "ci95": [
+      2.7648515046323636,
+      6.231644357247544
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 13.563829787234043,
+     "ci95": [
+      9.535439299293861,
+      18.05886281341805
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.11820330969267148,
+     "ci95": [
+      -2.6910738031914905,
+      3.176033191840585
+     ]
+    },
+    "right calls: gain": {
+     "est": 11.574795165084772,
+     "ci95": [
+      9.004906757386115,
+      14.21858836831451
+     ]
+    }
+   }
+  },
+  "without ARIC_EA": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1467,
+    "genes": 774,
+    "wrong": 383,
+    "wrong, genes": 286,
+    "reported": {
+     "est": 4.21362946556745,
+     "ci95": [
+      2.27473998407952,
+      6.178132920634471
+     ]
+    },
+    "true": {
+     "est": 1.2205200771092244,
+     "ci95": [
+      -0.5280363721817288,
+      2.8475864181280914
+     ]
+    },
+    "overstatement": {
+     "est": 2.993109388458226,
+     "ci95": [
+      0.9587949810606058,
+      5.132305473011643
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 6.876456876456877,
+     "ci95": [
+      2.9411764705882355,
+      11.217979896238653
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.36013986013986,
+     "ci95": [
+      -5.483926971326165,
+      0.7168985873919455
+     ]
+    },
+    "right calls: gain": {
+     "est": 3.232412306486381,
+     "ci95": [
+      1.293119687190093,
+      5.063868995712517
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1467,
+    "genes": 774,
+    "wrong": 383,
+    "wrong, genes": 286,
+    "reported": {
+     "est": 11.458205159755549,
+     "ci95": [
+      9.45163766215123,
+      13.594173009351879
+     ]
+    },
+    "true": {
+     "est": 8.303597063286988,
+     "ci95": [
+      6.38254793618267,
+      10.290983296218267
+     ]
+    },
+    "overstatement": {
+     "est": 3.1546080964685608,
+     "ci95": [
+      1.3907833598274393,
+      5.032848375358754
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 10.168997668997667,
+     "ci95": [
+      6.410201149425288,
+      14.360151775066955
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.844988344988345,
+     "ci95": [
+      -2.0155000911387133,
+      3.875526885395303
+     ]
+    },
+    "right calls: gain": {
+     "est": 12.076229668822261,
+     "ci95": [
+      9.678375250619174,
+      14.501093774145593
+     ]
+    }
+   }
+  },
+  "without ARIC_AA": {
+   "silence filled by the nearest gene (fixed in advance)": {
+    "single calls": 1898,
+    "genes": 917,
+    "wrong": 548,
+    "wrong, genes": 365,
+    "reported": {
+     "est": 5.204683538925633,
+     "ci95": [
+      3.3971005829939953,
+      7.033152178169215
+     ]
+    },
+    "true": {
+     "est": 1.3533567486675446,
+     "ci95": [
+      -0.07908496606268448,
+      2.828036509752392
+     ]
+    },
+    "overstatement": {
+     "est": 3.8513267902580886,
+     "ci95": [
+      2.084767637558659,
+      5.62355106131449
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 7.6757990867579915,
+     "ci95": [
+      4.265575531433742,
+      11.288111515734505
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": -2.8036529680365296,
+     "ci95": [
+      -5.369346739512177,
+      -0.2920710561839612
+     ]
+    },
+    "right calls: gain": {
+     "est": 4.058719898356812,
+     "ci95": [
+      2.1281398354516914,
+      5.973666478880453
+     ]
+    }
+   },
+   "silence earns nothing": {
+    "single calls": 1898,
+    "genes": 917,
+    "wrong": 548,
+    "wrong, genes": 365,
+    "reported": {
+     "est": 11.036864202076853,
+     "ci95": [
+      9.179570261885704,
+      12.928475360810285
+     ]
+    },
+    "true": {
+     "est": 7.232792955257513,
+     "ci95": [
+      5.52095522641582,
+      9.013014513865105
+     ]
+    },
+    "overstatement": {
+     "est": 3.8040712468193396,
+     "ci95": [
+      2.1121730782536496,
+      5.412287018217611
+     ]
+    },
+    "word": "replicates",
+    "wrong calls: gain on the label built from the call": {
+     "est": 10.968036529680365,
+     "ci95": [
+      7.611077844311379,
+      14.316462862318838
+     ]
+    },
+    "wrong calls: gain by the true gene": {
+     "est": 0.8904109589041096,
+     "ci95": [
+      -1.7209705845654748,
+      3.575433537282903
+     ]
+    },
+    "right calls: gain": {
+     "est": 11.335234776989692,
+     "ci95": [
+      9.113774344824703,
+      13.701141389551939
+     ]
+    }
+   }
+  }
+ },
+ "mislabelled truth": {
+  "0% of wrong calls were right": {
+   "est": 3.564323660966591,
+   "ci95": [
+    1.8147888984653693,
+    5.312004535711645
+   ]
+  },
+  "5% of wrong calls were right": {
+   "est": 3.444446462884917,
+   "ci95": [
+    1.769055730579874,
+    5.106378576399494
+   ]
+  },
+  "10% of wrong calls were right": {
+   "est": 3.238737102165383,
+   "ci95": [
+    1.6568818896735196,
+    4.825228527817295
+   ]
+  },
+  "15% of wrong calls were right": {
+   "est": 3.0523563274071916,
+   "ci95": [
+    1.5917478201598105,
+    4.509540923683998
+   ]
+  },
+  "20% of wrong calls were right": {
+   "est": 2.870297033699882,
+   "ci95": [
+    1.4558069731725272,
+    4.3070200652988
+   ]
+  },
+  "0% of wrong calls were right, three times as often where followed": {
+   "est": 3.564323660966591,
+   "ci95": [
+    1.8147888984653693,
+    5.312004535711645
+   ]
+  },
+  "5% of wrong calls were right, three times as often where followed": {
+   "est": 3.1625853800319725,
+   "ci95": [
+    1.5394846033554628,
+    4.764738232191756
+   ]
+  },
+  "10% of wrong calls were right, three times as often where followed": {
+   "est": 2.7603041386103433,
+   "ci95": [
+    1.227606604195643,
+    4.245269332082988
+   ]
+  },
+  "15% of wrong calls were right, three times as often where followed": {
+   "est": 2.5710652521435846,
+   "ci95": [
+    1.1505219971966236,
+    3.9608019986449854
+   ]
+  },
+  "20% of wrong calls were right, three times as often where followed": {
+   "est": 2.14922734098726,
+   "ci95": [
+    0.8541863240145898,
+    3.4288397268319466
+   ]
+  }
+ },
+ "rates": {
+  "all four studies": {
+   "single GTEx calls": 2255,
+   "wrong, %": {
+    "est": 33.91859066859067,
+    "ci95": [
+     30.981538580984967,
+     36.56895593677546
+    ]
+   },
+   "nearest gene wrong at the same signals, %": {
+    "est": 28.945440362107032,
+    "ci95": [
+     25.977122945073194,
+     31.923079334252265
+    ]
+   },
+   "loci where both name one gene": 1099,
+   "GTEx wrong, both name one gene: the others name the same wrong gene, %": {
+    "n": 229,
+    "est": 64.19573643410853,
+    "ci95": [
+     57.104640151515156,
+     71.79496233521658
+    ]
+   },
+   "GTEx right, both name one gene: the others name the same gene, %": {
+    "n": 870,
+    "est": 94.72815219948248,
+    "ci95": [
+     92.54855880907711,
+     96.69590360832014
+    ]
+   },
+   "all wrong GTEx calls: the others name the same gene (alone or among several), %": {
+    "n": 660,
+    "est": 43.190008190008186,
+    "ci95": [
+     38.42692175871524,
+     48.14046926120369
+    ]
+   },
+   "all wrong GTEx calls: the same gene as their only one, %": {
+    "n": 660,
+    "est": 22.784602784602782,
+    "ci95": [
+     18.81161154933142,
+     26.99503155649256
+    ]
+   },
+   "wrong if the others agree, %": {
+    "n": 987,
+    "est": 20.245098039215687,
+    "ci95": [
+     17.058728345707216,
+     23.41576516422674
+    ]
+   },
+   "wrong if the others are silent, %": {
+    "n": 692,
+    "est": 43.00699300699301,
+    "ci95": [
+     38.08619649228947,
+     47.57948179271709
+    ]
+   },
+   "wrong if the others name one other gene, %": {
+    "n": 112,
+    "est": 70.2127659574468,
+    "ci95": [
+     61.36305060918462,
+     78.6364739629303
+    ]
+   }
+  },
+  "EPIC": {
+   "single GTEx calls": 436,
+   "wrong, %": {
+    "est": 23.48901098901099,
+    "ci95": [
+     19.604655186005974,
+     27.35078828828829
+    ]
+   },
+   "nearest gene wrong at the same signals, %": {
+    "est": 19.917582417582416,
+    "ci95": [
+     16.153055588432554,
+     23.660817054722447
+    ]
+   },
+   "loci where both name one gene": 218,
+   "GTEx wrong, both name one gene: the others name the same wrong gene, %": {
+    "n": 35,
+    "est": 67.6470588235294,
+    "ci95": [
+     52.63157894736842,
+     82.6086956521739
+    ]
+   },
+   "GTEx right, both name one gene: the others name the same gene, %": {
+    "n": 183,
+    "est": 94.68302658486708,
+    "ci95": [
+     91.17100835775535,
+     97.75051124744377
+    ]
+   },
+   "all wrong GTEx calls: the others name the same gene (alone or among several), %": {
+    "n": 94,
+    "est": 53.84615384615385,
+    "ci95": [
+     44.57798585646937,
+     63.41528979805928
+    ]
+   },
+   "all wrong GTEx calls: the same gene as their only one, %": {
+    "n": 94,
+    "est": 25.274725274725274,
+    "ci95": [
+     16.0,
+     34.99999999999999
+    ]
+   },
+   "wrong if the others agree, %": {
+    "n": 196,
+    "est": 12.5,
+    "ci95": [
+     7.692307692307693,
+     17.46031746031746
+    ]
+   },
+   "wrong if the others are silent, %": {
+    "n": 119,
+    "est": 25.454545454545453,
+    "ci95": [
+     18.375382262996936,
+     33.16843583396801
+    ]
+   },
+   "wrong if the others name one other gene, %": {
+    "n": 22,
+    "est": 55.0,
+    "ci95": [
+     33.333333333333336,
+     76.0
+    ]
+   }
+  },
+  "MESA_ALL": {
+   "single GTEx calls": 718,
+   "wrong, %": {
+    "est": 32.01034063260341,
+    "ci95": [
+     28.088053565784314,
+     35.781205126743195
+    ]
+   },
+   "nearest gene wrong at the same signals, %": {
+    "est": 27.311435523114355,
+    "ci95": [
+     23.545379652033645,
+     31.109424965997533
+    ]
+   },
+   "loci where both name one gene": 340,
+   "GTEx wrong, both name one gene: the others name the same wrong gene, %": {
+    "n": 72,
+    "est": 54.929577464788736,
+    "ci95": [
+     42.25352112676056,
+     68.4931506849315
+    ]
+   },
+   "GTEx right, both name one gene: the others name the same gene, %": {
+    "n": 268,
+    "est": 96.08695652173913,
+    "ci95": [
+     92.42394764768306,
+     98.8208931260519
+    ]
+   },
+   "all wrong GTEx calls: the others name the same gene (alone or among several), %": {
+    "n": 221,
+    "est": 41.16161616161616,
+    "ci95": [
+     34.173448752096284,
+     47.87929717341483
+    ]
+   },
+   "all wrong GTEx calls: the same gene as their only one, %": {
+    "n": 221,
+    "est": 18.181818181818183,
+    "ci95": [
+     12.841530054644812,
+     24.148299493752685
+    ]
+   },
+   "wrong if the others agree, %": {
+    "n": 298,
+    "est": 14.2578125,
+    "ci95": [
+     10.311177384121782,
+     18.257351614649107
+    ]
+   },
+   "wrong if the others are silent, %": {
+    "n": 221,
+    "est": 41.42156862745098,
+    "ci95": [
+     34.7148687056693,
+     47.954920396862015
+    ]
+   },
+   "wrong if the others name one other gene, %": {
+    "n": 42,
+    "est": 76.19047619047619,
+    "ci95": [
+     60.00000000000002,
+     90.9090909090909
+    ]
+   }
+  },
+  "ARIC_EA": {
+   "single GTEx calls": 772,
+   "wrong, %": {
+    "est": 33.32655826558265,
+    "ci95": [
+     29.003993451086725,
+     37.45817648005147
+    ]
+   },
+   "nearest gene wrong at the same signals, %": {
+    "est": 31.16531165311653,
+    "ci95": [
+     27.00200205338809,
+     35.20312258018213
+    ]
+   },
+   "loci where both name one gene": 377,
+   "GTEx wrong, both name one gene: the others name the same wrong gene, %": {
+    "n": 93,
+    "est": 73.71794871794872,
+    "ci95": [
+     64.36766324284667,
+     83.09882946326611
+    ]
+   },
+   "GTEx right, both name one gene: the others name the same gene, %": {
+    "n": 284,
+    "est": 95.69579288025889,
+    "ci95": [
+     93.07528545119708,
+     98.07913884608801
+    ]
+   },
+   "all wrong GTEx calls: the others name the same gene (alone or among several), %": {
+    "n": 261,
+    "est": 45.045289855072454,
+    "ci95": [
+     37.60672514619883,
+     52.55744968542915
+    ]
+   },
+   "all wrong GTEx calls: the same gene as their only one, %": {
+    "n": 261,
+    "est": 26.91123188405797,
+    "ci95": [
+     20.70081417624521,
+     33.507161597878806
+    ]
+   },
+   "wrong if the others agree, %": {
+    "n": 344,
+    "est": 21.95448460508701,
+    "ci95": [
+     16.665026246719158,
+     27.125529340592863
+    ]
+   },
+   "wrong if the others are silent, %": {
+    "n": 253,
+    "est": 40.625,
+    "ci95": [
+     33.333333333333336,
+     47.97773762731922
+    ]
+   },
+   "wrong if the others name one other gene, %": {
+    "n": 33,
+    "est": 66.66666666666667,
+    "ci95": [
+     50.0,
+     81.4814814814815
+    ]
+   }
+  },
+  "ARIC_AA": {
+   "single GTEx calls": 329,
+   "wrong, %": {
+    "est": 25.768757687576876,
+    "ci95": [
+     20.493746993746996,
+     31.060804033365006
+    ]
+   },
+   "nearest gene wrong at the same signals, %": {
+    "est": 21.494464944649447,
+    "ci95": [
+     17.08955238876029,
+     26.03842185835996
+    ]
+   },
+   "loci where both name one gene": 164,
+   "GTEx wrong, both name one gene: the others name the same wrong gene, %": {
+    "n": 29,
+    "est": 58.92857142857143,
+    "ci95": [
+     40.476190476190474,
+     76.47058823529412
+    ]
+   },
+   "GTEx right, both name one gene: the others name the same gene, %": {
+    "n": 135,
+    "est": 97.98387096774194,
+    "ci95": [
+     95.5221488710295,
+     100.0
+    ]
+   },
+   "all wrong GTEx calls: the others name the same gene (alone or among several), %": {
+    "n": 84,
+    "est": 42.333333333333336,
+    "ci95": [
+     30.98949163732395,
+     54.4873595505618
+    ]
+   },
+   "all wrong GTEx calls: the same gene as their only one, %": {
+    "n": 84,
+    "est": 20.333333333333332,
+    "ci95": [
+     12.012987012987013,
+     29.32708333333333
+    ]
+   },
+   "wrong if the others agree, %": {
+    "n": 149,
+    "est": 11.678832116788321,
+    "ci95": [
+     6.716292697585897,
+     16.942323854881636
+    ]
+   },
+   "wrong if the others are silent, %": {
+    "n": 99,
+    "est": 36.666666666666664,
+    "ci95": [
+     26.50602409638555,
+     46.25
+    ]
+   },
+   "wrong if the others name one other gene, %": {
+    "n": 15,
+    "est": 80.0,
+    "ci95": [
+     59.999999999999986,
+     100.0
+    ]
+   }
+  },
+  "UKB_INSAMPLE": {
+   "single GTEx calls": 1902,
+   "wrong, %": {
+    "est": 39.022645502645496,
+    "ci95": [
+     36.23747383221688,
+     41.821603147781545
+    ]
+   },
+   "nearest gene wrong at the same signals, %": {
+    "est": 33.23428571428571,
+    "ci95": [
+     30.66717459884718,
+     35.91052191790954
+    ]
+   },
+   "loci where both name one gene": 909,
+   "GTEx wrong, both name one gene: the others name the same wrong gene, %": {
+    "n": 275,
+    "est": 68.69747899159664,
+    "ci95": [
+     63.61659574468085,
+     74.0261830444234
+    ]
+   },
+   "GTEx right, both name one gene: the others name the same gene, %": {
+    "n": 634,
+    "est": 94.0909090909091,
+    "ci95": [
+     92.01124133864074,
+     96.03678635036857
+    ]
+   },
+   "all wrong GTEx calls: the others name the same gene (alone or among several), %": {
+    "n": 729,
+    "est": 45.018348623853214,
+    "ci95": [
+     41.11761280623372,
+     48.99157240349327
+    ]
+   },
+   "all wrong GTEx calls: the same gene as their only one, %": {
+    "n": 729,
+    "est": 25.86850152905199,
+    "ci95": [
+     22.489162832630697,
+     29.506922990470517
+    ]
+   },
+   "wrong if the others agree, %": {
+    "n": 788,
+    "est": 25.49019607843137,
+    "ci95": [
+     22.22222222222223,
+     28.68832015400414
+    ]
+   },
+   "wrong if the others are silent, %": {
+    "n": 638,
+    "est": 45.977366255144034,
+    "ci95": [
+     41.47114862952304,
+     50.415097653654236
+    ]
+   },
+   "wrong if the others name one other gene, %": {
+    "n": 121,
+    "est": 71.08262108262107,
+    "ci95": [
+     62.85272560696289,
+     79.03319579894972
+    ]
+   }
+  }
+ },
+ "L2G": {
+  "eQTL evidence, all eQTL calls": {
+   "single calls": 1026,
+   "genes": 601,
+   "wrong": 255,
+   "wrong, genes": 208,
+   "reported": {
+    "est": 1.5255130338325014,
+    "ci95": [
+     0.7927108325166987,
+     2.397872603586889
+    ]
+   },
+   "true": {
+    "est": 0.2351041914269868,
+    "ci95": [
+     -0.45342165389465344,
+     0.9741823825653735
+    ]
+   },
+   "overstatement": {
+    "est": 1.2904088424055145,
+    "ci95": [
+     0.344473200879451,
+     2.4462948451007676
+    ]
+   },
+   "word": "replicates in sign, at less than half the size",
+   "wrong calls: gain on the label built from the call": {
+    "est": 2.4919871794871793,
+    "ci95": [
+     0.7116109913793103,
+     4.779621686637615
+    ]
+   },
+   "wrong calls: gain by the true gene": {
+    "est": -2.083333333333333,
+    "ci95": [
+     -4.293812472837896,
+     -0.3452664621142893
+    ]
+   },
+   "right calls: gain": {
+    "est": 1.2098997493734336,
+    "ci95": [
+     0.5176843899456027,
+     2.0903804150983416
+    ]
+   }
+  },
+  "sQTL evidence, sQTL calls": {
+   "single calls": 894,
+   "genes": 533,
+   "wrong": 260,
+   "wrong, genes": 192,
+   "reported": {
+    "est": 2.035423925667828,
+    "ci95": [
+     0.9904062991569011,
+     3.137330348701154
+    ]
+   },
+   "true": {
+    "est": 0.3390511927097293,
+    "ci95": [
+     -0.5957270253206222,
+     1.287169009792796
+    ]
+   },
+   "overstatement": {
+    "est": 1.6963727329580987,
+    "ci95": [
+     0.5667491770844275,
+     2.8698847504743568
+    ]
+   },
+   "word": "replicates",
+   "wrong calls: gain on the label built from the call": {
+    "est": 3.131510416666666,
+    "ci95": [
+     1.0153447502759383,
+     5.352709412780654
+    ]
+   },
+   "wrong calls: gain by the true gene": {
+    "est": -3.0013020833333326,
+    "ci95": [
+     -5.198873929512516,
+     -0.9294105073981052
+    ]
+   },
+   "right calls: gain": {
+    "est": 1.9532223884318125,
+    "ci95": [
+     0.7165018133353048,
+     3.4655868147231863
+    ]
+   }
+  }
+ },
+ "decision": {
+  "word": "replicates",
+  "word, silence earns nothing": "replicates",
+  "holds without each single study": true,
+  "interval above 0 without": {
+   "EPIC": true,
+   "MESA_ALL": true,
+   "ARIC_EA": true,
+   "ARIC_AA": true
+  }
+ }
+}

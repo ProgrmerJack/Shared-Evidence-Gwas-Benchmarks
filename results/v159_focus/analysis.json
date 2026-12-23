@@ -1,0 +1,1177 @@
+{
+ "PRIMARY: nominated assays, blood database": {
+  "set": "assays nominated by the MR protocol (v149 primary rule); FOCUS with blood weights",
+  "assays": 311,
+  "FOCUS silent": 35,
+  "silent by reason": {
+   "null model has the highest PIP": 25,
+   "no FOCUS output": 10
+  },
+  "encoding gene had a FOCUS model at the region": 203,
+  "encoding gene in the database": 208,
+  "encoding gene in FOCUS's 90% credible set": 160,
+  "FOCUS pick in its 90% credible set": 271,
+  "FOCUS pick with PIP below the null model's (not silent: a non-candidate gene ranks above the null)": 1,
+  "FOCUS pick tied in printed PIP (3 digits) with another candidate (broken by |TWAS z|)": 23,
+  "PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "assays": 311,
+   "encoding_genes": 286,
+   "clusters": 178,
+   "W FOCUS": {
+    "est": 50.34965034965035,
+    "ci95": [
+     44.1815960355434,
+     56.25052966101694
+    ]
+   },
+   "W the nearest gene": {
+    "est": 32.16783216783217,
+    "ci95": [
+     26.874949104234528,
+     37.87387999597302
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 18.18181818181818,
+    "ci95": [
+     11.727936114553213,
+     24.280848600471845
+    ]
+   },
+   "assays where the two picks differ": 158,
+   "of these: FOCUS right, the nearest gene wrong": 31,
+   "of these: the nearest gene right, FOCUS wrong": 83,
+   "of these: both wrong": 44,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "assays": 276,
+   "encoding_genes": 257,
+   "clusters": 166,
+   "W FOCUS": {
+    "est": 53.50194552529183,
+    "ci95": [
+     47.123402637783165,
+     59.35251798561151
+    ]
+   },
+   "W the nearest gene": {
+    "est": 33.463035019455255,
+    "ci95": [
+     28.015363067201076,
+     38.97345887847669
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 20.038910505836576,
+    "ci95": [
+     12.711864406779661,
+     26.83842035136202
+    ]
+   },
+   "assays where the two picks differ": 158,
+   "of these: FOCUS right, the nearest gene wrong": 31,
+   "of these: the nearest gene right, FOCUS wrong": 83,
+   "of these: both wrong": 44,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "assays": 311,
+   "encoding_genes": 286,
+   "clusters": 178,
+   "W FOCUS": {
+    "est": 50.34965034965035,
+    "ci95": [
+     44.1815960355434,
+     56.25052966101694
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 51.57342657342657,
+    "ci95": [
+     45.43791999768277,
+     57.24658994032395
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -1.2237762237762269,
+    "ci95": [
+     -7.491506968641111,
+     5.054720910858087
+    ]
+   },
+   "assays where the two picks differ": 154,
+   "of these: FOCUS right, the MR protocol's pick wrong": 43,
+   "of these: the MR protocol's pick right, FOCUS wrong": 38,
+   "of these: both wrong": 73,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "assays": 276,
+   "encoding_genes": 257,
+   "clusters": 166,
+   "W FOCUS": {
+    "est": 53.50194552529183,
+    "ci95": [
+     47.123402637783165,
+     59.35251798561151
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 53.11284046692607,
+    "ci95": [
+     46.6035728623043,
+     59.01968155683326
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": 0.3891050583657574,
+    "ci95": [
+     -5.620701746448286,
+     6.547619047619051
+    ]
+   },
+   "assays where the two picks differ": 137,
+   "of these: FOCUS right, the MR protocol's pick wrong": 33,
+   "of these: the MR protocol's pick right, FOCUS wrong": 32,
+   "of these: both wrong": 72,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "assays": 82,
+   "encoding_genes": 77,
+   "clusters": 63,
+   "W FOCUS": {
+    "est": 37.66233766233766,
+    "ci95": [
+     26.08695652173913,
+     50.0
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 23.376623376623378,
+    "ci95": [
+     14.084507042253522,
+     31.746031746031747
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 14.285714285714285,
+    "ci95": [
+     2.7777777777777786,
+     26.666666666666668
+    ]
+   },
+   "assays where the two picks differ": 36,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 8,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 18,
+   "of these: both wrong": 10,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent left out) vs GTEx call": {
+   "assays": 76,
+   "encoding_genes": 71,
+   "clusters": 60,
+   "W FOCUS": {
+    "est": 39.436619718309856,
+    "ci95": [
+     27.272727272727273,
+     51.76470588235294
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 23.943661971830984,
+    "ci95": [
+     14.0625,
+     33.333333333333336
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 15.492957746478872,
+    "ci95": [
+     3.174603174603174,
+     28.814374185136884
+    ]
+   },
+   "assays where the two picks differ": 34,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 7,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 17,
+   "of these: both wrong": 10,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  }
+ },
+ "study Sun_2018": {
+  "set": "Sun_2018",
+  "assays": 142,
+  "FOCUS silent": 23,
+  "silent by reason": {
+   "null model has the highest PIP": 16,
+   "no FOCUS output": 7
+  },
+  "encoding gene had a FOCUS model at the region": 78,
+  "encoding gene in the database": 81,
+  "encoding gene in FOCUS's 90% credible set": 70,
+  "FOCUS pick in its 90% credible set": 117,
+  "FOCUS pick with PIP below the null model's (not silent: a non-candidate gene ranks above the null)": 1,
+  "FOCUS pick tied in printed PIP (3 digits) with another candidate (broken by |TWAS z|)": 14,
+  "PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "assays": 142,
+   "encoding_genes": 135,
+   "clusters": 101,
+   "W FOCUS": {
+    "est": 48.148148148148145,
+    "ci95": [
+     39.84341896186441,
+     56.34987216363054
+    ]
+   },
+   "W the nearest gene": {
+    "est": 38.148148148148145,
+    "ci95": [
+     29.860707364341085,
+     46.875
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 10.0,
+    "ci95": [
+     0.8771929824561437,
+     18.40531159186309
+    ]
+   },
+   "assays where the two picks differ": 66,
+   "of these: FOCUS right, the nearest gene wrong": 13,
+   "of these: the nearest gene right, FOCUS wrong": 28,
+   "of these: both wrong": 25,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "assays": 119,
+   "encoding_genes": 115,
+   "clusters": 91,
+   "W FOCUS": {
+    "est": 50.43478260869565,
+    "ci95": [
+     41.75797503467407,
+     59.2
+    ]
+   },
+   "W the nearest gene": {
+    "est": 38.69565217391305,
+    "ci95": [
+     30.0,
+     48.031496062992126
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 11.739130434782602,
+    "ci95": [
+     1.0408775252525302,
+     21.35922330097087
+    ]
+   },
+   "assays where the two picks differ": 66,
+   "of these: FOCUS right, the nearest gene wrong": 13,
+   "of these: the nearest gene right, FOCUS wrong": 28,
+   "of these: both wrong": 25,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "assays": 142,
+   "encoding_genes": 135,
+   "clusters": 101,
+   "W FOCUS": {
+    "est": 48.148148148148145,
+    "ci95": [
+     39.84341896186441,
+     56.34987216363054
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 51.851851851851855,
+    "ci95": [
+     43.70848663232769,
+     59.8728021663679
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -3.7037037037037095,
+    "ci95": [
+     -11.965962441314554,
+     4.321658615136866
+    ]
+   },
+   "assays where the two picks differ": 70,
+   "of these: FOCUS right, the MR protocol's pick wrong": 20,
+   "of these: the MR protocol's pick right, FOCUS wrong": 15,
+   "of these: both wrong": 35,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "assays": 119,
+   "encoding_genes": 115,
+   "clusters": 91,
+   "W FOCUS": {
+    "est": 50.43478260869565,
+    "ci95": [
+     41.75797503467407,
+     59.2
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 54.78260869565217,
+    "ci95": [
+     46.07843137254902,
+     63.11583261432268
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -4.347826086956523,
+    "ci95": [
+     -12.173913043478258,
+     3.478513650151666
+    ]
+   },
+   "assays where the two picks differ": 58,
+   "of these: FOCUS right, the MR protocol's pick wrong": 14,
+   "of these: the MR protocol's pick right, FOCUS wrong": 9,
+   "of these: both wrong": 35,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "assays": 40,
+   "encoding_genes": 39,
+   "clusters": 34,
+   "W FOCUS": {
+    "est": 30.76923076923077,
+    "ci95": [
+     15.625,
+     47.05882352941177
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 25.641025641025642,
+    "ci95": [
+     13.039971949509116,
+     38.23529411764706
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 5.128205128205128,
+    "ci95": [
+     -12.5,
+     23.076923076923077
+    ]
+   },
+   "assays where the two picks differ": 18,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 5,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 8,
+   "of these: both wrong": 5,
+   "word": "not distinguishable from the GTEx colocalisation call"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent left out) vs GTEx call": {
+   "assays": 37,
+   "encoding_genes": 36,
+   "clusters": 32,
+   "W FOCUS": {
+    "est": 30.555555555555557,
+    "ci95": [
+     14.705882352941176,
+     47.36842105263158
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 27.77777777777778,
+    "ci95": [
+     13.953488372093023,
+     41.666666666666664
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 2.7777777777777786,
+    "ci95": [
+     -15.384615384615383,
+     21.428571428571427
+    ]
+   },
+   "assays where the two picks differ": 17,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 5,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 7,
+   "of these: both wrong": 5,
+   "word": "not distinguishable from the GTEx colocalisation call"
+  }
+ },
+ "study EPIC": {
+  "set": "EPIC",
+  "assays": 169,
+  "FOCUS silent": 12,
+  "silent by reason": {
+   "null model has the highest PIP": 9,
+   "no FOCUS output": 3
+  },
+  "encoding gene had a FOCUS model at the region": 125,
+  "encoding gene in the database": 127,
+  "encoding gene in FOCUS's 90% credible set": 90,
+  "FOCUS pick in its 90% credible set": 154,
+  "FOCUS pick with PIP below the null model's (not silent: a non-candidate gene ranks above the null)": 0,
+  "FOCUS pick tied in printed PIP (3 digits) with another candidate (broken by |TWAS z|)": 9,
+  "PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "assays": 169,
+   "encoding_genes": 169,
+   "clusters": 120,
+   "W FOCUS": {
+    "est": 50.29585798816568,
+    "ci95": [
+     42.32753357753358,
+     58.285790679908324
+    ]
+   },
+   "W the nearest gene": {
+    "est": 28.402366863905325,
+    "ci95": [
+     22.02352875112309,
+     35.08771929824562
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 21.893491124260354,
+    "ci95": [
+     12.986765143253695,
+     30.303030303030305
+    ]
+   },
+   "assays where the two picks differ": 92,
+   "of these: FOCUS right, the nearest gene wrong": 18,
+   "of these: the nearest gene right, FOCUS wrong": 55,
+   "of these: both wrong": 19,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "assays": 157,
+   "encoding_genes": 157,
+   "clusters": 113,
+   "W FOCUS": {
+    "est": 53.503184713375795,
+    "ci95": [
+     45.6953642384106,
+     61.413150462170485
+    ]
+   },
+   "W the nearest gene": {
+    "est": 29.936305732484076,
+    "ci95": [
+     23.463687150837988,
+     36.70886075949367
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 23.56687898089172,
+    "ci95": [
+     13.939010356731874,
+     32.45076115937042
+    ]
+   },
+   "assays where the two picks differ": 92,
+   "of these: FOCUS right, the nearest gene wrong": 18,
+   "of these: the nearest gene right, FOCUS wrong": 55,
+   "of these: both wrong": 19,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "assays": 169,
+   "encoding_genes": 169,
+   "clusters": 120,
+   "W FOCUS": {
+    "est": 50.29585798816568,
+    "ci95": [
+     42.32753357753358,
+     58.285790679908324
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 50.29585798816568,
+    "ci95": [
+     42.28538961038961,
+     57.8234969663541
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": 0.0,
+    "ci95": [
+     -7.879186602870817,
+     8.06521536453477
+    ]
+   },
+   "assays where the two picks differ": 84,
+   "of these: FOCUS right, the MR protocol's pick wrong": 23,
+   "of these: the MR protocol's pick right, FOCUS wrong": 23,
+   "of these: both wrong": 38,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "assays": 157,
+   "encoding_genes": 157,
+   "clusters": 113,
+   "W FOCUS": {
+    "est": 53.503184713375795,
+    "ci95": [
+     45.6953642384106,
+     61.413150462170485
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 50.955414012738856,
+    "ci95": [
+     42.857142857142854,
+     58.667065868263464
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": 2.5477707006369386,
+    "ci95": [
+     -5.747333167948397,
+     10.949376030138911
+    ]
+   },
+   "assays where the two picks differ": 79,
+   "of these: FOCUS right, the MR protocol's pick wrong": 19,
+   "of these: the MR protocol's pick right, FOCUS wrong": 23,
+   "of these: both wrong": 37,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "assays": 42,
+   "encoding_genes": 42,
+   "clusters": 37,
+   "W FOCUS": {
+    "est": 40.476190476190474,
+    "ci95": [
+     26.31578947368421,
+     55.26315789473684
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 23.80952380952381,
+    "ci95": [
+     11.11111111111111,
+     36.170212765957444
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 16.666666666666664,
+    "ci95": [
+     0.0,
+     34.486074270556976
+    ]
+   },
+   "assays where the two picks differ": 18,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 3,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 10,
+   "of these: both wrong": 5,
+   "word": "not distinguishable from the GTEx colocalisation call"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent left out) vs GTEx call": {
+   "assays": 39,
+   "encoding_genes": 39,
+   "clusters": 34,
+   "W FOCUS": {
+    "est": 43.58974358974359,
+    "ci95": [
+     28.571428571428573,
+     59.09090909090909
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 23.076923076923077,
+    "ci95": [
+     9.993902439024392,
+     36.0
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 20.512820512820515,
+    "ci95": [
+     4.081632653061227,
+     39.130434782608695
+    ]
+   },
+   "assays where the two picks differ": 17,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 2,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 10,
+   "of these: both wrong": 5,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  }
+ },
+ "encoding gene had a FOCUS model at the region (analogue of 'tested')": {
+  "set": "nominated assays whose encoding gene had a FOCUS model",
+  "assays": 203,
+  "FOCUS silent": 7,
+  "silent by reason": {
+   "null model has the highest PIP": 7
+  },
+  "encoding gene had a FOCUS model at the region": 203,
+  "encoding gene in the database": 203,
+  "encoding gene in FOCUS's 90% credible set": 160,
+  "FOCUS pick in its 90% credible set": 195,
+  "FOCUS pick with PIP below the null model's (not silent: a non-candidate gene ranks above the null)": 1,
+  "FOCUS pick tied in printed PIP (3 digits) with another candidate (broken by |TWAS z|)": 15,
+  "PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "assays": 203,
+   "encoding_genes": 189,
+   "clusters": 135,
+   "W FOCUS": {
+    "est": 33.86243386243386,
+    "ci95": [
+     26.83598594460521,
+     40.64171122994652
+    ]
+   },
+   "W the nearest gene": {
+    "est": 28.835978835978835,
+    "ci95": [
+     22.75010725010725,
+     35.22816985645932
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 5.026455026455025,
+    "ci95": [
+     -3.000136612021858,
+     12.963213213213209
+    ]
+   },
+   "assays where the two picks differ": 86,
+   "of these: FOCUS right, the nearest gene wrong": 31,
+   "of these: the nearest gene right, FOCUS wrong": 38,
+   "of these: both wrong": 17,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "assays": 196,
+   "encoding_genes": 183,
+   "clusters": 132,
+   "W FOCUS": {
+    "est": 34.69945355191257,
+    "ci95": [
+     27.409110966157627,
+     41.573181549379065
+    ]
+   },
+   "W the nearest gene": {
+    "est": 29.781420765027324,
+    "ci95": [
+     23.463687150837988,
+     36.26387860843819
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 4.918032786885245,
+    "ci95": [
+     -3.4287946428571447,
+     13.172343925533621
+    ]
+   },
+   "assays where the two picks differ": 86,
+   "of these: FOCUS right, the nearest gene wrong": 31,
+   "of these: the nearest gene right, FOCUS wrong": 38,
+   "of these: both wrong": 17,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "assays": 203,
+   "encoding_genes": 189,
+   "clusters": 135,
+   "W FOCUS": {
+    "est": 33.86243386243386,
+    "ci95": [
+     26.83598594460521,
+     40.64171122994652
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 43.386243386243386,
+    "ci95": [
+     36.33720930232558,
+     50.234825620389
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -9.523809523809526,
+    "ci95": [
+     -16.571507498026833,
+     -2.4590163934426243
+    ]
+   },
+   "assays where the two picks differ": 82,
+   "of these: FOCUS right, the MR protocol's pick wrong": 35,
+   "of these: the MR protocol's pick right, FOCUS wrong": 15,
+   "of these: both wrong": 32,
+   "word": "FOCUS errs less than the MR protocol's pick"
+  },
+  "SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "assays": 196,
+   "encoding_genes": 183,
+   "clusters": 132,
+   "W FOCUS": {
+    "est": 34.69945355191257,
+    "ci95": [
+     27.409110966157627,
+     41.573181549379065
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 43.71584699453552,
+    "ci95": [
+     36.61189988290398,
+     50.520833333333336
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -9.016393442622949,
+    "ci95": [
+     -16.046664626682983,
+     -1.776649746192895
+    ]
+   },
+   "assays where the two picks differ": 79,
+   "of these: FOCUS right, the MR protocol's pick wrong": 33,
+   "of these: the MR protocol's pick right, FOCUS wrong": 14,
+   "of these: both wrong": 32,
+   "word": "FOCUS errs less than the MR protocol's pick"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "assays": 65,
+   "encoding_genes": 61,
+   "clusters": 51,
+   "W FOCUS": {
+    "est": 26.229508196721312,
+    "ci95": [
+     14.583333333333334,
+     38.985037076271155
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 22.950819672131146,
+    "ci95": [
+     12.727272727272727,
+     32.83582089552239
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 3.278688524590166,
+    "ci95": [
+     -8.57142857142857,
+     16.072868663594452
+    ]
+   },
+   "assays where the two picks differ": 23,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 8,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 8,
+   "of these: both wrong": 7,
+   "word": "not distinguishable from the GTEx colocalisation call"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent left out) vs GTEx call": {
+   "assays": 63,
+   "encoding_genes": 59,
+   "clusters": 50,
+   "W FOCUS": {
+    "est": 27.11864406779661,
+    "ci95": [
+     15.277189265536725,
+     40.0
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 22.033898305084747,
+    "ci95": [
+     11.666666666666666,
+     32.142857142857146
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 5.0847457627118615,
+    "ci95": [
+     -6.668918918918919,
+     17.91044776119403
+    ]
+   },
+   "assays where the two picks differ": 22,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 7,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 8,
+   "of these: both wrong": 7,
+   "word": "not distinguishable from the GTEx colocalisation call"
+  }
+ },
+ "SECONDARY: nominated assays, liver-first database": {
+  "set": "nominated assays; FOCUS with liver weights first, blood as proxy",
+  "assays": 311,
+  "FOCUS silent": 28,
+  "silent by reason": {
+   "null model has the highest PIP": 21,
+   "no FOCUS output": 7
+  },
+  "encoding gene had a FOCUS model at the region": 211,
+  "encoding gene in the database": 216,
+  "encoding gene in FOCUS's 90% credible set": 176,
+  "FOCUS pick in its 90% credible set": 281,
+  "FOCUS pick with PIP below the null model's (not silent: a non-candidate gene ranks above the null)": 1,
+  "FOCUS pick tied in printed PIP (3 digits) with another candidate (broken by |TWAS z|)": 23,
+  "PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "assays": 311,
+   "encoding_genes": 286,
+   "clusters": 178,
+   "W FOCUS": {
+    "est": 50.0,
+    "ci95": [
+     43.32293932327287,
+     56.226464059541684
+    ]
+   },
+   "W the nearest gene": {
+    "est": 32.16783216783217,
+    "ci95": [
+     26.874949104234528,
+     37.87387999597302
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 17.832167832167833,
+    "ci95": [
+     10.637751384436022,
+     24.570592346671322
+    ]
+   },
+   "assays where the two picks differ": 169,
+   "of these: FOCUS right, the nearest gene wrong": 36,
+   "of these: the nearest gene right, FOCUS wrong": 88,
+   "of these: both wrong": 45,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "assays": 283,
+   "encoding_genes": 263,
+   "clusters": 169,
+   "W FOCUS": {
+    "est": 52.28136882129277,
+    "ci95": [
+     45.40435894185261,
+     58.60417032292032
+    ]
+   },
+   "W the nearest gene": {
+    "est": 33.07984790874525,
+    "ci95": [
+     27.620597988541537,
+     38.676450537797294
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 19.201520912547522,
+    "ci95": [
+     11.389727280585484,
+     26.494173306772907
+    ]
+   },
+   "assays where the two picks differ": 169,
+   "of these: FOCUS right, the nearest gene wrong": 36,
+   "of these: the nearest gene right, FOCUS wrong": 88,
+   "of these: both wrong": 45,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "assays": 311,
+   "encoding_genes": 286,
+   "clusters": 178,
+   "W FOCUS": {
+    "est": 50.0,
+    "ci95": [
+     43.32293932327287,
+     56.226464059541684
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 51.57342657342657,
+    "ci95": [
+     45.43791999768277,
+     57.24658994032395
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -1.5734265734265733,
+    "ci95": [
+     -7.99336734693877,
+     4.804270462633454
+    ]
+   },
+   "assays where the two picks differ": 166,
+   "of these: FOCUS right, the MR protocol's pick wrong": 47,
+   "of these: the MR protocol's pick right, FOCUS wrong": 42,
+   "of these: both wrong": 77,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "assays": 283,
+   "encoding_genes": 263,
+   "clusters": 169,
+   "W FOCUS": {
+    "est": 52.28136882129277,
+    "ci95": [
+     45.40435894185261,
+     58.60417032292032
+    ]
+   },
+   "W the MR protocol's pick": {
+    "est": 53.041825095057035,
+    "ci95": [
+     46.32639410279162,
+     58.969465648854964
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick": {
+    "est": -0.7604562737642624,
+    "ci95": [
+     -7.194349578702795,
+     5.593893706477458
+    ]
+   },
+   "assays where the two picks differ": 154,
+   "of these: FOCUS right, the MR protocol's pick wrong": 41,
+   "of these: the MR protocol's pick right, FOCUS wrong": 37,
+   "of these: both wrong": 76,
+   "word": "not distinguishable from the MR protocol's pick"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "assays": 82,
+   "encoding_genes": 77,
+   "clusters": 63,
+   "W FOCUS": {
+    "est": 38.311688311688314,
+    "ci95": [
+     26.027397260273972,
+     51.1764705882353
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 23.376623376623378,
+    "ci95": [
+     14.084507042253522,
+     31.746031746031747
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 14.935064935064936,
+    "ci95": [
+     2.8169014084507076,
+     27.66065267395053
+    ]
+   },
+   "assays where the two picks differ": 37,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 8,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 19,
+   "of these: both wrong": 10,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent left out) vs GTEx call": {
+   "assays": 77,
+   "encoding_genes": 72,
+   "clusters": 60,
+   "W FOCUS": {
+    "est": 39.583333333333336,
+    "ci95": [
+     27.08247950819672,
+     52.54291612342459
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 25.0,
+    "ci95": [
+     15.066780821917808,
+     34.24657534246575
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 14.583333333333336,
+    "ci95": [
+     2.0270270270270316,
+     27.777777777777782
+    ]
+   },
+   "assays where the two picks differ": 36,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 8,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 18,
+   "of these: both wrong": 10,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  }
+ },
+ "SECONDARY: all assays tested by SMR, blood database": {
+  "set": "all assays tested by SMR (MR pick only where it nominates)",
+  "assays": 1649,
+  "FOCUS silent": 480,
+  "silent by reason": {
+   "null model has the highest PIP": 372,
+   "no FOCUS output": 101,
+   "no candidate gene has a model": 7
+  },
+  "encoding gene had a FOCUS model at the region": 830,
+  "encoding gene in the database": 875,
+  "encoding gene in FOCUS's 90% credible set": 612,
+  "FOCUS pick in its 90% credible set": 1134,
+  "FOCUS pick with PIP below the null model's (not silent: a non-candidate gene ranks above the null)": 19,
+  "FOCUS pick tied in printed PIP (3 digits) with another candidate (broken by |TWAS z|)": 139,
+  "PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "assays": 1649,
+   "encoding_genes": 1308,
+   "clusters": 565,
+   "W FOCUS": {
+    "est": 49.350152905198776,
+    "ci95": [
+     46.42289078674948,
+     52.16468779439885
+    ]
+   },
+   "W the nearest gene": {
+    "est": 24.5756880733945,
+    "ci95": [
+     22.090174997615275,
+     27.00122129197847
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 24.774464831804277,
+    "ci95": [
+     21.99875013528442,
+     27.565197432065613
+    ]
+   },
+   "assays where the two picks differ": 758,
+   "of these: FOCUS right, the nearest gene wrong": 83,
+   "of these: the nearest gene right, FOCUS wrong": 511,
+   "of these: both wrong": 164,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "assays": 1169,
+   "encoding_genes": 935,
+   "clusters": 443,
+   "W FOCUS": {
+    "est": 62.70944741532976,
+    "ci95": [
+     59.68899863834621,
+     65.53604351032448
+    ]
+   },
+   "W the nearest gene": {
+    "est": 26.97860962566845,
+    "ci95": [
+     23.947024458208602,
+     29.90040610639536
+    ]
+   },
+   "difference FOCUS - the nearest gene": {
+    "est": 35.73083778966131,
+    "ci95": [
+     31.995587175874164,
+     39.45762185203782
+    ]
+   },
+   "assays where the two picks differ": 758,
+   "of these: FOCUS right, the nearest gene wrong": 83,
+   "of these: the nearest gene right, FOCUS wrong": 511,
+   "of these: both wrong": 164,
+   "word": "FOCUS errs more than the nearest gene"
+  },
+  "FOCUS (silent -> nearest) vs MR protocol's pick (no nomination -> nearest gene)": {
+   "assays": 1649,
+   "encoding_genes": 1308,
+   "clusters": 565,
+   "W FOCUS": {
+    "est": 49.350152905198776,
+    "ci95": [
+     46.42289078674948,
+     52.16468779439885
+    ]
+   },
+   "W the MR protocol's pick (filled)": {
+    "est": 28.14347604485219,
+    "ci95": [
+     25.42457614745796,
+     30.739173752558788
+    ]
+   },
+   "difference FOCUS - the MR protocol's pick (filled)": {
+    "est": 21.206676860346587,
+    "ci95": [
+     18.524556834795316,
+     23.971961898346777
+    ]
+   },
+   "assays where the two picks differ": 754,
+   "of these: FOCUS right, the MR protocol's pick (filled) wrong": 95,
+   "of these: the MR protocol's pick (filled) right, FOCUS wrong": 466,
+   "of these: both wrong": 193,
+   "word": "FOCUS errs more than the MR protocol's pick (filled)"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "assays": 538,
+   "encoding_genes": 439,
+   "clusters": 302,
+   "W FOCUS": {
+    "est": 46.50721336370538,
+    "ci95": [
+     41.787410720477084,
+     51.075443373830474
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 20.956719817767652,
+    "ci95": [
+     17.272563767168084,
+     24.738339219877926
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 25.55049354593773,
+    "ci95": [
+     19.99108265266313,
+     31.011283749141874
+    ]
+   },
+   "assays where the two picks differ": 258,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 38,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 175,
+   "of these: both wrong": 45,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  },
+  "at assays with a single GTEx colocalisation call: FOCUS (silent left out) vs GTEx call": {
+   "assays": 419,
+   "encoding_genes": 343,
+   "clusters": 243,
+   "W FOCUS": {
+    "est": 56.70553935860058,
+    "ci95": [
+     51.57109469850263,
+     61.712397179788475
+    ]
+   },
+   "W the GTEx colocalisation call": {
+    "est": 22.011661807580175,
+    "ci95": [
+     17.662643861892583,
+     26.599883974883966
+    ]
+   },
+   "difference FOCUS - the GTEx colocalisation call": {
+    "est": 34.69387755102041,
+    "ci95": [
+     28.456576114488346,
+     40.76750678041746
+    ]
+   },
+   "assays where the two picks differ": 236,
+   "of these: FOCUS right, the GTEx colocalisation call wrong": 25,
+   "of these: the GTEx colocalisation call right, FOCUS wrong": 168,
+   "of these: both wrong": 43,
+   "word": "FOCUS errs more than the GTEx colocalisation call"
+  }
+ }
+}

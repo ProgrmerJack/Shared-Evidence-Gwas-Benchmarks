@@ -1,0 +1,24 @@
+{
+ "positives_old": 546,
+ "positives_new": 471,
+ "equals_published_regulated_set": true,
+ "write": true,
+ "UKB": {
+  "any_call_old": 200,
+  "any_call_new": 193,
+  "single_call_old": 158,
+  "single_call_new": 153,
+  "loci_changed": 17,
+  "single_lost": 6,
+  "single_gained": 1
+ },
+ "FinnGen": {
+  "any_call_old": 39,
+  "any_call_new": 33,
+  "single_call_old": 36,
+  "single_call_new": 30,
+  "loci_changed": 7,
+  "single_lost": 6,
+  "single_gained": 0
+ }
+}

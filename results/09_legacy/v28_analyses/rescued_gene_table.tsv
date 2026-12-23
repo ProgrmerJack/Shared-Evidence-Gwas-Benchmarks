@@ -1,0 +1,26 @@
+gene	LOEUF	pLI	therapeutic	constrained
+CTR9	0.135	1.000		Yes
+MEIS1	0.136	1.000		Yes
+IKZF1	0.156	0.999	Lenalidomide target	Yes
+SMAD5	0.160	0.998	BMP pathway (PAH)	Yes
+LARP1	0.165	1.000		Yes
+EEF2	0.172	1.000		Yes
+NCOR1	0.175	1.000	Nuclear receptor corepressor	Yes
+EED	0.187	0.999	MAK683 (PRC2 inhibitor)	Yes
+ARNT	0.279	0.996	HIF pathway	Yes
+FLI1	0.280	0.989		Yes
+CDK6	0.282	0.983	Palbociclib (breast cancer)	Yes
+ZFP36L2	0.285	0.966		Yes
+GATA2	0.292	0.979	MDS predisposition	Yes
+CBFB	0.330	0.959	CBF leukemia	Yes
+JAK2	0.341	0.654	Ruxolitinib (myelofibrosis)	Yes
+HMBS	0.343	0.949		Yes
+RUNX1	0.438	0.654	FPD/AML predisposition	No
+ATP2B4	0.444	0.002		No
+PRKAA1	0.478	0.137	AMPK activators	No
+NFE2	0.515	0.667		No
+FGFR3	0.604	0.000	Erdafitinib (bladder cancer)	No
+NFE2L2	0.663	0.004	Bardoxolone	No
+SH2B3	0.803	0.000	Myeloproliferative neoplasms	No
+ALDH2	1.094	0.000	Disulfiram	No
+KLF1	1.128	0.000		No

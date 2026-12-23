@@ -1,0 +1,252 @@
+{
+ "primary": "undecided",
+ "primary_value": "-0.1 [-3.6, 3.3]",
+ "remedy (post hoc, Note 48b)": {
+  "primary": "sharing at the training locus costs accuracy",
+  "value": "+3.3 [0.5, 5.6]",
+  "holds": true
+ },
+ "caldera": {
+  "NONCODING": {
+   "published against the same without the coding feature": "opposite",
+   "published against QTL-built labels, equal size (caldera)": "undecided",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "undecided",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "NONCODING with burden": {
+   "published against the same without the coding feature": "no material cost",
+   "published against QTL-built labels, equal size (caldera)": "no material cost",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "published practice costs accuracy",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "NONCODING, authors' definition (PIP up to 0.5)": {
+   "published against the same without the coding feature": "opposite",
+   "published against QTL-built labels, equal size (caldera)": "no material cost",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "undecided",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "SUBTHRESHOLD": {
+   "published against the same without the coding feature": "opposite",
+   "published against QTL-built labels, equal size (caldera)": "opposite",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "undecided",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "CODING": {
+   "published against the same without the coding feature": "no material cost",
+   "published against QTL-built labels, equal size (caldera)": "undecided",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "no material cost",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "burden, noncoding": {
+   "published against the same without the coding feature": "no material cost",
+   "published against QTL-built labels, equal size (caldera)": "opposite",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "published practice costs accuracy",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "burden, subthreshold": {
+   "published against the same without the coding feature": "opposite",
+   "published against QTL-built labels, equal size (caldera)": "opposite",
+   "published against the version with gene covariates": "undecided",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "published practice costs accuracy",
+   "naive: part due to the coding feature": "opposite"
+  },
+  "burden, coding": {
+   "published against the same without the coding feature": "no material cost",
+   "published against QTL-built labels, equal size (caldera)": "no material cost",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "no material cost",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "CRISPRI, noncoding": {
+   "published against the same without the coding feature": "opposite",
+   "published against QTL-built labels, equal size (caldera)": "undecided",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "undecided",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "MENDEL, noncoding": {
+   "published against the same without the coding feature": "no material cost",
+   "published against QTL-built labels, equal size (caldera)": "undecided",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "undecided",
+   "naive: part due to the coding feature": "no material cost"
+  },
+  "ALL LOCI": {
+   "published against the same without the coding feature": "opposite",
+   "published against QTL-built labels, equal size (caldera)": "no material cost",
+   "published against the version with gene covariates": "no material cost",
+   "REMEDY: naive training (coding signal itself) against the authors' design": "undecided",
+   "naive: part due to the coding feature": "no material cost"
+  }
+ },
+ "l2g26": {
+  "NONCODING": {
+   "published against the same without the coding feature": "published practice costs accuracy",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "NONCODING with burden": {
+   "published against the same without the coding feature": "published practice costs accuracy",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "NONCODING, authors' definition (PIP up to 0.5)": {
+   "published against the same without the coding feature": "published practice costs accuracy",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "CODING": {
+   "published against the same without the coding feature": "opposite",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "no material cost",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "burden, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "burden, coding": {
+   "published against the same without the coding feature": "opposite",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "opposite",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "no material cost",
+   "equal size, published without the coding feature": "opposite"
+  },
+  "CRISPRI, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "METAB, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "undecided",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "MENDEL, noncoding": {
+   "published against the same without the coding feature": "published practice costs accuracy",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "ALL LOCI": {
+   "published against the same without the coding feature": "no material cost",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "no material cost",
+   "fully shared coding labels against QTL-built labels": "undecided",
+   "fully shared: part due to the coding feature": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  }
+ },
+ "flames": {
+  "NONCODING": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "opposite",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "NONCODING with burden": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "opposite",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "NONCODING, authors' definition (PIP up to 0.5)": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "opposite",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "CODING": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "undecided",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "burden, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "opposite",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "burden, coding": {
+   "published against the same without the coding feature": "no material cost",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "opposite"
+  },
+  "CRISPRI, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "METAB, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "opposite",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "MENDEL, noncoding": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "opposite",
+   "published against QTL-built labels, equal size": "undecided",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  },
+  "ALL LOCI": {
+   "published against the same without the coding feature": "undecided",
+   "published against the published table without its coding loci": "no material cost",
+   "published against QTL-built labels, equal size": "published practice costs accuracy",
+   "published against its loci without a coding variant, equal size": "undecided",
+   "equal size, published without the coding feature": "undecided"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+trait_code	trait_name	cell_match	n_loci	n_chromosomes	median_cs_size	mean_cs_size
+3007461	Platelet count (PLT)	K562	1044	23	5.0	10.228927203065133
+3010813	White blood cell count (WBC)	K562	712	23	7.0	11.807584269662922
+3026361	Red blood cell count (RBC)	K562	552	23	7.0	11.143115942028986
+3001308	LDL Cholesterol		147	19	4.0	7.414965986394558

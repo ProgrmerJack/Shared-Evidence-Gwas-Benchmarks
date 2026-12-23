@@ -1,0 +1,109 @@
+{
+ "definition": [
+  "No label is compared with either pick. A locus is discordant when the set of top-PoPS genes and the set of nearest genes",
+  "are disjoint (ties kept as sets). Per label source on disk: loci, discordant loci, gene components among discordant loci",
+  "(union-find over positive genes, scripts/lib/splits.gene_components), and the decidability ratio for a 15 pp and a 10 pp",
+  "paired top-1 difference using the R3 paired-binomial approximation var(d) = p_m + p_n - d^2 with ASSUMED accuracies",
+  "(15 pp: 0.42 vs 0.27; 10 pp: 0.40 vs 0.30; these are assumptions taken from R3, not data), half-width = 1.96 sqrt(var/n),"
+ ],
+ "assumed_accuracies": {
+  "15pp": [
+   0.42,
+   0.27
+  ],
+  "10pp": [
+   0.4,
+   0.3
+  ]
+ },
+ "label_sources": [
+  {
+   "label_source": "ENCODE-rE2G UKB (independent coding-signal labels)",
+   "n_loci": 555,
+   "n_loci_with_pops": 555,
+   "n_loci_compared": 555,
+   "n_discordant": 394,
+   "share_discordant": 0.7099,
+   "n_gene_components_discordant": 180,
+   "n_positive_genes_discordant": 181,
+   "decidability": {
+    "15pp_by_loci": {
+     "half_width_pp": 8.07,
+     "ratio": 1.86
+    },
+    "15pp_by_components": {
+     "half_width_pp": 11.94,
+     "ratio": 1.26
+    },
+    "10pp_by_loci": {
+     "half_width_pp": 8.2,
+     "ratio": 1.22
+    },
+    "10pp_by_components": {
+     "half_width_pp": 12.14,
+     "ratio": 0.82
+    }
+   }
+  },
+  {
+   "label_source": "FinnGen CRISPRi (gene-level PoPS, not trait-specific)",
+   "n_loci": 381,
+   "n_loci_with_pops": 294,
+   "n_loci_compared": 294,
+   "n_discordant": 249,
+   "share_discordant": 0.8469,
+   "n_gene_components_discordant": 73,
+   "n_positive_genes_discordant": 116,
+   "decidability": {
+    "15pp_by_loci": {
+     "half_width_pp": 10.15,
+     "ratio": 1.48
+    },
+    "15pp_by_components": {
+     "half_width_pp": 18.74,
+     "ratio": 0.8
+    },
+    "10pp_by_loci": {
+     "half_width_pp": 10.32,
+     "ratio": 0.97
+    },
+    "10pp_by_components": {
+     "half_width_pp": 19.06,
+     "ratio": 0.52
+    }
+   }
+  },
+  {
+   "label_source": "FLAMES training loci (ExWAS-implicated labels)",
+   "n_loci": 1181,
+   "n_loci_with_pops": 1181,
+   "n_loci_compared": 1181,
+   "n_discordant": 891,
+   "share_discordant": 0.7544,
+   "n_gene_components_discordant": 682,
+   "n_positive_genes_discordant": 682,
+   "decidability": {
+    "15pp_by_loci": {
+     "half_width_pp": 5.36,
+     "ratio": 2.8
+    },
+    "15pp_by_components": {
+     "half_width_pp": 6.13,
+     "ratio": 2.45
+    },
+    "10pp_by_loci": {
+     "half_width_pp": 5.45,
+     "ratio": 1.83
+    },
+    "10pp_by_components": {
+     "half_width_pp": 6.23,
+     "ratio": 1.6
+    }
+   }
+  }
+ ],
+ "not_countable": {
+  "OT gold standards / Genebass-at-GWAS (v100 b1)": "no trait-matched PoPS scores on disk (Weeks 2023 released scores would need a download)",
+  "drug launched-vs-failed (Ji design)": "outcome data not on disk"
+ }
+}

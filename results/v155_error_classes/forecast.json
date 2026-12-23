@@ -1,0 +1,11 @@
+{
+ "written": "2026-12-19, after v155_01_classes.py (class counts and shares, no repeat rate) and before v155_02_analysis.py was written or run",
+ "go/no-go": "unclassifiable 0.0% in both sets (rule: more than 40% -> one sentence only): GO",
+ "decidability": "Contrast of repeat rate (i) between the two classes with most denominators (pooled): class c (305 calls where the others name one gene) minus class e (73): effect worth a sentence 20 points, predicted half-width 12.7 (F62 half-width 6.45 at 228 loci, scaled), ratio 1.58. Secondary contrast fixed now, before any repeat rate: class c minus classes a and b together (69 denominators), predicted half-width about 13, ratio about 1.5. Both below 2; run (owner's standing instruction), risk stated. Caution fixed now: class e means the encoding gene colocalises in a cohort other than GTEx, so where that cohort is a bulk cohort the others name the encoding gene and cannot name the wrong gene alone; a low repeat rate in class e is partly true by construction, and the c - e contrast is not evidence about mechanism.",
+ "named sentence": "Results, first subsection: 'so many are probably true eQTLs of a co-regulated neighbour ... a real association attached to the wrong gene.' The class shares (already computed, descriptive) would add: at most wrong calls the encoding gene has eQTL credible sets nearby, none of which shares a variant with the pQTL signal.",
+ "words": {
+  "contrast": {"interval of the difference excludes 0": "repeat rates differ between the classes (difference X [..])", "interval within -20 to +20": "no difference of 20 points or more between the classes", "otherwise": "undecided"},
+  "per class": "Others repeat the wrong call in X% [..] of class k calls where they name one gene (Y% [..] over all class k calls)."
+ },
+ "forecast": "class c repeat rate (i) close to the F62 overall 71.5% (it holds most calls); class e near 0 by construction; c - e 'repeat rates differ'; c - (a and b) 'undecided'."
+}

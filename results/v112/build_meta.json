@@ -1,0 +1,29 @@
+{
+ "rows": 41264,
+ "synonymous_rows_removed": 518,
+ "pairs_supported_only_by_synonymous_masks": 358,
+ "rows_with_mismatched_trait_removed": 1093,
+ "pairs_all": 7335,
+ "loci_without_candidates": 10308,
+ "same_as_v102_UKB": {
+  "shared_loci": 42803,
+  "candidates": 1.0,
+  "nearest1": 1.0,
+  "nearest_body": 1.0,
+  "l2g_top": 1.0,
+  "call_crispri": 0.9999766371516016,
+  "cs2g_top_on_labelled": 1.0
+ },
+ "same_as_v102_FinnGen": {
+  "shared_loci": 11444,
+  "candidates": 1.0,
+  "nearest1": 1.0,
+  "nearest_body": 1.0,
+  "l2g_top": 1.0,
+  "call_crispri": 1.0,
+  "cs2g_top_on_labelled": 1.0
+ },
+ "loci": 155713,
+ "labelled_loci_any": 6069,
+ "loci_with_l2g": 154933
+}

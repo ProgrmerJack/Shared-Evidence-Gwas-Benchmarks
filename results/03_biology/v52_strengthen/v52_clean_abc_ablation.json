@@ -1,0 +1,37 @@
+{
+  "canonical_4feat": {
+    "n": 31,
+    "k": 13,
+    "precision": 0.41935483870967744,
+    "ci_low": 0.26415303073549257,
+    "ci_high": 0.5923403564797902,
+    "features": [
+      "PoPS_Score",
+      "MAGMA_Z",
+      "XGB_score_mean",
+      "distance_score"
+    ]
+  },
+  "clean_abc_ablation_3feat": {
+    "n": 31,
+    "k": 16,
+    "precision": 0.5161290322580645,
+    "ci_low": 0.34840118286973176,
+    "ci_high": 0.6803001396872117,
+    "features": [
+      "PoPS_Score",
+      "MAGMA_Z",
+      "distance_score"
+    ]
+  },
+  "paired_mcnemar": {
+    "n_common": 31,
+    "b10_canonical_only": 2,
+    "b01_ablation_only": 5,
+    "b11_both": 11,
+    "b00_neither": 13,
+    "two_sided_exact_p": 0.453125,
+    "interpretation": "NS",
+    "note": "Two-sided exact binomial on discordant pairs; tests whether the canonical 4-feature model and the clean ABC ablation differ in per-locus correctness on the same 31-locus unique-gene LOGO subset."
+  }
+}

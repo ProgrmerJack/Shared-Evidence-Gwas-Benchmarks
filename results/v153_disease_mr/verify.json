@@ -1,0 +1,79 @@
+{
+ "status": "VERIFIED",
+ "differences": [],
+ "recomputed": {
+  "nominations": 48,
+  "loci_with_a_nomination": 39,
+  "labelled_genes_judged": 35,
+  "replicated nominations": 38,
+  "W_nom (P1)": {
+   "est": 72.85714285714286,
+   "ci95": [
+    57.13870431893688,
+    86.84496567505718
+   ]
+  },
+  "W_near, same loci": {
+   "est": 46.19047619047618,
+   "ci95": [
+    31.40782828282828,
+    60.81831831831828
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 26.66666666666668,
+   "ci95": [
+    6.369485294117649,
+    47.55948110951692
+   ]
+  },
+  "one pick: W pick": {
+   "est": 68.57142857142857,
+   "ci95": [
+    51.037234042553195,
+    84.8522727272727
+   ]
+  },
+  "one pick: W nearest": {
+   "est": 46.19047619047618,
+   "ci95": [
+    31.40782828282828,
+    60.81831831831828
+   ]
+  },
+  "one pick: difference": {
+   "est": 22.380952380952387,
+   "ci95": [
+    -0.5560344827586153,
+    44.144144144144136
+   ]
+  },
+  "W_rep": {
+   "est": 69.64285714285714,
+   "ci95": [
+    53.44827586206897,
+    84.61538461538461
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "one pick word": "not distinguishable from the nearest gene",
+  "one pick table": [
+   5,
+   15,
+   10
+  ]
+ },
+ "smr_statistic_check": {
+  "rows": 48,
+  "max abs difference in log10 p_SMR": 4.012492109417565e-05,
+  "rows off by more than 0.01": 0,
+  "rows printed as 0": 0,
+  "of which recomputed above 1e-300": 0
+ },
+ "raw_outcome_check": {
+  "nominated rows checked": 48,
+  "differing": 0,
+  "top SNP not found once": 0
+ },
+ "tolerances": "estimates 0.05 points, interval ends 1.0 point, counts and words equal; own seed, 2,000 draws"
+}

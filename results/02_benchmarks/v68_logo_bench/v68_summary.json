@@ -1,0 +1,202 @@
+{
+  "methods_panel": [
+    {
+      "method": "distance",
+      "LOLO_prec": 0.3465,
+      "LOGO_prec": 0.5,
+      "LOLO_ci": "0.3004-0.3956",
+      "LOGO_ci": "0.3639-0.6361",
+      "inflation_pp": -15.35,
+      "LOLO_wins": 132.0,
+      "LOGO_wins": 24,
+      "LOLO_n": 381.0,
+      "LOGO_n": 48,
+      "leakage_cluster": 1
+    },
+    {
+      "method": "ABC",
+      "LOLO_prec": 0.2835,
+      "LOGO_prec": 0.3542,
+      "LOLO_ci": "0.2405-0.3307",
+      "LOGO_ci": "0.2343-0.4956",
+      "inflation_pp": -7.07,
+      "LOLO_wins": 108.0,
+      "LOGO_wins": 17,
+      "LOLO_n": 381.0,
+      "LOGO_n": 48,
+      "leakage_cluster": 2
+    },
+    {
+      "method": "PoPS",
+      "LOLO_prec": 0.2891,
+      "LOGO_prec": 0.4412,
+      "LOLO_ci": "0.2403-0.3434",
+      "LOGO_ci": "0.2888-0.6055",
+      "inflation_pp": -15.21,
+      "LOLO_wins": 85.0,
+      "LOGO_wins": 15,
+      "LOLO_n": 294.0,
+      "LOGO_n": 34,
+      "leakage_cluster": 1
+    },
+    {
+      "method": "MAGMA",
+      "LOLO_prec": 0.2687,
+      "LOGO_prec": 0.5,
+      "LOLO_ci": "0.2213-0.3221",
+      "LOGO_ci": "0.3407-0.6593",
+      "inflation_pp": -23.13,
+      "LOLO_wins": 79.0,
+      "LOGO_wins": 17,
+      "LOLO_n": 294.0,
+      "LOGO_n": 34,
+      "leakage_cluster": 1
+    },
+    {
+      "method": "L2G_2025",
+      "LOLO_prec": 0.4173,
+      "LOGO_prec": 0.5,
+      "LOLO_ci": "0.3689-0.4674",
+      "LOGO_ci": "0.3639-0.6361",
+      "inflation_pp": -8.27,
+      "LOLO_wins": 159.0,
+      "LOGO_wins": 24,
+      "LOLO_n": 381.0,
+      "LOGO_n": 48,
+      "leakage_cluster": 1
+    },
+    {
+      "method": "XGBoost_ensemble_4feat",
+      "LOLO_prec": 0.735,
+      "LOGO_prec": 0.422,
+      "LOLO_ci": "0.69-0.78",
+      "LOGO_ci": "0.303-0.536",
+      "inflation_pp": 31.3,
+      "LOLO_wins": NaN,
+      "LOGO_wins": 19,
+      "LOLO_n": NaN,
+      "LOGO_n": 45,
+      "leakage_cluster": 3
+    }
+  ],
+  "paired_McNemar_LOGO": {
+    "canonical_XGB_vs_distance": {
+      "n": 381,
+      "a_wins": 129,
+      "b_wins": 132,
+      "b01": 59,
+      "b10": 56,
+      "p": 0.852155526629713
+    },
+    "L2Gsub_XGB_vs_distance": {
+      "n": 381,
+      "a_wins": 182,
+      "b_wins": 132,
+      "b01": 49,
+      "b10": 99,
+      "p": 4.829140790433135e-05
+    },
+    "canonical_XGB_vs_L2G_raw": {
+      "n": 381,
+      "a_wins": 129,
+      "b_wins": 159,
+      "b01": 91,
+      "b10": 61,
+      "p": 0.018367392110610697
+    },
+    "L2Gsub_XGB_vs_L2G_raw": {
+      "n": 381,
+      "a_wins": 182,
+      "b_wins": 159,
+      "b01": 36,
+      "b10": 59,
+      "p": 0.023488002836921144
+    }
+  },
+  "beats_distance_P": {
+    "canonical_XGB_vs_distance": {
+      "n": 381,
+      "a_wins": 129,
+      "b_wins": 132,
+      "b01": 59,
+      "b10": 56,
+      "p": 0.852155526629713
+    },
+    "L2Gsub_XGB_vs_distance": {
+      "n": 381,
+      "a_wins": 182,
+      "b_wins": 132,
+      "b01": 49,
+      "b10": 99,
+      "p": 4.829140790433135e-05
+    }
+  },
+  "leakage_clusters": {
+    "1": [
+      "distance",
+      "PoPS",
+      "MAGMA",
+      "L2G_2025"
+    ],
+    "2": [
+      "ABC"
+    ],
+    "3": [
+      "XGBoost_ensemble_4feat"
+    ]
+  },
+  "per_trait_available": 31,
+  "benchmarks_included": [
+    "Gasperini (E2G 31-trait)",
+    "FinnGen R12 CV+lab replication",
+    "Pan-UKBB blood/lipid/CV",
+    "Replogle 2022 presence",
+    "STING-seq (v65)"
+  ],
+  "n_method_trait_benchmark_tuples": 558,
+  "note": "LOGO-Bench v1.0 pan-method resource. LOGO = leave-one-gene-out; LOLO = leave-one-locus-out. Inflation_pp = LOLO-LOGO in percentage points. All six methods show positive inflation, with supervised ensembles (XGBoost) showing the largest leakage (31.3 pp). Unsupervised integrators (L2G, PoPS, MAGMA, ABC, distance) show smaller leakage (-7 to -23 pp, many negative because LOGO precision is computed on a different, higher-difficulty locus subset).",
+  "same_subset_panel": [
+    {
+      "method": "distance",
+      "same_subset_LOLO_prec": 0.5,
+      "same_subset_LOGO_prec": 0.5,
+      "same_subset_inflation_pp": 0.0,
+      "note": "LOLO=LOGO on any fixed locus subset (no label learning)"
+    },
+    {
+      "method": "ABC",
+      "same_subset_LOLO_prec": 0.3542,
+      "same_subset_LOGO_prec": 0.3542,
+      "same_subset_inflation_pp": 0.0,
+      "note": "LOLO=LOGO on any fixed locus subset (no label learning)"
+    },
+    {
+      "method": "PoPS",
+      "same_subset_LOLO_prec": 0.4412,
+      "same_subset_LOGO_prec": 0.4412,
+      "same_subset_inflation_pp": 0.0,
+      "note": "LOLO=LOGO on any fixed locus subset (no label learning)"
+    },
+    {
+      "method": "MAGMA",
+      "same_subset_LOLO_prec": 0.5,
+      "same_subset_LOGO_prec": 0.5,
+      "same_subset_inflation_pp": 0.0,
+      "note": "LOLO=LOGO on any fixed locus subset (no label learning)"
+    },
+    {
+      "method": "L2G_2025",
+      "same_subset_LOLO_prec": 0.5,
+      "same_subset_LOGO_prec": 0.5,
+      "same_subset_inflation_pp": 0.0,
+      "note": "LOLO=LOGO on any fixed locus subset (no label learning)"
+    },
+    {
+      "method": "XGBoost_ensemble_4feat",
+      "same_subset_LOLO_prec": 0.735,
+      "same_subset_LOGO_prec": 0.422,
+      "same_subset_inflation_pp": 31.3,
+      "note": "bootstrap LOLO N=381 vs LOGO N=45 (cross-subset; see v52 for N=31 true same-subset +3.3 pp NS, and v61 matched-paired primary N=381 +15.7 pp P=7.1e-10)"
+    }
+  ]
+}

@@ -1,0 +1,3878 @@
+{
+ "margin": 1.0,
+ "share of loci where only other genes carry a call, %": 32.1,
+ "models": {
+  "top-1 accuracy": {
+   "every locus with a call": {
+    "M0": {
+     "call-built labels": [
+      66.626,
+      63.229,
+      70.146
+     ],
+     "little-shared labels": [
+      57.77,
+      53.941,
+      61.482
+     ],
+     "little-shared labels, no QTL features": [
+      56.276,
+      52.494,
+      60.062
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M4": {
+     "call-built labels": [
+      62.472,
+      58.948,
+      66.182
+     ],
+     "little-shared labels": [
+      58.007,
+      54.191,
+      61.882
+     ],
+     "little-shared labels, no QTL features": [
+      57.578,
+      53.751,
+      61.312
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M0s": {
+     "call-built labels": [
+      65.991,
+      62.587,
+      69.6
+     ],
+     "little-shared labels": [
+      57.644,
+      53.723,
+      61.392
+     ],
+     "little-shared labels, no QTL features": [
+      56.338,
+      52.565,
+      60.111
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M1": {
+     "call-built labels": [
+      64.874,
+      61.513,
+      68.434
+     ],
+     "little-shared labels": [
+      57.499,
+      53.611,
+      61.349
+     ],
+     "little-shared labels, no QTL features": [
+      56.401,
+      52.574,
+      60.284
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M2": {
+     "call-built labels": [
+      64.46,
+      60.932,
+      68.053
+     ],
+     "little-shared labels": [
+      56.457,
+      52.758,
+      60.115
+     ],
+     "little-shared labels, no QTL features": [
+      55.99,
+      52.141,
+      59.901
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M3": {
+     "call-built labels": [
+      64.436,
+      60.959,
+      68.052
+     ],
+     "little-shared labels": [
+      57.437,
+      53.544,
+      61.277
+     ],
+     "little-shared labels, no QTL features": [
+      56.689,
+      52.917,
+      60.512
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "nearest gene": {
+     "call-built labels": [
+      61.866,
+      58.341,
+      65.625
+     ],
+     "little-shared labels": [
+      55.029,
+      51.242,
+      58.973
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    }
+   },
+   "only other genes carry a call": {
+    "M0": {
+     "call-built labels": [
+      45.588,
+      40.109,
+      51.187
+     ],
+     "little-shared labels": [
+      23.151,
+      18.931,
+      27.598
+     ],
+     "little-shared labels, no QTL features": [
+      25.566,
+      20.966,
+      30.277
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M4": {
+     "call-built labels": [
+      39.825,
+      34.398,
+      45.757
+     ],
+     "little-shared labels": [
+      25.137,
+      20.669,
+      29.659
+     ],
+     "little-shared labels, no QTL features": [
+      25.75,
+      21.163,
+      30.55
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M0s": {
+     "call-built labels": [
+      44.969,
+      39.393,
+      50.621
+     ],
+     "little-shared labels": [
+      23.44,
+      19.112,
+      28.003
+     ],
+     "little-shared labels, no QTL features": [
+      25.568,
+      20.981,
+      30.337
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M1": {
+     "call-built labels": [
+      43.128,
+      37.659,
+      48.82
+     ],
+     "little-shared labels": [
+      23.835,
+      19.446,
+      28.402
+     ],
+     "little-shared labels, no QTL features": [
+      24.966,
+      20.48,
+      29.696
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M2": {
+     "call-built labels": [
+      44.596,
+      39.198,
+      50.114
+     ],
+     "little-shared labels": [
+      22.152,
+      17.965,
+      26.497
+     ],
+     "little-shared labels, no QTL features": [
+      25.556,
+      21.01,
+      30.389
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M3": {
+     "call-built labels": [
+      43.413,
+      38.185,
+      48.976
+     ],
+     "little-shared labels": [
+      23.754,
+      19.326,
+      28.359
+     ],
+     "little-shared labels, no QTL features": [
+      24.406,
+      20.031,
+      29.034
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "nearest gene": {
+     "call-built labels": [
+      40.815,
+      35.036,
+      46.566
+     ],
+     "little-shared labels": [
+      22.863,
+      18.398,
+      27.519
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    }
+   },
+   "the labelled gene carries a call": {
+    "M0": {
+     "call-built labels": [
+      75.351,
+      71.761,
+      78.875
+     ],
+     "little-shared labels": [
+      74.969,
+      71.091,
+      78.594
+     ],
+     "little-shared labels, no QTL features": [
+      71.612,
+      67.712,
+      75.333
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M4": {
+     "call-built labels": [
+      72.996,
+      69.269,
+      76.666
+     ],
+     "little-shared labels": [
+      74.208,
+      70.369,
+      77.892
+     ],
+     "little-shared labels, no QTL features": [
+      72.954,
+      69.197,
+      76.662
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M0s": {
+     "call-built labels": [
+      74.924,
+      71.286,
+      78.446
+     ],
+     "little-shared labels": [
+      74.667,
+      70.832,
+      78.276
+     ],
+     "little-shared labels, no QTL features": [
+      71.753,
+      67.869,
+      75.531
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M1": {
+     "call-built labels": [
+      74.656,
+      71.193,
+      78.29
+     ],
+     "little-shared labels": [
+      74.088,
+      70.271,
+      77.716
+     ],
+     "little-shared labels, no QTL features": [
+      72.022,
+      68.144,
+      75.703
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M2": {
+     "call-built labels": [
+      72.808,
+      69.073,
+      76.518
+     ],
+     "little-shared labels": [
+      73.232,
+      69.356,
+      76.799
+     ],
+     "little-shared labels, no QTL features": [
+      70.741,
+      66.842,
+      74.518
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M3": {
+     "call-built labels": [
+      73.93,
+      70.362,
+      77.535
+     ],
+     "little-shared labels": [
+      73.908,
+      70.078,
+      77.592
+     ],
+     "little-shared labels, no QTL features": [
+      72.371,
+      68.62,
+      76.094
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "nearest gene": {
+     "call-built labels": [
+      70.835,
+      67.043,
+      74.755
+     ],
+     "little-shared labels": [
+      71.063,
+      67.235,
+      75.12
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    }
+   },
+   "burden labels": {
+    "M0": {
+     "call-built labels": [
+      68.605,
+      63.331,
+      73.512
+     ],
+     "little-shared labels": [
+      58.603,
+      53.007,
+      64.103
+     ],
+     "little-shared labels, no QTL features": [
+      57.496,
+      51.96,
+      63.06
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M4": {
+     "call-built labels": [
+      64.366,
+      58.863,
+      69.634
+     ],
+     "little-shared labels": [
+      58.343,
+      52.662,
+      64.025
+     ],
+     "little-shared labels, no QTL features": [
+      59.037,
+      53.6,
+      64.552
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M0s": {
+     "call-built labels": [
+      67.961,
+      62.66,
+      73.022
+     ],
+     "little-shared labels": [
+      58.772,
+      53.218,
+      64.253
+     ],
+     "little-shared labels, no QTL features": [
+      57.571,
+      52.094,
+      63.042
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M1": {
+     "call-built labels": [
+      67.582,
+      62.193,
+      72.766
+     ],
+     "little-shared labels": [
+      57.941,
+      52.167,
+      63.508
+     ],
+     "little-shared labels, no QTL features": [
+      56.443,
+      50.882,
+      62.042
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M2": {
+     "call-built labels": [
+      65.853,
+      60.418,
+      71.119
+     ],
+     "little-shared labels": [
+      57.605,
+      52.047,
+      63.162
+     ],
+     "little-shared labels, no QTL features": [
+      57.608,
+      52.101,
+      63.016
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M3": {
+     "call-built labels": [
+      67.193,
+      61.666,
+      72.594
+     ],
+     "little-shared labels": [
+      58.195,
+      52.616,
+      63.795
+     ],
+     "little-shared labels, no QTL features": [
+      57.21,
+      51.686,
+      62.788
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "nearest gene": {
+     "call-built labels": [
+      64.643,
+      59.281,
+      69.938
+     ],
+     "little-shared labels": [
+      55.15,
+      49.692,
+      60.764
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    }
+   },
+   "CRISPRi labels": {
+    "M0": {
+     "call-built labels": [
+      63.422,
+      57.673,
+      69.235
+     ],
+     "little-shared labels": [
+      50.058,
+      42.919,
+      57.506
+     ],
+     "little-shared labels, no QTL features": [
+      47.516,
+      40.65,
+      54.782
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M4": {
+     "call-built labels": [
+      60.659,
+      54.803,
+      66.49
+     ],
+     "little-shared labels": [
+      48.648,
+      41.836,
+      55.868
+     ],
+     "little-shared labels, no QTL features": [
+      48.15,
+      41.217,
+      55.529
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M0s": {
+     "call-built labels": [
+      62.918,
+      57.182,
+      68.669
+     ],
+     "little-shared labels": [
+      50.496,
+      43.418,
+      57.908
+     ],
+     "little-shared labels, no QTL features": [
+      47.894,
+      40.847,
+      55.154
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M1": {
+     "call-built labels": [
+      60.963,
+      55.221,
+      66.839
+     ],
+     "little-shared labels": [
+      49.435,
+      42.563,
+      56.579
+     ],
+     "little-shared labels, no QTL features": [
+      48.893,
+      42.002,
+      56.087
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M2": {
+     "call-built labels": [
+      61.141,
+      55.431,
+      67.016
+     ],
+     "little-shared labels": [
+      49.004,
+      41.844,
+      56.36
+     ],
+     "little-shared labels, no QTL features": [
+      47.372,
+      40.254,
+      54.823
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M3": {
+     "call-built labels": [
+      60.246,
+      54.308,
+      66.229
+     ],
+     "little-shared labels": [
+      48.608,
+      41.59,
+      55.847
+     ],
+     "little-shared labels, no QTL features": [
+      47.747,
+      40.976,
+      54.913
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "nearest gene": {
+     "call-built labels": [
+      57.512,
+      51.389,
+      63.907
+     ],
+     "little-shared labels": [
+      48.44,
+      41.581,
+      55.624
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    }
+   },
+   "metabolite and Mendelian labels": {
+    "M0": {
+     "call-built labels": [
+      68.807,
+      62.915,
+      74.625
+     ],
+     "little-shared labels": [
+      65.933,
+      60.341,
+      71.235
+     ],
+     "little-shared labels, no QTL features": [
+      63.945,
+      58.44,
+      69.135
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M4": {
+     "call-built labels": [
+      64.231,
+      58.276,
+      70.046
+     ],
+     "little-shared labels": [
+      67.553,
+      62.059,
+      72.608
+     ],
+     "little-shared labels, no QTL features": [
+      65.139,
+      59.599,
+      70.331
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M0s": {
+     "call-built labels": [
+      68.05,
+      62.189,
+      73.818
+     ],
+     "little-shared labels": [
+      65.037,
+      59.553,
+      70.375
+     ],
+     "little-shared labels, no QTL features": [
+      63.776,
+      58.314,
+      69.002
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M1": {
+     "call-built labels": [
+      66.87,
+      60.872,
+      72.7
+     ],
+     "little-shared labels": [
+      65.812,
+      60.222,
+      71.095
+     ],
+     "little-shared labels, no QTL features": [
+      64.743,
+      58.979,
+      70.1
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M2": {
+     "call-built labels": [
+      67.264,
+      61.566,
+      73.13
+     ],
+     "little-shared labels": [
+      63.97,
+      58.245,
+      69.463
+     ],
+     "little-shared labels, no QTL features": [
+      63.287,
+      57.809,
+      68.4
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M3": {
+     "call-built labels": [
+      66.37,
+      60.441,
+      72.096
+     ],
+     "little-shared labels": [
+      65.824,
+      60.322,
+      71.108
+     ],
+     "little-shared labels, no QTL features": [
+      65.19,
+      59.644,
+      70.365
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "nearest gene": {
+     "call-built labels": [
+      63.789,
+      57.875,
+      69.594
+     ],
+     "little-shared labels": [
+      61.849,
+      56.258,
+      67.313
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    }
+   }
+  },
+  "reciprocal rank x 100": {
+   "every locus with a call": {
+    "M0": {
+     "call-built labels": [
+      79.057,
+      76.744,
+      81.45
+     ],
+     "little-shared labels": [
+      69.705,
+      66.701,
+      72.643
+     ],
+     "little-shared labels, no QTL features": [
+      68.613,
+      65.545,
+      71.696
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M4": {
+     "call-built labels": [
+      75.278,
+      72.699,
+      77.944
+     ],
+     "little-shared labels": [
+      69.484,
+      66.335,
+      72.661
+     ],
+     "little-shared labels, no QTL features": [
+      69.168,
+      66.108,
+      72.26
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M0s": {
+     "call-built labels": [
+      78.662,
+      76.327,
+      81.085
+     ],
+     "little-shared labels": [
+      69.699,
+      66.678,
+      72.702
+     ],
+     "little-shared labels, no QTL features": [
+      68.656,
+      65.591,
+      71.735
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M1": {
+     "call-built labels": [
+      77.595,
+      75.237,
+      80.074
+     ],
+     "little-shared labels": [
+      69.558,
+      66.473,
+      72.663
+     ],
+     "little-shared labels, no QTL features": [
+      68.75,
+      65.671,
+      71.877
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M2": {
+     "call-built labels": [
+      77.379,
+      74.953,
+      79.883
+     ],
+     "little-shared labels": [
+      68.938,
+      65.972,
+      71.939
+     ],
+     "little-shared labels, no QTL features": [
+      68.229,
+      65.083,
+      71.367
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    },
+    "M3": {
+     "call-built labels": [
+      76.434,
+      73.922,
+      79.0
+     ],
+     "little-shared labels": [
+      68.766,
+      65.633,
+      71.843
+     ],
+     "little-shared labels, no QTL features": [
+      68.339,
+      65.214,
+      71.511
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397
+    }
+   },
+   "only other genes carry a call": {
+    "M0": {
+     "call-built labels": [
+      64.215,
+      60.359,
+      68.054
+     ],
+     "little-shared labels": [
+      40.807,
+      36.937,
+      45.043
+     ],
+     "little-shared labels, no QTL features": [
+      42.898,
+      38.904,
+      47.116
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M4": {
+     "call-built labels": [
+      58.603,
+      54.505,
+      62.94
+     ],
+     "little-shared labels": [
+      42.194,
+      38.085,
+      46.538
+     ],
+     "little-shared labels, no QTL features": [
+      42.917,
+      38.895,
+      47.291
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M0s": {
+     "call-built labels": [
+      63.819,
+      59.851,
+      67.85
+     ],
+     "little-shared labels": [
+      41.042,
+      37.133,
+      45.215
+     ],
+     "little-shared labels, no QTL features": [
+      42.785,
+      38.798,
+      47.025
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M1": {
+     "call-built labels": [
+      61.883,
+      57.833,
+      65.98
+     ],
+     "little-shared labels": [
+      41.282,
+      37.213,
+      45.496
+     ],
+     "little-shared labels, no QTL features": [
+      42.307,
+      38.26,
+      46.598
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M2": {
+     "call-built labels": [
+      62.857,
+      58.86,
+      66.904
+     ],
+     "little-shared labels": [
+      40.212,
+      36.43,
+      44.346
+     ],
+     "little-shared labels, no QTL features": [
+      42.685,
+      38.713,
+      46.889
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    },
+    "M3": {
+     "call-built labels": [
+      60.417,
+      56.384,
+      64.614
+     ],
+     "little-shared labels": [
+      40.664,
+      36.594,
+      44.913
+     ],
+     "little-shared labels, no QTL features": [
+      41.69,
+      37.665,
+      45.885
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189
+    }
+   },
+   "the labelled gene carries a call": {
+    "M0": {
+     "call-built labels": [
+      85.39,
+      83.092,
+      87.6
+     ],
+     "little-shared labels": [
+      84.413,
+      81.788,
+      86.874
+     ],
+     "little-shared labels, no QTL features": [
+      81.671,
+      78.918,
+      84.283
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M4": {
+     "call-built labels": [
+      82.982,
+      80.483,
+      85.427
+     ],
+     "little-shared labels": [
+      83.218,
+      80.51,
+      85.78
+     ],
+     "little-shared labels, no QTL features": [
+      82.295,
+      79.533,
+      84.978
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M0s": {
+     "call-built labels": [
+      85.106,
+      82.751,
+      87.352
+     ],
+     "little-shared labels": [
+      84.318,
+      81.708,
+      86.766
+     ],
+     "little-shared labels, no QTL features": [
+      81.827,
+      79.096,
+      84.424
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M1": {
+     "call-built labels": [
+      84.508,
+      82.215,
+      86.821
+     ],
+     "little-shared labels": [
+      83.772,
+      81.178,
+      86.236
+     ],
+     "little-shared labels, no QTL features": [
+      82.153,
+      79.441,
+      84.733
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M2": {
+     "call-built labels": [
+      83.724,
+      81.327,
+      86.048
+     ],
+     "little-shared labels": [
+      83.416,
+      80.892,
+      85.785
+     ],
+     "little-shared labels, no QTL features": [
+      80.97,
+      78.209,
+      83.542
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    },
+    "M3": {
+     "call-built labels": [
+      83.616,
+      81.199,
+      86.014
+     ],
+     "little-shared labels": [
+      82.753,
+      79.966,
+      85.38
+     ],
+     "little-shared labels, no QTL features": [
+      81.624,
+      78.845,
+      84.285
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332
+    }
+   },
+   "burden labels": {
+    "M0": {
+     "call-built labels": [
+      80.545,
+      76.939,
+      83.869
+     ],
+     "little-shared labels": [
+      70.176,
+      65.672,
+      74.453
+     ],
+     "little-shared labels, no QTL features": [
+      69.753,
+      65.427,
+      73.972
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M4": {
+     "call-built labels": [
+      76.532,
+      72.489,
+      80.334
+     ],
+     "little-shared labels": [
+      70.136,
+      65.737,
+      74.531
+     ],
+     "little-shared labels, no QTL features": [
+      70.726,
+      66.52,
+      74.937
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M0s": {
+     "call-built labels": [
+      80.064,
+      76.394,
+      83.455
+     ],
+     "little-shared labels": [
+      70.227,
+      65.777,
+      74.508
+     ],
+     "little-shared labels, no QTL features": [
+      69.727,
+      65.42,
+      73.901
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M1": {
+     "call-built labels": [
+      79.307,
+      75.527,
+      82.849
+     ],
+     "little-shared labels": [
+      70.052,
+      65.603,
+      74.334
+     ],
+     "little-shared labels, no QTL features": [
+      69.256,
+      64.898,
+      73.487
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M2": {
+     "call-built labels": [
+      78.531,
+      74.712,
+      82.155
+     ],
+     "little-shared labels": [
+      69.442,
+      65.099,
+      73.694
+     ],
+     "little-shared labels, no QTL features": [
+      69.433,
+      65.16,
+      73.669
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    },
+    "M3": {
+     "call-built labels": [
+      78.38,
+      74.312,
+      82.158
+     ],
+     "little-shared labels": [
+      69.712,
+      65.294,
+      74.053
+     ],
+     "little-shared labels, no QTL features": [
+      69.272,
+      64.972,
+      73.488
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215
+    }
+   },
+   "CRISPRi labels": {
+    "M0": {
+     "call-built labels": [
+      76.639,
+      72.941,
+      80.451
+     ],
+     "little-shared labels": [
+      64.189,
+      58.673,
+      70.015
+     ],
+     "little-shared labels, no QTL features": [
+      62.842,
+      57.378,
+      68.558
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M4": {
+     "call-built labels": [
+      73.6,
+      69.435,
+      77.876
+     ],
+     "little-shared labels": [
+      62.609,
+      57.201,
+      68.426
+     ],
+     "little-shared labels, no QTL features": [
+      62.472,
+      57.083,
+      68.259
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M0s": {
+     "call-built labels": [
+      76.411,
+      72.639,
+      80.224
+     ],
+     "little-shared labels": [
+      64.539,
+      59.052,
+      70.281
+     ],
+     "little-shared labels, no QTL features": [
+      62.954,
+      57.461,
+      68.785
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M1": {
+     "call-built labels": [
+      75.156,
+      71.329,
+      79.02
+     ],
+     "little-shared labels": [
+      63.758,
+      58.301,
+      69.375
+     ],
+     "little-shared labels, no QTL features": [
+      63.591,
+      58.145,
+      69.295
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M2": {
+     "call-built labels": [
+      74.518,
+      70.531,
+      78.615
+     ],
+     "little-shared labels": [
+      63.46,
+      58.021,
+      69.211
+     ],
+     "little-shared labels, no QTL features": [
+      62.341,
+      56.799,
+      68.197
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    },
+    "M3": {
+     "call-built labels": [
+      73.119,
+      68.88,
+      77.485
+     ],
+     "little-shared labels": [
+      61.942,
+      56.27,
+      67.784
+     ],
+     "little-shared labels, no QTL features": [
+      61.89,
+      56.374,
+      67.602
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150
+    }
+   },
+   "metabolite and Mendelian labels": {
+    "M0": {
+     "call-built labels": [
+      80.193,
+      76.312,
+      83.997
+     ],
+     "little-shared labels": [
+      76.092,
+      71.87,
+      79.968
+     ],
+     "little-shared labels, no QTL features": [
+      73.862,
+      69.539,
+      77.888
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M4": {
+     "call-built labels": [
+      76.617,
+      72.51,
+      80.705
+     ],
+     "little-shared labels": [
+      76.71,
+      72.367,
+      80.677
+     ],
+     "little-shared labels, no QTL features": [
+      74.61,
+      70.357,
+      78.666
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M0s": {
+     "call-built labels": [
+      79.75,
+      75.889,
+      83.559
+     ],
+     "little-shared labels": [
+      75.746,
+      71.559,
+      79.599
+     ],
+     "little-shared labels, no QTL features": [
+      73.887,
+      69.6,
+      77.871
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M1": {
+     "call-built labels": [
+      78.615,
+      74.61,
+      82.524
+     ],
+     "little-shared labels": [
+      75.875,
+      71.61,
+      79.879
+     ],
+     "little-shared labels, no QTL features": [
+      74.361,
+      69.995,
+      78.418
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M2": {
+     "call-built labels": [
+      79.298,
+      75.465,
+      83.164
+     ],
+     "little-shared labels": [
+      75.189,
+      70.883,
+      79.087
+     ],
+     "little-shared labels, no QTL features": [
+      73.544,
+      69.322,
+      77.515
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    },
+    "M3": {
+     "call-built labels": [
+      77.835,
+      73.768,
+      81.793
+     ],
+     "little-shared labels": [
+      75.315,
+      70.933,
+      79.451
+     ],
+     "little-shared labels, no QTL features": [
+      74.341,
+      69.978,
+      78.405
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207
+    }
+   }
+  }
+ },
+ "steps": {
+  "top-1 accuracy": {
+   "every locus with a call": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.635,
+      -1.276,
+      -0.007
+     ],
+     "little-shared labels": [
+      -0.125,
+      -0.679,
+      0.401
+     ],
+     "little-shared labels, no QTL features": [
+      0.062,
+      -0.343,
+      0.479
+     ],
+     "call-built minus little-shared": [
+      -0.51,
+      -1.337,
+      0.334
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.117,
+      -2.584,
+      0.323
+     ],
+     "little-shared labels": [
+      -0.145,
+      -1.45,
+      1.186
+     ],
+     "little-shared labels, no QTL features": [
+      0.063,
+      -1.075,
+      1.178
+     ],
+     "call-built minus little-shared": [
+      -0.972,
+      -2.864,
+      0.925
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -1.532,
+      -2.689,
+      -0.367
+     ],
+     "little-shared labels": [
+      -1.188,
+      -2.29,
+      -0.124
+     ],
+     "little-shared labels, no QTL features": [
+      -0.348,
+      -1.319,
+      0.592
+     ],
+     "call-built minus little-shared": [
+      -0.344,
+      -1.876,
+      1.272
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "lower"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.438,
+      -1.507,
+      0.64
+     ],
+     "little-shared labels": [
+      -0.063,
+      -0.946,
+      0.796
+     ],
+     "little-shared labels, no QTL features": [
+      0.288,
+      -0.44,
+      1.025
+     ],
+     "call-built minus little-shared": [
+      -0.375,
+      -1.41,
+      0.656
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -1.965,
+      -3.387,
+      -0.612
+     ],
+     "little-shared labels": [
+      0.57,
+      -0.585,
+      1.731
+     ],
+     "little-shared labels, no QTL features": [
+      0.89,
+      -0.402,
+      2.156
+     ],
+     "call-built minus little-shared": [
+      -2.535,
+      -4.309,
+      -0.889
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -4.155,
+      -5.903,
+      -2.426
+     ],
+     "little-shared labels": [
+      0.238,
+      -1.461,
+      1.928
+     ],
+     "little-shared labels, no QTL features": [
+      1.303,
+      -0.35,
+      2.917
+     ],
+     "call-built minus little-shared": [
+      -4.392,
+      -6.833,
+      -2.019
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "only other genes carry a call": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.619,
+      -1.72,
+      0.502
+     ],
+     "little-shared labels": [
+      0.289,
+      -0.518,
+      1.106
+     ],
+     "little-shared labels, no QTL features": [
+      0.002,
+      -0.671,
+      0.746
+     ],
+     "call-built minus little-shared": [
+      -0.909,
+      -2.52,
+      0.791
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.841,
+      -4.076,
+      0.284
+     ],
+     "little-shared labels": [
+      0.395,
+      -1.342,
+      2.157
+     ],
+     "little-shared labels, no QTL features": [
+      -0.602,
+      -2.554,
+      1.247
+     ],
+     "call-built minus little-shared": [
+      -2.236,
+      -5.452,
+      0.778
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -0.373,
+      -2.588,
+      1.99
+     ],
+     "little-shared labels": [
+      -1.287,
+      -3.332,
+      0.671
+     ],
+     "little-shared labels, no QTL features": [
+      -0.012,
+      -1.741,
+      1.674
+     ],
+     "call-built minus little-shared": [
+      0.914,
+      -2.767,
+      4.708
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      0.285,
+      -1.532,
+      2.192
+     ],
+     "little-shared labels": [
+      -0.081,
+      -0.901,
+      0.74
+     ],
+     "little-shared labels, no QTL features": [
+      -0.559,
+      -1.837,
+      0.625
+     ],
+     "call-built minus little-shared": [
+      0.366,
+      -1.731,
+      2.551
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -3.588,
+      -6.603,
+      -0.786
+     ],
+     "little-shared labels": [
+      1.383,
+      -0.159,
+      2.984
+     ],
+     "little-shared labels, no QTL features": [
+      1.343,
+      -0.725,
+      3.543
+     ],
+     "call-built minus little-shared": [
+      -4.971,
+      -8.704,
+      -1.325
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -5.763,
+      -9.009,
+      -2.707
+     ],
+     "little-shared labels": [
+      1.986,
+      -0.445,
+      4.405
+     ],
+     "little-shared labels, no QTL features": [
+      0.183,
+      -2.677,
+      3.134
+     ],
+     "call-built minus little-shared": [
+      -7.75,
+      -12.401,
+      -3.316
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    }
+   },
+   "the labelled gene carries a call": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.427,
+      -1.131,
+      0.275
+     ],
+     "little-shared labels": [
+      -0.302,
+      -1.012,
+      0.372
+     ],
+     "little-shared labels, no QTL features": [
+      0.142,
+      -0.377,
+      0.696
+     ],
+     "call-built minus little-shared": [
+      -0.124,
+      -0.943,
+      0.797
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -0.268,
+      -2.016,
+      1.525
+     ],
+     "little-shared labels": [
+      -0.579,
+      -2.261,
+      1.14
+     ],
+     "little-shared labels, no QTL features": [
+      0.268,
+      -1.193,
+      1.665
+     ],
+     "call-built minus little-shared": [
+      0.311,
+      -1.81,
+      2.402
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -2.116,
+      -3.356,
+      -0.912
+     ],
+     "little-shared labels": [
+      -1.435,
+      -2.679,
+      -0.242
+     ],
+     "little-shared labels, no QTL features": [
+      -1.012,
+      -2.25,
+      0.154
+     ],
+     "call-built minus little-shared": [
+      -0.682,
+      -1.851,
+      0.462
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "lower"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.726,
+      -1.902,
+      0.392
+     ],
+     "little-shared labels": [
+      -0.18,
+      -1.367,
+      0.935
+     ],
+     "little-shared labels, no QTL features": [
+      0.349,
+      -0.554,
+      1.307
+     ],
+     "call-built minus little-shared": [
+      -0.546,
+      -1.541,
+      0.351
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -0.934,
+      -2.407,
+      0.486
+     ],
+     "little-shared labels": [
+      0.3,
+      -1.087,
+      1.683
+     ],
+     "little-shared labels, no QTL features": [
+      0.583,
+      -0.801,
+      1.992
+     ],
+     "call-built minus little-shared": [
+      -1.234,
+      -2.966,
+      0.297
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -2.355,
+      -4.363,
+      -0.36
+     ],
+     "little-shared labels": [
+      -0.761,
+      -2.824,
+      1.25
+     ],
+     "little-shared labels, no QTL features": [
+      1.342,
+      -0.454,
+      3.21
+     ],
+     "call-built minus little-shared": [
+      -1.594,
+      -3.966,
+      0.681
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "burden labels": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.645,
+      -1.496,
+      0.197
+     ],
+     "little-shared labels": [
+      0.169,
+      -0.419,
+      0.789
+     ],
+     "little-shared labels, no QTL features": [
+      0.075,
+      -0.596,
+      0.762
+     ],
+     "call-built minus little-shared": [
+      -0.814,
+      -1.764,
+      0.072
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -0.379,
+      -2.488,
+      1.699
+     ],
+     "little-shared labels": [
+      -0.83,
+      -2.937,
+      1.254
+     ],
+     "little-shared labels, no QTL features": [
+      -1.128,
+      -2.596,
+      0.268
+     ],
+     "call-built minus little-shared": [
+      0.452,
+      -2.334,
+      3.323
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -2.107,
+      -3.897,
+      -0.434
+     ],
+     "little-shared labels": [
+      -1.166,
+      -2.651,
+      0.182
+     ],
+     "little-shared labels, no QTL features": [
+      0.038,
+      -1.722,
+      1.652
+     ],
+     "call-built minus little-shared": [
+      -0.941,
+      -2.711,
+      0.67
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.389,
+      -1.994,
+      1.206
+     ],
+     "little-shared labels": [
+      0.254,
+      -0.914,
+      1.434
+     ],
+     "little-shared labels, no QTL features": [
+      0.767,
+      -0.301,
+      2.033
+     ],
+     "call-built minus little-shared": [
+      -0.643,
+      -2.246,
+      0.943
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -2.827,
+      -4.891,
+      -0.855
+     ],
+     "little-shared labels": [
+      0.148,
+      -1.526,
+      1.924
+     ],
+     "little-shared labels, no QTL features": [
+      1.827,
+      -0.105,
+      3.816
+     ],
+     "call-built minus little-shared": [
+      -2.975,
+      -5.753,
+      -0.552
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -4.239,
+      -6.916,
+      -1.542
+     ],
+     "little-shared labels": [
+      -0.259,
+      -2.566,
+      2.119
+     ],
+     "little-shared labels, no QTL features": [
+      1.541,
+      -0.715,
+      3.864
+     ],
+     "call-built minus little-shared": [
+      -3.979,
+      -7.277,
+      -0.841
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "CRISPRi labels": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.504,
+      -1.404,
+      0.35
+     ],
+     "little-shared labels": [
+      0.439,
+      -0.301,
+      1.29
+     ],
+     "little-shared labels, no QTL features": [
+      0.378,
+      -0.604,
+      1.461
+     ],
+     "call-built minus little-shared": [
+      -0.943,
+      -2.297,
+      0.167
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.955,
+      -4.729,
+      0.681
+     ],
+     "little-shared labels": [
+      -1.061,
+      -3.738,
+      1.451
+     ],
+     "little-shared labels, no QTL features": [
+      0.998,
+      -1.625,
+      3.74
+     ],
+     "call-built minus little-shared": [
+      -0.894,
+      -4.331,
+      2.637
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -1.777,
+      -3.925,
+      0.395
+     ],
+     "little-shared labels": [
+      -1.492,
+      -3.919,
+      0.769
+     ],
+     "little-shared labels, no QTL features": [
+      -0.523,
+      -2.411,
+      1.332
+     ],
+     "call-built minus little-shared": [
+      -0.285,
+      -3.857,
+      3.472
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.718,
+      -2.891,
+      1.366
+     ],
+     "little-shared labels": [
+      -0.827,
+      -2.7,
+      0.939
+     ],
+     "little-shared labels, no QTL features": [
+      -1.145,
+      -3.003,
+      0.476
+     ],
+     "call-built minus little-shared": [
+      0.11,
+      -1.775,
+      1.923
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      0.413,
+      -1.62,
+      2.292
+     ],
+     "little-shared labels": [
+      0.04,
+      -2.179,
+      2.061
+     ],
+     "little-shared labels, no QTL features": [
+      0.403,
+      -2.688,
+      3.588
+     ],
+     "call-built minus little-shared": [
+      0.373,
+      -1.577,
+      2.553
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -2.763,
+      -5.674,
+      0.034
+     ],
+     "little-shared labels": [
+      -1.409,
+      -4.808,
+      1.827
+     ],
+     "little-shared labels, no QTL features": [
+      0.635,
+      -3.432,
+      4.72
+     ],
+     "call-built minus little-shared": [
+      -1.354,
+      -5.575,
+      2.9
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "metabolite and Mendelian labels": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.757,
+      -1.991,
+      0.448
+     ],
+     "little-shared labels": [
+      -0.895,
+      -2.067,
+      0.14
+     ],
+     "little-shared labels, no QTL features": [
+      -0.169,
+      -0.667,
+      0.318
+     ],
+     "call-built minus little-shared": [
+      0.138,
+      -1.42,
+      1.894
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.18,
+      -3.484,
+      1.052
+     ],
+     "little-shared labels": [
+      0.775,
+      -1.278,
+      2.913
+     ],
+     "little-shared labels, no QTL features": [
+      0.967,
+      -0.833,
+      2.823
+     ],
+     "call-built minus little-shared": [
+      -1.955,
+      -5.047,
+      0.797
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -0.786,
+      -2.733,
+      1.169
+     ],
+     "little-shared labels": [
+      -1.068,
+      -3.077,
+      0.81
+     ],
+     "little-shared labels, no QTL features": [
+      -0.489,
+      -2.031,
+      0.998
+     ],
+     "call-built minus little-shared": [
+      0.282,
+      -2.466,
+      3.042
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.5,
+      -2.235,
+      1.136
+     ],
+     "little-shared labels": [
+      0.012,
+      -1.44,
+      1.379
+     ],
+     "little-shared labels, no QTL features": [
+      0.447,
+      -0.361,
+      1.407
+     ],
+     "call-built minus little-shared": [
+      -0.512,
+      -2.213,
+      1.148
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -2.139,
+      -4.618,
+      0.251
+     ],
+     "little-shared labels": [
+      1.729,
+      -0.217,
+      3.863
+     ],
+     "little-shared labels, no QTL features": [
+      -0.051,
+      -1.553,
+      1.461
+     ],
+     "call-built minus little-shared": [
+      -3.868,
+      -7.078,
+      -1.046
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -4.576,
+      -7.712,
+      -1.65
+     ],
+     "little-shared labels": [
+      1.62,
+      -1.101,
+      4.567
+     ],
+     "little-shared labels, no QTL features": [
+      1.195,
+      -1.006,
+      3.434
+     ],
+     "call-built minus little-shared": [
+      -6.196,
+      -10.65,
+      -2.32
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    }
+   }
+  },
+  "reciprocal rank x 100": {
+   "every locus with a call": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.395,
+      -0.736,
+      -0.061
+     ],
+     "little-shared labels": [
+      -0.006,
+      -0.292,
+      0.272
+     ],
+     "little-shared labels, no QTL features": [
+      0.043,
+      -0.182,
+      0.275
+     ],
+     "call-built minus little-shared": [
+      -0.389,
+      -0.827,
+      0.056
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.067,
+      -2.021,
+      -0.121
+     ],
+     "little-shared labels": [
+      -0.141,
+      -0.946,
+      0.664
+     ],
+     "little-shared labels, no QTL features": [
+      0.094,
+      -0.577,
+      0.775
+     ],
+     "call-built minus little-shared": [
+      -0.927,
+      -2.09,
+      0.287
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -1.283,
+      -1.996,
+      -0.558
+     ],
+     "little-shared labels": [
+      -0.761,
+      -1.404,
+      -0.143
+     ],
+     "little-shared labels, no QTL features": [
+      -0.427,
+      -0.989,
+      0.139
+     ],
+     "call-built minus little-shared": [
+      -0.522,
+      -1.381,
+      0.39
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "lower"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -1.16,
+      -1.913,
+      -0.423
+     ],
+     "little-shared labels": [
+      -0.792,
+      -1.428,
+      -0.19
+     ],
+     "little-shared labels, no QTL features": [
+      -0.411,
+      -0.961,
+      0.111
+     ],
+     "call-built minus little-shared": [
+      -0.368,
+      -1.093,
+      0.362
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "lower"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -1.156,
+      -1.972,
+      -0.375
+     ],
+     "little-shared labels": [
+      0.718,
+      0.073,
+      1.364
+     ],
+     "little-shared labels, no QTL features": [
+      0.829,
+      0.072,
+      1.559
+     ],
+     "call-built minus little-shared": [
+      -1.874,
+      -2.873,
+      -0.923
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "higher"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -3.779,
+      -4.942,
+      -2.63
+     ],
+     "little-shared labels": [
+      -0.221,
+      -1.259,
+      0.831
+     ],
+     "little-shared labels, no QTL features": [
+      0.555,
+      -0.501,
+      1.578
+     ],
+     "call-built minus little-shared": [
+      -3.558,
+      -5.109,
+      -2.005
+     ],
+     "loci": 3327,
+     "genes": 655,
+     "blocks": 397,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "only other genes carry a call": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.395,
+      -1.008,
+      0.212
+     ],
+     "little-shared labels": [
+      0.235,
+      -0.191,
+      0.679
+     ],
+     "little-shared labels, no QTL features": [
+      -0.112,
+      -0.492,
+      0.291
+     ],
+     "call-built minus little-shared": [
+      -0.631,
+      -1.493,
+      0.272
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.936,
+      -3.517,
+      -0.352
+     ],
+     "little-shared labels": [
+      0.24,
+      -0.914,
+      1.361
+     ],
+     "little-shared labels, no QTL features": [
+      -0.478,
+      -1.671,
+      0.632
+     ],
+     "call-built minus little-shared": [
+      -2.176,
+      -4.278,
+      -0.104
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -0.963,
+      -2.4,
+      0.477
+     ],
+     "little-shared labels": [
+      -0.83,
+      -1.97,
+      0.25
+     ],
+     "little-shared labels, no QTL features": [
+      -0.1,
+      -1.097,
+      0.843
+     ],
+     "call-built minus little-shared": [
+      -0.132,
+      -2.189,
+      2.009
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -1.466,
+      -2.776,
+      -0.074
+     ],
+     "little-shared labels": [
+      -0.617,
+      -1.567,
+      0.258
+     ],
+     "little-shared labels, no QTL features": [
+      -0.617,
+      -1.538,
+      0.276
+     ],
+     "call-built minus little-shared": [
+      -0.849,
+      -2.505,
+      0.876
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -1.814,
+      -3.535,
+      -0.176
+     ],
+     "little-shared labels": [
+      1.53,
+      0.524,
+      2.573
+     ],
+     "little-shared labels, no QTL features": [
+      1.227,
+      0.022,
+      2.52
+     ],
+     "call-built minus little-shared": [
+      -3.343,
+      -5.504,
+      -1.203
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "higher"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -5.612,
+      -7.8,
+      -3.423
+     ],
+     "little-shared labels": [
+      1.387,
+      -0.281,
+      3.06
+     ],
+     "little-shared labels, no QTL features": [
+      0.019,
+      -1.713,
+      1.791
+     ],
+     "call-built minus little-shared": [
+      -6.999,
+      -10.015,
+      -3.98
+     ],
+     "loci": 1068,
+     "genes": 280,
+     "blocks": 189,
+     "conclusion, little-shared labels": "kept within the margin"
+    }
+   },
+   "the labelled gene carries a call": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.284,
+      -0.662,
+      0.087
+     ],
+     "little-shared labels": [
+      -0.094,
+      -0.463,
+      0.258
+     ],
+     "little-shared labels, no QTL features": [
+      0.156,
+      -0.135,
+      0.465
+     ],
+     "call-built minus little-shared": [
+      -0.19,
+      -0.627,
+      0.285
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -0.598,
+      -1.651,
+      0.47
+     ],
+     "little-shared labels": [
+      -0.547,
+      -1.554,
+      0.474
+     ],
+     "little-shared labels, no QTL features": [
+      0.327,
+      -0.509,
+      1.16
+     ],
+     "call-built minus little-shared": [
+      -0.051,
+      -1.277,
+      1.166
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -1.382,
+      -2.117,
+      -0.69
+     ],
+     "little-shared labels": [
+      -0.902,
+      -1.658,
+      -0.202
+     ],
+     "little-shared labels, no QTL features": [
+      -0.856,
+      -1.557,
+      -0.17
+     ],
+     "call-built minus little-shared": [
+      -0.479,
+      -1.13,
+      0.148
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "lower"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.892,
+      -1.685,
+      -0.17
+     ],
+     "little-shared labels": [
+      -1.019,
+      -1.82,
+      -0.266
+     ],
+     "little-shared labels, no QTL features": [
+      -0.53,
+      -1.237,
+      0.131
+     ],
+     "call-built minus little-shared": [
+      0.127,
+      -0.479,
+      0.714
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "lower"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -0.634,
+      -1.458,
+      0.177
+     ],
+     "little-shared labels": [
+      0.466,
+      -0.288,
+      1.209
+     ],
+     "little-shared labels, no QTL features": [
+      0.671,
+      -0.113,
+      1.483
+     ],
+     "call-built minus little-shared": [
+      -1.099,
+      -2.069,
+      -0.229
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -2.408,
+      -3.589,
+      -1.215
+     ],
+     "little-shared labels": [
+      -1.195,
+      -2.356,
+      -0.043
+     ],
+     "little-shared labels, no QTL features": [
+      0.624,
+      -0.544,
+      1.806
+     ],
+     "call-built minus little-shared": [
+      -1.213,
+      -2.576,
+      0.073
+     ],
+     "loci": 2259,
+     "genes": 466,
+     "blocks": 332,
+     "conclusion, little-shared labels": "lower"
+    }
+   },
+   "burden labels": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.481,
+      -0.948,
+      -0.031
+     ],
+     "little-shared labels": [
+      0.05,
+      -0.278,
+      0.383
+     ],
+     "little-shared labels, no QTL features": [
+      -0.026,
+      -0.403,
+      0.363
+     ],
+     "call-built minus little-shared": [
+      -0.532,
+      -1.063,
+      -0.034
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -0.757,
+      -2.027,
+      0.532
+     ],
+     "little-shared labels": [
+      -0.175,
+      -1.41,
+      1.012
+     ],
+     "little-shared labels, no QTL features": [
+      -0.471,
+      -1.398,
+      0.414
+     ],
+     "call-built minus little-shared": [
+      -0.583,
+      -2.264,
+      1.202
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -1.533,
+      -2.723,
+      -0.454
+     ],
+     "little-shared labels": [
+      -0.785,
+      -1.775,
+      0.097
+     ],
+     "little-shared labels, no QTL features": [
+      -0.294,
+      -1.281,
+      0.689
+     ],
+     "call-built minus little-shared": [
+      -0.748,
+      -1.855,
+      0.274
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.927,
+      -2.067,
+      0.179
+     ],
+     "little-shared labels": [
+      -0.34,
+      -1.078,
+      0.368
+     ],
+     "little-shared labels, no QTL features": [
+      0.016,
+      -0.67,
+      0.764
+     ],
+     "call-built minus little-shared": [
+      -0.587,
+      -1.814,
+      0.592
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -1.849,
+      -3.013,
+      -0.741
+     ],
+     "little-shared labels": [
+      0.424,
+      -0.594,
+      1.516
+     ],
+     "little-shared labels, no QTL features": [
+      1.454,
+      0.36,
+      2.608
+     ],
+     "call-built minus little-shared": [
+      -2.273,
+      -3.943,
+      -0.819
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -4.014,
+      -5.748,
+      -2.212
+     ],
+     "little-shared labels": [
+      -0.04,
+      -1.503,
+      1.471
+     ],
+     "little-shared labels, no QTL features": [
+      0.973,
+      -0.28,
+      2.255
+     ],
+     "call-built minus little-shared": [
+      -3.974,
+      -6.254,
+      -1.74
+     ],
+     "loci": 2054,
+     "genes": 283,
+     "blocks": 215,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "CRISPRi labels": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.228,
+      -0.773,
+      0.309
+     ],
+     "little-shared labels": [
+      0.35,
+      -0.067,
+      0.829
+     ],
+     "little-shared labels, no QTL features": [
+      0.112,
+      -0.41,
+      0.685
+     ],
+     "call-built minus little-shared": [
+      -0.578,
+      -1.351,
+      0.079
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.255,
+      -2.977,
+      0.476
+     ],
+     "little-shared labels": [
+      -0.781,
+      -2.452,
+      0.929
+     ],
+     "little-shared labels, no QTL features": [
+      0.637,
+      -0.847,
+      2.235
+     ],
+     "call-built minus little-shared": [
+      -0.474,
+      -2.615,
+      1.733
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -1.893,
+      -3.176,
+      -0.557
+     ],
+     "little-shared labels": [
+      -1.079,
+      -2.461,
+      0.172
+     ],
+     "little-shared labels, no QTL features": [
+      -0.613,
+      -1.719,
+      0.483
+     ],
+     "call-built minus little-shared": [
+      -0.814,
+      -2.792,
+      1.303
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -2.037,
+      -3.684,
+      -0.5
+     ],
+     "little-shared labels": [
+      -1.816,
+      -3.413,
+      -0.404
+     ],
+     "little-shared labels, no QTL features": [
+      -1.701,
+      -3.216,
+      -0.452
+     ],
+     "call-built minus little-shared": [
+      -0.221,
+      -1.564,
+      1.144
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "lower"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      0.481,
+      -0.743,
+      1.723
+     ],
+     "little-shared labels": [
+      0.667,
+      -0.673,
+      1.953
+     ],
+     "little-shared labels, no QTL features": [
+      0.582,
+      -1.386,
+      2.598
+     ],
+     "call-built minus little-shared": [
+      -0.186,
+      -1.609,
+      1.39
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -3.039,
+      -4.942,
+      -1.111
+     ],
+     "little-shared labels": [
+      -1.58,
+      -3.594,
+      0.401
+     ],
+     "little-shared labels, no QTL features": [
+      -0.37,
+      -2.933,
+      2.247
+     ],
+     "call-built minus little-shared": [
+      -1.459,
+      -4.044,
+      1.192
+     ],
+     "loci": 881,
+     "genes": 182,
+     "blocks": 150,
+     "conclusion, little-shared labels": "undecided"
+    }
+   },
+   "metabolite and Mendelian labels": {
+    "software (M0s - M0)": {
+     "call-built labels": [
+      -0.444,
+      -1.103,
+      0.194
+     ],
+     "little-shared labels": [
+      -0.346,
+      -0.962,
+      0.221
+     ],
+     "little-shared labels, no QTL features": [
+      0.025,
+      -0.28,
+      0.337
+     ],
+     "call-built minus little-shared": [
+      -0.098,
+      -0.934,
+      0.821
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "kept within the margin"
+    },
+    "training table (M1 - M0s)": {
+     "call-built labels": [
+      -1.135,
+      -2.617,
+      0.346
+     ],
+     "little-shared labels": [
+      0.13,
+      -1.191,
+      1.408
+     ],
+     "little-shared labels, no QTL features": [
+      0.473,
+      -0.561,
+      1.529
+     ],
+     "call-built minus little-shared": [
+      -1.264,
+      -3.082,
+      0.505
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "part of the settings on the old table (M2 - M0s)": {
+     "call-built labels": [
+      -0.452,
+      -1.585,
+      0.669
+     ],
+     "little-shared labels": [
+      -0.557,
+      -1.621,
+      0.464
+     ],
+     "little-shared labels, no QTL features": [
+      -0.343,
+      -1.242,
+      0.519
+     ],
+     "call-built minus little-shared": [
+      0.105,
+      -1.403,
+      1.602
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "settings on the new table (M3 - M1)": {
+     "call-built labels": [
+      -0.78,
+      -1.769,
+      0.184
+     ],
+     "little-shared labels": [
+      -0.561,
+      -1.62,
+      0.418
+     ],
+     "little-shared labels, no QTL features": [
+      -0.02,
+      -0.677,
+      0.654
+     ],
+     "call-built minus little-shared": [
+      -0.219,
+      -1.318,
+      0.931
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    },
+    "new features (M4 - M3)": {
+     "call-built labels": [
+      -1.219,
+      -2.554,
+      0.077
+     ],
+     "little-shared labels": [
+      1.395,
+      0.336,
+      2.564
+     ],
+     "little-shared labels, no QTL features": [
+      0.269,
+      -0.632,
+      1.214
+     ],
+     "call-built minus little-shared": [
+      -2.613,
+      -4.275,
+      -1.094
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "higher"
+    },
+    "all changes (M4 - M0)": {
+     "call-built labels": [
+      -3.577,
+      -5.53,
+      -1.703
+     ],
+     "little-shared labels": [
+      0.618,
+      -1.006,
+      2.277
+     ],
+     "little-shared labels, no QTL features": [
+      0.748,
+      -0.652,
+      2.19
+     ],
+     "call-built minus little-shared": [
+      -4.195,
+      -6.66,
+      -1.936
+     ],
+     "loci": 392,
+     "genes": 256,
+     "blocks": 207,
+     "conclusion, little-shared labels": "undecided"
+    }
+   }
+  }
+ },
+ "the same, each gene once, %": 34.1,
+ "MAIN: training table, accuracy on little-shared labels": [
+  -0.145,
+  -1.45,
+  1.186,
+  "undecided"
+ ],
+ "robustness": {
+  "top-1 accuracy": {
+   "training table (M1 - M0s)": {
+    "O": [
+     -2.085,
+     -3.808,
+     -0.366
+    ],
+    "A": [
+     -2.293,
+     -3.908,
+     -0.695
+    ],
+    "B": [
+     -0.208,
+     -1.449,
+     1.044
+    ],
+    "loci": 3327,
+    "genes": 655,
+    "blocks": 397
+   },
+   "genes that lower / raise / neither": [
+    72,
+    43,
+    540
+   ],
+   "without the 5 genes most in favour": {
+    "O": [
+     -1.055,
+     -2.55,
+     0.437
+    ],
+    "A": [
+     -1.711,
+     -3.326,
+     -0.161
+    ],
+    "B": [
+     -0.656,
+     -1.864,
+     0.518
+    ],
+    "loci": 3322,
+    "genes": 650,
+    "blocks": 394
+   },
+   "without the 10 genes most in favour": {
+    "O": [
+     -0.311,
+     -1.644,
+     1.097
+    ],
+    "A": [
+     -1.189,
+     -2.605,
+     0.262
+    ],
+    "B": [
+     -0.878,
+     -2.034,
+     0.252
+    ],
+    "loci": 3315,
+    "genes": 645,
+    "blocks": 391
+   },
+   "without the 20 genes most in favour": {
+    "O": [
+     0.754,
+     -0.372,
+     1.972
+    ],
+    "A": [
+     -0.455,
+     -1.759,
+     0.916
+    ],
+    "B": [
+     -1.208,
+     -2.334,
+     -0.106
+    ],
+    "loci": 3298,
+    "genes": 635,
+    "blocks": 390
+   },
+   "burden labels": {
+    "O": [
+     -2.434,
+     -5.474,
+     0.49
+    ],
+    "A": [
+     -2.137,
+     -4.558,
+     0.196
+    ],
+    "B": [
+     0.297,
+     -1.769,
+     2.411
+    ],
+    "loci": 2054,
+    "genes": 283,
+    "blocks": 215
+   },
+   "CRISPRi labels": {
+    "O": [
+     -0.198,
+     -3.293,
+     3.102
+    ],
+    "A": [
+     -2.257,
+     -5.156,
+     0.521
+    ],
+    "B": [
+     -2.059,
+     -4.816,
+     0.39
+    ],
+    "loci": 881,
+    "genes": 182,
+    "blocks": 150
+   },
+   "metabolite and Mendelian labels": {
+    "O": [
+     -1.978,
+     -4.719,
+     0.527
+    ],
+    "A": [
+     -2.17,
+     -4.776,
+     0.337
+    ],
+    "B": [
+     -0.192,
+     -2.138,
+     1.835
+    ],
+    "loci": 392,
+    "genes": 256,
+    "blocks": 207
+   }
+  },
+  "reciprocal rank x 100": {
+   "training table (M1 - M0s)": {
+    "O": [
+     -1.532,
+     -2.589,
+     -0.453
+    ],
+    "A": [
+     -1.767,
+     -2.744,
+     -0.782
+    ],
+    "B": [
+     -0.235,
+     -0.962,
+     0.488
+    ],
+    "loci": 3327,
+    "genes": 655,
+    "blocks": 397
+   },
+   "genes that lower / raise / neither": [
+    172,
+    127,
+    356
+   ],
+   "without the 5 genes most in favour": {
+    "O": [
+     -0.982,
+     -1.889,
+     -0.008
+    ],
+    "A": [
+     -1.417,
+     -2.334,
+     -0.479
+    ],
+    "B": [
+     -0.436,
+     -1.149,
+     0.262
+    ],
+    "loci": 3322,
+    "genes": 650,
+    "blocks": 396
+   },
+   "without the 10 genes most in favour": {
+    "O": [
+     -0.587,
+     -1.458,
+     0.339
+    ],
+    "A": [
+     -1.159,
+     -2.063,
+     -0.259
+    ],
+    "B": [
+     -0.572,
+     -1.268,
+     0.109
+    ],
+    "loci": 3315,
+    "genes": 645,
+    "blocks": 392
+   },
+   "without the 20 genes most in favour": {
+    "O": [
+     0.018,
+     -0.733,
+     0.868
+    ],
+    "A": [
+     -0.734,
+     -1.534,
+     0.101
+    ],
+    "B": [
+     -0.752,
+     -1.436,
+     -0.094
+    ],
+    "loci": 3300,
+    "genes": 635,
+    "blocks": 390
+   },
+   "burden labels": {
+    "O": [
+     -2.276,
+     -3.943,
+     -0.639
+    ],
+    "A": [
+     -1.98,
+     -3.375,
+     -0.622
+    ],
+    "B": [
+     0.296,
+     -0.882,
+     1.497
+    ],
+    "loci": 2054,
+    "genes": 283,
+    "blocks": 215
+   },
+   "CRISPRi labels": {
+    "O": [
+     -0.19,
+     -2.122,
+     1.868
+    ],
+    "A": [
+     -1.608,
+     -3.247,
+     0.018
+    ],
+    "B": [
+     -1.418,
+     -2.971,
+     -0.038
+    ],
+    "loci": 881,
+    "genes": 182,
+    "blocks": 150
+   },
+   "metabolite and Mendelian labels": {
+    "O": [
+     -0.989,
+     -2.606,
+     0.63
+    ],
+    "A": [
+     -1.333,
+     -2.819,
+     0.19
+    ],
+    "B": [
+     -0.344,
+     -1.445,
+     0.746
+    ],
+    "loci": 392,
+    "genes": 256,
+    "blocks": 207
+   }
+  },
+  "whole release, accuracy on the two kinds of label": {
+   "all": {
+    "call-built labels": [
+     -4.155,
+     -5.903,
+     -2.426
+    ],
+    "little-shared labels": [
+     0.238,
+     -1.461,
+     1.928
+    ],
+    "contrast": [
+     -4.392,
+     -6.833,
+     -2.019
+    ],
+    "loci": 3327,
+    "genes": 655,
+    "blocks": 397
+   },
+   "without the 5 genes most in favour of the contrast": {
+    "call-built labels": [
+     -3.425,
+     -5.078,
+     -1.777
+    ],
+    "little-shared labels": [
+     -0.522,
+     -2.153,
+     1.056
+    ],
+    "contrast": [
+     -2.903,
+     -4.957,
+     -0.818
+    ],
+    "loci": 3322,
+    "genes": 650,
+    "blocks": 394
+   },
+   "without the 10 genes most in favour of the contrast": {
+    "call-built labels": [
+     -2.894,
+     -4.434,
+     -1.328
+    ],
+    "little-shared labels": [
+     -1.007,
+     -2.511,
+     0.494
+    ],
+    "contrast": [
+     -1.887,
+     -3.668,
+     -0.047
+    ],
+    "loci": 3316,
+    "genes": 645,
+    "blocks": 393
+   },
+   "without the 20 genes most in favour of the contrast": {
+    "call-built labels": [
+     -1.892,
+     -3.328,
+     -0.44
+    ],
+    "little-shared labels": [
+     -1.448,
+     -2.945,
+     0.006
+    ],
+    "contrast": [
+     -0.444,
+     -1.986,
+     1.249
+    ],
+    "loci": 3304,
+    "genes": 635,
+    "blocks": 390
+   }
+  }
+ },
+ "what the tables hold": {
+  "25.12": {
+   "positives, %": {
+    "eQtl": 38.1,
+    "sQtl": 27.5,
+    "pQtl": 15.1
+   },
+   "negatives, %": {
+    "eQtl": 4.5,
+    "sQtl": 1.9,
+    "pQtl": 0.2
+   }
+  },
+  "26.12": {
+   "positives, %": {
+    "eQtl": 39.8,
+    "sQtl": 30.3,
+    "pQtl": 12.1
+   },
+   "negatives, %": {
+    "eQtl": 5.7,
+    "sQtl": 4.0,
+    "pQtl": 0.3
+   }
+  },
+  "positive genes shared by both tables": 253
+ }
+}

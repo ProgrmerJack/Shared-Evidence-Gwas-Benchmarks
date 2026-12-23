@@ -1,0 +1,643 @@
+{
+ "spearman": {
+  "A1": {
+   "est": 0.441,
+   "ci": [
+    0.028,
+    0.72
+   ]
+  },
+  "A2": {
+   "est": 0.329,
+   "ci": [
+    -0.07,
+    0.713
+   ]
+  },
+  "B": {
+   "est": -0.161,
+   "ci": [
+    -0.483,
+    0.175
+   ]
+  },
+  "A1 minus B": {
+   "est": 0.601,
+   "ci": [
+    0.112,
+    0.965
+   ]
+  },
+  "A2 minus B": {
+   "est": 0.49,
+   "ci": [
+    0.119,
+    0.867
+   ]
+  }
+ },
+ "pearson": {
+  "A1": {
+   "est": 0.74,
+   "ci": [
+    0.409,
+    0.863
+   ]
+  },
+  "A2": {
+   "est": 0.686,
+   "ci": [
+    0.26,
+    0.873
+   ]
+  },
+  "B": {
+   "est": -0.398,
+   "ci": [
+    -0.63,
+    -0.022
+   ]
+  },
+  "A1 minus B": {
+   "est": 1.138,
+   "ci": [
+    0.72,
+    1.244
+   ]
+  },
+  "A2 minus B": {
+   "est": 1.084,
+   "ci": [
+    0.683,
+    1.226
+   ]
+  }
+ },
+ "kendall": {
+  "A1": {
+   "est": 0.333,
+   "ci": [
+    0.0,
+    0.576
+   ]
+  },
+  "A2": {
+   "est": 0.273,
+   "ci": [
+    -0.091,
+    0.576
+   ]
+  },
+  "B": {
+   "est": -0.152,
+   "ci": [
+    -0.364,
+    0.121
+   ]
+  },
+  "A1 minus B": {
+   "est": 0.485,
+   "ci": [
+    0.061,
+    0.758
+   ]
+  },
+  "A2 minus B": {
+   "est": 0.424,
+   "ci": [
+    0.061,
+    0.697
+   ]
+  }
+ },
+ "sign agreement (of 12)": {
+  "A1": {
+   "est": 6.0,
+   "ci": [
+    5.0,
+    10.0
+   ]
+  },
+  "A2": {
+   "est": 6.0,
+   "ci": [
+    4.0,
+    10.0
+   ]
+  },
+  "B": {
+   "est": 6.0,
+   "ci": [
+    4.0,
+    9.0
+   ]
+  },
+  "A1 minus B": {
+   "est": 0.0,
+   "ci": [
+    -2.0,
+    4.0
+   ]
+  },
+  "A2 minus B": {
+   "est": 0.0,
+   "ci": [
+    -2.0,
+    3.0
+   ]
+  }
+ },
+ "mean abs difference (points)": {
+  "A1": {
+   "est": 0.644,
+   "ci": [
+    0.499,
+    1.043
+   ]
+  },
+  "A2": {
+   "est": 0.69,
+   "ci": [
+    0.53,
+    1.214
+   ]
+  },
+  "B": {
+   "est": 2.018,
+   "ci": [
+    1.772,
+    2.353
+   ]
+  },
+  "A1 minus B": {
+   "est": -1.374,
+   "ci": [
+    -1.589,
+    -0.957
+   ]
+  },
+  "A2 minus B": {
+   "est": -1.328,
+   "ci": [
+    -1.554,
+    -0.844
+   ]
+  }
+ },
+ "mean abs difference of z-scored gains": {
+  "A1": 0.578,
+  "A2": 0.587,
+  "B": 1.259
+ },
+ "D, families resampled (point gains)": {
+  "ci": [
+   0.058,
+   1.118
+  ],
+  "share <= 0": 0.013,
+  "nan draws": 0
+ },
+ "D2 (A2), families resampled": {
+  "ci": [
+   0.109,
+   0.918
+  ],
+  "share <= 0": 0.003
+ },
+ "D, families and blocks resampled": {
+  "ci": [
+   -0.234,
+   1.288
+  ],
+  "share <= 0": 0.077,
+  "nan draws": 0
+ },
+ "leave one family out": {
+  "L2G eQTL": {
+   "rho A1": 0.482,
+   "rho B": -0.1,
+   "D": 0.582,
+   "D2": 0.473,
+   "D ci (blocks)": [
+    0.118,
+    0.973
+   ]
+  },
+  "L2G sQTL": {
+   "rho A1": 0.436,
+   "rho B": -0.191,
+   "D": 0.627,
+   "D2": 0.555,
+   "D ci (blocks)": [
+    0.109,
+    0.964
+   ]
+  },
+  "L2G eQTL+sQTL": {
+   "rho A1": 0.627,
+   "rho B": 0.018,
+   "D": 0.609,
+   "D2": 0.355,
+   "D ci (blocks)": [
+    0.045,
+    1.009
+   ]
+  },
+  "L2G position": {
+   "rho A1": 0.364,
+   "rho B": 0.009,
+   "D": 0.355,
+   "D2": 0.509,
+   "D ci (blocks)": [
+    -0.1,
+    0.8
+   ]
+  },
+  "L2G variant effect": {
+   "rho A1": 0.291,
+   "rho B": -0.236,
+   "D": 0.527,
+   "D2": 0.436,
+   "D ci (blocks)": [
+    0.036,
+    0.973
+   ]
+  },
+  "cS2G Exon": {
+   "rho A1": 0.273,
+   "rho B": -0.373,
+   "D": 0.645,
+   "D2": 0.5,
+   "D ci (blocks)": [
+    0.027,
+    1.045
+   ]
+  },
+  "cS2G Promoter": {
+   "rho A1": 0.445,
+   "rho B": -0.191,
+   "D": 0.636,
+   "D2": 0.509,
+   "D ci (blocks)": [
+    0.155,
+    0.991
+   ]
+  },
+  "cS2G GTeX_Finemapped": {
+   "rho A1": 0.464,
+   "rho B": -0.155,
+   "D": 0.618,
+   "D2": 0.473,
+   "D ci (blocks)": [
+    0.182,
+    0.927
+   ]
+  },
+  "cS2G eQTLGen_Finemapped": {
+   "rho A1": 0.373,
+   "rho B": -0.318,
+   "D": 0.691,
+   "D2": 0.445,
+   "D ci (blocks)": [
+    0.172,
+    1.055
+   ]
+  },
+  "cS2G EpiMap": {
+   "rho A1": 0.609,
+   "rho B": -0.045,
+   "D": 0.655,
+   "D2": 0.491,
+   "D ci (blocks)": [
+    0.109,
+    1.045
+   ]
+  },
+  "cS2G ABC": {
+   "rho A1": 0.427,
+   "rho B": -0.145,
+   "D": 0.573,
+   "D2": 0.573,
+   "D ci (blocks)": [
+    0.091,
+    0.973
+   ]
+  },
+  "cS2G Cicero": {
+   "rho A1": 0.464,
+   "rho B": -0.2,
+   "D": 0.664,
+   "D2": 0.536,
+   "D ci (blocks)": [
+    0.127,
+    1.045
+   ]
+  }
+ },
+ "leave group out": {
+  "QTL (L2G eQTL, sQTL, eQTL+sQTL, cS2G GTEx, eQTLGen)": {
+   "n families": 7,
+   "rho A1": 0.714,
+   "rho A2": 0.286,
+   "rho B": 0.214,
+   "D": 0.5,
+   "D ci (blocks)": [
+    -0.036,
+    0.75
+   ],
+   "D2": 0.071
+  },
+  "position": {
+   "n families": 11,
+   "rho A1": 0.364,
+   "rho A2": 0.518,
+   "rho B": 0.009,
+   "D": 0.355,
+   "D ci (blocks)": [
+    -0.1,
+    0.8
+   ],
+   "D2": 0.509
+  },
+  "position + L2G eQTL+sQTL": {
+   "n families": 10,
+   "rho A1": 0.515,
+   "rho A2": 0.576,
+   "rho B": 0.248,
+   "D": 0.267,
+   "D ci (blocks)": [
+    -0.23,
+    0.824
+   ],
+   "D2": 0.327
+  },
+  "coding (Exon, L2G variant effect)": {
+   "n families": 10,
+   "rho A1": 0.055,
+   "rho A2": -0.067,
+   "rho B": -0.491,
+   "D": 0.545,
+   "D ci (blocks)": [
+    -0.097,
+    1.067
+   ],
+   "D2": 0.424
+  },
+  "enhancer (EpiMap, ABC, Cicero)": {
+   "n families": 9,
+   "rho A1": 0.633,
+   "rho A2": 0.6,
+   "rho B": -0.033,
+   "D": 0.667,
+   "D ci (blocks)": [
+    0.083,
+    1.15
+   ],
+   "D2": 0.633
+  },
+  "nested L2G eQTL, sQTL (keep eQTL+sQTL)": {
+   "n families": 10,
+   "rho A1": 0.467,
+   "rho A2": 0.406,
+   "rho B": -0.139,
+   "D": 0.606,
+   "D ci (blocks)": [
+    0.121,
+    0.958
+   ],
+   "D2": 0.545
+  }
+ },
+ "leave two out: min D, max D, n D<=0 of 66": [
+  [
+   "L2G position",
+   "L2G variant effect",
+   0.2303030303030303
+  ],
+  [
+   "cS2G eQTLGen_Finemapped",
+   "cS2G Cicero",
+   0.7757575757575756
+  ],
+  0
+ ],
+ "C subsets": {
+  "burden": {
+   "n loci": 1943,
+   "gains": {
+    "L2G eQTL": -0.15,
+    "L2G sQTL": 0.13,
+    "L2G eQTL+sQTL": -0.68,
+    "L2G position": 2.58,
+    "L2G variant effect": 3.55,
+    "cS2G Exon": 4.08,
+    "cS2G Promoter": 0.21,
+    "cS2G GTeX_Finemapped": 1.7,
+    "cS2G eQTLGen_Finemapped": 0.14,
+    "cS2G EpiMap": 0.23,
+    "cS2G ABC": 0.27,
+    "cS2G Cicero": 0.08
+   },
+   "rho A1": 0.441,
+   "rho A2": 0.35,
+   "rho B": -0.091,
+   "D": 0.531,
+   "D ci": [
+    -0.077,
+    0.762
+   ],
+   "D2": 0.441
+  },
+  "crispri": {
+   "n loci": 1198,
+   "gains": {
+    "L2G eQTL": 0.68,
+    "L2G sQTL": 0.51,
+    "L2G eQTL+sQTL": 0.96,
+    "L2G position": 5.73,
+    "L2G variant effect": 0.05,
+    "cS2G Exon": -0.66,
+    "cS2G Promoter": 0.73,
+    "cS2G GTeX_Finemapped": -1.62,
+    "cS2G eQTLGen_Finemapped": -0.4,
+    "cS2G EpiMap": 1.17,
+    "cS2G ABC": 2.72,
+    "cS2G Cicero": -0.1
+   },
+   "rho A1": 0.063,
+   "rho A2": -0.427,
+   "rho B": -0.448,
+   "D": 0.51,
+   "D ci": [
+    0.035,
+    0.832
+   ],
+   "D2": 0.021
+  },
+  "mendelian+metabolite": {
+   "n loci": 483,
+   "gains": {
+    "L2G eQTL": -0.53,
+    "L2G sQTL": -0.44,
+    "L2G eQTL+sQTL": -0.35,
+    "L2G position": -0.37,
+    "L2G variant effect": 1.51,
+    "cS2G Exon": 5.82,
+    "cS2G Promoter": 0.17,
+    "cS2G GTeX_Finemapped": 1.1,
+    "cS2G eQTLGen_Finemapped": -0.18,
+    "cS2G EpiMap": 1.94,
+    "cS2G ABC": -0.15,
+    "cS2G Cicero": 0.0
+   },
+   "rho A1": 0.133,
+   "rho A2": 0.357,
+   "rho B": 0.049,
+   "D": 0.084,
+   "D ci": [
+    -0.431,
+    0.644
+   ],
+   "D2": 0.308
+  },
+  "not burden": {
+   "n loci": 1681,
+   "gains": {
+    "L2G eQTL": 0.04,
+    "L2G sQTL": 0.0,
+    "L2G eQTL+sQTL": 0.26,
+    "L2G position": 2.48,
+    "L2G variant effect": 0.83,
+    "cS2G Exon": 2.79,
+    "cS2G Promoter": 0.43,
+    "cS2G GTeX_Finemapped": -0.18,
+    "cS2G eQTLGen_Finemapped": -0.28,
+    "cS2G EpiMap": 1.58,
+    "cS2G ABC": 1.19,
+    "cS2G Cicero": -0.05
+   },
+   "rho A1": 0.545,
+   "rho A2": 0.175,
+   "rho B": -0.175,
+   "D": 0.72,
+   "D ci": [
+    0.098,
+    1.0
+   ],
+   "D2": 0.35
+  },
+  "coding False": {
+   "n loci": 2660,
+   "gains": {
+    "L2G eQTL": 0.23,
+    "L2G sQTL": -0.14,
+    "L2G eQTL+sQTL": -0.17,
+    "L2G position": 3.39,
+    "L2G variant effect": 0.24,
+    "cS2G Exon": 1.33,
+    "cS2G Promoter": 0.41,
+    "cS2G GTeX_Finemapped": 0.89,
+    "cS2G eQTLGen_Finemapped": -0.23,
+    "cS2G EpiMap": 1.32,
+    "cS2G ABC": 1.35,
+    "cS2G Cicero": 0.0
+   },
+   "rho A1": 0.294,
+   "rho A2": 0.14,
+   "rho B": -0.266,
+   "D": 0.559,
+   "D ci": [
+    -0.042,
+    0.909
+   ],
+   "D2": 0.406
+  },
+  "coding True": {
+   "n loci": 964,
+   "gains": {
+    "L2G eQTL": -0.66,
+    "L2G sQTL": 0.5,
+    "L2G eQTL+sQTL": 0.15,
+    "L2G position": 0.44,
+    "L2G variant effect": 5.57,
+    "cS2G Exon": 7.86,
+    "cS2G Promoter": 0.22,
+    "cS2G GTeX_Finemapped": -0.43,
+    "cS2G eQTLGen_Finemapped": 0.12,
+    "cS2G EpiMap": 0.56,
+    "cS2G ABC": -0.33,
+    "cS2G Cicero": 0.0
+   },
+   "rho A1": 0.364,
+   "rho A2": 0.175,
+   "rho B": -0.112,
+   "D": 0.476,
+   "D ci": [
+    -0.259,
+    0.79
+   ],
+   "D2": 0.287
+  }
+ },
+ "overlap with C": {
+  "A1": {
+   "loci": 7457,
+   "label gene is a C label gene": 685,
+   "label units that are C genes": 129,
+   "within 1 Mb of a C locus": 4567,
+   "share within 1 Mb": 0.612,
+   "same studyLocusId as a C locus": 0
+  },
+  "A2": {
+   "loci": 13605,
+   "label gene is a C label gene": 1042,
+   "label units that are C genes": 159,
+   "within 1 Mb of a C locus": 8729,
+   "share within 1 Mb": 0.642,
+   "same studyLocusId as a C locus": 0
+  },
+  "B": {
+   "loci": 21737,
+   "label gene is a C label gene": 0,
+   "label units that are C genes": 0,
+   "within 1 Mb of a C locus": 11700,
+   "share within 1 Mb": 0.538,
+   "same studyLocusId as a C locus": 0
+  }
+ },
+ "fairness subsets": {
+  "A1, A2 without C genes": {
+   "rho A1": 0.357,
+   "rho A2": 0.329,
+   "rho B": -0.161,
+   "D": 0.517,
+   "D ci": [
+    0.091,
+    0.937
+   ],
+   "D2": 0.49
+  },
+  "A1, A2, B without loci within 1 Mb of C": {
+   "rho A1": -0.014,
+   "rho A2": 0.503,
+   "rho B": -0.126,
+   "D": 0.112,
+   "D ci": [
+    -0.21,
+    0.776
+   ],
+   "D2": 0.629
+  },
+  "both": {
+   "rho A1": -0.014,
+   "rho A2": 0.503,
+   "rho B": -0.126,
+   "D": 0.112,
+   "D ci": [
+    -0.217,
+    0.727
+   ],
+   "D2": 0.629
+  }
+ }
+}

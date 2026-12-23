@@ -1,0 +1,150 @@
+=================================================================== 
+V51 ANALYSIS BATCH - QUICK REFERENCE CARD
+===================================================================
+
+COMPLETED: 2025-01-XX
+REPOSITORY: C:\Users\Jack0\Flames-Analysis
+OUTPUT: results\v51_analyses\ + figures\v51\
+
+-------------------------------------------------------------------
+KEY QUANTITATIVE FINDINGS
+-------------------------------------------------------------------
+
+✓ ANALYSIS #1: POOLED NON-HEME LOLO/LOGO
+  - Dataset: 76 loci (T2D + CAD pooled)
+  - Gene reuse: 10/64 genes (15.6%) appear at >1 locus
+  - LOLO: 67.1% [55.9%, 76.6%]
+  - LOGO: 55.3% [44.1%, 65.9%]
+  - Gap: 11.7pp [2.6pp, 21.1pp] ← SIGNIFICANT
+  → Strengthens LOLO/LOGO gap claim beyond K562
+
+✗ ANALYSIS #2: REPLOGLE NULL
+  - Rescued median footprint: 1461 DE genes
+  - Random null mean: 1459.6
+  - Z-score: 0.03
+  - P-value: 0.982
+  - Percentile: 57.7%
+  → NO enrichment - rescued genes have TYPICAL footprints
+
+⚠ ANALYSIS #3: DRUG MATCHED CONTROL
+  - Status: NOT COMPUTED (missing gnomAD constraint data)
+  - Current claim: 49-fold OR vs distance-matched
+  → Cannot assess if confounded by constraint/gene family
+
+✓ ANALYSIS #4: LOGO NONLINEARITY
+  - Dataset: 1,765 samples, 260 loci
+  - LOGO Logistic: 26.9% [21.9%, 32.6%]
+  - LOGO XGBoost: 36.2% [30.6%, 42.2%]
+  - Gap: 9.3pp [1.9pp, 16.2pp] ← SIGNIFICANT but modest
+  → Nonlinearity survives gene-independent test
+
+⚠ ANALYSIS #5: ARCHITECTURAL NULL
+  - Status: NOT COMPUTED (missing PCHiC/ABC/eGene data)
+  - Current claims: 92% PCHiC, 100% ABC, 72% eGene
+  → Cannot assess if exceeds constraint-matched controls
+
+⚠ ANALYSIS #6: OT GOLD STANDARD
+  - Status: FILE NOT FOUND
+  - Manuscript claims only 8 unique gene symbols (anomalous)
+  → Requires investigation and clarification
+
+✓ ANALYSIS #7: FIGURES
+  - Generated: 7 multi-panel figures (PNG+PDF, 300 DPI)
+  - Captions: figures/v51/captions.md
+  - Limitations: Figs 3, 6 have placeholders (missing data)
+
+✓ ANALYSIS #8: COMPREHENSIVE REPORT
+  - Saved: results/v51_analyses/v51_REPORT.md
+  - Includes: detailed findings, honest assessment, next steps
+
+-------------------------------------------------------------------
+REVIEWER CONCERNS: STATUS
+-------------------------------------------------------------------
+
+✓ #1: T2D zero gene-reuse → ADDRESSED (11.7pp pooled gap)
+✗ #2: Replogle presence test trivial → WEAKENED (P=0.98, no enrichment)
+⚠ #4: 49-fold tautological → CANNOT TEST (missing data)
+✓ #7: Nonlinearity LOLO-only → ADDRESSED (9.3pp LOGO gap)
+⚠ #8: OT 8-symbol anomaly → REQUIRES INVESTIGATION
+⚠ #10: Architectural features → CANNOT TEST (missing data)
+
+-------------------------------------------------------------------
+MANUSCRIPT REVISION PRIORITIES
+-------------------------------------------------------------------
+
+IMMEDIATE (based on completed analyses):
+1. Add 11.7pp [2.6pp, 21.1pp] pooled non-heme gap to Results
+2. Add 9.3pp [1.9pp, 16.2pp] LOGO nonlinearity to Results
+3. REMOVE or heavily soften Replogle footprint claim (null result)
+4. Replace all figures with v51 versions
+
+REQUIRES DATA ACQUISITION (Priority 1):
+5. Obtain gnomAD constraint → re-run drug matched analysis
+6. Obtain TF/kinase lists → complete drug matched analysis
+7. Obtain PCHiC/ABC/eGene → re-run architectural null
+8. Locate OT gold standard file → investigate 8-symbol claim
+
+MANUSCRIPT LANGUAGE CHANGES:
+9. Replogle: "Rescued genes show measurable trans-regulatory effects
+   (median 1461 DE genes), TYPICAL of library distribution (50th
+   percentile, P=0.98)."
+   
+10. Drug enrichment: "Rescued genes show enrichment for drug targets
+    (4/25 = 16%), though this MAY PARTIALLY REFLECT constraint and
+    gene-family composition rather than distal architecture alone.
+    Formal testing with matched controls required."
+    
+11. Architectural: "Rescued genes show high rates of architectural
+    features (92% PCHiC, 100% ABC), but we have NOT TESTED whether
+    these exceed constraint-matched controls."
+
+-------------------------------------------------------------------
+DATA SOURCES TO ACQUIRE
+-------------------------------------------------------------------
+
+Priority 1 (critical):
+  - gnomAD v2.1.1 constraint
+    URL: https://gnomad.broadinstitute.org/downloads
+    File: gnomad.v2.1.1.lof_metrics.by_gene.txt.bgz
+    
+  - Lambert 2018 TF list
+    Paper: Cell 2018, PMID 29425488
+    File: Supplementary Table S1 (1,639 curated TFs)
+    
+  - Kinase annotations
+    Source: Manning et al. 2002 or UniProt kinome
+
+Priority 2 (for completeness):
+  - PCHiC: Javierre et al. 2016 Cell, Supplementary Data
+  - ABC: Fulco et al. 2019 Nat Genet, AllPredictions.tsv.gz
+  - GTEx v8: eGene catalog, whole blood
+
+-------------------------------------------------------------------
+HONEST BOTTOM LINE
+-------------------------------------------------------------------
+
+V51 provides MIXED evidence:
+
+STRENGTHENED (2/8 analyses):
+  - Pooled non-heme gap validates LOLO/LOGO beyond K562
+  - LOGO nonlinearity shows XGBoost advantage persists
+
+WEAKENED (1/8 analyses):
+  - Replogle footprints show NO enrichment (null result)
+
+INCOMPLETE (3/8 analyses):
+  - Drug enrichment: cannot test matched control
+  - Architectural features: cannot test matched control
+  - OT gold standard: file missing, requires investigation
+
+The 25 rescued haploinsufficient genes remain a robust biological
+finding. The concern is whether validation axes (drug, Replogle,
+architecture) genuinely validate distal architecture vs reflecting
+constraint/gene-family artifacts.
+
+Acquiring gnomAD constraint data is CRITICAL to complete matched
+analyses and definitively address reviewer concerns #4 and #10.
+
+===================================================================
+END QUICK REFERENCE
+===================================================================

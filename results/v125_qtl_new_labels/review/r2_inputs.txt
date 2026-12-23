@@ -1,0 +1,343 @@
+   studyType              projectId  pubmedId  publicationFirstAuthor       n        N
+0       eqtl            Alasoo_2018  29379200                     NaN   15959     84.0
+1       eqtl             Aygun_2021  34416157                     NaN    4505     85.0
+2       eqtl              BLUEPRINT  27863251                     NaN   43050    196.0
+3       eqtl  Bossini-Castillo_2019  35591976                     NaN    8118    119.0
+4       eqtl               BrainSeq  30050107                     NaN   23203    479.0
+5       eqtl              Braineac2  32098967                     NaN    2299    102.0
+6       eqtl                    CAP  32787775                     NaN   11703    148.0
+7       eqtl                  CEDAR  29930244                     NaN   14213    290.0
+8       eqtl             CommonMind  31551426                     NaN   20921    586.0
+9       eqtl                 FUSION  31076557                     NaN   42151    288.0
+10      eqtl           Fairfax_2012  22446964                     NaN    2900    281.0
+11      eqtl           Fairfax_2014  24604202                     NaN   16007    420.0
+12      eqtl                GENCORD  23755361                     NaN   18992    190.0
+13      eqtl               GEUVADIS  24037378                     NaN   17505    445.0
+14      eqtl                   GTEx  32913098                     NaN  696298    702.0
+15      eqtl         Gilchrist_2021  35835762                     NaN    3056    247.0
+16      eqtl                 HipSci  28489815                     NaN   16015    322.0
+17      eqtl            Kasela_2017  28248954                     NaN    3194    280.0
+18      eqtl      Kim-Hellmuth_2017  28814792                     NaN    5254     96.0
+19      eqtl             Lepik_2017  28922377                     NaN   19521    471.0
+20      eqtl         Naranbhai_2015  26151758                     NaN    1117     93.0
+21      eqtl           Nedelec_2016  27768889                     NaN   16402    167.0
+22      eqtl                   PISA  33264613                     NaN    3864    127.0
+23      eqtl              Peng_2018  30596636                     NaN    4022    149.0
+24      eqtl                 PhLiPS  28388432                     NaN    7147     83.0
+25      eqtl             Quach_2016  27768888                     NaN   52846    200.0
+26      eqtl                 ROSMAP  28869584                     NaN   24473    560.0
+27      eqtl         Schmiedel_2018  30449622                     NaN   63223     91.0
+28      eqtl  Schwartzentruber_2018  29229984                     NaN    3236     98.0
+29      eqtl         Steinberg_2020  33637762                     NaN    4631     72.0
+30      eqtl                TwinsUK  25436857                     NaN   51562    418.0
+31      eqtl            Walker_2019  31626773                     NaN    7785    211.0
+32      eqtl             Young_2019  34083789                     NaN    1018    104.0
+33      eqtl                iPSCORE  28410642                     NaN    4470    101.0
+34      eqtl       van_de_Bunt_2015  26624892                     NaN    2944    117.0
+35      pqtl               Sun_2018  29875488                     NaN     802   3301.0
+36      pqtl            UKB_PPP_EUR       NaN                     NaN    2954  34090.0
+37    sceqtl             Cytoimmgen  35618845                     NaN   17045    106.0
+38    sceqtl            Jerber_2021  33664506                     NaN    4869    194.0
+39    sceqtl            Nathan_2022  35545678                     NaN   10540    249.0
+40    sceqtl                 OneK1K  35389779                     NaN   14362    981.0
+41    sceqtl             Perez_2022  35389781                     NaN    1863    193.0
+42    sceqtl          Randolph_2021  34822289                     NaN    1396     89.0
+43      sqtl            Alasoo_2018  29379200                     NaN    3034     84.0
+44      sqtl             Aygun_2021  34416157                     NaN     816     85.0
+45      sqtl              BLUEPRINT  27863251                     NaN    5408    196.0
+46      sqtl  Bossini-Castillo_2019  35591976                     NaN    1993    119.0
+47      sqtl               BrainSeq  30050107                     NaN    5512    479.0
+48      sqtl              Braineac2  32098967                     NaN     429    102.0
+49      sqtl                    CAP  32787775                     NaN    3254    148.0
+50      sqtl             CommonMind  31551426                     NaN    4933    586.0
+51      sqtl                 FUSION  31076557                     NaN    8962    288.0
+52      sqtl                GENCORD  23755361                     NaN    1748    190.0
+53      sqtl               GEUVADIS  24037378                     NaN    3478    445.0
+54      sqtl                   GTEx  32913098                     NaN  142242    702.0
+55      sqtl                 HipSci  28489815                     NaN    4079    322.0
+56      sqtl             Lepik_2017  28922377                     NaN    2130    471.0
+57      sqtl           Nedelec_2016  27768889                     NaN    2190    167.0
+58      sqtl                   PISA  33264613                     NaN     402    127.0
+59      sqtl              Peng_2018  30596636                     NaN     188    149.0
+60      sqtl                 PhLiPS  28388432                     NaN    1511     83.0
+61      sqtl             Quach_2016  27768888                     NaN    7094    200.0
+62      sqtl                 ROSMAP  28869584                     NaN    3998    560.0
+63      sqtl         Schmiedel_2018  30449622                     NaN    1282     91.0
+64      sqtl  Schwartzentruber_2018  29229984                     NaN     809     98.0
+65      sqtl         Steinberg_2020  33637762                     NaN    1184     72.0
+66      sqtl                TwinsUK  25436857                     NaN    3980    418.0
+67      sqtl            Walker_2019  31626773                     NaN     928    211.0
+68      sqtl             Young_2019  34083789                     NaN     376    104.0
+69      sqtl                iPSCORE  28410642                     NaN     863    101.0
+70      sqtl       van_de_Bunt_2015  26624892                     NaN    1129    117.0
+71     tuqtl            Alasoo_2018  29379200                     NaN    5557     84.0
+72     tuqtl             Aygun_2021  34416157                     NaN    1233     85.0
+73     tuqtl              BLUEPRINT  27863251                     NaN   11366    196.0
+74     tuqtl  Bossini-Castillo_2019  35591976                     NaN    2320    119.0
+75     tuqtl               BrainSeq  30050107                     NaN    7389    479.0
+76     tuqtl              Braineac2  32098967                     NaN     579    102.0
+77     tuqtl                    CAP  32787775                     NaN    4561    148.0
+78     tuqtl             CommonMind  31551426                     NaN    5381    586.0
+79     tuqtl                 FUSION  31076557                     NaN   13533    288.0
+80     tuqtl                GENCORD  23755361                     NaN    4973    190.0
+81     tuqtl               GEUVADIS  24037378                     NaN    5883    445.0
+82     tuqtl                   GTEx  32913098                     NaN  231529    702.0
+83     tuqtl                 HipSci  28489815                     NaN    5649    322.0
+84     tuqtl             Lepik_2017  28922377                     NaN    4952    471.0
+85     tuqtl           Nedelec_2016  27768889                     NaN    4358    167.0
+86     tuqtl                   PISA  33264613                     NaN     754    127.0
+87     tuqtl              Peng_2018  30596636                     NaN     565    149.0
+88     tuqtl                 PhLiPS  28388432                     NaN    2238     83.0
+89     tuqtl             Quach_2016  27768888                     NaN   13759    200.0
+90     tuqtl                 ROSMAP  28869584                     NaN    6617    560.0
+91     tuqtl         Schmiedel_2018  30449622                     NaN   10369     91.0
+92     tuqtl  Schwartzentruber_2018  29229984                     NaN    1294     98.0
+93     tuqtl         Steinberg_2020  33637762                     NaN    1863     72.0
+94     tuqtl                TwinsUK  25436857                     NaN   12758    418.0
+95     tuqtl            Walker_2019  31626773                     NaN    1861    211.0
+96     tuqtl             Young_2019  34083789                     NaN     399    104.0
+97     tuqtl                iPSCORE  28410642                     NaN    1249    101.0
+98     tuqtl       van_de_Bunt_2015  26624892                     NaN    1207    117.0
+panel PMIDs among QTL studies: set()
+panel studyIds among QTL studies: 0
+train (100423, 30) 0.0647162502613943 6240 test (15403, 30) 993
+train panel loci in it 3 panel genes that are positives 27 of 672
+train loci per pubmed shared with panel: {'24816252': 1, '33462484': 69, '34017140': 180, '34594039': 85, '34887591': 123, '35120996': 3, '35213538': 1334, '36349687': 1, '36635386': 12, '36764567': 165, '37277652': 13, '38116116': 72, '38448586': 262, '38584764': 103, '39278973': 56, '39414775': 25, '39528826': 3, '39746953': 2}
+train training loci with protein-level traits 96 ['Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)', 'Direct low density lipoprotein levels (UKB data field 30780)']
+traitFromSource
+Type 2 diabetes                                                               320
+Low density lipoprotein cholesterol levels                                    171
+High density lipoprotein cholesterol levels                                   158
+Triglyceride levels                                                            86
+HDL cholesterol levels                                                         76
+Asthma                                                                         71
+LDL cholesterol levels                                                         67
+Breast cancer                                                                  59
+Direct low density lipoprotein levels (UKB data field 30780)                   56
+Rheumatoid arthritis                                                           53
+LDL cholesterol                                                                49
+Schizophrenia                                                                  47
+Coronary artery disease                                                        45
+Triglycerides                                                                  44
+HDL cholesterol                                                                42
+Systemic lupus erythematosus                                                   42
+low density lipoprotein cholesterol (LDLC, maximum, inv-norm transformed)      42
+high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)     41
+Type 1 diabetes                                                                41
+Venous thromboembolism                                                         39
+Serum low density lipoprotein cholesterol levels                               35
+Age-related macular degeneration                                               34
+High density lipoprotein cholesterol levels (UKB data field 30760)             33
+low density lipoprotein cholesterol (LDLC, mean, inv-norm transformed)         33
+low density lipoprotein cholesterol (LDLC, minimum, inv-norm transformed)      32
+high density lipoprotein cholesterol (HDLC, mean, inv-norm transformed)        31
+Glycine levels                                                                 31
+Serum high density lipoprotein cholesterol levels                              31
+Alzheimer's disease                                                            30
+Parkinson's disease                                                            30
+Prostate cancer                                                                28
+Atrial fibrillation                                                            28
+Free cholesterol levels in large HDL                                           28
+Gout                                                                           28
+Triglyceride levels in small HDL                                               27
+Concentration of large HDL particles                                           27
+Total lipid levels in medium LDL                                               26
+Phospholipid levels in large HDL                                               25
+Phospholipids to total lipids ratio in large HDL                               25
+Atopic dermatitis                                                              25
+test panel loci in it 1 panel genes that are positives 4 of 672
+test loci per pubmed shared with panel: {'33462484': 14, '34017140': 17, '34594039': 12, '34887591': 21, '35213538': 443, '36764567': 59, '38116116': 15, '38448586': 40, '38584764': 20, '39278973': 10, '39414775': 3}
+test training loci with protein-level traits 9 ['High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'High-density lipoprotein levels (MTAG)', 'C-reactive protein levels or HDL-cholesterol levels (pleiotropy)']
+            set rightStudyType              projectId  isTransQtl     n  loci
+0    metabolite           eqtl            Alasoo_2018       False    54    24
+1    metabolite           eqtl             Aygun_2021       False    14    11
+2    metabolite           eqtl              BLUEPRINT       False   140    45
+3    metabolite           eqtl  Bossini-Castillo_2019       False    24    13
+4    metabolite           eqtl               BrainSeq       False    65    37
+5    metabolite           eqtl              Braineac2       False     5     5
+6    metabolite           eqtl                    CAP       False    46    15
+7    metabolite           eqtl                  CEDAR       False    81    33
+8    metabolite           eqtl             CommonMind       False    60    31
+9    metabolite           eqtl                 FUSION       False   172    54
+10   metabolite           eqtl           Fairfax_2012       False     6     6
+11   metabolite           eqtl           Fairfax_2014       False    76    24
+12   metabolite           eqtl                GENCORD       False    81    28
+13   metabolite           eqtl               GEUVADIS       False    75    35
+14   metabolite           eqtl                   GTEx       False  2094   111
+15   metabolite           eqtl         Gilchrist_2021       False    11    10
+16   metabolite           eqtl                 HipSci       False    58    29
+17   metabolite           eqtl            Kasela_2017       False     7     6
+18   metabolite           eqtl      Kim-Hellmuth_2017       False    25    14
+19   metabolite           eqtl             Lepik_2017       False    66    36
+20   metabolite           eqtl         Naranbhai_2015       False     9     6
+21   metabolite           eqtl           Nedelec_2016       False    42    16
+22   metabolite           eqtl                   PISA       False    18    15
+23   metabolite           eqtl              Peng_2018       False    14    10
+24   metabolite           eqtl                 PhLiPS       False    37    15
+25   metabolite           eqtl             Quach_2016       False   105    22
+26   metabolite           eqtl                 ROSMAP       False    81    42
+27   metabolite           eqtl         Schmiedel_2018       False   197    40
+28   metabolite           eqtl  Schwartzentruber_2018       False    17    13
+29   metabolite           eqtl         Steinberg_2020       False     8     6
+30   metabolite           eqtl                TwinsUK       False   249    61
+31   metabolite           eqtl            Walker_2019       False    29    16
+32   metabolite           eqtl             Young_2019       False     1     1
+33   metabolite           eqtl                iPSCORE       False    21    12
+34   metabolite           eqtl       van_de_Bunt_2015       False     6     6
+35   metabolite           pqtl               Sun_2018       False     5     5
+36   metabolite           pqtl            UKB_PPP_EUR       False    25    23
+37   metabolite           pqtl            UKB_PPP_EUR        True   209    29
+38   metabolite         sceqtl             Cytoimmgen       False   135    19
+39   metabolite         sceqtl            Jerber_2021       False    30     9
+40   metabolite         sceqtl            Nathan_2022       False    25    13
+41   metabolite         sceqtl                 OneK1K       False    50    17
+42   metabolite         sceqtl             Perez_2022       False     1     1
+43   metabolite         sceqtl          Randolph_2021       False     2     1
+44   metabolite           sqtl            Alasoo_2018       False     3     2
+45   metabolite           sqtl             Aygun_2021       False     2     1
+46   metabolite           sqtl              BLUEPRINT       False     4     4
+47   metabolite           sqtl               BrainSeq       False    11    11
+48   metabolite           sqtl                    CAP       False     9     7
+49   metabolite           sqtl             CommonMind       False    10     8
+50   metabolite           sqtl                 FUSION       False    28    18
+51   metabolite           sqtl                GENCORD       False     2     1
+52   metabolite           sqtl               GEUVADIS       False     8     7
+53   metabolite           sqtl                   GTEx       False   253    49
+54   metabolite           sqtl                 HipSci       False    15    11
+55   metabolite           sqtl             Lepik_2017       False     3     3
+56   metabolite           sqtl           Nedelec_2016       False     2     1
+57   metabolite           sqtl                 PhLiPS       False     2     2
+58   metabolite           sqtl             Quach_2016       False     5     1
+59   metabolite           sqtl                 ROSMAP       False    19    16
+60   metabolite           sqtl  Schwartzentruber_2018       False     4     4
+61   metabolite           sqtl         Steinberg_2020       False     2     2
+62   metabolite           sqtl                TwinsUK       False     2     2
+63   metabolite           sqtl            Walker_2019       False     1     1
+64   metabolite           sqtl       van_de_Bunt_2015       False     2     2
+65   metabolite          tuqtl            Alasoo_2018       False     6     4
+66   metabolite          tuqtl             Aygun_2021       False     2     1
+67   metabolite          tuqtl              BLUEPRINT       False    37    22
+68   metabolite          tuqtl  Bossini-Castillo_2019       False     5     5
+69   metabolite          tuqtl               BrainSeq       False    10    10
+70   metabolite          tuqtl              Braineac2       False     1     1
+71   metabolite          tuqtl                    CAP       False     8     4
+72   metabolite          tuqtl             CommonMind       False     8     6
+73   metabolite          tuqtl                 FUSION       False    33    21
+74   metabolite          tuqtl                GENCORD       False    10     7
+75   metabolite          tuqtl               GEUVADIS       False    18    16
+76   metabolite          tuqtl                   GTEx       False   553    66
+77   metabolite          tuqtl                 HipSci       False    18    14
+78   metabolite          tuqtl             Lepik_2017       False    19    15
+79   metabolite          tuqtl           Nedelec_2016       False    14     8
+80   metabolite          tuqtl                   PISA       False     2     2
+81   metabolite          tuqtl              Peng_2018       False     6     6
+82   metabolite          tuqtl                 PhLiPS       False     3     3
+83   metabolite          tuqtl             Quach_2016       False    20     6
+84   metabolite          tuqtl                 ROSMAP       False    17    14
+85   metabolite          tuqtl         Schmiedel_2018       False    11     6
+86   metabolite          tuqtl  Schwartzentruber_2018       False     3     3
+87   metabolite          tuqtl         Steinberg_2020       False     4     4
+88   metabolite          tuqtl                TwinsUK       False    44    22
+89   metabolite          tuqtl            Walker_2019       False     4     4
+90   metabolite          tuqtl             Young_2019       False     3     3
+91   metabolite          tuqtl                iPSCORE       False     4     4
+92      protein           eqtl            Alasoo_2018       False   316    93
+93      protein           eqtl             Aygun_2021       False    55    31
+94      protein           eqtl              BLUEPRINT       False   564   159
+95      protein           eqtl  Bossini-Castillo_2019       False   103    63
+96      protein           eqtl               BrainSeq       False   175    95
+97      protein           eqtl              Braineac2       False    19    11
+98      protein           eqtl                    CAP       False   176    66
+99      protein           eqtl                  CEDAR       False   302   117
+100     protein           eqtl             CommonMind       False   201   101
+101     protein           eqtl                 FUSION       False   520   170
+102     protein           eqtl           Fairfax_2012       False    45    36
+103     protein           eqtl           Fairfax_2014       False   280   103
+104     protein           eqtl                GENCORD       False   280    98
+105     protein           eqtl               GEUVADIS       False   173    92
+106     protein           eqtl                   GTEx       False  8011   347
+107     protein           eqtl         Gilchrist_2021       False    56    41
+108     protein           eqtl                 HipSci       False   224   115
+109     protein           eqtl            Kasela_2017       False    46    25
+110     protein           eqtl      Kim-Hellmuth_2017       False    92    34
+111     protein           eqtl             Lepik_2017       False   292   151
+112     protein           eqtl         Naranbhai_2015       False    29    24
+113     protein           eqtl           Nedelec_2016       False   251    79
+114     protein           eqtl                   PISA       False    40    27
+115     protein           eqtl              Peng_2018       False    65    46
+116     protein           eqtl                 PhLiPS       False    69    40
+117     protein           eqtl             Quach_2016       False   541    98
+118     protein           eqtl                 ROSMAP       False   289   139
+119     protein           eqtl         Schmiedel_2018       False   606   115
+120     protein           eqtl  Schwartzentruber_2018       False    32    23
+121     protein           eqtl         Steinberg_2020       False    80    30
+122     protein           eqtl                TwinsUK       False   781   191
+123     protein           eqtl            Walker_2019       False    78    49
+124     protein           eqtl             Young_2019       False    18    16
+125     protein           eqtl                iPSCORE       False    61    44
+126     protein           eqtl       van_de_Bunt_2015       False    44    36
+127     protein           pqtl               Sun_2018       False   157   140
+128     protein           pqtl            UKB_PPP_EUR       False   240   210
+129     protein           pqtl            UKB_PPP_EUR        True   423    83
+130     protein         sceqtl             Cytoimmgen       False   298    59
+131     protein         sceqtl            Jerber_2021       False    42    25
+132     protein         sceqtl            Nathan_2022       False    95    34
+133     protein         sceqtl                 OneK1K       False   172    86
+134     protein         sceqtl             Perez_2022       False    15    12
+135     protein         sceqtl          Randolph_2021       False     9     6
+136     protein           sqtl            Alasoo_2018       False    58    28
+137     protein           sqtl             Aygun_2021       False     8     7
+138     protein           sqtl              BLUEPRINT       False    45    33
+139     protein           sqtl  Bossini-Castillo_2019       False    25    24
+140     protein           sqtl               BrainSeq       False    43    36
+141     protein           sqtl              Braineac2       False     5     5
+142     protein           sqtl                    CAP       False    50    29
+143     protein           sqtl             CommonMind       False    41    35
+144     protein           sqtl                 FUSION       False    89    58
+145     protein           sqtl                GENCORD       False    42    25
+146     protein           sqtl               GEUVADIS       False    37    34
+147     protein           sqtl                   GTEx       False  1566   157
+148     protein           sqtl                 HipSci       False    43    40
+149     protein           sqtl             Lepik_2017       False    42    37
+150     protein           sqtl           Nedelec_2016       False    44    20
+151     protein           sqtl                   PISA       False     4     4
+152     protein           sqtl              Peng_2018       False     3     3
+153     protein           sqtl                 PhLiPS       False    19    12
+154     protein           sqtl             Quach_2016       False    59    21
+155     protein           sqtl                 ROSMAP       False    47    40
+156     protein           sqtl         Schmiedel_2018       False    15     9
+157     protein           sqtl  Schwartzentruber_2018       False    16    15
+158     protein           sqtl         Steinberg_2020       False    20    10
+159     protein           sqtl                TwinsUK       False    85    46
+160     protein           sqtl            Walker_2019       False    12    12
+161     protein           sqtl             Young_2019       False    10    10
+162     protein           sqtl                iPSCORE       False    11    11
+163     protein           sqtl       van_de_Bunt_2015       False    18    18
+164     protein          tuqtl            Alasoo_2018       False   105    47
+165     protein          tuqtl             Aygun_2021       False    13    10
+166     protein          tuqtl              BLUEPRINT       False   151    80
+167     protein          tuqtl  Bossini-Castillo_2019       False    26    24
+168     protein          tuqtl               BrainSeq       False    60    51
+169     protein          tuqtl              Braineac2       False     3     3
+170     protein          tuqtl                    CAP       False    59    33
+171     protein          tuqtl             CommonMind       False    61    49
+172     protein          tuqtl                 FUSION       False   180    92
+173     protein          tuqtl                GENCORD       False    75    43
+174     protein          tuqtl               GEUVADIS       False    57    49
+175     protein          tuqtl                   GTEx       False  2921   229
+176     protein          tuqtl                 HipSci       False    74    61
+177     protein          tuqtl             Lepik_2017       False    73    63
+178     protein          tuqtl           Nedelec_2016       False    74    37
+179     protein          tuqtl                   PISA       False    11    10
+180     protein          tuqtl              Peng_2018       False    10    10
+181     protein          tuqtl                 PhLiPS       False    23    17
+182     protein          tuqtl             Quach_2016       False   159    50
+183     protein          tuqtl                 ROSMAP       False    85    66
+184     protein          tuqtl         Schmiedel_2018       False    71    31
+185     protein          tuqtl  Schwartzentruber_2018       False    16    16
+186     protein          tuqtl         Steinberg_2020       False    19    14
+187     protein          tuqtl                TwinsUK       False   213    96
+188     protein          tuqtl            Walker_2019       False    14    13
+189     protein          tuqtl             Young_2019       False    10    10
+190     protein          tuqtl                iPSCORE       False    14    14
+191     protein          tuqtl       van_de_Bunt_2015       False    20    19

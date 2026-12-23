@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the deposited results, please cite them as below."
+title: "Shared evidence in GWAS-to-gene benchmarks: code and results"
+type: software
+authors:
+  - family-names: Ashuraliyev
+    given-names: Abduxoliq
+    affiliation: "Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan"
+    orcid: "https://orcid.org/0009-0003-5482-5526"
+repository-code: "https://github.com/ProgrmerJack/Shared-Evidence-Gwas-Benchmarks"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-23"
+keywords:
+  - GWAS
+  - locus-to-gene
+  - benchmark
+  - colocalisation
+  - QTL
+  - label leakage
+  - reproducibility
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25375421
+    description: Zenodo deposit of the results, derived inputs and redistributable data

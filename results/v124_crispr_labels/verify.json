@@ -1,0 +1,45 @@
+{
+ "links": {
+  "own": 607,
+  "stored": 607,
+  "only_own": [],
+  "only_stored": []
+ },
+ "rows": {
+  "own": 629,
+  "stored": 629,
+  "only_own": 0,
+  "only_stored": 0
+ },
+ "a_QTL_gain": {
+  "own": 1.4443329183525262,
+  "ci95": [
+   -0.3525077376629665,
+   3.6306486668741584
+  ],
+  "word": "undecided",
+  "clusters": 135,
+  "stored": 1.444332918352526,
+  "stored_ci95": [
+   -0.4205276308054084,
+   3.62515924888474
+  ],
+  "stored_word": "undecided"
+ },
+ "b_L2G_minus_body": {
+  "own": 1.991395042865631,
+  "ci95": [
+   -3.1665917439016766,
+   7.505178379241921
+  ],
+  "word": "undecided",
+  "clusters": 106,
+  "stored": 1.9913950428656308,
+  "stored_ci95": [
+   -3.343439022979118,
+   7.588959422391027
+  ],
+  "stored_word": "undecided"
+ },
+ "all_match": true
+}

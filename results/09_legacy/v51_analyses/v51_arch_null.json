@@ -1,0 +1,16 @@
+{
+  "status": "not_computed",
+  "reason": "missing_data",
+  "missing_data": [
+    "gnomAD constraint (LOEUF)",
+    "PCHiC data (17 blood cell types)",
+    "ABC predictions (128 cell types)",
+    "GTEx v8 eGene annotations"
+  ],
+  "existing_claims": {
+    "pchic_rate": 0.92,
+    "abc_rate": 1.0,
+    "egene_rate": 0.72
+  },
+  "recommendation": "Acknowledge that architectural feature rates are high but untested against constraint-matched controls. May reflect constraint biology rather than distal architecture specifically."
+}

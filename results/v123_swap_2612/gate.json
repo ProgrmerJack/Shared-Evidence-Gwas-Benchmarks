@@ -1,0 +1,201 @@
+{
+ "training": {
+  "rows": 158419,
+  "credible_sets": 10097,
+  "features": {
+   "pQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 2082
+   },
+   "pQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 2082
+   },
+   "pQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 2082
+   },
+   "pQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 2082
+   },
+   "eQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 15283
+   },
+   "eQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 15283
+   },
+   "eQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 15283
+   },
+   "eQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 15283
+   },
+   "sQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 10893
+   },
+   "sQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 10893
+   },
+   "sQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 10893
+   },
+   "sQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 10893
+   }
+  }
+ },
+ "UKB": {
+  "rows": 914051,
+  "credible_sets": 69401,
+  "features": {
+   "pQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 8896
+   },
+   "pQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 8896
+   },
+   "pQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 8896
+   },
+   "pQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 8896
+   },
+   "eQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 130752
+   },
+   "eQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 130752
+   },
+   "eQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 130752
+   },
+   "eQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 130752
+   },
+   "sQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 93321
+   },
+   "sQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 93321
+   },
+   "sQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 93321
+   },
+   "sQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 93321
+   }
+  }
+ },
+ "FinnGen": {
+  "rows": 198506,
+  "credible_sets": 13398,
+  "features": {
+   "pQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 1562
+   },
+   "pQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 1562
+   },
+   "pQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 1562
+   },
+   "pQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 1562
+   },
+   "eQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 26720
+   },
+   "eQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 26720
+   },
+   "eQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 26720
+   },
+   "eQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 26720
+   },
+   "sQtlColocClppMaximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 19120
+   },
+   "sQtlColocClppMaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 19120
+   },
+   "sQtlColocH4Maximum": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 19120
+   },
+   "sQtlColocH4MaximumNeighbourhood": {
+    "n_diff": 0,
+    "max_abs_diff": 0.0,
+    "released_nonzero": 19120
+   }
+  }
+ },
+ "passes": true
+}

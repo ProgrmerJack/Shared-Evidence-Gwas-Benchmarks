@@ -1,0 +1,27 @@
+{
+ "claim1_indep_pp": 23.795,
+ "claim1_pipeline_pp": 23.8,
+ "n_loci": [
+  341,
+  341
+ ],
+ "n_components": [
+  105,
+  105
+ ],
+ "C_finngen": {
+  "indep": [
+   218,
+   -7.8
+  ],
+  "pipeline": [
+   218,
+   -7.8
+  ]
+ },
+ "stats_e2g__XGB22_identical": true,
+ "stats_flames__native_identical": true,
+ "control_old_labels_max_abs_diff": 0.0,
+ "failures": [],
+ "all_pass": true
+}

@@ -1,0 +1,98 @@
+{
+ "assays": 18,
+ "genes, TWAS z compared (no missing outcome SNP)": 300,
+ "TWAS z: max relative difference": 0.004648493384024325,
+ "TWAS z: rows off by more than 1% (FOCUS prints 3 digits)": 0,
+ "PIP rows compared (genes and null)": 487,
+ "PIP rows at assays where every gene's TWAS z was rebuilt here": 11,
+ "PIP: max absolute difference, all z rebuilt": 0.0002292888357863232,
+ "PIP: rows off by more than 0.005, all z rebuilt": 0,
+ "PIP: max absolute difference, other assays (FOCUS's printed z for genes with imputed SNPs)": 0.07861550973487808,
+ "assays whose top row (gene or null) differs by more than 0.005 in PIP": 0,
+ "verdict": "RECOMPUTED",
+ "rows_off": {
+  "z": [],
+  "pip": [
+   {
+    "study": "Sun_2018",
+    "assay": "AGRP.2813.11.2..1",
+    "gene": "ENSG00000159714",
+    "all_z_rebuilt": false,
+    "focus": 0.0362,
+    "here": 0.04347190649447449
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "ATP1B2.7218.87.3..1",
+    "gene": "ENSG00000040633",
+    "all_z_rebuilt": false,
+    "focus": 0.853,
+    "here": 0.9135181555192511
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "ATP1B2.7218.87.3..1",
+    "gene": "ENSG00000205544",
+    "all_z_rebuilt": false,
+    "focus": 0.146,
+    "here": 0.08516058233697156
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "B3GAT3.6897.38.3..1",
+    "gene": "ENSG00000168005",
+    "all_z_rebuilt": false,
+    "focus": 0.434,
+    "here": 0.4680332836206682
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "B3GAT3.6897.38.3..1",
+    "gene": "ENSG00000162174",
+    "all_z_rebuilt": false,
+    "focus": 0.181,
+    "here": 0.15767850031681674
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "B3GAT3.6897.38.3..1",
+    "gene": "ENSG00000133318",
+    "all_z_rebuilt": false,
+    "focus": 0.103,
+    "here": 0.12417531880173859
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "B3GNT8.9297.12.3..1",
+    "gene": "ENSG00000142046",
+    "all_z_rebuilt": false,
+    "focus": 0.651,
+    "here": 0.7296155097348781
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "B3GNT8.9297.12.3..1",
+    "gene": "ENSG00000248098",
+    "all_z_rebuilt": false,
+    "focus": 0.307,
+    "here": 0.23760084290175829
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "B3GNT8.9297.12.3..1",
+    "gene": "ENSG00000007129",
+    "all_z_rebuilt": false,
+    "focus": 0.0368,
+    "here": 0.027973479343942464
+   },
+   {
+    "study": "Sun_2018",
+    "assay": "CD209.3029.52.2..1",
+    "gene": "ENSG00000167775",
+    "all_z_rebuilt": false,
+    "focus": 0.125,
+    "here": 0.10915663450205086
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "runs": 29939,
+ "with_output": 12147,
+ "without_output": 17792,
+ "without_output_by_last_message": {
+  "Error: No probe is retained for analysis.": 17479,
+  "ERROR: no data are included in the analysis.": 247,
+  "Error: no SNPs in common.": 66
+ },
+ "rows": 8930,
+ "tissues": 49,
+ "runtime_s": 380
+}

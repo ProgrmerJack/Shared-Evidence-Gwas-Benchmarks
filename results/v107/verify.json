@@ -1,0 +1,38 @@
+{
+ "UKB": {
+  "n_indep": 6146,
+  "n_pipeline": 6146,
+  "top1_indep": {
+   "TSS": 0.4793,
+   "body": 0.6012,
+   "L2G": 0.7193,
+   "cS2G": 0.6185
+  },
+  "top1_pipeline": {
+   "TSS": 0.4793,
+   "body": 0.6012,
+   "L2G": 0.7193,
+   "cS2G": 0.6185
+  }
+ },
+ "FinnGen": {
+  "n_indep": 604,
+  "n_pipeline": 604,
+  "top1_indep": {
+   "TSS": 0.5116,
+   "body": 0.6242,
+   "L2G": 0.7864,
+   "cS2G": 0.6242
+  },
+  "top1_pipeline": {
+   "TSS": 0.5116,
+   "body": 0.6242,
+   "L2G": 0.7864,
+   "cS2G": 0.6242
+  }
+ },
+ "G_pooled_indep": 2.3,
+ "G_pooled_pipeline": 2.3,
+ "failures": [],
+ "all_pass": true
+}

@@ -1,0 +1,5528 @@
+about: 'Result folder -> code -> steps. Generated from logs (command headers), run scripts and a static scan of the code; each step names its provenance. ''upstream_static''
+  and ''data_static'' come from paths written in the code (over-inclusive). Run with: python -m reproduce show|run|check <finding or stage>.'
+tolerance:
+  relative: 1.0e-06
+  absolute: 1.0e-09
+topics:
+  1_core: Corrected benchmark pipeline, label construction and freeze, baselines, tests on the frozen labels
+  2_evidence_sharing: Does evidence shared between labels and a method inflate its measured accuracy (L2G, cS2G, FLAMES)
+  3_label_value: Value of QTL features on labels that share little evidence; new label sources; label-quality audits
+  4_consequences: 'What shared evidence costs in practice: false evidence, settings, training, real colocalisation errors'
+  5_published_claims: Published claims re-tested on labels that share less evidence
+  6_remedies: 'Remedies: cross-source labels, label separation, masking, known-truth benchmarks, calibration'
+  7_manuscript: Build of manuscript numbers, figures and tables from deposited results
+old_to_new_code:
+  scripts/lib: code/lib
+  scripts/10_corrected: code/1_core/v100_v104_corrected_pipeline
+  scripts/11_v105: code/1_core/v105_v117_frozen_label_tests
+  scripts/12_v108: code/2_evidence_sharing/v108_v119_l2g_refits
+  scripts/14_v112: code/1_core/v112_independent_labels
+  scripts/16_v117: code/2_evidence_sharing/v117_v118_swap
+  scripts/17_v120: code/5_published_claims/v120_ot2026
+  scripts/18_v121: code/3_label_value/v121_where_which
+  scripts/18_v122: code/2_evidence_sharing/v122_second_method
+  scripts/18_v123: code/2_evidence_sharing/v123_swap_2612
+  scripts/19_v125: code/3_label_value/v125_qtl_new_labels
+  scripts/21_v124: code/3_label_value/v124_crispr_labels
+  scripts/22_ng_v5: code/7_manuscript/ng_v5
+  scripts/13_ng_v3: code/7_manuscript/ng_v3
+  scripts/15_ng_v4: code/7_manuscript/ng_v4
+  scripts/23_v126: code/2_evidence_sharing/v126_headline
+  scripts/23_v127: code/4_consequences/v127_selection_cost
+  scripts/23_v128: code/2_evidence_sharing/v128_third_method
+  scripts/24_v129: code/3_label_value/v129_true_value
+  scripts/25_v130: code/3_label_value/v130_coincidence_audit
+  scripts/26_v131: code/4_consequences/v131_false_evidence
+  scripts/27_v132: code/4_consequences/v132_training_cost
+  scripts/27_v133: code/4_consequences/v133_flames_mechanism
+  scripts/27_v134: code/4_consequences/v134_downstream
+  scripts/28_v135: code/6_remedies/v135_remedy
+  scripts/30_v136: code/4_consequences/v136_real_errors
+  scripts/31_v137: code/5_published_claims/v137_published_evidence
+  scripts/32_v138: code/4_consequences/v138_replication
+  scripts/32_v139: code/4_consequences/v139_gwas_same_loci
+  scripts/33_v140: code/4_consequences/v140_coding_sharing
+  scripts/33_v142: code/5_published_claims/v142_published_claims
+  scripts/34_v141: code/4_consequences/v141_released_l2g
+  scripts/34_v143: code/6_remedies/v143_caldera_mechanism
+  scripts/34_v144: code/5_published_claims/v144_no_biology_check
+  scripts/35_v145: code/6_remedies/v145_masking_remedy
+  scripts/35_v146: code/6_remedies/v146_known_truth_benchmark
+  scripts/35_v147: code/6_remedies/v147_calibration
+  scripts/36_v148: code/6_remedies/v148_benchmark_extended
+  scripts/01_leakage_core: archive/pre_audit_scripts/01_leakage_core
+  scripts/02_benchmarks: archive/pre_audit_scripts/02_benchmarks
+  scripts/03_mechanism: archive/pre_audit_scripts/03_mechanism
+  scripts/04_biology: archive/pre_audit_scripts/04_biology
+  scripts/05_tooling: archive/pre_audit_scripts/05_tooling
+  scripts/06_negative_tests: archive/pre_audit_scripts/06_negative_tests
+  scripts/09_legacy: archive/pre_audit_scripts/09_legacy
+stages:
+  v100_corrected:
+    results: results/v100_corrected
+    findings:
+    - F17
+    code:
+    - code/1_core/v100_v104_corrected_pipeline
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_crispri_fix
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr/EPCrisprBenchmark_combined_data.training_K562.GRCh38.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/Train_FLAMES.ipynb
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_gold_standards
+    modules:
+    - code/1_core/v100_v104_corrected_pipeline/v100_data.py
+    steps:
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_01_oof.py
+      kind: step
+      args:
+      - --seeds
+      - '50'
+      - --workers
+      - '20'
+      log: logs/v100/v100_01_oof.log
+      runtime_s: 154
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_01_oof.py
+      kind: step
+      args:
+      - --seeds
+      - '50'
+      - --workers
+      - '4'
+      - --only
+      - finngen__L2G_int
+      - finngen__ABC_int
+      - finngen__cS2G_int
+      - finngen__logistic_L2G
+      - finngen__ABC_int100
+      - finngen_unique__ABC_int100
+      log: logs/A18/v100_01_oof.log
+      runtime_s: 21
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_02_stats.py
+      kind: step
+      args: []
+      log: logs/A18/v100_02_stats.log
+      runtime_s: 499
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_04_deployment.py
+      kind: step
+      args: []
+      log: logs/A18/v100_04_deployment.log
+      runtime_s: 2
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_05_flames_causalcall.py
+      kind: step
+      args: []
+      log: logs/v100/v100_05_flames_causalcall.log
+      runtime_s: 63
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_06_benchmark_descriptions.py
+      kind: step
+      args: []
+      log: logs/A18/v100_06_benchmark_descriptions.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_07_summary.py
+      kind: summary
+      args: []
+      log: logs/A18/v100_07_summary.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_11_b1prime_counts.py
+      kind: step
+      args: []
+      log: logs/A18/v100_11_b1prime_counts.log
+      runtime_s: 4
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_20_b3_search.py
+      kind: step
+      args: []
+      log: logs/v100/v100_20_b3_search.log
+      runtime_s: 415
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_21_b3_census.py
+      kind: step
+      args: []
+      log: logs/v100/v100_21_b3_census.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v110_01_verify.py
+      kind: verify
+      args:
+      - <scratch folder>
+      log: logs/A18/v110_01_verify.log
+      runtime_s: 7
+      provenance: log header
+  v100_crispri_fix:
+    results: results/v100_crispri_fix
+    findings:
+    - F12
+    - F15
+    - F16
+    - F18
+    - F23
+    - F26
+    - F27
+    code:
+    - code/1_core/v100_v104_corrected_pipeline
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    uses_external_root: true
+    data_static: []
+    modules: []
+    steps:
+    - kind: shell
+      shell: mkdir -p results/v100_crispri_fix/oof && for j in e2g__XGB22 e2g_unique__XGB22 flames__native; do cp -p results/v100_corrected/oof/$j.npz results/v100_corrected/oof/$j.json
+        results/v100_crispri_fix/oof/; done && cp -p results/v100_corrected/a7_flames_causalcall.json results/v100_crispri_fix/
+      provenance: run script code/1_core/v105_v117_frozen_label_tests/v110_00_rerun_A18.sh (benchmarks not affected by Amendment 18 are copied unchanged)
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_01_oof.py
+      kind: step
+      args:
+      - --seeds
+      - '50'
+      - --workers
+      - '4'
+      - --only
+      - finngen__L2G_int
+      - finngen__ABC_int
+      - finngen__cS2G_int
+      - finngen__logistic_L2G
+      - finngen__ABC_int100
+      - finngen_unique__ABC_int100
+      env: &id001
+        V100_CRISPRI_FIX: '1'
+      log: logs/A18/v100_01_oof.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 21
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_02_stats.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v100_02_stats.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 499
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_04_deployment.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v100_04_deployment.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 2
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_06_benchmark_descriptions.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v100_06_benchmark_descriptions.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 1
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_07_summary.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v100_07_summary.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 1
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_08_figure.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v100_08_figure.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 1
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_05_C.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v102_05_C.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 2
+    - script: code/1_core/v100_v104_corrected_pipeline/v101_02_discordant_counts.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v101_02_discordant_counts.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 1
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_10_b1_benchmarks.py
+      kind: step
+      args:
+      - --counts
+      env: *id001
+      log: logs/A18/v100_10_b1_counts.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 17
+    - script: code/1_core/v100_v104_corrected_pipeline/v100_11_b1prime_counts.py
+      kind: step
+      args: []
+      env: *id001
+      log: logs/A18/v100_11_b1prime_counts.log
+      provenance: log header + run script v110_00_rerun_A18.sh (environment)
+      runtime_s: 4
+    - script: code/1_core/v105_v117_frozen_label_tests/v110_02_compare.py
+      kind: verify
+      args: []
+      log: logs/A18/v110_02_compare.log
+      provenance: log header
+      runtime_s: 1
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+      - 10
+      - 11
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v101_counts:
+    results: results/v101_counts
+    findings:
+    - F11
+    code:
+    - code/1_core/v100_v104_corrected_pipeline
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v100_v104_corrected_pipeline/v101_01_coverage.py
+      kind: step
+      args: []
+      log: logs/v100/v101_01_coverage.log
+      runtime_s: 312
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v101_02_discordant_counts.py
+      kind: step
+      args: []
+      log: logs/A18/v101_02_discordant_counts.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v101_03_summary.py
+      kind: summary
+      args: []
+      log: logs/v100/v101_03_summary.log
+      runtime_s: 2
+      provenance: log header
+  v102:
+    results: results/v102
+    findings:
+    - F10
+    - F11
+    - F25
+    - F29
+    - F30
+    code:
+    - code/1_core/v100_v104_corrected_pipeline
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v100_crispri_fix
+    - v101_counts
+    - v112
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/encode_re2g_crispr/EPCrisprBenchmark_combined_data.training_K562.GRCh38.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_01_build.py
+      kind: step
+      args: []
+      log: logs/v100/v102_01_build.log
+      runtime_s: 355
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_01b_cs2g.py
+      kind: step
+      args: []
+      log: logs/v100/v102_01b_cs2g.log
+      runtime_s: 39
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_01c_crispri_fix.py
+      kind: step
+      args:
+      - --write
+      log: logs/A17/v102_01c.log
+      runtime_s: 45
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_01d_burden_fix.py
+      kind: step
+      args:
+      - --write
+      log: logs/A20/v102_01d.log
+      runtime_s: 2
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_01d_burden_fix.py
+      kind: step
+      args:
+      - --after
+      log: logs/A20/v102_01d_after.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_01e_freeze.py
+      kind: step
+      args:
+      - --write
+      log: logs/A21/v102_01e_write.log
+      runtime_s: 420
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_02_coloc.py
+      kind: step
+      args: []
+      log: logs/v100/v102_02_coloc.log
+      runtime_s: 46
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_03_B.py
+      kind: step
+      args: []
+      log: logs/A21/v102_03_B.log
+      runtime_s: 80
+      provenance: log header
+      memory_max: 14G
+      note: needs more than 5 GB with 8 worker processes (logged runs used 14 GB); set V102_WORKERS=2 and FLAMES_STEP_CAPS=1 to check it in about 7.3 GB
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_04_A.py
+      kind: step
+      args: []
+      log: logs/A21/v102_04_A.log
+      runtime_s: 63
+      provenance: log header
+      note: memory peak 0.9 GB in the 2026-12-18 check
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_05_C.py
+      kind: step
+      args: []
+      provenance: 'results/v102/C.json: written by the Amendment 17/20 rerun chains (code/1_core/v105_v117_frozen_label_tests/v109_00_rerun_A17.sh, v113_00_rerun_A20.sh)'
+      note: the logged run is the Amendment 18 rerun (V100_CRISPRI_FIX=1, writes results/v100_crispri_fix/C.json); without the variable it writes results/v102/C.json
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_06_verify_B.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/1_core/v100_v104_corrected_pipeline/v102_07_summary.py
+      kind: summary
+      args: []
+      log: logs/A21/v102_07_summary.log
+      runtime_s: 0
+      provenance: log header
+    check:
+      steps:
+      - 7
+      - 8
+      - 11
+      tested: '2026-12-18: PASS 4/4 with FLAMES_STEP_CAPS=1 V102_WORKERS=2 (peak 7.3 GB; worker count does not change the result, bootstrap draws are made in the parent); FAIL at the 5 GB default cap with 8 workers'
+  v103_ms:
+    results: results/v103_ms
+    findings: []
+    code:
+    - code/1_core/v100_v104_corrected_pipeline
+    upstream_static: []
+    uses_external_root: false
+    data_static: []
+    modules: []
+    steps:
+    - script: code/1_core/v100_v104_corrected_pipeline/v103_00_literature.py
+      kind: step
+      args: []
+      log: logs/v100/v103_00_literature.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v103_00b_refs.py
+      kind: step
+      args: []
+      log: logs/v100/v103_00b_refs.log
+      runtime_s: 108
+      provenance: log header
+  v104:
+    results: results/v104
+    findings:
+    - F19
+    - F20
+    code:
+    - code/1_core/v100_v104_corrected_pipeline
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/gnomad_v2_1_1_constraint/gnomad_constraint.tsv.gz
+    - Data/gtex_v8_median_tpm/gene_median_tpm.gct.gz
+    - Data/minikel2024
+    - Data/minikel2024/data
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_00_novelty.py
+      kind: step
+      args: []
+      log: logs/v100/v104_00_novelty.log
+      runtime_s: 391
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_01_e1_validate.py
+      kind: step
+      args: []
+      log: logs/v100/v104_01_e1_validate.log
+      runtime_s: 6
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_02_e1_remap.py
+      kind: step
+      args: []
+      log: logs/v100/v104_02_e1_remap.log
+      runtime_s: 84
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_03_e1_accuracy.py
+      kind: step
+      args: []
+      log: logs/A21/v104_03.log
+      runtime_s: 23
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_04_e1_rs.py
+      kind: step
+      args: []
+      log: logs/A21/v104_04.log
+      runtime_s: 5
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_05_e2_covariates.py
+      kind: step
+      args: []
+      log: logs/v100/v104_05_e2_covariates.log
+      runtime_s: 804
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_06_e2.py
+      kind: step
+      args: []
+      log: logs/A21/v104_06.log
+      runtime_s: 36
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_07_verify.py
+      kind: verify
+      args: []
+      log: logs/A21/v104_07_verify.log
+      runtime_s: 10
+      provenance: log header
+    - script: code/1_core/v100_v104_corrected_pipeline/v104_08_summary.py
+      kind: summary
+      args: []
+      log: logs/A21/v104_08.log
+      runtime_s: 0
+      provenance: log header
+  v105:
+    results: results/v105
+    findings:
+    - F21
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/minikel2024/data
+    - Data/minikel2024/data/assoc.tsv.gz
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    - Data/otg_22_09
+    - Data/otg_22_09/l2g/
+    - Data/otg_22_09/manhattan/
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v105_01_disc_accuracy.py
+      kind: step
+      args: []
+      log: logs/A21/v105_01.log
+      runtime_s: 24
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v105_02_p2_build.py
+      kind: step
+      args: []
+      log: logs/v100/v105_02_p2_build.log
+      runtime_s: 122
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v105_03_p2.py
+      kind: step
+      args: []
+      log: logs/A21/v105_03.log
+      runtime_s: 8
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v105_04_verify_p2.py
+      kind: verify
+      args: []
+      log: logs/A21/v105_04_verify.log
+      runtime_s: 40
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v105_05_summary.py
+      kind: summary
+      args: []
+      log: logs/A21/v105_05.log
+      runtime_s: 0
+      provenance: log header
+  v106:
+    results: results/v106
+    findings:
+    - F22
+    - F24
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - v102
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/ot_25_12/disease/
+    - Data/pops_zenodo_19986368
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_00_p3_counts.py
+      kind: step
+      args: []
+      log: logs/A21/v106_00.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_01_select.py
+      kind: step
+      args:
+      - --map-only
+      log: logs/v100/v106_01_select_map2.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_01b_select_v2.py
+      kind: step
+      args: []
+      log: logs/v100/v106_01b_select_v2.log
+      runtime_s: 5973
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_03_p3.py
+      kind: step
+      args: []
+      log: logs/A21/v106_03.log
+      runtime_s: 6
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_04_pops_run.py
+      kind: step
+      args:
+      - '1'
+      - '8'
+      - EFO_0004612
+      log: logs/v100/v106_04_test_EFO_0004612.log
+      runtime_s: 2929
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_04b_driver.py
+      kind: step
+      args: []
+      log: logs/v100/v106_04b_driver3.log
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_05_p1_eval.py
+      kind: step
+      args: []
+      log: logs/v117/v106_05_eval.log
+      runtime_s: 3
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_06_verify.py
+      kind: verify
+      args: []
+      log: logs/v117/v106_06_verify.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v106_07_summary.py
+      kind: summary
+      args: []
+      log: logs/v117/v106_07_summary.log
+      runtime_s: 0
+      provenance: log header
+  v107:
+    results: results/v107
+    findings:
+    - F6
+    - F7
+    - F10
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v107_01_matched.py
+      kind: step
+      args: []
+      log: logs/A21/v107_01.log
+      runtime_s: 59
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v107_02_gamma.py
+      kind: step
+      args: []
+      log: logs/A21/v107_02.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v107_03_verify.py
+      kind: verify
+      args: []
+      log: logs/A21/v107_03_verify.log
+      runtime_s: 55
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v108:
+    results: results/v108
+    findings:
+    - F2
+    - F6
+    - F13
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/encode_re2g_crispr/EPCrisprBenchmark_combined_data.heldout_5_cell_types.GRCh38.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v108_00_counts.py
+      kind: step
+      args: []
+      log: logs/A21/v108_00.log
+      runtime_s: 195
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v108_01_analyses.py
+      kind: step
+      args: []
+      log: logs/A21/v108_01.log
+      runtime_s: 112
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v108_02_verify.py
+      kind: verify
+      args: []
+      log: logs/A21/v108_02_verify.log
+      runtime_s: 76
+      provenance: log header
+  v108_l2g_retrain:
+    results: results/v108_l2g_retrain
+    findings:
+    - F3
+    code:
+    - code/2_evidence_sharing/v108_v119_l2g_refits
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v108_01_retrain.py
+      kind: step
+      args: []
+      log: logs/v108/v108_01_retrain_frozen.log
+      runtime_s: 257
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v108_02_summary.py
+      kind: summary
+      args: []
+      log: logs/v108/v108_02_summary_frozen.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v108_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v108/v108_03_verify_frozen.log
+      runtime_s: 87
+      provenance: log header
+  v109_crispri_fix:
+    results: results/v109_crispri_fix
+    findings: []
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static: []
+    uses_external_root: false
+    data_static: []
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v109_01_compare.py
+      kind: step
+      args: []
+      log: logs/v100/v109_01_compare.log
+      runtime_s: 0
+      provenance: log header
+  v112:
+    results: results/v112
+    findings:
+    - F5
+    - F6
+    code:
+    - code/1_core/v112_independent_labels
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/encode_re2g_crispr/EPCrisprBenchmark_combined_data.training_K562.GRCh38.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/disease
+    - Data/ot_25_12/evidence_impc
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/mouse_phenotype
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12/
+    modules: []
+    steps:
+    - script: code/1_core/v112_independent_labels/v112_00_leads.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/1_core/v112_independent_labels/v112_01_build.py
+      kind: step
+      args: []
+      log: logs/A21/v112_01.log
+      runtime_s: 290
+      provenance: log header
+    - script: code/1_core/v112_independent_labels/v112_02_mouse_gate.py
+      kind: step
+      args: []
+      log: logs/A21/v112_02.log
+      runtime_s: 4
+      provenance: log header
+    - script: code/1_core/v112_independent_labels/v112_03_analysis.py
+      kind: step
+      args:
+      - --counts-only
+      log: logs/A21/v112_03_counts.log
+      runtime_s: 63
+      provenance: log header
+    - script: code/1_core/v112_independent_labels/v112_03_analysis.py
+      kind: step
+      args: []
+      log: logs/A21/v112_03.log
+      runtime_s: 71
+      provenance: log header
+    - script: code/1_core/v112_independent_labels/v112_04_verify.py
+      kind: verify
+      args: []
+      log: logs/A21/v112_04_verify.log
+      runtime_s: 60
+      provenance: log header
+    - script: code/1_core/v112_independent_labels/v112_05_summary.py
+      kind: summary
+      args: []
+      log: logs/A21/v112_05.log
+      runtime_s: 0
+      provenance: log header
+    check:
+      steps:
+      - 3
+      - 4
+      - 5
+      - 6
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v113_burden_fix:
+    results: results/v113_burden_fix
+    findings: []
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v109_crispri_fix
+    - v112
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v113_01_compare.py
+      kind: step
+      args: []
+      log: logs/A20/v113_01_compare.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v113_02_label_audit.py
+      kind: step
+      args: []
+      log: logs/A20/v113_02_audit.log
+      runtime_s: 395
+      provenance: log header
+  v113_l2g_drug:
+    results: results/v113_l2g_drug
+    findings:
+    - F8
+    code:
+    - code/2_evidence_sharing/v108_v119_l2g_refits
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v114_l2g_matrix
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_gentropy_manuscript/ST18_effector_gene_list.csv
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v113_00_sources.py
+      kind: step
+      args: []
+      log: logs/v113/v113_00_sources.log
+      runtime_s: 5
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v113_01_drug.py
+      kind: step
+      args: []
+      log: logs/v113/v113_01_drug.log
+      runtime_s: 1668
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v113_02_verify.py
+      kind: verify
+      args:
+      - --exp
+      - matrix
+      log: logs/v114/v114_03_verify.log
+      runtime_s: 380
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v113_02_verify.py
+      kind: verify
+      args:
+      - --exp
+      - drug
+      log: logs/v113/v113_02_verify.log
+      runtime_s: 165
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v113_03_summary.py
+      kind: summary
+      args:
+      - --exp
+      - matrix
+      log: logs/v114/v114_summary.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v113_03_summary.py
+      kind: summary
+      args:
+      - --exp
+      - drug
+      log: logs/v113/v113_summary.log
+      runtime_s: 0
+      provenance: log header
+  v114_l2g_matrix:
+    results: results/v114_l2g_matrix
+    findings:
+    - F1
+    - F4
+    - F28
+    code:
+    - code/2_evidence_sharing/v108_v119_l2g_refits
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v114_00_qtl_labels.py
+      kind: step
+      args: []
+      log: logs/v114/v114_00_qtl_labels.log
+      runtime_s: 118
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v114_01_matrix.py
+      kind: step
+      args: []
+      log: logs/v114/v114_01_matrix.log
+      runtime_s: 1383
+      provenance: log header
+  v115_freeze:
+    results: results/v115_freeze
+    findings:
+    - F2
+    - F7
+    - F22
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108
+    - v109_crispri_fix
+    - v113_burden_fix
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/encode_re2g_crispr/EPCrisprBenchmark_combined_data.heldout_5_cell_types.GRCh38.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v115_01_sensitivity.py
+      kind: step
+      args: []
+      log: logs/A21/v115_01.log
+      runtime_s: 200
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v115_02_compare.py
+      kind: step
+      args: []
+      log: logs/A21/v115_02.log
+      runtime_s: 0
+      provenance: log header
+  v116_rs_confirm:
+    results: results/v116_rs_confirm
+    findings:
+    - F9
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v104
+    - v105
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/minikel2024/data
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/otg_22_09/l2g/
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v116_01_rs.py
+      kind: step
+      args:
+      - --build
+      log: logs/v116/v116_01_build.log
+      runtime_s: 27
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v116_01_rs.py
+      kind: step
+      args:
+      - --counts-only
+      log: logs/v116/v116_01_counts.log
+      runtime_s: 10
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v116_01_rs.py
+      kind: step
+      args: []
+      log: logs/v116/v116_01_rs.log
+      runtime_s: 19
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v116_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v116/v116_02_verify.log
+      runtime_s: 55
+      provenance: log header
+    - script: code/1_core/v105_v117_frozen_label_tests/v116_03_summary.py
+      kind: summary
+      args: []
+      log: logs/v116/v116_03_summary.log
+      runtime_s: 0
+      provenance: log header
+    check:
+      steps:
+      - 1
+      - 2
+      - 3
+      - 4
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v117_pops:
+    results: results/v117_pops
+    findings:
+    - F24
+    code:
+    - code/1_core/v105_v117_frozen_label_tests
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/encode_re2g_crispr/EPCrisprBenchmark_combined_data.heldout_5_cell_types.GRCh38.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_gold_standards
+    modules: []
+    steps:
+    - script: code/1_core/v105_v117_frozen_label_tests/v117_01_pops_ext.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/1_core/v105_v117_frozen_label_tests/v117_02_gate_diagnosis.py
+      kind: step
+      args: []
+      log: logs/v117/v117_02_diag.log
+      runtime_s: 1
+      provenance: log header
+  v117_swap:
+    results: results/v117_swap
+    findings:
+    - F33
+    - F34
+    - F35
+    code:
+    - code/2_evidence_sharing/v117_v118_swap
+    - code/6_remedies/v135_remedy
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v118_matrix_inference
+    - v131_false_evidence
+    - v135_remedy
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/eqtl_catalogue_somalogic/SomaLogic_Ensembl_96_phenotype_metadata.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    modules:
+    - code/2_evidence_sharing/v117_v118_swap/v117_lib.py
+    steps:
+    - script: code/2_evidence_sharing/v117_v118_swap/v117_01_features.py
+      kind: step
+      args: []
+      log: logs/v117/v117_01_features.log
+      runtime_s: 178
+      provenance: log header
+    - script: code/2_evidence_sharing/v117_v118_swap/v117_02_swap.py
+      kind: step
+      args: []
+      log: logs/v117/v117_02_swap.log
+      runtime_s: 1395
+      provenance: log header
+    - script: code/2_evidence_sharing/v117_v118_swap/v117_03_verify.py
+      kind: verify
+      args:
+      - --exp
+      - swap
+      log: logs/v117/v117_03_verify.log
+      runtime_s: 635
+      provenance: log header
+    - script: code/2_evidence_sharing/v117_v118_swap/v117_03_verify.py
+      kind: verify
+      args:
+      - --exp
+      - inf
+      log: logs/v118/v118_02_verify.log
+      runtime_s: 626
+      provenance: log header
+    - script: code/2_evidence_sharing/v117_v118_swap/v117_03_verify.py
+      kind: verify
+      args:
+      - --exp
+      - ref
+      log: logs/v117/v117_03_ref.log
+      runtime_s: 201
+      provenance: log header
+    - script: code/2_evidence_sharing/v117_v118_swap/v117_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_01_fit.py
+      kind: step
+      args:
+      - flames
+      log: logs/v135/fit_flames.log
+      provenance: run script code/6_remedies/v135_remedy/run_fits.sh
+    - script: code/6_remedies/v135_remedy/v135_01_fit.py
+      kind: step
+      args:
+      - l2g
+      log: logs/v135/fit_l2g.log
+      provenance: run script code/6_remedies/v135_remedy/run_fits.sh
+  v118_matrix_inference:
+    results: results/v118_matrix_inference
+    findings:
+    - F1
+    code:
+    - code/2_evidence_sharing/v117_v118_swap
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v114_l2g_matrix
+    - v117_swap
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/eqtl_catalogue_somalogic/SomaLogic_Ensembl_96_phenotype_metadata.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v117_v118_swap/v118_01_inference.py
+      kind: step
+      args: []
+      log: logs/v118/v118_01_inference.log
+      runtime_s: 2706
+      provenance: log header
+  v119_external:
+    results: results/v119_external
+    findings:
+    - F31
+    - F32
+    code:
+    - code/2_evidence_sharing/v108_v119_l2g_refits
+    upstream_static:
+    - 00_intermediates
+    - ng_v3_ms
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/defa_zenodo_24160786/models/defa_data/models/defa_models_v1.0.0
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_26_12
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_26_12
+    modules:
+    - code/2_evidence_sharing/v108_v119_l2g_refits/v119_lib.py
+    steps:
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v119_00_counts.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v119_01_matrix.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v119/matrix.log
+      runtime_s: 5286
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v119_02_verify.py
+      kind: verify
+      args: []
+      python: .venv_xgb341
+      log: logs/v119/verify2.log
+      runtime_s: 2909
+      provenance: log header
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v119_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v119_05_defa.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v108_v119_l2g_refits/v119_06_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v120_ot2026:
+    results: results/v120_ot2026
+    findings:
+    - F36
+    code:
+    - code/5_published_claims/v120_ot2026
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v112
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12/
+    modules: []
+    steps:
+    - script: code/5_published_claims/v120_ot2026/v120_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v120/v120_01.log
+      runtime_s: 152
+      provenance: log header
+    - script: code/5_published_claims/v120_ot2026/v120_02_verify.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/5_published_claims/v120_ot2026/v120_03_summary.py
+      kind: summary
+      args:
+      - --seed-check
+      log: logs/v120/v120_03.log
+      runtime_s: 27
+      provenance: log header
+  v121_where_which:
+    results: results/v121_where_which
+    findings:
+    - F37
+    - F38
+    code:
+    - code/3_label_value/v121_where_which
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v105
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v116_rs_confirm
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/minikel2024
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/otg_22_09/l2g/
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/3_label_value/v121_where_which/v121_00_metabolite_labels.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v121_where_which/v121_01_build.py
+      kind: step
+      args: []
+      log: logs/v121/v121_01.log
+      runtime_s: 184
+      provenance: log header
+    - script: code/3_label_value/v121_where_which/v121_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v121/v121_02.log
+      runtime_s: 83
+      provenance: log header
+    - script: code/3_label_value/v121_where_which/v121_02_analysis.py
+      kind: step
+      args:
+      - --drug
+      log: logs/v121/v121_03.log
+      runtime_s: 27
+      provenance: log header
+    - script: code/3_label_value/v121_where_which/v121_03_drug.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v121_where_which/v121_04_labelled.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v121_where_which/v121_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v121/v121_05.log
+      runtime_s: 152
+      provenance: log header
+    - script: code/3_label_value/v121_where_which/v121_06_summary.py
+      kind: summary
+      args: []
+      log: logs/v121/v121_06.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/3_label_value/v121_where_which/v121_07_seedcheck.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 2
+      - 3
+      - 6
+      - 7
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v122_second_method:
+    results: results/v122_second_method
+    findings:
+    - F41
+    code:
+    - code/2_evidence_sharing/v122_second_method
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v114_l2g_matrix
+    - v117_swap
+    - v118_matrix_inference
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules:
+    - code/2_evidence_sharing/v122_second_method/v122_lib.py
+    steps:
+    - script: code/2_evidence_sharing/v122_second_method/v122_01_build.py
+      kind: step
+      args:
+      - --gate2
+      log: logs/v122/v122_01_gate2.log
+      runtime_s: 3
+      provenance: log header
+    - script: code/2_evidence_sharing/v122_second_method/v122_02_matrix.py
+      kind: step
+      args: []
+      log: logs/v122/v122_02_matrix.log
+      runtime_s: 166
+      provenance: log header
+    - script: code/2_evidence_sharing/v122_second_method/v122_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v122/v122_03_verify.log
+      runtime_s: 104
+      provenance: log header
+    - script: code/2_evidence_sharing/v122_second_method/v122_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v122_second_method/v122_05_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 1
+      - 2
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v123_swap_2612:
+    results: results/v123_swap_2612
+    findings:
+    - F42
+    code:
+    - code/2_evidence_sharing/v123_swap_2612
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v117_swap
+    - v118_matrix_inference
+    - v119_external
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/eqtl_catalogue_somalogic/SomaLogic_Ensembl_96_phenotype_metadata.tsv.gz
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_26_12
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_26_12
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v123_swap_2612/v123_00_build.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v123_swap_2612/v123_01_swap.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v123/swap.log
+      runtime_s: 2663
+      provenance: log header
+    - script: code/2_evidence_sharing/v123_swap_2612/v123_02_verify.py
+      kind: verify
+      args: []
+      python: .venv_xgb341
+      log: logs/v123/verify.log
+      runtime_s: 1725
+      provenance: log header
+    - script: code/2_evidence_sharing/v123_swap_2612/v123_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v123_swap_2612/v123_04_why.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v123/why.log
+      runtime_s: 204
+      provenance: log header
+  v124_crispr_labels:
+    results: results/v124_crispr_labels
+    findings:
+    - F40
+    code:
+    - code/3_label_value/v124_crispr_labels
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    modules:
+    - code/3_label_value/v124_crispr_labels/v124_lib.py
+    steps:
+    - script: code/3_label_value/v124_crispr_labels/v124_00_harmonise.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v124_crispr_labels/v124_01_counts.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v124_crispr_labels/v124_02_panel.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v124_crispr_labels/v124_03_fit.py
+      kind: step
+      args: []
+      provenance: log without command header; arguments assumed none
+      log: logs/v124_fit.log
+    - script: code/3_label_value/v124_crispr_labels/v124_04_analysis.py
+      kind: step
+      args: []
+      provenance: log without command header; arguments assumed none
+      log: logs/v124_analysis.log
+    - script: code/3_label_value/v124_crispr_labels/v124_05_verify.py
+      kind: verify
+      args: []
+      provenance: log without command header; arguments assumed none
+      log: logs/v124_verify.log
+    - script: code/3_label_value/v124_crispr_labels/v124_06_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v125_qtl_new_labels:
+    results: results/v125_qtl_new_labels
+    findings:
+    - F38
+    - F39
+    - F43
+    code:
+    - code/3_label_value/v125_qtl_new_labels
+    - code/3_label_value/v130_coincidence_audit
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v105
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v114_l2g_matrix
+    - v116_rs_confirm
+    - v117_swap
+    - v120_ot2026
+    - v121_where_which
+    - v122_second_method
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/minikel2024
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/otg_22_09/l2g/
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/3_label_value/v125_qtl_new_labels/v125_01_fit.py
+      kind: step
+      args: []
+      log: logs/v125/v125_01.log
+      runtime_s: 674
+      provenance: log header
+    - script: code/3_label_value/v125_qtl_new_labels/v125_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v125/v125_02.log
+      runtime_s: 2
+      provenance: log header
+    - script: code/3_label_value/v125_qtl_new_labels/v125_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v125/v125_03.log
+      runtime_s: 721
+      provenance: log header
+    - script: code/3_label_value/v125_qtl_new_labels/v125_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/3_label_value/v130_coincidence_audit/v130_01_recompute.py
+      kind: step
+      args:
+      - --gate
+      log: logs/v130/v130_01_gate.log
+      runtime_s: 218
+      provenance: log header
+    - script: code/3_label_value/v130_coincidence_audit/v130_01_recompute.py
+      kind: step
+      args: []
+      log: logs/v130/v130_01.log
+      runtime_s: 277
+      provenance: log header
+    - script: code/3_label_value/v130_coincidence_audit/v130_01_recompute.py
+      kind: step
+      args:
+      - --f10
+      log: logs/v130/v130_01_f10.log
+      runtime_s: 82
+      provenance: log header
+    - script: code/3_label_value/v130_coincidence_audit/v130_01_recompute.py
+      kind: step
+      args:
+      - --f10
+      - --converged
+      log: logs/v130/v130_01_f10c.log
+      runtime_s: 142
+      provenance: log header
+  v126_headline:
+    results: results/v126_headline
+    findings:
+    - F46
+    - F47
+    code:
+    - code/2_evidence_sharing/v126_headline
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v117_swap
+    - v119_external
+    - v121_where_which
+    - v122_second_method
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/genebass/ot_25_12_evidence_gene_burden/
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/disease/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_26_12
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_26_12
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v126_headline/v126_00_universe.py
+      kind: step
+      args: []
+      log: logs/v126/v126_00_universe.log
+      runtime_s: 70
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_01_fit.py
+      kind: step
+      args: []
+      log: logs/v126/v126_01_fit.log
+      runtime_s: 495
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_02_cs2g.py
+      kind: step
+      args: []
+      log: logs/v126/v126_02_cs2g.log
+      runtime_s: 24
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_03_headline.py
+      kind: step
+      args: []
+      log: logs/v126/v126_03_headline.log
+      runtime_s: 80
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_04_reach.py
+      kind: step
+      args: []
+      log: logs/v126/v126_04_reach.log
+      runtime_s: 101
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_05_l2g2612.py
+      kind: step
+      args:
+      - --fit
+      python: .venv_xgb341
+      log: logs/v126/v126_05_fit.log
+      runtime_s: 338
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_05_l2g2612.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v126/v126_05_score.log
+      runtime_s: 16
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_06_verify.py
+      kind: verify
+      args: []
+      log: logs/v126/v126_06_verify.log
+      runtime_s: 468
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_07_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v126_headline/v126_08_corrected.py
+      kind: step
+      args:
+      - --labels
+      log: logs/v126/v126_08_labels.log
+      runtime_s: 91
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_08_corrected.py
+      kind: step
+      args:
+      - --null
+      log: logs/v126/v126_08_null.log
+      runtime_s: 140
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_08_corrected.py
+      kind: step
+      args: []
+      log: logs/v126/v126_08_run.log
+      runtime_s: 34
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_09_verify_corrected.py
+      kind: verify
+      args: []
+      log: logs/v126/v126_09_verify.log
+      runtime_s: 455
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_10_after.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v126/v126_10_after.log
+      runtime_s: 23
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_11_coincidence.py
+      kind: step
+      args: []
+      log: logs/v126/v126_11_run.log
+      runtime_s: 160
+      provenance: log header
+    - script: code/2_evidence_sharing/v126_headline/v126_12_verify_coincidence.py
+      kind: verify
+      args: []
+      log: logs/v126/v126_12_verify.log
+      runtime_s: 2
+      provenance: log header
+    check:
+      steps:
+      - 3
+      - 7
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v127_selection_cost:
+    results: results/v127_selection_cost
+    findings:
+    - F49
+    - F51
+    code:
+    - code/4_consequences/v127_selection_cost
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v114_l2g_matrix
+    - v117_swap
+    - v121_where_which
+    - v122_second_method
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v129_true_value
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12/variant/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    modules: []
+    steps:
+    - script: code/4_consequences/v127_selection_cost/v127_01_build.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v127_selection_cost/v127_02_credit.py
+      kind: step
+      args:
+      - cs2g
+      log: logs/v127_02_cs2g_filtered.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_02_credit.py
+      kind: step
+      args:
+      - l2g
+      log: logs/v127_02_l2g_filtered.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_03_select.py
+      kind: step
+      args:
+      - l2g
+      log: logs/v127_03_l2g_filtered.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_03_select.py
+      kind: step
+      args:
+      - cs2g
+      log: logs/v127_03_cs2g_filtered.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_04_verify.py
+      kind: verify
+      args:
+      - greedy
+      log: logs/v127_04_greedy.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_04_verify.py
+      kind: verify
+      args:
+      - l2g
+      log: logs/v127_04_l2g_filtered.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_04_verify.py
+      kind: verify
+      args:
+      - cs2g
+      log: logs/v127_04_cs2g_filtered.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_05_posthoc.py
+      kind: step
+      args: []
+      log: logs/v127_05.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+    - script: code/4_consequences/v127_selection_cost/v127_06_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v127_selection_cost/v127_07_training_labels.py
+      kind: step
+      args: []
+      log: logs/v127_07.log
+      provenance: run script code/4_consequences/v127_selection_cost/run_after_registration.sh
+  v128_third_method:
+    results: results/v128_third_method
+    findings:
+    - F44
+    code:
+    - code/2_evidence_sharing/v128_third_method
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v114_l2g_matrix
+    - v117_swap
+    - v119_external
+    - v122_second_method
+    - v123_swap_2612
+    - v124_crispr_labels
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_26_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/2_evidence_sharing/v128_third_method/v128_00_gate.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v128_third_method/v128_01_inputs.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v128_third_method/v128_02_annotate.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v128_third_method/v128_03_matrix.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v128_third_method/v128_04_verify.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v128_third_method/v128_05_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/2_evidence_sharing/v128_third_method/v128_06_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v129_true_value:
+    results: results/v129_true_value
+    findings:
+    - F45
+    code:
+    - code/3_label_value/v129_true_value
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v105
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v116_rs_confirm
+    - v121_where_which
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/hpo_2026/genes_to_phenotype.txt
+    - Data/hpo_2026/hp.obo
+    - Data/human_gem/Human-GEM.txt
+    - Data/metabolite_exome_supp
+    - Data/minikel2024
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_26_12
+    - Data/ot_26_12/study
+    - Data/ot_26_12/target
+    - Data/ot_26_12_evidence
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/otg_22_09/l2g/
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/3_label_value/v129_true_value/v129_00_labels.py
+      kind: step
+      args: []
+      log: logs/v129/v129_00.log
+      runtime_s: 45
+      provenance: log header
+    - script: code/3_label_value/v129_true_value/v129_01_fit.py
+      kind: step
+      args: []
+      log: logs/v129/v129_01.log
+      runtime_s: 354
+      provenance: log header
+    - script: code/3_label_value/v129_true_value/v129_01_fit.py
+      kind: step
+      args:
+      - --coding
+      log: logs/v129/v129_01b.log
+      runtime_s: 76
+      provenance: log header
+    - script: code/3_label_value/v129_true_value/v129_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v129/v129_02.log
+      provenance: log header
+    - script: code/3_label_value/v129_true_value/v129_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v129/v129_03.log
+      runtime_s: 340
+      provenance: log header
+    - script: code/3_label_value/v129_true_value/v129_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 3
+      - 4
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v130_coincidence_audit:
+    results: results/v130_coincidence_audit
+    findings:
+    - F50
+    code:
+    - code/3_label_value/v130_coincidence_audit
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v105
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v116_rs_confirm
+    - v120_ot2026
+    - v121_where_which
+    - v122_second_method
+    - v125_qtl_new_labels
+    - v127_selection_cost
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/genebass/ot_25_12_evidence_gene_burden/
+    - Data/minikel2024
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/otg_22_09/l2g/
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/3_label_value/v130_coincidence_audit/v130_00_share.py
+      kind: step
+      args: []
+      log: logs/v130/v130_00.log
+      runtime_s: 86
+      provenance: log header
+    - script: code/3_label_value/v130_coincidence_audit/v130_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v130/v130_02.log
+      runtime_s: 111
+      provenance: log header
+    - script: code/3_label_value/v130_coincidence_audit/v130_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v131_false_evidence:
+    results: results/v131_false_evidence
+    findings:
+    - F48
+    - F54
+    - F57
+    code:
+    - code/4_consequences/v131_false_evidence
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v117_swap
+    - v119_external
+    - v122_second_method
+    - v123_swap_2612
+    - v124_crispr_labels
+    - v128_third_method
+    - v129_true_value
+    - v130_coincidence_audit
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/eqtl_catalogue_somalogic/SomaLogic_Ensembl_96_phenotype_metadata.tsv.gz
+    - Data/flames
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_26_12
+    - Data/ot_26_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_26_12
+    modules:
+    - code/4_consequences/v131_false_evidence/v131_lib.py
+    steps:
+    - script: code/4_consequences/v131_false_evidence/v131_00_build.py
+      kind: step
+      args: []
+      log: logs/v131/v131_00_build.log
+      runtime_s: 30
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_01_l2g25.py
+      kind: step
+      args: []
+      log: logs/v131/v131_01_l2g25.log
+      runtime_s: 1555
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_02_l2g2612.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v131/v131_02_l2g2612.log
+      runtime_s: 2383
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_03_cs2g_flames.py
+      kind: step
+      args: []
+      log: logs/v131/v131_03_cs2g_flames.log
+      runtime_s: 21
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_04_analysis.py
+      kind: step
+      args:
+      - --counts
+      log: logs/v131/v131_04_counts.log
+      runtime_s: 8
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_04_analysis.py
+      kind: step
+      args: []
+      log: logs/v131/v131_04_analysis.log
+      runtime_s: 1160
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v131/v131_05_verify.log
+      runtime_s: 484
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_06_summary.py
+      kind: summary
+      args: []
+      log: logs/v131/v131_06_summary.log
+      runtime_s: 0
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_07_flames2.py
+      kind: step
+      args: []
+      log: logs/v131/v131_07_flames2.log
+      runtime_s: 32
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_08_calibrated.py
+      kind: step
+      args:
+      - cs2g_flames
+      log: logs/v131/v131_08_cs2g_flames.log
+      runtime_s: 53
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_08_calibrated.py
+      kind: step
+      args:
+      - l2g25
+      log: logs/v131/v131_08_l2g25.log
+      runtime_s: 180
+      provenance: log header
+    - script: code/4_consequences/v131_false_evidence/v131_08_calibrated.py
+      kind: step
+      args:
+      - l2g26
+      python: .venv_xgb341
+      log: logs/v131/v131_08_l2g26.log
+      runtime_s: 667
+      provenance: log header
+    check:
+      steps:
+      - 5
+      - 6
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v132_training_cost:
+    results: results/v132_training_cost
+    findings:
+    - F59
+    - F60
+    code:
+    - code/4_consequences/v132_training_cost
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v114_l2g_matrix
+    - v117_swap
+    - v121_where_which
+    - v122_second_method
+    - v123_swap_2612
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v126_headline
+    - v127_selection_cost
+    - v128_third_method
+    - v129_true_value
+    - v131_false_evidence
+    - v134_downstream
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/eqtl_catalogue_somalogic/SomaLogic_Ensembl_96_phenotype_metadata.tsv.gz
+    - Data/flames
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12/variant/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_26_12
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/ot_l2g_model_25_12/config.json
+    - Data/ot_l2g_model_25_12/train.parquet
+    modules: []
+    steps:
+    - script: code/4_consequences/v132_training_cost/v132_00_flames_inputs.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v132_training_cost/v132_01_rows.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v132_training_cost/v132_02_data.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v132_training_cost/v132_03_train.py
+      kind: step
+      args:
+      - xgb
+      log: logs/v132_03_xgb.log
+      provenance: run script code/4_consequences/v132_training_cost/run.sh
+    - script: code/4_consequences/v132_training_cost/v132_04_choose.py
+      kind: step
+      args:
+      - cs2g
+      - select
+      log: logs/v132_04_cs2g.log
+      provenance: run script code/4_consequences/v132_training_cost/run.sh
+    - script: code/4_consequences/v132_training_cost/v132_04_choose.py
+      kind: step
+      args:
+      - l2g
+      - select
+      log: logs/v132_04_l2g.log
+      provenance: run script code/4_consequences/v132_training_cost/run.sh
+    - script: code/4_consequences/v132_training_cost/v132_05_greedy.py
+      kind: step
+      args: []
+      log: logs/v132_05_greedy.log
+      provenance: run script code/4_consequences/v132_training_cost/run.sh
+    - script: code/4_consequences/v132_training_cost/v132_06_picks.py
+      kind: step
+      args: []
+      log: logs/v132_06_picks.log
+      provenance: run script code/4_consequences/v132_training_cost/lane.sh
+    - script: code/4_consequences/v132_training_cost/v132_07_verify.py
+      kind: verify
+      args:
+      - train
+      log: logs/v132_07_train.log
+      provenance: run script code/4_consequences/v132_training_cost/lane.sh
+    - script: code/4_consequences/v132_training_cost/v132_08_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v132_training_cost/v132_09_downstream.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v133_flames_mechanism:
+    results: results/v133_flames_mechanism
+    findings:
+    - F52
+    code:
+    - code/4_consequences/v133_flames_mechanism
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v117_swap
+    - v122_second_method
+    - v123_swap_2612
+    - v124_crispr_labels
+    - v128_third_method
+    - v131_false_evidence
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_26_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v133_flames_mechanism/v133_01_stage1.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v133_flames_mechanism/v133_02_verify.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v133_flames_mechanism/v133_03_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v133_flames_mechanism/v133_04_both_copies.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v134_downstream:
+    results: results/v134_downstream
+    findings:
+    - F53
+    code:
+    - code/4_consequences/v134_downstream
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v105
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v116_rs_confirm
+    - v121_where_which
+    - v122_second_method
+    - v127_selection_cost
+    - v129_true_value
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/gazal2022_supp/MOESM4.xlsx
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/hpo_2026/genes_to_phenotype.txt
+    - Data/hpo_2026/hp.obo
+    - Data/human_gem/Human-GEM.txt
+    - Data/metabolite_exome_supp
+    - Data/minikel2024
+    - Data/ot_25_12
+    - Data/ot_25_12/disease
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_26_12
+    - Data/ot_26_12_evidence
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/otg_22_09/l2g/
+    - Data/rhea_metabolite_labels
+    modules:
+    - code/4_consequences/v134_downstream/v134_lib.py
+    steps:
+    - script: code/4_consequences/v134_downstream/v134_00_picks.py
+      kind: step
+      args:
+      - l2g22
+      log: logs/v134/v134_00_l2g22.log
+      runtime_s: 78
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_00_picks.py
+      kind: step
+      args:
+      - l2g25
+      log: logs/v134/v134_00_l2g25.log
+      runtime_s: 590
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_01_drug_counts.py
+      kind: step
+      args: []
+      log: logs/v134/v134_01.log
+      runtime_s: 17
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_02_labels_links.py
+      kind: step
+      args: []
+      log: logs/v134/v134_02.log
+      runtime_s: 114
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_03_analysis.py
+      kind: step
+      args:
+      - --counts-only
+      log: logs/v134/v134_03_counts.log
+      runtime_s: 223
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_03_analysis.py
+      kind: step
+      args: []
+      log: logs/v134/v134_03.log
+      runtime_s: 1693
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_04_verify.py
+      kind: verify
+      args: []
+      log: logs/v134/v134_04.log
+      runtime_s: 76
+      provenance: log header
+    - script: code/4_consequences/v134_downstream/v134_05_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v135_remedy:
+    results: results/v135_remedy
+    findings:
+    - F55
+    - F56
+    code:
+    - code/6_remedies/v135_remedy
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v117_swap
+    - v122_second_method
+    - v127_selection_cost
+    - v131_false_evidence
+    - v132_training_cost
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/6_remedies/v135_remedy/v135_00_blind.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_00b_blind_swap.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_02_cs2g.py
+      kind: step
+      args: []
+      log: logs/v135/cs2g.log
+      provenance: run script code/6_remedies/v135_remedy/run_fits.sh
+    - script: code/6_remedies/v135_remedy/v135_03_calibrate.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_04_analysis.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_05_verify_calibration.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_06_verify.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_07_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_08_shared_error.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v135_remedy/v135_09_verify_shared.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v136_real_errors:
+    results: results/v136_real_errors
+    findings:
+    - F61
+    - F62
+    code:
+    - code/4_consequences/v136_real_errors
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v117_swap
+    - v122_second_method
+    - v123_swap_2612
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v128_third_method
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12/variant/
+    - Data/ot_26_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v136_real_errors/v136_00_loci.py
+      kind: step
+      args: []
+      log: logs/v136/v136_00_loci.log
+      runtime_s: 172
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_01_features.py
+      kind: step
+      args:
+      - --gate
+      log: logs/v136/v136_01_gate.log
+      runtime_s: 56
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_01_features.py
+      kind: step
+      args: []
+      log: logs/v136/v136_01_features.log
+      runtime_s: 120
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_02_picks.py
+      kind: step
+      args:
+      - cs2g
+      log: logs/v136/v136_02_cs2g.log
+      runtime_s: 16
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_02_picks.py
+      kind: step
+      args:
+      - l2g
+      log: logs/v136/v136_02_l2g.log
+      runtime_s: 331
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_03_calls.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v136_real_errors/v136_04_flames.py
+      kind: step
+      args: []
+      log: logs/v136/v136_04_flames.log
+      runtime_s: 817
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_05_analysis.py
+      kind: step
+      args: []
+      log: logs/v136/v136_05_analysis.log
+      runtime_s: 7
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_06_verify.py
+      kind: verify
+      args: []
+      log: logs/v136/v136_06_verify.log
+      runtime_s: 435
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_07_corrected.py
+      kind: step
+      args: []
+      log: logs/v136/v136_07_corrected.log
+      runtime_s: 8
+      provenance: log header
+    - script: code/4_consequences/v136_real_errors/v136_08_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 7
+      - 9
+      - 8
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v137_published_evidence:
+    results: results/v137_published_evidence
+    findings:
+    - F58
+    code:
+    - code/5_published_claims/v137_published_evidence
+    upstream_static:
+    - v129_true_value
+    uses_external_root: true
+    data_static:
+    - Data/aragam2022_supp/MOESM4.xlsx
+    - Data/mountjoy2021_supp/41588_2021_945_MOESM2_ESM.xlsx
+    - Data/otg_22_09/l2g
+    - Data/otg_22_09/l2g/
+    modules: []
+    steps:
+    - script: code/5_published_claims/v137_published_evidence/v137_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v137/v137_01b.log
+      runtime_s: 68
+      provenance: log header
+    - script: code/5_published_claims/v137_published_evidence/v137_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v137/v137_02b.log
+      runtime_s: 13
+      provenance: log header
+    - script: code/5_published_claims/v137_published_evidence/v137_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 0
+      - 1
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v138_replication:
+    results: results/v138_replication
+    findings:
+    - F65
+    code:
+    - code/4_consequences/v138_replication
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v104
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v113_l2g_drug
+    - v114_l2g_matrix
+    - v117_swap
+    - v122_second_method
+    - v125_qtl_new_labels
+    - v136_real_errors
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024
+    - Data/ot_25_06/evidence/sourceId=
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12/variant/
+    - Data/ot_gold_standards
+    - Data/ot_gold_standards/gwas_gold_standards.191108.jsonl
+    - Data/ot_gold_standards/otg_gs_230511.json
+    - Data/ot_l2g_model_25_12
+    - Data/pqtl_epic
+    modules: []
+    steps:
+    - script: code/4_consequences/v138_replication/v138_00_signals.py
+      kind: step
+      args: []
+      log: logs/v138/v138_00_signals.log
+      runtime_s: 15
+      provenance: log header
+    - script: code/4_consequences/v138_replication/v138_01_build.py
+      kind: step
+      args: []
+      log: logs/v138/v138_01_build.log
+      runtime_s: 145
+      provenance: log header
+    - script: code/4_consequences/v138_replication/v138_02_picks.py
+      kind: step
+      args: []
+      log: logs/v138/v138_02_picks.log
+      runtime_s: 32
+      provenance: log header
+    - script: code/4_consequences/v138_replication/v138_03_l2g.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v138_replication/v138_04_analysis.py
+      kind: step
+      args: []
+      log: logs/v138/v138_04_analysis.log
+      runtime_s: 5
+      provenance: log header
+    - script: code/4_consequences/v138_replication/v138_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v138/v138_05_verify.log
+      runtime_s: null
+      provenance: log header
+      expected_exit: 1
+      note: 'exits 1: 13 of 14 recomputed rows match (MESA alone, silence earning nothing, differs), as reported'
+    - script: code/4_consequences/v138_replication/v138_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v138/v138_05_verify_rs.log
+      runtime_s: 547
+      provenance: log header; environment from the script's docstring (writes verify_rs.json)
+      env:
+        V138_IDS: rs
+    - script: code/4_consequences/v138_replication/v138_06_corrected.py
+      kind: step
+      args: []
+      log: logs/v138/v138_06_corrected.log
+      runtime_s: 2
+      provenance: log header
+    - script: code/4_consequences/v138_replication/v138_07_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 4
+      - 7
+      - 5
+      - 6
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v139_gwas_same_loci:
+    results: results/v139_gwas_same_loci
+    findings:
+    - F63
+    code:
+    - code/4_consequences/v139_gwas_same_loci
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v114_l2g_matrix
+    - v122_second_method
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v126_headline
+    - v127_selection_cost
+    - v129_true_value
+    - v132_training_cost
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v139_gwas_same_loci/v139_00_build.py
+      kind: step
+      args:
+      - loci
+      log: logs/v139/v139_00_loci.log
+      runtime_s: 32
+      provenance: log header
+    - script: code/4_consequences/v139_gwas_same_loci/v139_00_build.py
+      kind: step
+      args:
+      - cs2g
+      log: logs/v139/v139_00_cs2g.log
+      runtime_s: 30
+      provenance: log header
+    - script: code/4_consequences/v139_gwas_same_loci/v139_00_build.py
+      kind: step
+      args:
+      - picks
+      log: logs/v139/v139_00_picks.log
+      runtime_s: 16
+      provenance: log header
+    - script: code/4_consequences/v139_gwas_same_loci/v139_00_build.py
+      kind: step
+      args:
+      - counts
+      log: logs/v139/v139_00_counts.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/4_consequences/v139_gwas_same_loci/v139_01_forecast.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v139_gwas_same_loci/v139_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v139/v139_02.log
+      runtime_s: 10
+      provenance: log header
+    - script: code/4_consequences/v139_gwas_same_loci/v139_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v139/v139_03b.log
+      runtime_s: 157
+      provenance: log header
+    - script: code/4_consequences/v139_gwas_same_loci/v139_04_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v139_gwas_same_loci/v139_05_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 5
+      - 6
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v140_coding_sharing:
+    results: results/v140_coding_sharing
+    findings:
+    - F64
+    code:
+    - code/4_consequences/v140_coding_sharing
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v114_l2g_matrix
+    - v117_swap
+    - v119_external
+    - v121_where_which
+    - v122_second_method
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v127_selection_cost
+    - v129_true_value
+    - v131_false_evidence
+    - v132_training_cost
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/caldera2026_supp/pgen.1012079.s007.xlsx
+    - Data/caldera_repo
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/flames/paper_analyses/benchmarking_results
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/hpm_zenodo_23736960/data
+    - Data/hpo_2026/genes_to_phenotype.txt
+    - Data/hpo_2026/hp.obo
+    - Data/human_gem/Human-GEM.txt
+    - Data/metabolite_exome_supp
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_gold_standard_input/
+    - Data/ot_25_12/target/
+    - Data/ot_25_12/variant/
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_26_12
+    - Data/ot_26_12/credible_set/00000000.parquet
+    - Data/ot_26_12_evidence
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/
+    - Data/ot_l2g_model_26_12
+    - Data/ot_l2g_model_26_12/metrics.json
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/4_consequences/v140_coding_sharing/v140_00_caldera_labels.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v140_coding_sharing/v140_01_l2g26_data.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v140_coding_sharing/v140_01b_train_coding.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v140_coding_sharing/v140_02_train.py
+      kind: step
+      args:
+      - caldera
+      env:
+        P: '10'
+      log: logs/v140_02_caldera.log
+      provenance: run script code/4_consequences/v140_coding_sharing/run.sh
+    - script: code/4_consequences/v140_coding_sharing/v140_02_train.py
+      kind: step
+      args:
+      - flames
+      env:
+        P: '10'
+      log: logs/v140_02_flames.log
+      provenance: run script code/4_consequences/v140_coding_sharing/run.sh
+    - script: code/4_consequences/v140_coding_sharing/v140_02_train.py
+      kind: step
+      args:
+      - l2g26
+      env:
+        P: '10'
+      log: logs/v140_02_l2g26.log
+      provenance: run script code/4_consequences/v140_coding_sharing/run.sh
+    - script: code/4_consequences/v140_coding_sharing/v140_03_gates.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v140_coding_sharing/v140_04_verify.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v140_coding_sharing/v140_05_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v141_released_l2g:
+    results: results/v141_released_l2g
+    findings:
+    - F69
+    code:
+    - code/4_consequences/v141_released_l2g
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v105
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v114_l2g_matrix
+    - v119_external
+    - v121_where_which
+    - v129_true_value
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/minikel2024/data
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/target
+    - Data/ot_25_12/target/
+    - Data/ot_25_12_study
+    - Data/ot_25_12_study/study.parquet
+    - Data/ot_26_12
+    - Data/ot_26_12/credible_set
+    - Data/ot_26_12/credible_set/
+    - Data/ot_26_12/l2g_feature_matrix
+    - Data/ot_26_12/l2g_feature_matrix/
+    - Data/ot_26_12/l2g_prediction
+    - Data/ot_26_12/l2g_prediction/
+    - Data/ot_26_12/study
+    - Data/ot_26_12/study/
+    - Data/ot_26_12/target
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_25_12/train.parquet
+    - Data/ot_l2g_model_26_12
+    - Data/ot_l2g_model_26_12/test.parquet
+    - Data/ot_l2g_model_26_12/train.parquet
+    - Data/otg_22_09/l2g/
+    - Data/otg_22_09/lut/study-index/
+    - Data/rhea_metabolite_labels
+    modules: []
+    steps:
+    - script: code/4_consequences/v141_released_l2g/v141_00_models.py
+      kind: step
+      args:
+      - --release
+      - '2612'
+      python: .venv_xgb341
+      log: logs/v141/v141_00_models_2612.log
+      runtime_s: 598
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_00_models.py
+      kind: step
+      args:
+      - --release
+      - '2512'
+      log: logs/v141/v141_00_models_2512.log
+      runtime_s: 440
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_01_panels.py
+      kind: step
+      args: []
+      log: logs/v141/v141_01_panels.log
+      runtime_s: 57
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_01c_panel2209.py
+      kind: step
+      args: []
+      log: logs/v141/v141_01c_panel2209.log
+      runtime_s: 5
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_02_supported.py
+      kind: step
+      args: []
+      log: logs/v141/v141_02_supported.log
+      runtime_s: 33
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_03_analysis.py
+      kind: step
+      args:
+      - --decide
+      log: logs/v141/v141_03_decide.log
+      runtime_s: 4
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_03_analysis.py
+      kind: step
+      args: []
+      log: logs/v141/v141_03_analysis.log
+      runtime_s: 9
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_04_verify.py
+      kind: verify
+      args: []
+      python: .venv_xgb341
+      log: logs/v141/v141_04_verify.log
+      runtime_s: 44
+      provenance: log header
+    - script: code/4_consequences/v141_released_l2g/v141_05_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/4_consequences/v141_released_l2g/v141_06_projection.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v142_published_claims:
+    results: results/v142_published_claims
+    findings:
+    - F66
+    code:
+    - code/5_published_claims/v142_published_claims
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v126_headline
+    - v129_true_value
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/target
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/5_published_claims/v142_published_claims/v142_00_claims.py
+      kind: step
+      args: []
+      log: logs/v142/v142_00d.log
+      runtime_s: 16
+      provenance: log header
+    - script: code/5_published_claims/v142_published_claims/v142_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v142/v142_01.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/5_published_claims/v142_published_claims/v142_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v142/v142_02.log
+      runtime_s: 21
+      provenance: log header
+    - script: code/5_published_claims/v142_published_claims/v142_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 1
+      - 2
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v143_caldera_mechanism:
+    results: results/v143_caldera_mechanism
+    findings:
+    - F68
+    code:
+    - code/6_remedies/v143_caldera_mechanism
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v127_selection_cost
+    - v132_training_cost
+    - v140_coding_sharing
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/6_remedies/v143_caldera_mechanism/v143_00_sep_loci.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v143_caldera_mechanism/v143_01_caldera.py
+      kind: step
+      args:
+      - run
+      - '5'
+      - '1000'
+      log: logs/v143_caldera_run.log
+      provenance: run script code/6_remedies/v143_caldera_mechanism/run.sh
+    - script: code/6_remedies/v143_caldera_mechanism/v143_01_caldera.py
+      kind: step
+      args:
+      - curve
+      log: logs/v143_caldera_curve.log
+      provenance: run script code/6_remedies/v143_caldera_mechanism/run.sh
+    - script: code/6_remedies/v143_caldera_mechanism/v143_01_caldera.py
+      kind: step
+      args:
+      - theta
+      - '1000'
+      log: logs/v143_caldera_theta.log
+      provenance: run script code/6_remedies/v143_caldera_mechanism/run.sh
+    - script: code/6_remedies/v143_caldera_mechanism/v143_02_sep.py
+      kind: step
+      args:
+      - xgb
+      env:
+        V143_NB: '1000'
+        V143_PROC: '10'
+      log: logs/v143_sep_xgb.log
+      provenance: run script code/6_remedies/v143_caldera_mechanism/run.sh
+    - script: code/6_remedies/v143_caldera_mechanism/v143_02_sep.py
+      kind: step
+      args:
+      - logit
+      env:
+        V143_NB: '1000'
+        V143_PROC: '10'
+      log: logs/v143_sep_logit.log
+      provenance: run script code/6_remedies/v143_caldera_mechanism/run.sh
+    - script: code/6_remedies/v143_caldera_mechanism/v143_03_verify.py
+      kind: verify
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v143_caldera_mechanism/v143_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+  v144_no_biology_check:
+    results: results/v144_no_biology_check
+    findings:
+    - F67
+    code:
+    - code/5_published_claims/v144_no_biology_check
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v126_headline
+    - v129_true_value
+    - v142_published_claims
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/5_published_claims/v144_no_biology_check/v144_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v144/v144_01_analysis.log
+      runtime_s: 21
+      provenance: log header
+    - script: code/5_published_claims/v144_no_biology_check/v144_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v144/v144_02_verify.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/5_published_claims/v144_no_biology_check/v144_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 0
+      - 1
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v145_masking_remedy:
+    results: results/v145_masking_remedy
+    findings:
+    - F73
+    code:
+    - code/6_remedies/v145_masking_remedy
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v117_swap
+    - v127_selection_cost
+    - v132_training_cost
+    - v136_real_errors
+    - v138_replication
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/colocalisation/
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/6_remedies/v145_masking_remedy/v145_00_data.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v145_masking_remedy/v145_01_mask.py
+      kind: step
+      args:
+      - xgb
+      - main
+      - --nb
+      - '400'
+      env:
+        V145_PROC: '10'
+      log: logs/v145_main_xgb.log
+      provenance: run script code/6_remedies/v145_masking_remedy/run.sh
+    - script: code/6_remedies/v145_masking_remedy/v145_01_mask.py
+      kind: step
+      args:
+      - xgb
+      - truth
+      - --nb
+      - '400'
+      env:
+        V145_PROC: '10'
+      log: logs/v145_truth_xgb.log
+      provenance: run script code/6_remedies/v145_masking_remedy/run.sh
+    - script: code/6_remedies/v145_masking_remedy/v145_01_mask.py
+      kind: step
+      args:
+      - logit
+      - main
+      - --nb
+      - '200'
+      env:
+        V145_PROC: '10'
+      log: logs/v145_main_logit.log
+      provenance: run script code/6_remedies/v145_masking_remedy/run.sh
+    - script: code/6_remedies/v145_masking_remedy/v145_01_mask.py
+      kind: step
+      args:
+      - logit
+      - truth
+      - --nb
+      - '200'
+      env:
+        V145_PROC: '10'
+      log: logs/v145_truth_logit.log
+      provenance: run script code/6_remedies/v145_masking_remedy/run.sh
+    - script: code/6_remedies/v145_masking_remedy/v145_02_verify.py
+      kind: verify
+      args:
+      - main
+      log: logs/v145_verify_main.log
+      provenance: log without command header; argument from the log name and the script's usage
+    - script: code/6_remedies/v145_masking_remedy/v145_02_verify.py
+      kind: verify
+      args:
+      - truth
+      log: logs/v145_verify_truth.log
+      provenance: log without command header; argument from the log name and the script's usage
+    - script: code/6_remedies/v145_masking_remedy/v145_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 5
+      - 6
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v146_known_truth_benchmark:
+    results: results/v146_known_truth_benchmark
+    findings:
+    - F70
+    code:
+    - code/6_remedies/v146_known_truth_benchmark
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v112
+    - v122_second_method
+    - v124_crispr_labels
+    - v125_qtl_new_labels
+    - v126_headline
+    - v127_selection_cost
+    - v136_real_errors
+    - v138_replication
+    - v139_gwas_same_loci
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/6_remedies/v146_known_truth_benchmark/v146_00_build.py
+      kind: step
+      args:
+      - cand
+      log: logs/v146/v146_00_cand.log
+      runtime_s: 9
+      provenance: log header
+    - script: code/6_remedies/v146_known_truth_benchmark/v146_00_build.py
+      kind: step
+      args:
+      - cs2g
+      log: logs/v146/v146_00_cs2g.log
+      runtime_s: 36
+      provenance: log header
+    - script: code/6_remedies/v146_known_truth_benchmark/v146_00_build.py
+      kind: step
+      args:
+      - l2g
+      log: logs/v146/v146_00_l2g.log
+      runtime_s: 156
+      provenance: log header
+    - script: code/6_remedies/v146_known_truth_benchmark/v146_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v146/v146_01b.log
+      runtime_s: 11
+      provenance: log header
+    - script: code/6_remedies/v146_known_truth_benchmark/v146_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v146/v146_02.log
+      runtime_s: 35
+      provenance: log header
+    - script: code/6_remedies/v146_known_truth_benchmark/v146_03_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 3
+      - 4
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v147_calibration:
+    results: results/v147_calibration
+    findings:
+    - F71
+    code:
+    - code/6_remedies/v147_calibration
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v114_l2g_matrix
+    - v119_external
+    - v136_real_errors
+    - v138_replication
+    - v141_released_l2g
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_26_12
+    - Data/ot_26_12/credible_set/
+    - Data/ot_26_12/l2g_feature_matrix
+    - Data/ot_26_12/l2g_prediction/
+    - Data/ot_26_12/study/
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    - Data/ot_l2g_model_26_12
+    modules: []
+    steps:
+    - script: code/6_remedies/v147_calibration/v147_00_scores.py
+      kind: step
+      args:
+      - --release
+      - '2512'
+      log: logs/v147/v147_00_2512.log
+      runtime_s: 8
+      provenance: log header
+    - script: code/6_remedies/v147_calibration/v147_00_scores.py
+      kind: step
+      args:
+      - --release
+      - 2612approx
+      python: .venv_xgb341
+      log: logs/v147/v147_00_2612approx.log
+      runtime_s: 18
+      provenance: log header
+    - script: code/6_remedies/v147_calibration/v147_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v147/v147_01_analysis.log
+      runtime_s: 99
+      provenance: log header
+    - script: code/6_remedies/v147_calibration/v147_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v147/v147_02_verify.log
+      runtime_s: 11
+      provenance: log header
+    - script: code/6_remedies/v147_calibration/v147_03_recount_posthoc.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    - script: code/6_remedies/v147_calibration/v147_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 2
+      - 3
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v148_benchmark_extended:
+    results: results/v148_benchmark_extended
+    findings:
+    - F72
+    code:
+    - code/6_remedies/v148_benchmark_extended
+    upstream_static:
+    - 00_intermediates
+    - v100_corrected
+    - v101_counts
+    - v102
+    - v106
+    - v107
+    - v108_l2g_retrain
+    - v122_second_method
+    - v136_real_errors
+    - v138_replication
+    - v139_gwas_same_loci
+    - v146_known_truth_benchmark
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/encode_re2g_crispr
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    - Data/genebass/ot_25_12_evidence_gene_burden
+    - Data/gnomad_v2_1_1_constraint/gnomad_constraint.tsv.gz
+    - Data/gtex_v8_median_tpm/gene_median_tpm.gct.gz
+    - Data/ot_25_12
+    - Data/ot_25_12/l2g_feature_matrix
+    - Data/ot_25_12/l2g_feature_matrix/
+    - Data/ot_25_12/target
+    - Data/ot_gold_standards
+    - Data/ot_l2g_model_25_12
+    modules: []
+    steps:
+    - script: code/6_remedies/v148_benchmark_extended/v148_00_build.py
+      kind: step
+      args:
+      - cand
+      log: logs/v148/v148_00_cand.log
+      runtime_s: 6
+      provenance: log header
+    - script: code/6_remedies/v148_benchmark_extended/v148_00_build.py
+      kind: step
+      args:
+      - cs2g
+      log: logs/v148/v148_00_cs2g.log
+      runtime_s: 9
+      provenance: log header
+    - script: code/6_remedies/v148_benchmark_extended/v148_00_build.py
+      kind: step
+      args:
+      - l2g
+      log: logs/v148/v148_00_l2g.log
+      runtime_s: 475
+      provenance: log header
+    - script: code/6_remedies/v148_benchmark_extended/v148_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v148/v148_01c.log
+      runtime_s: 12
+      provenance: log header
+    - script: code/6_remedies/v148_benchmark_extended/v148_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v148/v148_02.log
+      runtime_s: 152
+      provenance: log header
+    - script: code/6_remedies/v148_benchmark_extended/v148_03_review.py
+      kind: verify
+      args: []
+      log: logs/v148/v148_03.log
+      runtime_s: 172
+      provenance: log header
+    - script: code/6_remedies/v148_benchmark_extended/v148_04_summary.py
+      kind: summary
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)
+    check:
+      steps:
+      - 3
+      - 4
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  v149_mr_protocol:
+    results: results/v149_mr_protocol
+    findings:
+    - F74
+    - F77
+    code:
+    - code/4_consequences/v149_mr_protocol
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    uses_external_root: false
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    - Data/reference/1000G_Phase3_plinkfiles.tgz
+    - Data/reference/ensg_to_symbol.tsv
+    - Data/smr_mr_protocol
+    modules: []
+    steps:
+    - script: code/4_consequences/v149_mr_protocol/v149_00_inputs.py
+      kind: step
+      args: []
+      log: logs/v149/v149_00_inputs.log
+      runtime_s: 110
+      provenance: log header
+      note: run_build.sh unpack must run first (LD reference, eQTLGen and GTEx BESD, SMR binary into data_cache/v149_mr_protocol); writes the outcome files there
+    - script: code/4_consequences/v149_mr_protocol/v149_01_smr.py
+      kind: step
+      args: 
+      - genomewide
+      log: logs/v149/v149_01_genomewide.log
+      runtime_s: 60
+      provenance: log header
+    - script: code/4_consequences/v149_mr_protocol/v149_01_smr.py
+      kind: step
+      args: 
+      - eqtlgen
+      log: logs/v149/v149_01_eqtlgen.log
+      runtime_s: 11759
+      provenance: log header
+      memory_max: 5G
+      note: 2 SMR jobs of 2.2 GB each; keeps one .smr per assay in data_cache/v149_mr_protocol/smr_out and resumes after an interruption; the logged run was a detached systemd user service
+    - script: code/4_consequences/v149_mr_protocol/v149_01_smr.py
+      kind: step
+      args: 
+      - gtex
+      log: logs/v149/v149_01_gtex.log
+      runtime_s: 2316
+      provenance: log header
+      note: 35,525 SMR runs (49 GTEx tissues x 725 assays), 10 at a time
+    - script: code/4_consequences/v149_mr_protocol/v149_02_counts.py
+      kind: step
+      args: []
+      log: logs/v149/v149_02_counts.log
+      runtime_s: 5
+      provenance: log header
+    - script: code/4_consequences/v149_mr_protocol/v149_03_analysis.py
+      kind: step
+      args: []
+      log: logs/v149/v149_03_analysis.log
+      runtime_s: 1
+      provenance: log header
+    - script: code/4_consequences/v149_mr_protocol/v149_04_verify.py
+      kind: verify
+      args: []
+      log: logs/v149/v149_04_verify.log
+      runtime_s: 33
+      provenance: log header
+    - script: code/4_consequences/v149_mr_protocol/v149_05_summary.py
+      kind: summary
+      args: []
+      log: logs/v149/v149_05_summary.log
+      runtime_s: 1
+      provenance: log header
+      note: its tally of GTEx runs without output reads data_cache/v149_mr_protocol/smr_out when present and keeps it in smr_gtex_fail_messages.json, which it reads otherwise
+    - script: code/4_consequences/v149_mr_protocol/v149_06_posthoc.py
+      kind: step
+      args: []
+      log: logs/v149/v149_06_posthoc.log
+      runtime_s: 1
+      provenance: log header
+      note: POST HOC rows of Note 57b (chosen after the outcomes); reads the GTEx .epi files in data_cache/v149_mr_protocol
+    - script: code/4_consequences/v149_mr_protocol/v149_07_one_pick.py
+      kind: step
+      args: []
+      log: logs/v149/v149_07_one_pick.log
+      runtime_s: 30
+      provenance: log header
+      note: F77, one gene per assay (protocol's best gene against the nearest gene)
+    - script: code/4_consequences/v149_mr_protocol/v149_08_one_pick_verify.py
+      kind: verify
+      args: []
+      log: logs/v149/v149_08_one_pick_verify.log
+      runtime_s: 5
+      provenance: log header
+      note: separate recomputation of v149_07 without the v149 helper module
+    check:
+      steps:
+      - 5
+      - 6
+      - 7
+      - 9
+      - 10
+      tested: '2026-12-19: PASS (python -m reproduce check v149_mr_protocol: SUMMARY.md, analysis.json, verify.json, one_pick.json and one_pick_verify.json regenerated equal; v149_06 is not in the check because it needs the GTEx files unpacked by run_build.sh)'
+  v150_pegasus_dose:
+    results: results/v150_pegasus_dose
+    findings: [F75]
+    code:
+    - code/4_consequences/v150_pegasus_dose
+    upstream_static: []
+    uses_external_root: false
+    data_static:
+    - Data/pegasus_registry
+    modules: []
+    steps:
+    - script: code/4_consequences/v150_pegasus_dose/v150_01_counts.py
+      kind: step
+      args: []
+      log: not found in logs
+      memory_max: 5G
+      note: counts from the first registry list and Open Targets issue 4787; needs the input files (route fetch)
+    check:
+      steps:
+      - 0
+  v151_outcome_exposure:
+    results: results/v151_outcome_exposure
+    findings: [F76]
+    code:
+    - code/4_consequences/v151_outcome_exposure
+    upstream_static:
+    - v141_released_l2g
+    uses_external_root: false
+    data_static:
+    - Data/ot_25_06
+    - Data/ot_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v151_outcome_exposure/v151_01_exposure.py
+      kind: step
+      args: []
+      log: logs/v151/v151_01.log
+      memory_max: 5G
+      note: counts of supported pairs by dependence of the pick on QTL features; reads the raw evidence tables
+    check:
+      steps:
+      - 0
+  v152_second_source:
+    results: results/v152_second_source
+    findings:
+    - F78
+    code:
+    - code/4_consequences/v152_second_source
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    uses_external_root: true
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v152_second_source/v152_01_counts.py
+      kind: step
+      args: []
+      log: logs/v152/v152_01_counts.log
+      runtime_s: 5
+      provenance: log header
+      memory_max: 5G
+      note: label-free counts and the decidability forecast (counts.json); forecast.json was written by hand after this step and before v152_02
+    - script: code/4_consequences/v152_second_source/v152_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v152/v152_02_analysis.log
+      runtime_s: 17
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v152_second_source/v152_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v152/v152_03_verify.log
+      runtime_s: 16
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation; reads the raw cS2G_UKBB files and GENCODE v38 under the external root
+    - script: code/4_consequences/v152_second_source/v152_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v152/v152_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v152_second_source: SUMMARY.md, analysis.json, counts.json, verify.json regenerated equal)'
+  v153_disease_mr:
+    results: results/v153_disease_mr
+    findings: [F79]
+    code:
+    - code/4_consequences/v153_disease_mr
+    upstream_static:
+    - v129_true_value
+    - v149_mr_protocol
+    uses_external_root: true
+    data_static:
+    - Data/smr_disease_outcomes
+    - Data/smr_mr_protocol
+    - Data/reference/1000G_Phase3_plinkfiles.tgz
+    modules: []
+    steps:
+    - script: code/4_consequences/v153_disease_mr/v153_03_smr.py
+      kind: step
+      args: 
+      - probes
+      log: logs/v153/v153_03_probes.log
+      runtime_s: 59
+      provenance: log header
+      memory_max: 5G
+      note: 'needs v149''s unpacked eQTLGen, GTEx, LD and SMR files (code/4_consequences/v149_mr_protocol/run_build.sh unpack); writes the probe list to data_cache/v153_disease_mr'
+    - script: code/4_consequences/v153_disease_mr/v153_00_counts.py
+      kind: step
+      args: []
+      log: logs/v153/v153_00_counts.log
+      runtime_s: 3
+      provenance: log header
+      memory_max: 5G
+      note: 'label-free counts and forecast; lists every study directory on the GWAS Catalog FTP on first run (about 20 min, kept in study_files.parquet); reads GENCODE v38 under the external root'
+    - script: code/4_consequences/v153_disease_mr/v153_00_pilot.py
+      kind: step
+      args: 
+      - select
+      log: logs/v153/v153_00_pilot_select.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+      note: 'label-free pilot of the nomination rate; its studies were then run by v153_01 (--studies), v153_02 and v153_03 eqtlgen (logs *_pilot.log)'
+    - script: code/4_consequences/v153_disease_mr/v153_01_fetch.py
+      kind: step
+      args: 
+      - '--selfcheck'
+      - GCST90265607
+      log: logs/v153/v153_01_selfcheck.log
+      runtime_s: 264
+      provenance: log header
+      memory_max: 5G
+      note: 'tabix range reader against a whole-file read (fetch_selfcheck.json); network'
+    - script: code/4_consequences/v153_disease_mr/v153_01_fetch.py
+      kind: step
+      args: 
+      - '--full-only-clean-primary'
+      log: logs/v153/v153_01_fetch.log
+      runtime_s: 17
+      provenance: log header
+      memory_max: 5G
+      note: 'network; the logged run is the last of three (v153_01_fetch_part1.log = first run, stopped on 2026-12-19 after the primary whole files; part2 = rerun with --full-only-clean-primary, 4,331 s; this log retried 5 studies after connection resets); one record per study, so a rerun resumes. Detached user service'
+    - script: code/4_consequences/v153_disease_mr/v153_02_ma.py
+      kind: step
+      args: []
+      log: logs/v153/v153_02_ma.log
+      runtime_s: 815
+      provenance: log header
+      memory_max: 5G
+      note: 'rewrites a .ma only when its bytes change'
+    - script: code/4_consequences/v153_disease_mr/v153_03_smr.py
+      kind: step
+      args: 
+      - eqtlgen
+      log: logs/v153/v153_03_eqtlgen.log
+      runtime_s: 1398
+      provenance: log header
+      memory_max: 5G
+      note: '3,899 runs, 2 at a time, run in five batches as studies arrived (about 20,400 s of SMR in total); one output per run kept in data_cache/v153_disease_mr/smr_out, so it resumes; this log is the last batch (227 pilot runs redone after a review found their outputs older than their inputs; all 227 byte-identical to the earlier outputs). Detached user service'
+    - script: code/4_consequences/v153_disease_mr/v153_03_smr.py
+      kind: step
+      args: 
+      - gtex
+      log: logs/v153/v153_03_gtex.log
+      runtime_s: 380
+      provenance: log header
+      memory_max: 5G
+      note: '29,939 runs (49 tissues), 2 at a time; resumes as eqtlgen; this log is the last batch (1,666 pilot runs redone, byte-identical)'
+    - script: code/4_consequences/v153_disease_mr/v153_00_pilot.py
+      kind: step
+      args: 
+      - rate
+      log: logs/v153/v153_00_pilot_rate.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+      note: 'writes the pilot and the decision after it into forecast.json'
+    - script: code/4_consequences/v153_disease_mr/v153_07_provenance.py
+      kind: step
+      args: []
+      log: logs/v153/v153_07_provenance.log
+      runtime_s: 2
+      provenance: log header
+      memory_max: 5G
+      note: 'writes Data/smr_disease_outcomes/PROVENANCE.txt and its entry in reproduce/data_sources.yaml'
+    - script: code/4_consequences/v153_disease_mr/v153_04_analysis.py
+      kind: step
+      args: []
+      log: logs/v153/v153_04_analysis.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v153_disease_mr/v153_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v153/v153_05_verify.log
+      runtime_s: 6
+      provenance: log header
+      memory_max: 5G
+      note: 'separate recomputation without the v153 or v149 modules; reads GENCODE v38 under the external root and the region extracts'
+    - script: code/4_consequences/v153_disease_mr/v153_06_summary.py
+      kind: summary
+      args: []
+      log: logs/v153/v153_06_summary.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    check:
+      steps:
+      - 10
+      - 11
+      - 12
+      tested: '2026-12-19: PASS (python -m reproduce check v153_disease_mr: SUMMARY.md, analysis.json, nominations.parquet, verify.json regenerated equal)'
+  v154_wrong_winner:
+    results: results/v154_wrong_winner
+    findings: [F80]
+    code:
+    - code/4_consequences/v154_wrong_winner
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v152_second_source
+    uses_external_root: true
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v154_wrong_winner/v154_01_counts.py
+      kind: step
+      args: []
+      log: logs/v154/v154_01_counts.log
+      runtime_s: 11
+      provenance: log header
+      memory_max: 5G
+      note: label-free counts and the decidability line (counts.json); forecast.json was written by hand after this step and before v154_02
+    - script: code/4_consequences/v154_wrong_winner/v154_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v154/v154_02_analysis.log
+      runtime_s: 4
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v154_wrong_winner/v154_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v154/v154_03_verify.log
+      runtime_s: 2
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation without v154, v152, v138 or v136 code; reads the UKB-PPP study table under the external root
+    - script: code/4_consequences/v154_wrong_winner/v154_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v154/v154_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v154_wrong_winner: SUMMARY.md, analysis.json, counts.json, verify.json regenerated equal)'
+  v155_error_classes:
+    results: results/v155_error_classes
+    findings: [F81]
+    code:
+    - code/4_consequences/v155_error_classes
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v152_second_source
+    uses_external_root: true
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v155_error_classes/v155_01_classes.py
+      kind: step
+      args: []
+      log: logs/v155/v155_01_classes.log
+      runtime_s: 8
+      provenance: log header
+      memory_max: 5G
+      note: classes of the wrong calls and the decidability line, no repeat rate (classes.parquet, counts.json); reads the Open Targets 25.12 study and credible-set tables under the external root; forecast.json was written by hand after this step and before v155_02
+    - script: code/4_consequences/v155_error_classes/v155_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v155/v155_02_analysis.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v155_error_classes/v155_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v155/v155_03_verify.log
+      runtime_s: 7
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation without v155, v152, v138 or v136 code; reads the Open Targets 25.12 study and credible-set tables under the external root
+    - script: code/4_consequences/v155_error_classes/v155_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v155/v155_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v155_error_classes: SUMMARY.md, analysis.json, classes.parquet, counts.json, verify.json regenerated equal)'
+  v156_secreted:
+    results: results/v156_secreted
+    findings: [F82]
+    code:
+    - code/4_consequences/v156_secreted
+    upstream_static:
+    - v129_true_value
+    - v136_real_errors
+    - v138_replication
+    - v152_second_source
+    uses_external_root: true
+    data_static:
+    - Data/hpa_v26
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v156_secreted/v156_01_counts.py
+      kind: step
+      args: []
+      log: logs/v156/v156_01_counts.log
+      runtime_s: 3
+      provenance: log header
+      memory_max: 5G
+      note: label-free counts by stratum, go/no-go and decidability (counts.json); forecast.json was written by hand after this step and before v156_02
+    - script: code/4_consequences/v156_secreted/v156_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v156/v156_02_analysis.log
+      runtime_s: 3
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v156_secreted/v156_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v156/v156_03_verify.log
+      runtime_s: 2
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation without v156, v152, v138 or v136 code; reads the UKB-PPP study table under the external root
+    - script: code/4_consequences/v156_secreted/v156_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v156/v156_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v156_secreted: SUMMARY.md, analysis.json, counts.json, verify.json regenerated equal)'
+  v157_eqtl_scale:
+    results: results/v157_eqtl_scale
+    findings: [F83]
+    code:
+    - code/4_consequences/v157_eqtl_scale
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v152_second_source
+    uses_external_root: true
+    data_static:
+    - Data/eqtl_catalogue_r8_meta
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v157_eqtl_scale/v157_01_counts.py
+      kind: step
+      args: []
+      log: logs/v157/v157_01_counts.log
+      runtime_s: 14
+      provenance: log header
+      memory_max: 5G
+      note: dataset calls, size bins, go/no-go and decidability (calls.parquet, datasets.tsv, counts.json); reads the Open Targets 25.12 study table under the external root; forecast.json was written by hand after this step and before v157_02
+    - script: code/4_consequences/v157_eqtl_scale/v157_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v157/v157_02_analysis.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v157_eqtl_scale/v157_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v157/v157_03_verify.log
+      runtime_s: 11
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation of the pooled rows without v157, v152, v138 or v136 code; reads the Open Targets 25.12 study table under the external root
+    - script: code/4_consequences/v157_eqtl_scale/v157_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v157/v157_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v157_eqtl_scale: SUMMARY.md, analysis.json, calls.parquet, counts.json, datasets.tsv, verify.json regenerated equal)'
+  v158_error_map:
+    results: results/v158_error_map
+    findings: [F84]
+    code:
+    - code/4_consequences/v158_error_map
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v152_second_source
+    - v155_error_classes
+    uses_external_root: true
+    data_static:
+    - Data/ot_25_12/target
+    - Data/ot_25_12_study
+    - Data/ot_26_12_evidence
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v158_error_map/v158_01_map.py
+      kind: step
+      args: []
+      log: logs/v158/v158_01_map.log
+      runtime_s: 3
+      provenance: log header
+      memory_max: 5G
+      note: error_map.tsv, variants.parquet and counts.json; no GWAS set read; the rules for the GWAS overlap and the named examples are in v158_lib.py
+    - script: code/4_consequences/v158_error_map/v158_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v158/v158_02_analysis.log
+      runtime_s: 28
+      provenance: log header
+      memory_max: 5G
+      note: streams the Open Targets 25.12 credible-set and L2G prediction files under the external root; the strict ontology match and the disease-GWAS breakdown were added after the first run (labelled post hoc)
+    - script: code/4_consequences/v158_error_map/v158_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v158/v158_03_verify.log
+      runtime_s: 62
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation without v158, v152, v138 or v136 code; rescans the credible-set and L2G files under the external root
+    - script: code/4_consequences/v158_error_map/v158_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v158/v158_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v158_error_map: SUMMARY.md, analysis.json, counts.json, error_map.tsv, examples.tsv, gwas_overlap.tsv, variants.parquet, verify.json regenerated equal)'
+  v161_class_c_ld:
+    results: results/v161_class_c_ld
+    findings: [F85]
+    code:
+    - code/4_consequences/v161_class_c_ld
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v155_error_classes
+    - v158_error_map
+    uses_external_root: true
+    data_static:
+    - Data/reference/1000G_Phase3_plinkfiles.tgz
+    - Data/eqtl_catalogue_r8_meta
+    modules: []
+    steps:
+    - script: code/4_consequences/v161_class_c_ld/v161_01_counts.py
+      kind: step
+      args: []
+      log: logs/v161/v161_01_counts.log
+      runtime_s: 27
+      provenance: log header
+      memory_max: 5G
+      note: variants, reference matching and label-free counts (variants.parquet, counts.json); reads the European 1000 Genomes PLINK files extracted by v149 (data_cache/v149_mr_protocol/ld) or extracts them from Data/reference/1000G_Phase3_plinkfiles.tgz to data_cache/v161_class_c_ld/ld; forecast.json was written by hand after this step and before v161_02
+    - script: code/4_consequences/v161_class_c_ld/v161_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v161/v161_02_analysis.log
+      runtime_s: 5
+      provenance: log header
+      memory_max: 5G
+      note: the GTEx liver identifier was corrected (UBERON_0002107 -> UBERON_0001114) after a first run that gave 0% for that descriptive share; LD results unchanged
+    - script: code/4_consequences/v161_class_c_ld/v161_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v161/v161_03_verify.log
+      runtime_s: 23
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation without v161, v152 or v136 code
+    - script: code/4_consequences/v161_class_c_ld/v161_04_summary.py
+      kind: summary
+      args: []
+      log: logs/v161/v161_04_summary.log
+      runtime_s: 1
+      provenance: log header
+    check:
+      steps:
+      - 0
+      - 1
+      - 2
+      - 3
+      tested: '2026-12-19: PASS (python -m reproduce check v161_class_c_ld: SUMMARY.md, analysis.json, calls_ld.parquet, counts.json, variants.parquet, verify.json regenerated equal; in the scratch copy the reference was extracted from the tgz)'
+  v162_disease_mr_gtex:
+    results: results/v162_disease_mr_gtex
+    findings: [F88]
+    code:
+    - code/4_consequences/v162_disease_mr_gtex
+    upstream_static:
+    - v129_true_value
+    - v149_mr_protocol
+    - v153_disease_mr
+    uses_external_root: true
+    data_static:
+    - Data/smr_disease_outcomes
+    - Data/smr_mr_protocol
+    - Data/reference/1000G_Phase3_plinkfiles.tgz
+    modules: []
+    steps:
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_01_prepare.py
+      kind: step
+      args: []
+      log: logs/v162/v162_01_prepare.log
+      runtime_s: 303
+      provenance: log header
+      memory_max: 5G
+      note: 'GTEx-wide number of tests and per-chromosome files; needs the unpacked GTEx, LD and SMR files of v149 (code/4_consequences/v149_mr_protocol/run_build.sh unpack); writes about 2.2 GB to data_cache/v162_disease_mr_gtex'
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_02_smr.py
+      kind: step
+      args:
+      - disease
+      log: logs/v162/v162_02_disease.log
+      runtime_s: 1580
+      provenance: log header
+      memory_max: 5G
+      note: 'needs the outcome files of v153_02 (data_cache/v153_disease_mr/ma); 3,899 outcome files x 49 tissues, 4 SMR runs at a time, one output kept per outcome file, so it resumes; the logged run is the last of three (about 120 outcome files were done in two starts stopped to make the runs faster). Detached user service'
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_02_smr.py
+      kind: step
+      args:
+      - protein
+      log: logs/v162/v162_02_protein.log
+      runtime_s: 524
+      provenance: log header
+      memory_max: 5G
+      note: 'needs the outcome files of v149_00 (data_cache/v149_mr_protocol/ma); 1,662 outcome files, resumes as above (a few outputs are from the earlier starts)'
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_02_smr.py
+      kind: step
+      args:
+      - selfcheck
+      log: logs/v162/v162_02_selfcheck.log
+      runtime_s: 97
+      provenance: log header
+      memory_max: 5G
+      note: '300 outcome-tissue runs repeated with the uncut files and the original SMR AppImage; identical output required'
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_03_forecast.py
+      kind: step
+      args: []
+      log: logs/v162/v162_03_forecast.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+      note: 'fixed design (docstring), label-free counts and forecast; run before v162_04'
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_04_analysis.py
+      kind: step
+      args: []
+      log: logs/v162/v162_04_analysis.log
+      runtime_s: 2
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v162/v162_05_verify.log
+      runtime_s: 322
+      provenance: log header
+      memory_max: 5G
+      note: 'separate recomputation without the v162, v153 or v149 modules; reads the binary GTEx and LD files unpacked by v149 (data_cache/v149_mr_protocol beside Data/), the region extracts and GENCODE v38 under the external root'
+    - script: code/4_consequences/v162_disease_mr_gtex/v162_06_summary.py
+      kind: summary
+      args: []
+      log: logs/v162/v162_06_summary.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    check:
+      steps:
+      - 4
+      - 5
+      - 6
+      - 7
+      tested: '2026-12-19: PASS (python -m reproduce check v162_disease_mr_gtex: SUMMARY.md, analysis.json, forecast.json, nominations.parquet, picks.parquet, verify.json regenerated equal; the SMR runs are not part of the check)'
+  v165_new_loci_mr:
+    results: results/v165_new_loci_mr
+    findings: [F93]
+    code:
+    - code/4_consequences/v165_new_loci_mr
+    upstream_static:
+    - v129_true_value
+    - v149_mr_protocol
+    - v153_disease_mr
+    - v162_disease_mr_gtex
+    - v164_new_loci
+    uses_external_root: true
+    data_static:
+    - Data/smr_new_outcomes
+    - Data/smr_disease_outcomes/harmonised_list.txt
+    - Data/smr_mr_protocol
+    - Data/reference/1000G_Phase3_plinkfiles.tgz
+    - Data/ot_26_12
+    - Data/ot_25_12_study
+    modules: []
+    steps:
+    - script: code/4_consequences/v165_new_loci_mr/v165_01_plan.py
+      kind: step
+      args: []
+      log: logs/v165/v165_01_plan.log
+      runtime_s: 7
+      provenance: log header
+      memory_max: 5G
+      note: 'fixed design (docstring), label-free counts, download plan and forecast; run before any outcome was fetched. The first run listed 252 study folders of the GWAS Catalog (about 7 minutes); the list is kept in study_files.parquet and reused. Reads the eQTLGen .epi unpacked by v149 (data_cache/v149_mr_protocol beside Data/)'
+    - script: code/4_consequences/v165_new_loci_mr/v165_02_fetch.py
+      kind: step
+      args: []
+      log: logs/v165/v165_02_fetch_first_run.log
+      runtime_s: 2704
+      provenance: log header
+      memory_max: 5G
+      note: 'network: 1.6 GB from the GWAS Catalog FTP; needs no login; a study with a record is skipped. A second run (v165_02_fetch.log) only renamed the reason of two failed studies (empty .tbi on the server). Detached user service'
+    - script: code/4_consequences/v165_new_loci_mr/v165_02_fetch.py
+      kind: step
+      args:
+      - provenance
+      log: logs/v165/v165_02_provenance.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+      note: 'writes Data/smr_new_outcomes/PROVENANCE.txt and checks the sha256 of every extract'
+    - script: code/4_consequences/v165_new_loci_mr/v165_03_smr.py
+      kind: step
+      args:
+      - ma
+      log: logs/v165/v165_03_ma.log
+      runtime_s: 96
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v165_new_loci_mr/v165_03_smr.py
+      kind: step
+      args:
+      - gtex
+      log: logs/v165/v165_03_gtex.log
+      runtime_s: 222
+      provenance: log header
+      memory_max: 5G
+      note: 'needs the per-chromosome files of v162_01 (data_cache/v162_disease_mr_gtex); 486 outcome files x 49 tissues, 4 SMR runs at a time'
+    - script: code/4_consequences/v165_new_loci_mr/v165_03_smr.py
+      kind: step
+      args:
+      - eqtlgen
+      log: logs/v165/v165_03_eqtlgen.log
+      runtime_s: 2521
+      provenance: log header
+      memory_max: 5G
+      note: '486 runs, 2 at a time (2.2 GB each); needs the unpacked files of v149'
+    - script: code/4_consequences/v165_new_loci_mr/v165_03_smr.py
+      kind: step
+      args:
+      - selfcheck
+      log: logs/v165/v165_03_selfcheck.log
+      runtime_s: 33
+      provenance: log header
+      memory_max: 5G
+      note: '80 outcome-tissue runs repeated with the uncut files; identical output required'
+    - script: code/4_consequences/v165_new_loci_mr/v165_04_analysis.py
+      kind: step
+      args: []
+      log: logs/v165/v165_04_analysis.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v165_new_loci_mr/v165_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v165/v165_05_verify.log
+      runtime_s: 37
+      provenance: log header
+      memory_max: 5G
+      note: 'separate recomputation without the v149, v153, v162 or v165 modules; reads the region extracts, the original GTEx files unpacked by v149 and GENCODE v38 under the external root'
+    - script: code/4_consequences/v165_new_loci_mr/v165_06_summary.py
+      kind: summary
+      args: []
+      log: logs/v165/v165_06_summary.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    check:
+      steps:
+      - 0
+      - 7
+      - 8
+      - 9
+      tested: '2026-12-19: PASS (python -m reproduce check v165_new_loci_mr: 10 files regenerated equal, SUMMARY.md, analysis.json, forecast.json, verify.json and six parquet tables; the network fetch and the SMR runs are not part of the check)'
+  v163_gwas_rank:
+    results: results/v163_gwas_rank
+    findings: [F87]
+    code:
+    - code/4_consequences/v163_gwas_rank
+    upstream_static:
+    - v129_true_value
+    - v139_gwas_same_loci
+    uses_external_root: true
+    data_static: []
+    modules: []
+    steps:
+    - script: code/4_consequences/v163_gwas_rank/v163_01_rank.py
+      kind: step
+      args: [cs2g]
+      log: logs/v163/v163_01_rank_cs2g.log
+      memory_max: 5G
+      note: per-candidate cS2G scores; stops unless its picks equal the stored picks of v139
+    - script: code/4_consequences/v163_gwas_rank/v163_01_rank.py
+      kind: step
+      args: [analysis]
+      log: logs/v163/v163_01_rank_analysis.log
+      memory_max: 5G
+    - script: code/4_consequences/v163_gwas_rank/v163_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v163/v163_02_verify.log
+      memory_max: 5G
+      note: separate recomputation; DIFFERENCES on one interval end of a cS2G row (-0.04 against +0.01, other draws), every estimate and count equal
+    check:
+      steps:
+      - 1
+      - 2
+  v166_cases:
+    results: results/v166_cases
+    findings: [F89]
+    code:
+    - code/4_consequences/v166_cases
+    upstream_static:
+    - v158_error_map
+    uses_external_root: true
+    data_static:
+    - Data/case_texts
+    - Data/ot_25_12
+    - Data/ot_26_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v166_cases/v166_01_cases.py
+      kind: step
+      args: []
+      log: logs/v166/v166_01.log
+      memory_max: 5G
+      note: the list of papers was read by hand (titles and abstracts) and is typed in the script; counts, joins and linkage are computed
+    - script: code/4_consequences/v166_cases/v166_02_flip.py
+      kind: step
+      args: []
+      log: logs/v166/v166_02_flip.log
+      memory_max: 5G
+      note: needs .venv_xgb341 (xgboost 3.4.1), about 5 minutes; not part of the check
+    check:
+      steps:
+      - 0
+  v167_paper_screen:
+    results: results/v167_paper_screen
+    findings: [F95]
+    code:
+    - code/4_consequences/v167_paper_screen
+    upstream_static:
+    - v158_error_map
+    uses_external_root: true
+    data_static:
+    - Data/case_texts_screen
+    - Data/ot_25_06
+    - Data/ot_25_12
+    - Data/ot_26_12
+    - Data/ot_26_12_evidence
+    modules:
+    - code/4_consequences/v167_paper_screen/v167_lib.py
+    steps:
+    - script: code/4_consequences/v167_paper_screen/v167_01_search.py
+      kind: step
+      args: []
+      log: logs/v167/v167_01.log
+      memory_max: 4G
+      note: pairs, proxies and queries; network (Europe PMC) only for a search whose record list is not in Data/case_texts_screen/search, a later search finds other papers
+    - script: code/4_consequences/v167_paper_screen/v167_02_texts.py
+      kind: step
+      args: []
+      log: logs/v167/v167_02.log
+      memory_max: 4G
+      note: network (NCBI efetch, Europe PMC); texts are not redistributed
+    - script: code/4_consequences/v167_paper_screen/v167_03_level1.py
+      kind: step
+      args: []
+      log: logs/v167/v167_03.log
+      memory_max: 4G
+    - script: code/4_consequences/v167_paper_screen/v167_04_supp.py
+      kind: step
+      args: []
+      log: logs/v167/v167_04.log
+      memory_max: 4G
+      note: network (PMC open-access collection); needs readings.tsv
+    - script: code/4_consequences/v167_paper_screen/v167_05_tables.py
+      kind: step
+      args: []
+      log: logs/v167/v167_05.log
+      memory_max: 4G
+      note: readings.tsv holds the reading judgements, made by hand; counts, linkage, evidence records and tiers are computed, quotations are checked against the stored texts
+    check:
+      steps:
+      - 0
+      - 2
+      - 4
+  v168_why_differ:
+    results: results/v168_why_differ
+    findings: [F91]
+    code:
+    - code/4_consequences/v168_why_differ
+    upstream_static:
+    - v129_true_value
+    - v139_gwas_same_loci
+    - v163_gwas_rank
+    - v164_new_loci
+    uses_external_root: true
+    data_static:
+    - Data/ot_26_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v168_why_differ/v168_01_grid.py
+      kind: step
+      args: [map]
+      log: logs/v168/map.log
+      memory_max: 5G
+    - script: code/4_consequences/v168_why_differ/v168_01_grid.py
+      kind: step
+      args: [fit26]
+      log: logs/v168/fit26.log
+      memory_max: 5G
+      note: needs .venv_xgb341; about 10 minutes, 4 threads
+    - script: code/4_consequences/v168_why_differ/v168_01_grid.py
+      kind: step
+      args: [fit25]
+      log: logs/v168/fit25.log
+      memory_max: 5G
+      note: about 3 minutes, 4 threads
+    - script: code/4_consequences/v168_why_differ/v168_02_compare.py
+      kind: step
+      args: []
+      log: logs/v168/analysis.log
+      memory_max: 5G
+    - script: code/4_consequences/v168_why_differ/v168_03_check.py
+      kind: verify
+      args: []
+      log: logs/v168/check.log
+      memory_max: 5G
+      note: separate recomputation of the key cells
+    check:
+      steps:
+      - 3
+      - 4
+  v169_several_calls:
+    results: results/v169_several_calls
+    findings: [F92, F94, F96]
+    code:
+    - code/4_consequences/v169_several_calls
+    - code/4_consequences/v168_why_differ
+    upstream_static:
+    - v129_true_value
+    - v139_gwas_same_loci
+    - v163_gwas_rank
+    - v164_new_loci
+    - v168_why_differ
+    uses_external_root: true
+    data_static:
+    - Data/ot_25_12
+    - Data/ot_26_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v169_several_calls/v169_01_test.py
+      kind: step
+      args: [build]
+      log: logs/v169/build.log
+      memory_max: 5G
+      note: loci, labels and forecast; no pick is read
+    - script: code/4_consequences/v169_several_calls/v169_01_test.py
+      kind: step
+      args: [fit26]
+      log: logs/v169/fit26.log
+      memory_max: 5G
+      note: needs .venv_xgb341; about 9 minutes, 4 threads
+    - script: code/4_consequences/v169_several_calls/v169_01_test.py
+      kind: step
+      args: [fit25]
+      log: logs/v169/fit25.log
+      memory_max: 5G
+      note: about 4 minutes, 4 threads
+    - script: code/4_consequences/v169_several_calls/v169_02_analysis.py
+      kind: step
+      args: []
+      log: logs/v169/analysis.log
+      memory_max: 5G
+    - script: code/4_consequences/v169_several_calls/v169_03_verify.py
+      kind: verify
+      args: []
+      log: logs/v169/verify.log
+      memory_max: 5G
+      note: separate recomputation from the raw tables
+    - script: code/4_consequences/v169_several_calls/v169_04_ladder.py
+      kind: step
+      args: [fit]
+      log: logs/v169/ladder_fit.log
+      memory_max: 5G
+      note: needs .venv_xgb341; about 25 minutes, 4 threads
+    - script: code/4_consequences/v169_several_calls/v169_04_ladder.py
+      kind: step
+      args: [analysis]
+      log: logs/v169/ladder.log
+      memory_max: 5G
+    - script: code/4_consequences/v169_several_calls/v169_05_ladder_check.py
+      kind: verify
+      args: []
+      log: logs/v169/ladder_check.log
+      memory_max: 5G
+    - script: code/4_consequences/v169_several_calls/v169_06_accuracy.py
+      kind: step
+      args: []
+      log: logs/v169/accuracy.log
+      memory_max: 5G
+      note: stored fits only, no model is trained
+    - script: code/4_consequences/v169_several_calls/v169_07_accuracy_check.py
+      kind: verify
+      args: []
+      log: logs/v169/accuracy_check.log
+      memory_max: 5G
+      note: separate recomputation
+    check:
+      steps:
+      - 3
+      - 4
+      - 6
+      - 7
+      - 8
+      - 9
+  v170_second_reading:
+    results: results/v170_second_reading
+    findings: [F95]
+    code:
+    - code/4_consequences/v170_second_reading
+    upstream_static:
+    - v167_paper_screen
+    uses_external_root: false
+    data_static: []
+    modules: []
+    steps:
+    - script: code/4_consequences/v170_second_reading/v170_01_rate.py
+      kind: step
+      args: []
+      log: logs/v170/v170_01.log
+      memory_max: 5G
+      note: the verdicts are typed data beside the script; the shares are computed
+    check:
+      steps:
+      - 0
+  v171_agreement:
+    results: results/v171_agreement
+    findings: [F97]
+    code:
+    - code/4_consequences/v171_agreement
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v152_second_source
+    uses_external_root: true
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    modules: []
+    steps:
+    - script: code/4_consequences/v171_agreement/v171_01_agreement.py
+      kind: step
+      args: [counts]
+      log: logs/v171/counts.log
+      memory_max: 5G
+      note: label-free counts and forecast
+    - script: code/4_consequences/v171_agreement/v171_01_agreement.py
+      kind: step
+      args: [analysis]
+      log: logs/v171/analysis.log
+      memory_max: 5G
+    - script: code/4_consequences/v171_agreement/v171_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v171/verify.log
+      memory_max: 5G
+      note: separate recomputation from the stage tables
+    - script: code/4_consequences/v171_agreement/v171_03_labels.py
+      kind: step
+      args: []
+      log: logs/v171/labels.log
+      memory_max: 5G
+      note: overstatement by support of the label
+    - script: code/4_consequences/v171_agreement/v171_04_labels_verify.py
+      kind: verify
+      args: []
+      log: logs/v171/labels_verify.log
+      memory_max: 5G
+      note: separate recomputation
+    check:
+      steps:
+      - 1
+      - 3
+  v172_cs2g_all_loci:
+    results: results/v172_cs2g_all_loci
+    findings: [F98]
+    code:
+    - code/4_consequences/v172_cs2g_all_loci
+    upstream_static:
+    - v139_gwas_same_loci
+    - v163_gwas_rank
+    uses_external_root: true
+    data_static:
+    - Data/ot_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v172_cs2g_all_loci/v172_01_cs2g.py
+      kind: step
+      args: [labels]
+      log: logs/v172/labels.log
+      memory_max: 5G
+      note: labels and counts; no pick is read
+    - script: code/4_consequences/v172_cs2g_all_loci/v172_01_cs2g.py
+      kind: step
+      args: [analysis]
+      log: logs/v172/analysis.log
+      memory_max: 5G
+    - script: code/4_consequences/v172_cs2g_all_loci/v172_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v172/verify.log
+      memory_max: 5G
+      note: separate recomputation from the Open Targets tables
+    check:
+      steps:
+      - 1
+  v173_mr_steps:
+    results: results/v173_mr_steps
+    findings: [F99]
+    code:
+    - code/4_consequences/v173_mr_steps
+    upstream_static:
+    - v149_mr_protocol
+    - v153_disease_mr
+    - v162_disease_mr_gtex
+    uses_external_root: true
+    data_static:
+    - Data/smr_mr_protocol
+    - Data/druggable_genome_dgidb
+    - Data/ot_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v173_mr_steps/v173_01_steps.py
+      kind: step
+      args: [prep]
+      log: logs/v173/prep.log
+      memory_max: 5G
+      note: SMR query for the druggable probes; about 40 seconds
+    - script: code/4_consequences/v173_mr_steps/v173_01_steps.py
+      kind: step
+      args: [coloc, counts]
+      log: logs/v173/coloc_counts.log
+      memory_max: 5G
+      note: SMR query and colocalisation; about 30 seconds
+    - script: code/4_consequences/v173_mr_steps/v173_01_steps.py
+      kind: step
+      args: [analysis]
+      log: logs/v173/analysis.log
+      memory_max: 5G
+    - script: code/4_consequences/v173_mr_steps/v173_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v173/verify.log
+      memory_max: 5G
+      note: separate recomputation; needs data_cache/v173_mr_followup of the first two steps
+    - script: code/4_consequences/v173_mr_steps/v173_03_disease.py
+      kind: step
+      args: [counts]
+      log: logs/v173/disease_counts.log
+      memory_max: 5G
+    - script: code/4_consequences/v173_mr_steps/v173_03_disease.py
+      kind: step
+      args: [analysis]
+      log: logs/v173/disease.log
+      memory_max: 5G
+    - script: code/4_consequences/v173_mr_steps/v173_04_disease_verify.py
+      kind: verify
+      args: []
+      log: logs/v173/disease_verify.log
+      memory_max: 5G
+      note: separate recomputation from the Open Targets tables
+    check:
+      steps:
+      - 2
+      - 5
+  v174_label_panel:
+    results: results/v174_label_panel
+    findings: []
+    code:
+    - code/panel
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v139_gwas_same_loci
+    - v164_new_loci
+    - v169_several_calls
+    - v171_agreement
+    - v172_cs2g_all_loci
+    uses_external_root: true
+    data_static:
+    - Data/ot_25_12
+    modules: []
+    steps:
+    - script: code/panel/build_panel.py
+      kind: step
+      args: []
+      log: logs/v174/build.log
+      memory_max: 5G
+      note: paired labels at GWAS loci and protein signals, and an example method
+    - script: code/panel/test_measure_gain.py
+      kind: verify
+      args: []
+      log: logs/v174/test.log
+      memory_max: 5G
+      note: measure_gain.py returns the published numbers on the example files
+    check:
+      steps:
+      - 0
+  v175_two_benchmarks:
+    results: results/v175_two_benchmarks
+    findings: [F100]
+    code:
+    - code/4_consequences/v175_two_benchmarks
+    upstream_static:
+    - v132_training_cost
+    uses_external_root: false
+    data_static: []
+    modules: []
+    steps:
+    - script: code/4_consequences/v175_two_benchmarks/v175_01_two.py
+      kind: step
+      args: []
+      log: logs/v175/two.log
+      memory_max: 5G
+    - script: code/4_consequences/v175_two_benchmarks/v175_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v175/verify.log
+      memory_max: 5G
+      note: separate recomputation
+    check:
+      steps:
+      - 0
+  v176_wrong_calls:
+    results: results/v176_wrong_calls
+    findings: [F101, F102, F103, F104]
+    code:
+    - code/4_consequences/v176_wrong_calls
+    upstream_static:
+    - v129_true_value
+    - v132_training_cost
+    - v136_real_errors
+    - v138_replication
+    - v139_gwas_same_loci
+    - v149_mr_protocol
+    - v152_second_source
+    - v153_disease_mr
+    - v162_disease_mr_gtex
+    - v164_new_loci
+    - v168_why_differ
+    - v169_several_calls
+    - v171_agreement
+    - v173_mr_steps
+    - v174_label_panel
+    uses_external_root: true
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    - Data/druggable_genome_dgidb
+    - Data/ot_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v176_wrong_calls/v176_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v176/analysis.log
+      memory_max: 5G
+      note: eight parts, one minute; a part can be named to run it alone
+    - script: code/4_consequences/v176_wrong_calls/v176_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v176/verify.log
+      memory_max: 5G
+      note: separate recomputation from the stored tables
+    check:
+      steps:
+      - 0
+      - 1
+  v177_donor_groups:
+    results: results/v177_donor_groups
+    findings: [F105]
+    code:
+    - code/4_consequences/v177_donor_groups
+    upstream_static:
+    - v129_true_value
+    - v136_real_errors
+    - v138_replication
+    - v139_gwas_same_loci
+    - v152_second_source
+    - v171_agreement
+    uses_external_root: true
+    data_static:
+    - Data/pqtl_epic_norfolk_zenodo_7576293
+    - Data/ot_25_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v177_donor_groups/v177_01_analysis.py
+      kind: step
+      args: []
+      log: logs/v177/donors.log
+      memory_max: 5G
+      note: two parts, donors and credit (logs/v177/credit.log); a part can be named to run it alone
+    - script: code/4_consequences/v177_donor_groups/v177_02_verify.py
+      kind: verify
+      args: []
+      log: logs/v177/verify.log
+      memory_max: 5G
+      note: separate recomputation from the stored tables
+    check:
+      steps:
+      - 0
+  v164_new_loci:
+    results: results/v164_new_loci
+    findings: [F90]
+    code:
+    - code/4_consequences/v164_new_loci
+    upstream_static:
+    - v129_true_value
+    - v139_gwas_same_loci
+    - v162_disease_mr_gtex
+    - v163_gwas_rank
+    uses_external_root: true
+    data_static:
+    - Data/ot_26_12
+    - Data/ot_26_12_evidence
+    - Data/ot_l2g_model_26_12
+    modules: []
+    steps:
+    - script: code/4_consequences/v164_new_loci/v164_00_labels.py
+      kind: step
+      args: []
+      log: logs/v164/v164_00_labels.log
+      memory_max: 6G
+      note: 'little-shared labels at loci of studies new since 25.12; frozen before any later step (sha256 in counts.json); reads the gene lists of v139 and v162'
+    - script: code/4_consequences/v164_new_loci/v164_01_build.py
+      kind: step
+      args: [calls]
+      log: logs/v164/v164_01_calls.log
+      runtime_s: 44
+      provenance: log header
+      memory_max: 5G
+      note: 'design of the stage in the docstring; colocalisation calls from the 200 raw files of release 26.12'
+    - script: code/4_consequences/v164_new_loci/v164_01_build.py
+      kind: step
+      args: [counts]
+      log: logs/v164/v164_01_counts.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v164_new_loci/v164_01_build.py
+      kind: step
+      args: [forecast]
+      log: logs/v164/v164_01_forecast.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+      note: label-free forecast, written before v164_02
+    - script: code/4_consequences/v164_new_loci/v164_02_fit.py
+      kind: step
+      args: []
+      python: .venv_xgb341
+      log: logs/v164/v164_02_fit.log
+      runtime_s: 1777
+      provenance: log header
+      memory_max: 5G
+      note: 'L2G 26.12, seven arms x 20 seeds, leave-one-chromosome-out, four threads'
+    - script: code/4_consequences/v164_new_loci/v164_03_analysis.py
+      kind: step
+      args: []
+      log: logs/v164/v164_03_analysis.log
+      runtime_s: 45
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v164_new_loci/v164_04_verify.py
+      kind: verify
+      args: []
+      python: .venv_xgb341
+      log: logs/v164/v164_04_verify.log
+      runtime_s: 240
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation from the raw tables, with own refits (seed 101 and six other seeds)
+    - script: code/4_consequences/v164_new_loci/v164_05_summary.py
+      kind: summary
+      args: []
+      log: logs/v164/v164_05_summary.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    check:
+      steps:
+      - 1
+      - 2
+      - 3
+      - 5
+      - 6
+      - 7
+      tested: '2026-12-19: PASS (python -m reproduce check v164_new_loci --all-steps, from the raw inputs: 13 of 13 files regenerated equal; afterwards two sentences of v164_05 were reworded and the default check was run again: PASS)'
+  v159_focus:
+    results: results/v159_focus
+    findings: [F86]
+    code:
+    - code/4_consequences/v159_focus
+    upstream_static:
+    - v136_real_errors
+    - v138_replication
+    - v149_mr_protocol
+    uses_external_root: false
+    data_static:
+    - Data/focus_weights
+    - Data/ucsc_chain_hg19_hg38/hg19ToHg38.over.chain.gz
+    - Data/reference/1000G_Phase3_plinkfiles.tgz
+    modules: []
+    steps:
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh env
+      provenance: run script code/4_consequences/v159_focus/run_build.sh (tools/focus_env, Python 3.8, R 4.3, pyfocus 0.803 from github.com/mancusolab/ma-focus commit f3a38fd cloned to tools/focus_src; micromamba 2.10.0)
+      note: network (conda-forge, PyPI); about 2.8 GB
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh inputs
+      log: logs/v159/v159_00_inputs.log
+      runtime_s: 170
+      provenance: log header
+      memory_max: 5G
+      note: needs v149's .ma files and unpacked LD reference (code/4_consequences/v149_mr_protocol/run_build.sh unpack inputs); writes data_cache/v159_focus/{gwas,region}
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh db
+      log: logs/v159/v159_01_import_gtex_wb.log
+      runtime_s: 1009
+      provenance: log headers of v159_01_import_{gtex_wb,yfs,ntr,gtex_liver}.log
+      memory_max: 5G
+      note: 'focus import of the FUSION weights into data_cache/v159_focus/db/{blood,blood_liver}.db; network (focus import queries mygene.info for gene annotations, so a later import may map a few genes differently)'
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh dbgenes
+      log: logs/v159/v159_02_dbgenes.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh gonogo
+      log: logs/v159/v159_02_run_gonogo.log
+      runtime_s: 19
+      provenance: wall time of the first run (the stored log is a later collection pass over the kept outputs)
+      memory_max: 5G
+      note: 'go/no-go: first 20 nominated assays; one FOCUS run per assay kept in data_cache/v159_focus/out (resumes); detached user service'
+    - script: code/4_consequences/v159_focus/v159_01_decidability.py
+      kind: step
+      args: []
+      log: logs/v159/v159_01_decidability.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+      note: written after go/no-go and before the full run; label-free
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh recompute
+      log: logs/v159/v159_04_recompute.log
+      runtime_s: 173
+      provenance: log header
+      memory_max: 5G
+      note: FOCUS's TWAS z and PIPs rebuilt with independent numpy code at the go/no-go assays (recompute.json)
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh nominated
+      log: logs/v159/v159_02_run_nominated.log
+      runtime_s: 240
+      provenance: wall time of the first run (the stored log is a later collection pass over the kept outputs)
+      memory_max: 5G
+      note: 311 assays, 3 FOCUS runs at a time; detached user service
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh liver
+      log: logs/v159/v159_02_run_liver.log
+      runtime_s: 271
+      provenance: wall time of the first run (the stored log is a later collection pass over the kept outputs)
+      memory_max: 5G
+    - kind: shell
+      shell: code/4_consequences/v159_focus/run_build.sh tested
+      log: logs/v159/v159_02_run_tested.log
+      runtime_s: 1087
+      provenance: wall time of the first run (the stored log is a later collection pass over the kept outputs)
+      memory_max: 5G
+      note: 1,649 assays (the 311 nominated reused)
+    - script: code/4_consequences/v159_focus/v159_03_analysis.py
+      kind: step
+      args: []
+      log: logs/v159/v159_03_analysis.log
+      runtime_s: 3
+      provenance: log header
+      memory_max: 5G
+    - script: code/4_consequences/v159_focus/v159_05_verify.py
+      kind: verify
+      args: []
+      log: logs/v159/v159_05_verify.log
+      runtime_s: 5
+      provenance: log header
+      memory_max: 5G
+      note: separate recomputation without the v159_03 or v149 modules; reads recompute.json
+    - script: code/4_consequences/v159_focus/v159_06_summary.py
+      kind: summary
+      args: []
+      log: logs/v159/v159_06_summary.log
+      runtime_s: 1
+      provenance: log header
+      memory_max: 5G
+    check:
+      steps:
+      - 5
+      - 10
+      - 11
+      - 12
+      tested: '2026-12-19: PASS (python -m reproduce check v159_focus: SUMMARY.md, analysis.json, decidability.json, verify.json regenerated equal)'
+  ng_v4_ms:
+    results: results/ng_v4_ms
+    findings:
+    - F14
+    code:
+    - code/7_manuscript/ng_v4
+    upstream_static: []
+    uses_external_root: false
+    data_static: []
+    modules: []
+    steps:
+    - script: code/7_manuscript/ng_v4/ng4_05_agreement.py
+      kind: step
+      args: []
+      provenance: run script code/7_manuscript/ng_v4/build.sh (output to stdout discarded there)
+    check:
+      steps:
+      - 0
+      tested: '2026-12-18: PASS (reproduce/check_2026-12-18.log)'
+  ng_v5_ms:
+    results: results/ng_v5_ms
+    findings: []
+    code:
+    - code/7_manuscript/ng_v5
+    upstream_static:
+    - 00_intermediates
+    - ng_v4_ms
+    - v100_corrected
+    uses_external_root: true
+    data_static:
+    - Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv
+    - Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv
+    - Data/flames/model/features.txt
+    modules: []
+    steps:
+    - script: code/7_manuscript/ng_v5/ng5_00_derived.py
+      kind: step
+      args: []
+      provenance: not found in logs; run without arguments here (assumed)

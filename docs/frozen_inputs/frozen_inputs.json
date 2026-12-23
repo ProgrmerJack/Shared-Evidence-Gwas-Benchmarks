@@ -1,0 +1,45 @@
+{
+ "note": "written after LABELS FROZEN (analysis notes, Amendment 21); checked by v113_01 and v114_01 before scoring",
+ "sha256": {
+  "results/v102/loci_UKB.parquet": "e1074860ea7825937c1c41e323bbc38e1d540844a7607dd982d1bade50a77a76",
+  "results/v102/loci_FinnGen.parquet": "13ac20a071f46058d4b87cf55f5c56ff65f1694de95294f3a1fd5aaf17e88ef7",
+  "results/v102/coloc_calls_UKB.parquet": "5e98e0ff51f854214528cfeb2990751a00505e8b00df3371104ca5826177e25c",
+  "results/v102/coloc_calls_FinnGen.parquet": "5eb71ca8ca9d33c4e5d5fe64e4e83b331d4686545611d9b3905643f5ac0ae334",
+  "results/v102/cs2g_picks_UKB.parquet": "cbfd202d703ba1e3c868c008c2fd570fafb66e27e8799632606d190ba8fdbd4d",
+  "results/v102/cs2g_picks_FinnGen.parquet": "0b41fd2788ab57364ea169b6a11d82466f486f002ee4127e7b13827b2807bf5f",
+  "results/v114_l2g_matrix/qtl_calls_UKB.parquet": "66b6cd5273f5d2ad5a6deba819ac0c15d246e348b4deb36feb58f6614640a057",
+  "results/v114_l2g_matrix/qtl_calls_FinnGen.parquet": "29ac3d6bcf326312ef563e0912bf15379d61543cb5d56952097556acd27eb042",
+  "results/v113_l2g_drug/positives.parquet": "9b5f403ece981ddbb3afa62f16deef3c0921ddf9b745a15e1b2ecdabfae28082",
+  "Data/ot_l2g_model_25_12/train.parquet": "0c02062f41d96c93185aaf8477c8c6c6ada0e892a12042473a0f4f527e50b158"
+ },
+ "counts": {
+  "matrix": {
+   "UKB": {
+    "pqtl_coloc": 2881,
+    "eqtl_coloc": 12669,
+    "sqtl_coloc": 10249,
+    "coding_own": 1711,
+    "coding_ind": 932,
+    "burden": 505,
+    "crispri": 117
+   },
+   "FinnGen": {
+    "pqtl_coloc": 368,
+    "eqtl_coloc": 2271,
+    "sqtl_coloc": 1753,
+    "coding_own": 177,
+    "coding_ind": 34,
+    "burden": 8,
+    "crispri": 17
+   }
+  },
+  "drug": {
+   "drug_UKB": 106,
+   "drug_FinnGen": 192,
+   "drug_gene_training_positive": 228,
+   "drug_in_training_rows": 33,
+   "control": 1479,
+   "control_no_exclusions": 2969
+  }
+ }
+}

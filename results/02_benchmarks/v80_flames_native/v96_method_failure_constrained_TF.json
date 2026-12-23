@@ -1,0 +1,24 @@
+{
+  "n_loci": 381,
+  "n_constrained_TF_pos": 19,
+  "constrained_TF": {
+    "n": 19,
+    "dist_prec": 0.684,
+    "l2g_prec": 0.737,
+    "l2g_adv": 0.053
+  },
+  "other": {
+    "n": 362,
+    "dist_prec": 0.329,
+    "l2g_prec": 0.401,
+    "l2g_adv": 0.072
+  },
+  "distance_constrTF_vs_other_OR_p": [
+    4.424,
+    0.002444470698148895
+  ],
+  "l2g_constrTF_vs_other_OR_p": [
+    4.19,
+    0.00696676593747835
+  ]
+}

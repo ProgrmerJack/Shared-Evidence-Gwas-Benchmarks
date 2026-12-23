@@ -1,0 +1,14 @@
+{
+  "total_cell_types": 6,
+  "total_pairs": 14734,
+  "total_positive_pairs": 661,
+  "total_unique_genes": 415,
+  "total_distal_genes": 239,
+  "total_HI_distal_genes": 109,
+  "stouffer_z": 3.802061671265627,
+  "stouffer_p": 7.174849735824829e-05,
+  "fisher_p": 0.001420808191290779,
+  "cross_celltype_distal_genes_in_2plus": 11,
+  "rescued_genes_in_benchmark": 17,
+  "novel_heldout_genes": 95
+}

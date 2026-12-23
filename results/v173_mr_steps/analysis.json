@@ -1,0 +1,1072 @@
+{
+ "base (F77)": {
+  "all assays with a nomination": {
+   "assays": 311,
+   "encoding genes": 286,
+   "W pick": {
+    "est": 51.57342657342657,
+    "ci95": [
+     45.43791999768277,
+     57.24658994032395
+    ]
+   },
+   "W nearest": {
+    "est": 32.16783216783217,
+    "ci95": [
+     26.874949104234528,
+     37.87387999597302
+    ]
+   },
+   "difference": {
+    "est": 19.405594405594407,
+    "ci95": [
+     11.795557087773787,
+     26.7858533600356
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 174,
+    "nearest right": 93,
+    "protocol right": 36
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 192,
+   "encoding genes": 169,
+   "W pick": {
+    "est": 54.142011834319526,
+    "ci95": [
+     46.24252712012036,
+     61.68882541509123
+    ]
+   },
+   "W nearest": {
+    "est": 29.585798816568047,
+    "ci95": [
+     23.029829545454547,
+     36.36426767676767
+    ]
+   },
+   "difference": {
+    "est": 24.556213017751478,
+    "ci95": [
+     15.44943820224719,
+     33.881761695906434
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 109,
+    "nearest right": 62,
+    "protocol right": 20
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 54.399766899766895,
+   "ci95": [
+    48.85964078447069,
+    59.713254231052254
+   ],
+   "nominations": 399
+  }
+ },
+ "coloc": {
+  "all assays with a nomination": {
+   "assays": 169,
+   "encoding genes": 157,
+   "W pick": {
+    "est": 33.75796178343949,
+    "ci95": [
+     26.16269444016633,
+     41.059898297067164
+    ]
+   },
+   "W nearest": {
+    "est": 35.031847133757964,
+    "ci95": [
+     28.064342074727318,
+     42.07397304236199
+    ]
+   },
+   "difference": {
+    "est": -1.2738853503184728,
+    "ci95": [
+     -8.955952658582088,
+     6.148073238237162
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 71,
+    "nearest right": 22,
+    "protocol right": 25
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 100,
+   "encoding genes": 89,
+   "W pick": {
+    "est": 37.07865168539326,
+    "ci95": [
+     26.343378607809846,
+     46.951219512195124
+    ]
+   },
+   "W nearest": {
+    "est": 32.58426966292135,
+    "ci95": [
+     23.484461966604822,
+     41.74335571739336
+    ]
+   },
+   "difference": {
+    "est": 4.49438202247191,
+    "ci95": [
+     -6.164383561643831,
+     14.844277871621614
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 43,
+    "nearest right": 15,
+    "protocol right": 12
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 35.138004246284495,
+   "ci95": [
+    27.77777777777778,
+    42.06805223701343
+   ],
+   "nominations": 197
+  },
+  "against base at the assays both keep": {
+   "assays": 169,
+   "difference in W": {
+    "est": -0.6369426751592329,
+    "ci95": [
+     -2.189781021897808,
+     0.0
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 142,
+   "encoding genes": 133,
+   "W pick": {
+    "est": 71.05263157894737,
+    "ci95": [
+     62.809669421487605,
+     78.68250758341759
+    ]
+   },
+   "W nearest": {
+    "est": 29.69924812030075,
+    "ci95": [
+     22.794117647058822,
+     37.5
+    ]
+   },
+   "difference": {
+    "est": 41.35338345864662,
+    "ci95": [
+     28.999637681159427,
+     52.325921392628864
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 105,
+    "nearest right": 71,
+    "protocol right": 12
+   }
+  }
+ },
+ "coloc, rule of Storm 2021": {
+  "all assays with a nomination": {
+   "assays": 172,
+   "encoding genes": 160,
+   "W pick": {
+    "est": 34.375,
+    "ci95": [
+     26.724137931034484,
+     41.717791411042946
+    ]
+   },
+   "W nearest": {
+    "est": 34.375,
+    "ci95": [
+     27.585472178683386,
+     41.369304187192114
+    ]
+   },
+   "difference": {
+    "est": 0.0,
+    "ci95": [
+     -7.716162854030499,
+     7.441152597402587
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 74,
+    "nearest right": 24,
+    "protocol right": 25
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 103,
+   "encoding genes": 92,
+   "W pick": {
+    "est": 38.04347826086956,
+    "ci95": [
+     27.36780427631579,
+     47.82608695652174
+    ]
+   },
+   "W nearest": {
+    "est": 31.52173913043478,
+    "ci95": [
+     22.839170692431562,
+     40.34090909090909
+    ]
+   },
+   "difference": {
+    "est": 6.521739130434781,
+    "ci95": [
+     -4.347826086956523,
+     16.875
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 45,
+    "nearest right": 17,
+    "protocol right": 12
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 35.9375,
+   "ci95": [
+    28.554778554778554,
+    42.828312191684276
+   ],
+   "nominations": 204
+  },
+  "against base at the assays both keep": {
+   "assays": 172,
+   "difference in W": {
+    "est": -0.625,
+    "ci95": [
+     -2.150731028080759,
+     0.0
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 139,
+   "encoding genes": 130,
+   "W pick": {
+    "est": 71.15384615384616,
+    "ci95": [
+     62.94642857142857,
+     78.83420543487817
+    ]
+   },
+   "W nearest": {
+    "est": 30.384615384615383,
+    "ci95": [
+     23.381294964028775,
+     38.333333333333336
+    ]
+   },
+   "difference": {
+    "est": 40.769230769230774,
+    "ci95": [
+     28.274984035759896,
+     52.08364520958084
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 103,
+    "nearest right": 69,
+    "protocol right": 12
+   }
+  }
+ },
+ "druggable": {
+  "all assays with a nomination": {
+   "assays": 161,
+   "encoding genes": 144,
+   "W pick": {
+    "est": 39.93055555555556,
+    "ci95": [
+     31.85483870967742,
+     48.10185917721518
+    ]
+   },
+   "W nearest": {
+    "est": 29.86111111111111,
+    "ci95": [
+     23.026315789473685,
+     37.0132348567463
+    ]
+   },
+   "difference": {
+    "est": 10.069444444444446,
+    "ci95": [
+     0.8967569063553545,
+     19.428215155488925
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 78,
+    "nearest right": 37,
+    "protocol right": 23
+   }
+  },
+  "against the nearest druggable gene": {
+   "assays": 160,
+   "encoding genes": 143,
+   "W pick": {
+    "est": 39.51048951048951,
+    "ci95": [
+     31.410123966942148,
+     47.693181818181806
+    ]
+   },
+   "W nearest": {
+    "est": 24.825174825174827,
+    "ci95": [
+     18.181818181818183,
+     31.456953642384107
+    ]
+   },
+   "difference": {
+    "est": 14.685314685314687,
+    "ci95": [
+     7.20711177278974,
+     22.46410051854806
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 62,
+    "nearest right": 32,
+    "protocol right": 10
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 142,
+   "encoding genes": 127,
+   "W pick": {
+    "est": 31.88976377952756,
+    "ci95": [
+     23.89697748568454,
+     40.16410956984728
+    ]
+   },
+   "W nearest": {
+    "est": 26.771653543307085,
+    "ci95": [
+     19.53125,
+     34.246710171502535
+    ]
+   },
+   "difference": {
+    "est": 5.118110236220474,
+    "ci95": [
+     -4.1286128164447815,
+     14.876033057851238
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 61,
+    "nearest right": 27,
+    "protocol right": 23
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 40.97222222222222,
+   "ci95": [
+    33.21161074191088,
+    48.795539300057364
+   ],
+   "nominations": 173
+  },
+  "against base at the assays both keep": {
+   "assays": 144,
+   "difference in W": {
+    "est": -2.3076923076923137,
+    "ci95": [
+     -5.072463768115938,
+     0.0
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 167,
+   "encoding genes": 160,
+   "W pick": {
+    "est": 61.875,
+    "ci95": [
+     54.44409282700422,
+     68.9873417721519
+    ]
+   },
+   "W nearest": {
+    "est": 35.3125,
+    "ci95": [
+     27.987036548357302,
+     43.05555555555556
+    ]
+   },
+   "difference": {
+    "est": 26.5625,
+    "ci95": [
+     16.858533907952516,
+     36.198374155405396
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 112,
+    "nearest right": 60,
+    "protocol right": 16
+   }
+  }
+ },
+ "druggable and coloc": {
+  "all assays with a nomination": {
+   "assays": 79,
+   "encoding genes": 72,
+   "W pick": {
+    "est": 20.833333333333332,
+    "ci95": [
+     12.30701754385965,
+     30.161340852130287
+    ]
+   },
+   "W nearest": {
+    "est": 27.77777777777778,
+    "ci95": [
+     18.33274647887324,
+     37.5
+    ]
+   },
+   "difference": {
+    "est": -6.944444444444446,
+    "ci95": [
+     -16.88333625833626,
+     3.572722567287767
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 24,
+    "nearest right": 6,
+    "protocol right": 12
+   }
+  },
+  "against the nearest druggable gene": {
+   "assays": 78,
+   "encoding genes": 71,
+   "W pick": {
+    "est": 19.718309859154928,
+    "ci95": [
+     11.428571428571429,
+     29.032258064516128
+    ]
+   },
+   "W nearest": {
+    "est": 19.014084507042252,
+    "ci95": [
+     10.447761194029852,
+     27.859243697478963
+    ]
+   },
+   "difference": {
+    "est": 0.704225352112676,
+    "ci95": [
+     -8.141270392224921,
+     10.447761194029852
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 15,
+    "nearest right": 7,
+    "protocol right": 6
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 75,
+   "encoding genes": 68,
+   "W pick": {
+    "est": 16.176470588235293,
+    "ci95": [
+     8.330882352941178,
+     25.0
+    ]
+   },
+   "W nearest": {
+    "est": 25.0,
+    "ci95": [
+     15.625,
+     34.61538461538461
+    ]
+   },
+   "difference": {
+    "est": -8.823529411764707,
+    "ci95": [
+     -18.75,
+     1.639344262295083
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 21,
+    "nearest right": 5,
+    "protocol right": 12
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 20.833333333333332,
+   "ci95": [
+    12.5,
+    30.0
+   ],
+   "nominations": 83
+  },
+  "against base at the assays both keep": {
+   "assays": 79,
+   "difference in W": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 232,
+   "encoding genes": 219,
+   "W pick": {
+    "est": 60.95890410958904,
+    "ci95": [
+     54.00893215576074,
+     67.16749035418563
+    ]
+   },
+   "W nearest": {
+    "est": 34.018264840182646,
+    "ci95": [
+     27.864171281645568,
+     40.59704701834861
+    ]
+   },
+   "difference": {
+    "est": 26.940639269406397,
+    "ci95": [
+     17.535240510253793,
+     35.48954951298702
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 153,
+    "nearest right": 87,
+    "protocol right": 24
+   }
+  }
+ },
+ "replicated": {
+  "all assays with a nomination": {
+   "assays": 257,
+   "encoding genes": 238,
+   "W pick": {
+    "est": 50.21008403361345,
+    "ci95": [
+     43.42091726229153,
+     56.65430925221799
+    ]
+   },
+   "W nearest": {
+    "est": 33.8235294117647,
+    "ci95": [
+     28.09710273948454,
+     39.876213943467214
+    ]
+   },
+   "difference": {
+    "est": 16.386554621848745,
+    "ci95": [
+     8.071726810493983,
+     24.553571428571423
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 138,
+    "nearest right": 69,
+    "protocol right": 28
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 154,
+   "encoding genes": 137,
+   "W pick": {
+    "est": 55.10948905109489,
+    "ci95": [
+     46.53819444444444,
+     63.35631199811053
+    ]
+   },
+   "W nearest": {
+    "est": 32.481751824817515,
+    "ci95": [
+     25.35175580510088,
+     40.151825633383005
+    ]
+   },
+   "difference": {
+    "est": 22.627737226277375,
+    "ci95": [
+     12.32338475296222,
+     33.19768563162968
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 86,
+    "nearest right": 46,
+    "protocol right": 14
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 52.78711484593837,
+   "ci95": [
+    46.54937056737588,
+    58.807080200501254
+   ],
+   "nominations": 312
+  },
+  "against base at the assays both keep": {
+   "assays": 257,
+   "difference in W": {
+    "est": 0.42016806722689637,
+    "ci95": [
+     -0.8475477821853651,
+     1.9417475728155367
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 54,
+   "encoding genes": 52,
+   "W pick": {
+    "est": 60.57692307692308,
+    "ci95": [
+     45.19230769230769,
+     75.0
+    ]
+   },
+   "W nearest": {
+    "est": 26.923076923076923,
+    "ci95": [
+     12.962962962962964,
+     40.54054054054054
+    ]
+   },
+   "difference": {
+    "est": 33.65384615384616,
+    "ci95": [
+     13.887820512820516,
+     53.39031201848998
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 36,
+    "nearest right": 24,
+    "protocol right": 7
+   }
+  }
+ },
+ "replicated, not colocalising": {
+  "all assays with a nomination": {
+   "assays": 135,
+   "encoding genes": 128,
+   "W pick": {
+    "est": 72.265625,
+    "ci95": [
+     64.51582122629894,
+     79.3656015037594
+    ]
+   },
+   "W nearest": {
+    "est": 35.9375,
+    "ci95": [
+     28.515544292355372,
+     44.074074074074076
+    ]
+   },
+   "difference": {
+    "est": 36.328125,
+    "ci95": [
+     25.38692733616505,
+     46.34168595335588
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 94,
+    "nearest right": 58,
+    "protocol right": 7
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 85,
+   "encoding genes": 79,
+   "W pick": {
+    "est": 71.51898734177215,
+    "ci95": [
+     61.666666666666664,
+     80.51965140123035
+    ]
+   },
+   "W nearest": {
+    "est": 32.91139240506329,
+    "ci95": [
+     23.68421052631579,
+     43.38235294117647
+    ]
+   },
+   "difference": {
+    "est": 38.60759493670886,
+    "ci95": [
+     25.0,
+     51.07556100981766
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 58,
+    "nearest right": 38,
+    "protocol right": 4
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 73.69791666666666,
+   "ci95": [
+    66.249912464986,
+    80.46493025596779
+   ],
+   "nominations": 159
+  },
+  "against base at the assays both keep": {
+   "assays": 135,
+   "difference in W": {
+    "est": 5.46875,
+    "ci95": [
+     0.7692307692307733,
+     10.852713178294579
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 176,
+   "encoding genes": 163,
+   "W pick": {
+    "est": 39.263803680981596,
+    "ci95": [
+     31.874357876712327,
+     46.28624188311687
+    ]
+   },
+   "W nearest": {
+    "est": 30.061349693251532,
+    "ci95": [
+     23.261876632259668,
+     36.93208960625361
+    ]
+   },
+   "difference": {
+    "est": 9.202453987730063,
+    "ci95": [
+     1.1955976315525325,
+     17.080745341614904
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 82,
+    "nearest right": 37,
+    "protocol right": 24
+   }
+  }
+ },
+ "coloc and replicated": {
+  "all assays with a nomination": {
+   "assays": 136,
+   "encoding genes": 127,
+   "W pick": {
+    "est": 31.496062992125985,
+    "ci95": [
+     23.468859957776214,
+     39.516129032258064
+    ]
+   },
+   "W nearest": {
+    "est": 36.22047244094488,
+    "ci95": [
+     28.123629385964914,
+     44.6565811902468
+    ]
+   },
+   "difference": {
+    "est": -4.724409448818896,
+    "ci95": [
+     -13.525260456565038,
+     4.198553467188401
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 56,
+    "nearest right": 15,
+    "protocol right": 22
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 75,
+   "encoding genes": 67,
+   "W pick": {
+    "est": 37.3134328358209,
+    "ci95": [
+     25.396825396825395,
+     49.2962569940189
+    ]
+   },
+   "W nearest": {
+    "est": 35.82089552238806,
+    "ci95": [
+     24.65753424657534,
+     47.94589966679007
+    ]
+   },
+   "difference": {
+    "est": 1.492537313432841,
+    "ci95": [
+     -11.688311688311693,
+     14.707087753134028
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 33,
+    "nearest right": 10,
+    "protocol right": 10
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 32.93963254593176,
+   "ci95": [
+    25.0,
+    40.816611879651184
+   ],
+   "nominations": 153
+  },
+  "against base at the assays both keep": {
+   "assays": 136,
+   "difference in W": {
+    "est": -0.7874015748031482,
+    "ci95": [
+     -2.7027027027027017,
+     0.0
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 175,
+   "encoding genes": 164,
+   "W pick": {
+    "est": 66.46341463414635,
+    "ci95": [
+     58.218376992710084,
+     74.09665447504302
+    ]
+   },
+   "W nearest": {
+    "est": 30.79268292682927,
+    "ci95": [
+     23.48910431684481,
+     38.43602825745682
+    ]
+   },
+   "difference": {
+    "est": 35.670731707317074,
+    "ci95": [
+     24.64119249394673,
+     45.95410684318479
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 119,
+    "nearest right": 78,
+    "protocol right": 15
+   }
+  }
+ },
+ "all steps": {
+  "all assays with a nomination": {
+   "assays": 62,
+   "encoding genes": 55,
+   "W pick": {
+    "est": 23.636363636363637,
+    "ci95": [
+     13.043478260869565,
+     35.84905660377358
+    ]
+   },
+   "W nearest": {
+    "est": 30.90909090909091,
+    "ci95": [
+     19.148936170212767,
+     43.22156127770533
+    ]
+   },
+   "difference": {
+    "est": -7.272727272727273,
+    "ci95": [
+     -19.492518538135595,
+     5.883599202392804
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 21,
+    "nearest right": 5,
+    "protocol right": 10
+   }
+  },
+  "against the nearest druggable gene": {
+   "assays": 62,
+   "encoding genes": 55,
+   "W pick": {
+    "est": 23.636363636363637,
+    "ci95": [
+     13.043478260869565,
+     35.84905660377358
+    ]
+   },
+   "W nearest": {
+    "est": 22.727272727272727,
+    "ci95": [
+     11.939410092395168,
+     34.44540229885056
+    ]
+   },
+   "difference": {
+    "est": 0.9090909090909101,
+    "ci95": [
+     -10.228001165501166,
+     13.561248073959911
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 15,
+    "nearest right": 7,
+    "protocol right": 6
+   }
+  },
+  "encoding gene is druggable": {
+   "assays": 59,
+   "encoding genes": 52,
+   "W pick": {
+    "est": 19.23076923076923,
+    "ci95": [
+     9.090909090909092,
+     30.76923076923077
+    ]
+   },
+   "W nearest": {
+    "est": 26.923076923076923,
+    "ci95": [
+     15.322169190256748,
+     39.361702127659576
+    ]
+   },
+   "difference": {
+    "est": -7.692307692307693,
+    "ci95": [
+     -20.653110944527736,
+     6.25
+    ]
+   },
+   "word": "not distinguishable from the nearest gene",
+   "picks differ": {
+    "assays": 19,
+    "nearest right": 5,
+    "protocol right": 10
+   }
+  },
+  "share of nominations that are not the encoding gene": {
+   "est": 23.636363636363637,
+   "ci95": [
+    13.043478260869565,
+    35.84905660377358
+   ],
+   "nominations": 62
+  },
+  "against base at the assays both keep": {
+   "assays": 62,
+   "difference in W": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "base at the assays this step drops": {
+   "assays": 249,
+   "encoding genes": 234,
+   "W pick": {
+    "est": 57.69230769230769,
+    "ci95": [
+     50.79357236965932,
+     64.20292480015628
+    ]
+   },
+   "W nearest": {
+    "est": 33.11965811965812,
+    "ci95": [
+     27.082855504587155,
+     39.56709239840281
+    ]
+   },
+   "difference": {
+    "est": 24.572649572649574,
+    "ci95": [
+     15.596098131708946,
+     33.0235672757475
+    ]
+   },
+   "word": "wrong more often than the nearest gene",
+   "picks differ": {
+    "assays": 156,
+    "nearest right": 88,
+    "protocol right": 26
+   }
+  }
+ },
+ "gate: base equals F77": true
+}

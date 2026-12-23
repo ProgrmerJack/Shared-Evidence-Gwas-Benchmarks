@@ -1,0 +1,639 @@
+{
+  "pipeline": "v56_zeroshot_finngen_to_e2g",
+  "training": {
+    "source_tsv": "C:\\Users\\Jack0\\Flames-Analysis\\results\\benchmark\\tables\\benchmark_scored.tsv",
+    "n_rows": 2394,
+    "n_positive": 576,
+    "n_negative": 1818,
+    "features": [
+      "PoPS_Score",
+      "MAGMA_Z",
+      "XGB_score_mean",
+      "distance_score"
+    ],
+    "hyperparameters": {
+      "n_estimators": 50,
+      "max_depth": 3,
+      "learning_rate": 0.1,
+      "random_state": 42
+    },
+    "feature_importances": {
+      "PoPS_Score": 0.27139636874198914,
+      "MAGMA_Z": 0.25165680050849915,
+      "XGB_score_mean": 0.2624398469924927,
+      "distance_score": 0.21450699865818024
+    }
+  },
+  "e2g": {
+    "source_tsv": "C:\\Users\\Jack0\\New-Bio-analysis\\data\\external\\E2G_benchmarking\\resources\\UKBiobank.ABCGene.anyabc.tsv",
+    "n_rows": 14016,
+    "n_loci": 569,
+    "n_traits": 31,
+    "feature_availability": {
+      "distance_score_nonzero": 14016,
+      "PoPS_Score_nonzero": 13363,
+      "XGB_score_mean_nonzero_MaxABC": 1522,
+      "MAGMA_Z_imputed_to_zero_for_all_rows": 14016,
+      "n_rows": 14016
+    },
+    "feature_translation_decisions": {
+      "distance_score": "1/PromoterDistanceToBestSNP, per-locus max-norm (canonical)",
+      "XGB_score_mean": "substituted with MaxABC (closest per-gene ABC summary available zero-shot)",
+      "PoPS_Score": "POPS.Score (same feature, trait-matched)",
+      "MAGMA_Z": "imputed to 0 (per-trait MAGMA outputs not archived locally; download disallowed)"
+    },
+    "missing_data_policy": "NaN \u2192 0 after translation (canonical)"
+  },
+  "primary_subset": {
+    "definition": "Hematology (RBC/WBC/PLT/Hb/Hct/MCV/MCH/Lym/Mono/Neutro/Eosino/Baso/HbA1c etc.) + Lipids (LDL/HDL/TC/TG/ApoA/ApoB). Subset of the 31 E2G traits.",
+    "traits_available_in_E2G": [
+      "ApoA",
+      "ApoB",
+      "Eosino",
+      "HDLC",
+      "Hb",
+      "HbA1c",
+      "Lym",
+      "MCH",
+      "MCHC",
+      "MCV",
+      "Mono",
+      "Neutro",
+      "Plt",
+      "RBC",
+      "TC",
+      "TG"
+    ],
+    "fallback_used": false
+  },
+  "primary_metrics": {
+    "label": "primary_hematology_lipids",
+    "n_loci": 271,
+    "ensemble_precision": 0.3800738007380074,
+    "distance_precision": 0.5129151291512916,
+    "delta_precision": -0.13284132841328417,
+    "bootstrap": {
+      "delta_point": -0.13284132841328417,
+      "ci_low": -0.18450184501845018,
+      "ci_high": -0.08118081180811809,
+      "boot_p_twosided": 0.0,
+      "n_loci": 271,
+      "n_boot": 10000
+    },
+    "mcnemar": {
+      "a_only": 10,
+      "b_only": 46,
+      "n_discordant": 56,
+      "p_twosided": 1.2454514146109652e-06
+    },
+    "per_trait_wilcoxon": {
+      "stat": 3.0,
+      "p_twosided": 0.001882296697607232,
+      "n_traits_total": 16,
+      "n_traits_evaluable": 14,
+      "n_traits_ensemble_wins": 1,
+      "frac_ensemble_wins": 0.07142857142857142
+    },
+    "per_trait": [
+      {
+        "trait": "ApoA",
+        "n": 18,
+        "ensemble_prec": 0.6666666666666666,
+        "distance_prec": 0.7777777777777778,
+        "delta": -0.11111111111111116
+      },
+      {
+        "trait": "ApoB",
+        "n": 9,
+        "ensemble_prec": 0.4444444444444444,
+        "distance_prec": 0.6666666666666666,
+        "delta": -0.2222222222222222
+      },
+      {
+        "trait": "Eosino",
+        "n": 26,
+        "ensemble_prec": 0.46153846153846156,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.07692307692307687
+      },
+      {
+        "trait": "HDLC",
+        "n": 20,
+        "ensemble_prec": 0.45,
+        "distance_prec": 0.6,
+        "delta": -0.14999999999999997
+      },
+      {
+        "trait": "Hb",
+        "n": 7,
+        "ensemble_prec": 0.2857142857142857,
+        "distance_prec": 0.5714285714285714,
+        "delta": -0.2857142857142857
+      },
+      {
+        "trait": "HbA1c",
+        "n": 41,
+        "ensemble_prec": 0.4634146341463415,
+        "distance_prec": 0.5365853658536586,
+        "delta": -0.07317073170731708
+      },
+      {
+        "trait": "Lym",
+        "n": 11,
+        "ensemble_prec": 0.2727272727272727,
+        "distance_prec": 0.6363636363636364,
+        "delta": -0.36363636363636365
+      },
+      {
+        "trait": "MCH",
+        "n": 15,
+        "ensemble_prec": 0.06666666666666667,
+        "distance_prec": 0.26666666666666666,
+        "delta": -0.2
+      },
+      {
+        "trait": "MCHC",
+        "n": 9,
+        "ensemble_prec": 0.2222222222222222,
+        "distance_prec": 0.4444444444444444,
+        "delta": -0.2222222222222222
+      },
+      {
+        "trait": "MCV",
+        "n": 13,
+        "ensemble_prec": 0.07692307692307693,
+        "distance_prec": 0.46153846153846156,
+        "delta": -0.38461538461538464
+      },
+      {
+        "trait": "Mono",
+        "n": 18,
+        "ensemble_prec": 0.5,
+        "distance_prec": 0.3888888888888889,
+        "delta": 0.1111111111111111
+      },
+      {
+        "trait": "Neutro",
+        "n": 13,
+        "ensemble_prec": 0.38461538461538464,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.1538461538461538
+      },
+      {
+        "trait": "Plt",
+        "n": 34,
+        "ensemble_prec": 0.29411764705882354,
+        "distance_prec": 0.47058823529411764,
+        "delta": -0.1764705882352941
+      },
+      {
+        "trait": "RBC",
+        "n": 11,
+        "ensemble_prec": 0.18181818181818182,
+        "distance_prec": 0.36363636363636365,
+        "delta": -0.18181818181818182
+      },
+      {
+        "trait": "TC",
+        "n": 10,
+        "ensemble_prec": 0.6,
+        "distance_prec": 0.6,
+        "delta": 0.0
+      },
+      {
+        "trait": "TG",
+        "n": 16,
+        "ensemble_prec": 0.375,
+        "distance_prec": 0.375,
+        "delta": 0.0
+      }
+    ]
+  },
+  "secondary_metrics_all_31": {
+    "label": "secondary_all_31_traits",
+    "n_loci": 569,
+    "ensemble_precision": 0.3936731107205624,
+    "distance_precision": 0.5043936731107206,
+    "delta_precision": -0.1107205623901582,
+    "bootstrap": {
+      "delta_point": -0.1107205623901582,
+      "ci_low": -0.14586994727592262,
+      "ci_high": -0.07557117750439368,
+      "boot_p_twosided": 0.0,
+      "n_loci": 569,
+      "n_boot": 10000
+    },
+    "mcnemar": {
+      "a_only": 22,
+      "b_only": 85,
+      "n_discordant": 107,
+      "p_twosided": 6.375481651166934e-10
+    },
+    "per_trait_wilcoxon": {
+      "stat": 37.0,
+      "p_twosided": 0.0007324827096606897,
+      "n_traits_total": 31,
+      "n_traits_evaluable": 25,
+      "n_traits_ensemble_wins": 3,
+      "frac_ensemble_wins": 0.12
+    },
+    "per_trait": [
+      {
+        "trait": "AG",
+        "n": 12,
+        "ensemble_prec": 0.08333333333333333,
+        "distance_prec": 0.4166666666666667,
+        "delta": -0.33333333333333337
+      },
+      {
+        "trait": "ALP",
+        "n": 29,
+        "ensemble_prec": 0.4827586206896552,
+        "distance_prec": 0.5172413793103449,
+        "delta": -0.03448275862068967
+      },
+      {
+        "trait": "AST",
+        "n": 11,
+        "ensemble_prec": 0.5454545454545454,
+        "distance_prec": 0.36363636363636365,
+        "delta": 0.18181818181818177
+      },
+      {
+        "trait": "Alb",
+        "n": 6,
+        "ensemble_prec": 0.3333333333333333,
+        "distance_prec": 0.5,
+        "delta": -0.16666666666666669
+      },
+      {
+        "trait": "ApoA",
+        "n": 18,
+        "ensemble_prec": 0.6666666666666666,
+        "distance_prec": 0.7777777777777778,
+        "delta": -0.11111111111111116
+      },
+      {
+        "trait": "ApoB",
+        "n": 9,
+        "ensemble_prec": 0.4444444444444444,
+        "distance_prec": 0.6666666666666666,
+        "delta": -0.2222222222222222
+      },
+      {
+        "trait": "CRP",
+        "n": 17,
+        "ensemble_prec": 0.6470588235294118,
+        "distance_prec": 0.7647058823529411,
+        "delta": -0.11764705882352933
+      },
+      {
+        "trait": "Ca",
+        "n": 16,
+        "ensemble_prec": 0.4375,
+        "distance_prec": 0.4375,
+        "delta": 0.0
+      },
+      {
+        "trait": "Eosino",
+        "n": 26,
+        "ensemble_prec": 0.46153846153846156,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.07692307692307687
+      },
+      {
+        "trait": "FEV1FVC",
+        "n": 10,
+        "ensemble_prec": 0.5,
+        "distance_prec": 0.6,
+        "delta": -0.09999999999999998
+      },
+      {
+        "trait": "GGT",
+        "n": 28,
+        "ensemble_prec": 0.35714285714285715,
+        "distance_prec": 0.4642857142857143,
+        "delta": -0.10714285714285715
+      },
+      {
+        "trait": "HDLC",
+        "n": 20,
+        "ensemble_prec": 0.45,
+        "distance_prec": 0.6,
+        "delta": -0.14999999999999997
+      },
+      {
+        "trait": "Hb",
+        "n": 7,
+        "ensemble_prec": 0.2857142857142857,
+        "distance_prec": 0.5714285714285714,
+        "delta": -0.2857142857142857
+      },
+      {
+        "trait": "HbA1c",
+        "n": 41,
+        "ensemble_prec": 0.4634146341463415,
+        "distance_prec": 0.5365853658536586,
+        "delta": -0.07317073170731708
+      },
+      {
+        "trait": "Height",
+        "n": 72,
+        "ensemble_prec": 0.3333333333333333,
+        "distance_prec": 0.4861111111111111,
+        "delta": -0.1527777777777778
+      },
+      {
+        "trait": "IGF1",
+        "n": 17,
+        "ensemble_prec": 0.17647058823529413,
+        "distance_prec": 0.4117647058823529,
+        "delta": -0.2352941176470588
+      },
+      {
+        "trait": "Lym",
+        "n": 11,
+        "ensemble_prec": 0.2727272727272727,
+        "distance_prec": 0.6363636363636364,
+        "delta": -0.36363636363636365
+      },
+      {
+        "trait": "MCH",
+        "n": 15,
+        "ensemble_prec": 0.06666666666666667,
+        "distance_prec": 0.26666666666666666,
+        "delta": -0.2
+      },
+      {
+        "trait": "MCHC",
+        "n": 9,
+        "ensemble_prec": 0.2222222222222222,
+        "distance_prec": 0.4444444444444444,
+        "delta": -0.2222222222222222
+      },
+      {
+        "trait": "MCV",
+        "n": 13,
+        "ensemble_prec": 0.07692307692307693,
+        "distance_prec": 0.46153846153846156,
+        "delta": -0.38461538461538464
+      },
+      {
+        "trait": "Mono",
+        "n": 18,
+        "ensemble_prec": 0.5,
+        "distance_prec": 0.3888888888888889,
+        "delta": 0.1111111111111111
+      },
+      {
+        "trait": "Neutro",
+        "n": 13,
+        "ensemble_prec": 0.38461538461538464,
+        "distance_prec": 0.5384615384615384,
+        "delta": -0.1538461538461538
+      },
+      {
+        "trait": "Plt",
+        "n": 34,
+        "ensemble_prec": 0.29411764705882354,
+        "distance_prec": 0.47058823529411764,
+        "delta": -0.1764705882352941
+      },
+      {
+        "trait": "RBC",
+        "n": 11,
+        "ensemble_prec": 0.18181818181818182,
+        "distance_prec": 0.36363636363636365,
+        "delta": -0.18181818181818182
+      },
+      {
+        "trait": "SHBG",
+        "n": 22,
+        "ensemble_prec": 0.5454545454545454,
+        "distance_prec": 0.5454545454545454,
+        "delta": 0.0
+      },
+      {
+        "trait": "TC",
+        "n": 10,
+        "ensemble_prec": 0.6,
+        "distance_prec": 0.6,
+        "delta": 0.0
+      },
+      {
+        "trait": "TG",
+        "n": 16,
+        "ensemble_prec": 0.375,
+        "distance_prec": 0.375,
+        "delta": 0.0
+      },
+      {
+        "trait": "TP",
+        "n": 11,
+        "ensemble_prec": 0.0,
+        "distance_prec": 0.0,
+        "delta": 0.0
+      },
+      {
+        "trait": "UA",
+        "n": 13,
+        "ensemble_prec": 0.38461538461538464,
+        "distance_prec": 0.7692307692307693,
+        "delta": -0.38461538461538464
+      },
+      {
+        "trait": "eBMD",
+        "n": 20,
+        "ensemble_prec": 0.6,
+        "distance_prec": 0.6,
+        "delta": 0.0
+      },
+      {
+        "trait": "eGFRcys",
+        "n": 14,
+        "ensemble_prec": 0.6428571428571429,
+        "distance_prec": 0.42857142857142855,
+        "delta": 0.21428571428571436
+      }
+    ]
+  },
+  "gene_collapsed_primary": {
+    "n_unique_genes": 102,
+    "ensemble_gene_mean": 0.389095789831084,
+    "distance_gene_mean": 0.498502886002886,
+    "delta_gene_mean": -0.109407096171802,
+    "wilcoxon_stat": 112.0,
+    "wilcoxon_p": 0.0014635011679661983,
+    "sign_matches_primary": false
+  },
+  "acceptance_criteria": {
+    "AC1_paired_bootstrap_8pp_CI_excludes_0": {
+      "pass": false,
+      "delta_point": -0.13284132841328417,
+      "ci_low": -0.18450184501845018,
+      "ci_high": -0.08118081180811809,
+      "threshold_point_ge": 0.08
+    },
+    "AC2_mcnemar_p_lt_0p05": {
+      "pass": true,
+      "p_twosided": 1.2454514146109652e-06,
+      "discordant_pairs": {
+        "a_only": 10,
+        "b_only": 46,
+        "n_discordant": 56,
+        "p_twosided": 1.2454514146109652e-06
+      }
+    },
+    "AC3_wilcoxon_per_trait_p_lt_0p05_and_win_frac_gt_0p60": {
+      "pass": false,
+      "p_twosided": 0.001882296697607232,
+      "frac_ensemble_wins": 0.07142857142857142,
+      "n_ensemble_wins": 1,
+      "n_evaluable_traits": 14
+    },
+    "AC4_gene_collapsed_delta_not_reversed": {
+      "pass": false,
+      "delta_gene_mean": -0.109407096171802,
+      "n_unique_genes": 102
+    },
+    "OVERALL_PASS": false
+  },
+  "diagnostics": {
+    "D1_training_self_check": {
+      "n_loci": 381,
+      "ensemble_precision_on_training": 0.6430446194225722,
+      "distance_precision_on_training": 0.3464566929133858,
+      "delta_on_training": 0.29658792650918636,
+      "note": "Model fit on this set; near-perfect ensemble = correct fit, not independent performance. Positive \u0394 confirms the model is not internally broken."
+    },
+    "D2_feature_availability": {
+      "n_rows_E2G": 14016,
+      "PoPS_Score_nonzero_pct": 95.34103881278538,
+      "MaxABC_nonzero_pct": 10.859018264840183,
+      "MAGMA_Z_nonzero_pct": 0.0,
+      "distance_score_defined_pct": 100.0
+    },
+    "D3_distribution_shift": {
+      "PoPS_Score": {
+        "train_pos_mean": 0.08998965055428851,
+        "train_pos_median": 0.0,
+        "train_neg_mean": 0.07671390690066197,
+        "train_neg_median": 0.0,
+        "e2g_mean": 0.08054512797833376,
+        "e2g_median": 0.0,
+        "e2g_max": 15.6119475207326
+      },
+      "MAGMA_Z": {
+        "train_pos_mean": 0.6189808193204365,
+        "train_pos_median": 0.0,
+        "train_neg_mean": 0.6101681005946705,
+        "train_neg_median": 0.0,
+        "e2g_mean": 0.0,
+        "e2g_median": 0.0,
+        "e2g_max": 0.0
+      },
+      "XGB_score_mean": {
+        "train_pos_mean": 0.04308935627083333,
+        "train_pos_median": 0.038647186,
+        "train_neg_mean": 0.03733687344829483,
+        "train_neg_median": 0.03342043,
+        "e2g_mean": 0.005327916167237443,
+        "e2g_median": 0.0,
+        "e2g_max": 0.684337
+      },
+      "distance_score": {
+        "train_pos_mean": 0.21020449135076655,
+        "train_pos_median": 0.059622012438194,
+        "train_neg_mean": 0.1344977236190669,
+        "train_neg_median": 0.0391302161898638,
+        "e2g_mean": 0.11974275321656386,
+        "e2g_median": 0.030137142335454822,
+        "e2g_max": 1.0
+      }
+    },
+    "D4_three_feature_ablation_no_MAGMA": {
+      "features_used": [
+        "PoPS_Score",
+        "XGB_score_mean",
+        "distance_score"
+      ],
+      "primary": {
+        "n_loci": 271,
+        "method_precision": 0.4059040590405904,
+        "distance_precision": 0.5129151291512916,
+        "delta_pp": -10.701107011070116,
+        "bootstrap_ci_pp": [
+          -16.23616236162362,
+          -5.5350553505535025
+        ],
+        "mcnemar_p": 0.00020372185740785698
+      },
+      "feature_importances": {
+        "PoPS_Score": 0.3560253083705902,
+        "XGB_score_mean": 0.3734976053237915,
+        "distance_score": 0.2704771161079407
+      },
+      "note": "If \u0394 still negative here, MAGMA imputation is NOT the cause of transfer failure (i.e. failure is substantive)."
+    },
+    "D5_PoPS_only_rank": {
+      "primary": {
+        "n_loci": 271,
+        "method_precision": 0.4317343173431734,
+        "distance_precision": 0.5129151291512916,
+        "delta_pp": -8.118081180811815,
+        "bootstrap_ci_pp": [
+          -15.867158671586711,
+          -0.7380073800738018
+        ],
+        "mcnemar_p": 0.04476209415697338
+      },
+      "note": "Ranks candidates by trait-matched PoPS alone."
+    },
+    "D6_mono_feature_zero_shot": {
+      "PoPS_Score": {
+        "n_loci": 271,
+        "method_precision": 0.14022140221402213,
+        "distance_precision": 0.5129151291512916,
+        "delta_pp": -37.26937269372694,
+        "bootstrap_ci_pp": [
+          -45.01845018450184,
+          -29.88929889298893
+        ],
+        "mcnemar_p": 1.893231239957207e-19
+      },
+      "MAGMA_Z": {
+        "n_loci": 271,
+        "method_precision": 0.07380073800738007,
+        "distance_precision": 0.5129151291512916,
+        "delta_pp": -43.91143911439115,
+        "bootstrap_ci_pp": [
+          -50.55350553505535,
+          -37.269372693726936
+        ],
+        "mcnemar_p": 1.6549161494073387e-27
+      },
+      "XGB_score_mean": {
+        "n_loci": 271,
+        "method_precision": 0.13653136531365315,
+        "distance_precision": 0.5129151291512916,
+        "delta_pp": -37.63837638376384,
+        "bootstrap_ci_pp": [
+          -44.64944649446495,
+          -30.627306273062725
+        ],
+        "mcnemar_p": 1.3995215560223333e-21
+      },
+      "distance_score": {
+        "n_loci": 271,
+        "method_precision": 0.5202952029520295,
+        "distance_precision": 0.5129151291512916,
+        "delta_pp": 0.7380073800737907,
+        "bootstrap_ci_pp": [
+          -2.2140221402214055,
+          3.6900369003690034
+        ],
+        "mcnemar_p": 0.803619384765625
+      }
+    }
+  }
+}

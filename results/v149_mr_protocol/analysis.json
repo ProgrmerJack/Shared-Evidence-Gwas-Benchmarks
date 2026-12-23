@@ -1,0 +1,892 @@
+{
+ "registration": "Amendment 57",
+ "m_genomewide": 15693,
+ "bootstrap": "5,000 draws of gene clusters (blocks of leads within 1 Mb, joined by shared encoding genes); every encoding gene weight 1 within a set",
+ "PRIMARY": {
+  "pairs": 399,
+  "assays": 311,
+  "encoding_genes": 286,
+  "clusters": 178,
+  "W_nom (P1)": {
+   "est": 54.399766899766895,
+   "ci95": [
+    48.85964078447069,
+    59.713254231052254
+   ]
+  },
+  "W_near, index signal of the same assays": {
+   "est": 32.16783216783217,
+   "ci95": [
+    26.874949104234528,
+    37.87387999597302
+   ]
+  },
+  "W_near, all signals of the same assays": {
+   "est": 35.27181152181152,
+   "ci95": [
+    30.163533874597093,
+    40.500054571071374
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 22.23193473193473,
+   "ci95": [
+    14.713541666666664,
+    29.485677083333325
+   ]
+  },
+  "replicated pairs": 312,
+  "W_rep": {
+   "est": 52.78711484593837,
+   "ci95": [
+    46.54937056737588,
+    58.807080200501254
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 1.6126520538285263,
+   "ci95": [
+    -1.6379730003299495,
+    4.773504882477938
+   ]
+  },
+  "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+   "est": -9.503315312138838,
+   "ci95": [
+    -14.109539961395251,
+    -4.7962564841052355
+   ]
+  },
+  "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)",
+  "W_near at assays with a replicated nomination": {
+   "est": 33.8235294117647,
+   "ci95": [
+    28.09710273948454,
+    39.876213943467214
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 18.963585434173666,
+   "ci95": [
+    10.923917954278483,
+    26.757235671622823
+   ]
+  },
+  "replicated vs nearest gene": "wrong more often than the nearest gene",
+  "W_rep, strict replication (P < 0.05/49, same sign)": {
+   "est": 52.871572871572866,
+   "ci95": [
+    46.30560328369607,
+    59.17382804232802
+   ]
+  },
+  "pairs, strict replication (P < 0.05/49, same sign)": 297,
+  "W_rep, replication in GTEx whole blood only": {
+   "est": 46.12268518518518,
+   "ci95": [
+    37.77308817131532,
+    54.41923041389504
+   ]
+  },
+  "pairs, replication in GTEx whole blood only": 175,
+  "assays where at least one wrong gene is nominated": {
+   "est": 59.26573426573427,
+   "ci95": [
+    53.39348488399344,
+    64.70611504095308
+   ]
+  },
+  "assays where the encoding gene is nominated": {
+   "est": 51.92307692307692,
+   "ci95": [
+    46.44869073459312,
+    57.72066296030607
+   ]
+  },
+  "wrong pairs": 238,
+  "P1 word": "the protocol names the wrong gene often"
+ },
+ "SECONDARY": {
+  "nominated gene is not the nearest gene of the index signal": {
+   "pairs": 254,
+   "W": {
+    "est": 81.79347826086956,
+    "ci95": [
+     76.3019386574074,
+     86.73652160858713
+    ]
+   }
+  },
+  "nominated gene is the nearest gene of the index signal": {
+   "pairs": 145,
+   "W": {
+    "est": 17.51824817518248,
+    "ci95": [
+     11.362154150197629,
+     24.06015037593985
+    ]
+   }
+  },
+  "study Sun_2018": {
+   "pairs": 185,
+   "assays": 142,
+   "encoding_genes": 135,
+   "clusters": 101,
+   "W_nom (P1)": {
+    "est": 52.90123456790123,
+    "ci95": [
+     45.063514340206545,
+     60.813056008843496
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 38.148148148148145,
+    "ci95": [
+     29.860707364341085,
+     46.875
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 41.635802469135804,
+    "ci95": [
+     33.793024720516456,
+     49.64232791122512
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 14.753086419753082,
+    "ci95": [
+     3.344381313131309,
+     25.877832602339172
+    ]
+   },
+   "replicated pairs": 146,
+   "W_rep": {
+    "est": 51.740412979351035,
+    "ci95": [
+     43.005803571428565,
+     60.206239261168385
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": 1.160821588550192,
+    "ci95": [
+     -3.022747288478211,
+     5.2462295137477994
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -6.215721621326349,
+    "ci95": [
+     -12.466288919413905,
+     0.2646073735645483
+    ]
+   },
+   "P2 word": "undecided",
+   "W_near at assays with a replicated nomination": {
+    "est": 37.610619469026545,
+    "ci95": [
+     28.571428571428573,
+     47.323737684729025
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 14.12979351032449,
+    "ci95": [
+     1.8262843488649916,
+     25.420568614493845
+    ]
+   },
+   "replicated vs nearest gene": "wrong more often than the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 52.327044025157235,
+    "ci95": [
+     43.33333333333333,
+     61.321376523582394
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 135,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 44.583333333333336,
+    "ci95": [
+     32.142857142857146,
+     57.19178082191781
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 72,
+   "assays where at least one wrong gene is nominated": {
+    "est": 57.03703703703704,
+    "ci95": [
+     48.77998387421891,
+     65.27889784946234
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 52.592592592592595,
+    "ci95": [
+     44.531107436131386,
+     60.95890410958904
+    ]
+   },
+   "wrong pairs": 112
+  },
+  "study EPIC": {
+   "pairs": 214,
+   "assays": 169,
+   "encoding_genes": 169,
+   "clusters": 120,
+   "W_nom (P1)": {
+    "est": 55.22682445759369,
+    "ci95": [
+     47.91591183574879,
+     61.94045071843579
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 28.402366863905325,
+    "ci95": [
+     22.02352875112309,
+     35.08771929824562
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 30.58748943364328,
+    "ci95": [
+     24.518572979506267,
+     36.87567726711619
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 26.82445759368837,
+    "ci95": [
+     18.115767837235225,
+     34.96567785189677
+    ]
+   },
+   "replicated pairs": 166,
+   "W_rep": {
+    "est": 52.29468599033816,
+    "ci95": [
+     44.285441657579064,
+     60.32313681868742
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": 2.932138467255534,
+    "ci95": [
+     -1.3253141333580998,
+     7.067782193366763
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -10.48009032958865,
+    "ci95": [
+     -16.179763790282077,
+     -4.648669655414254
+    ]
+   },
+   "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)",
+   "W_near at assays with a replicated nomination": {
+    "est": 31.159420289855074,
+    "ci95": [
+     24.031007751937985,
+     38.73926251833228
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 21.135265700483085,
+    "ci95": [
+     11.327659970238095,
+     30.630630630630623
+    ]
+   },
+   "replicated vs nearest gene": "wrong more often than the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 51.96078431372548,
+    "ci95": [
+     43.90950520833333,
+     60.0
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 162,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 44.80286738351254,
+    "ci95": [
+     35.07720477197222,
+     54.930211902042885
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 103,
+   "assays where at least one wrong gene is nominated": {
+    "est": 60.946745562130175,
+    "ci95": [
+     53.38333163991059,
+     68.13186813186813
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 52.071005917159766,
+    "ci95": [
+     44.80865446029381,
+     59.763644177051994
+    ]
+   },
+   "wrong pairs": 126
+  },
+  "strict truth: no altering variant in the encoding gene at the index signal, nominated gene not a paralogue": {
+   "pairs": 289,
+   "assays": 225,
+   "encoding_genes": 204,
+   "clusters": 145,
+   "W_nom (P1)": {
+    "est": 48.24346405228758,
+    "ci95": [
+     41.89773052691867,
+     54.23364682183962
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 34.55882352941177,
+    "ci95": [
+     28.47517540283648,
+     40.889393939393926
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 37.5577731092437,
+    "ci95": [
+     31.5234250812081,
+     43.74559610776128
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 13.68464052287581,
+    "ci95": [
+     5.6939752252252305,
+     21.30114094606915
+    ]
+   },
+   "replicated pairs": 230,
+   "W_rep": {
+    "est": 48.095238095238095,
+    "ci95": [
+     41.09845543948804,
+     54.95049504950495
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": 0.14822595704948327,
+    "ci95": [
+     -3.2976764725612426,
+     3.5425373622266543
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -6.694094304388422,
+    "ci95": [
+     -11.574513187918171,
+     -1.7664604903410928
+    ]
+   },
+   "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)",
+   "W_near at assays with a replicated nomination": {
+    "est": 36.285714285714285,
+    "ci95": [
+     30.0,
+     43.18181818181818
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 11.80952380952381,
+    "ci95": [
+     3.3696942098581473,
+     20.078160143949617
+    ]
+   },
+   "replicated vs nearest gene": "wrong more often than the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 47.73175542406311,
+    "ci95": [
+     40.309483045608026,
+     55.04146754281163
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 219,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 41.744548286604356,
+    "ci95": [
+     32.82,
+     51.23473207249803
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 129,
+   "assays where at least one wrong gene is nominated": {
+    "est": 53.18627450980392,
+    "ci95": [
+     46.22596798712331,
+     59.5959595959596
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 58.088235294117645,
+    "ci95": [
+     52.02020202020202,
+     64.21594265321191
+    ]
+   },
+   "wrong pairs": 158
+  },
+  "Sun 2018, genes not in F57": {
+   "pairs": 143,
+   "assays": 106,
+   "encoding_genes": 101,
+   "clusters": 81,
+   "W_nom (P1)": {
+    "est": 50.742574257425744,
+    "ci95": [
+     41.31201885191246,
+     60.0
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 41.584158415841586,
+    "ci95": [
+     31.705773386847792,
+     51.80750273822562
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 44.26567656765677,
+    "ci95": [
+     35.05106679344744,
+     53.615060353409646
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 9.158415841584159,
+    "ci95": [
+     -4.25459155701755,
+     22.094886549803405
+    ]
+   },
+   "replicated pairs": 114,
+   "W_rep": {
+    "est": 52.313725490196084,
+    "ci95": [
+     41.86666666666667,
+     62.38753176253175
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": -1.5711512327703403,
+    "ci95": [
+     -6.3833031753666605,
+     2.8628113131185287
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -6.15035915356242,
+    "ci95": [
+     -13.345150837130456,
+     1.5058148422946485
+    ]
+   },
+   "P2 word": "undecided; NOTE: the gap itself is not shown (its interval reaches 0 or below)",
+   "W_near at assays with a replicated nomination": {
+    "est": 40.0,
+    "ci95": [
+     29.410415542363733,
+     51.47095224228305
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 12.313725490196084,
+    "ci95": [
+     -1.7872561675272576,
+     25.585617307448285
+    ]
+   },
+   "replicated vs nearest gene": "not distinguishable from the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 53.162393162393165,
+    "ci95": [
+     42.373421717171716,
+     63.710093896713595
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 103,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 46.875,
+    "ci95": [
+     31.616679566563466,
+     63.06818181818182
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 49,
+   "assays where at least one wrong gene is nominated": {
+    "est": 55.445544554455445,
+    "ci95": [
+     45.56962025316456,
+     65.06024096385542
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 55.445544554455445,
+    "ci95": [
+     45.744680851063826,
+     65.54734797144663
+    ]
+   },
+   "wrong pairs": 85
+  },
+  "rule: HEIDI not run counted as passed": {
+   "pairs": 399,
+   "assays": 311,
+   "encoding_genes": 286,
+   "clusters": 178,
+   "W_nom (P1)": {
+    "est": 54.399766899766895,
+    "ci95": [
+     48.85964078447069,
+     59.713254231052254
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 32.16783216783217,
+    "ci95": [
+     26.874949104234528,
+     37.87387999597302
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 35.27181152181152,
+    "ci95": [
+     30.163533874597093,
+     40.500054571071374
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 22.23193473193473,
+    "ci95": [
+     14.713541666666664,
+     29.485677083333325
+    ]
+   },
+   "replicated pairs": 312,
+   "W_rep": {
+    "est": 52.78711484593837,
+    "ci95": [
+     46.54937056737588,
+     58.807080200501254
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": 1.6126520538285263,
+    "ci95": [
+     -1.6379730003299495,
+     4.773504882477938
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -9.503315312138838,
+    "ci95": [
+     -14.109539961395251,
+     -4.7962564841052355
+    ]
+   },
+   "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)",
+   "W_near at assays with a replicated nomination": {
+    "est": 33.8235294117647,
+    "ci95": [
+     28.09710273948454,
+     39.876213943467214
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 18.963585434173666,
+    "ci95": [
+     10.923917954278483,
+     26.757235671622823
+    ]
+   },
+   "replicated vs nearest gene": "wrong more often than the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 52.871572871572866,
+    "ci95": [
+     46.30560328369607,
+     59.17382804232802
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 297,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 46.12268518518518,
+    "ci95": [
+     37.77308817131532,
+     54.41923041389504
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 175,
+   "assays where at least one wrong gene is nominated": {
+    "est": 59.26573426573427,
+    "ci95": [
+     53.39348488399344,
+     64.70611504095308
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 51.92307692307692,
+    "ci95": [
+     46.44869073459312,
+     57.72066296030607
+    ]
+   },
+   "wrong pairs": 238
+  },
+  "rule: Bonferroni over the probes tested for the assay": {
+   "pairs": 866,
+   "assays": 575,
+   "encoding_genes": 510,
+   "clusters": 275,
+   "W_nom (P1)": {
+    "est": 70.77077497665732,
+    "ci95": [
+     66.65691043431474,
+     74.61326538247744
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 29.738562091503265,
+    "ci95": [
+     25.745917379629052,
+     33.85585961171329
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 32.7469654528478,
+    "ci95": [
+     29.005296557077457,
+     36.549956493304954
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 41.03221288515405,
+    "ci95": [
+     35.719985361931684,
+     46.12138743423402
+    ]
+   },
+   "replicated pairs": 633,
+   "W_rep": {
+    "est": 68.92801251956182,
+    "ci95": [
+     64.25155596851401,
+     73.19243386243386
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": 1.8427624570955032,
+    "ci95": [
+     -0.28268030447690434,
+     3.9485101403974077
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -18.673343985481523,
+    "ci95": [
+     -21.99399530058832,
+     -15.121904185314708
+    ]
+   },
+   "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)",
+   "W_near at assays with a replicated nomination": {
+    "est": 28.677621283255085,
+    "ci95": [
+     24.227506775067745,
+     33.3714282211397
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 40.25039123630673,
+    "ci95": [
+     34.00646525495924,
+     46.26214197050541
+    ]
+   },
+   "replicated vs nearest gene": "wrong more often than the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 65.34530386740332,
+    "ci95": [
+     59.96466078684411,
+     70.04699361951852
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 513,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 63.670798898071624,
+    "ci95": [
+     57.211453938115326,
+     69.63531917843615
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 314,
+   "assays where at least one wrong gene is nominated": {
+    "est": 76.07843137254902,
+    "ci95": [
+     72.11672756886308,
+     79.76880127482701
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 36.96078431372549,
+    "ci95": [
+     32.589285714285715,
+     41.66706500956022
+    ]
+   },
+   "wrong pairs": 656
+  },
+  "rule: loose: P_SMR < 0.05, P_HEIDI > 0.05 (as in several drug-target papers)": {
+   "pairs": 1574,
+   "assays": 805,
+   "encoding_genes": 696,
+   "clusters": 334,
+   "W_nom (P1)": {
+    "est": 85.03084519248313,
+    "ci95": [
+     82.26137802343158,
+     87.52195946936384
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 26.724137931034484,
+    "ci95": [
+     23.05161038277152,
+     30.391124302545578
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 30.33057380040139,
+    "ci95": [
+     27.117223769478827,
+     33.52682512196456
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 58.30670726144864,
+    "ci95": [
+     53.972248719423575,
+     62.36064669576979
+    ]
+   },
+   "replication": "not run for this rule (GTEx runs cover the genes of the other rules only)"
+  },
+  "rule: all eQTLGen probes, not only protein-coding candidates": {
+   "pairs": 536,
+   "assays": 369,
+   "encoding_genes": 334,
+   "clusters": 204,
+   "W_nom (P1)": {
+    "est": 62.646849158825205,
+    "ci95": [
+     57.286307531694355,
+     67.8763257255971
+    ]
+   },
+   "W_near, index signal of the same assays": {
+    "est": 32.11077844311377,
+    "ci95": [
+     27.37723183847126,
+     37.420898515245604
+    ]
+   },
+   "W_near, all signals of the same assays": {
+    "est": 35.52133827582929,
+    "ci95": [
+     31.002758753200453,
+     40.26889975434617
+    ]
+   },
+   "gap W_nom - W_near": {
+    "est": 30.536070715711432,
+    "ci95": [
+     23.31623559511525,
+     37.191948725840376
+    ]
+   },
+   "replicated pairs": 382,
+   "W_rep": {
+    "est": 58.73737373737374,
+    "ci95": [
+     52.88565681033523,
+     64.36527137736815
+    ]
+   },
+   "replication drop W_nom - W_rep": {
+    "est": 3.909475421451468,
+    "ci95": [
+     0.8845188411567785,
+     6.878803240259826
+    ]
+   },
+   "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+    "est": -11.358559936404248,
+    "ci95": [
+     -15.492641028316918,
+     -7.123583112243911
+    ]
+   },
+   "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)",
+   "W_near at assays with a replicated nomination": {
+    "est": 33.23863636363637,
+    "ci95": [
+     27.970273320435492,
+     39.042749051624604
+    ]
+   },
+   "W_rep - W_near there": {
+    "est": 25.49873737373737,
+    "ci95": [
+     17.825504281426564,
+     32.71294240850829
+    ]
+   },
+   "replicated vs nearest gene": "wrong more often than the nearest gene",
+   "W_rep, strict replication (P < 0.05/49, same sign)": {
+    "est": 58.78080415045395,
+    "ci95": [
+     52.62741218789673,
+     64.55286367595818
+    ]
+   },
+   "pairs, strict replication (P < 0.05/49, same sign)": 364,
+   "W_rep, replication in GTEx whole blood only": {
+    "est": 53.987730061349694,
+    "ci95": [
+     46.38447971781306,
+     61.164952531645554
+    ]
+   },
+   "pairs, replication in GTEx whole blood only": 210,
+   "assays where at least one wrong gene is nominated": {
+    "est": 67.36526946107784,
+    "ci95": [
+     61.79923609951578,
+     72.6542078585791
+    ]
+   },
+   "assays where the encoding gene is nominated": {
+    "est": 44.461077844311376,
+    "ci95": [
+     39.154765129236964,
+     50.0
+    ]
+   },
+   "wrong pairs": 375
+  }
+ },
+ "CONTEXT": {
+  "assays tested by SMR": 1649,
+  "assays whose encoding gene has an eQTLGen instrument there (P < 5e-8)": 1139,
+  "nominated pairs whose gene symbol equals the encoding gene's symbol but whose Ensembl id differs": 0
+ }
+}

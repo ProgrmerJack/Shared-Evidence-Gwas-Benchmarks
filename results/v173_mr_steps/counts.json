@@ -1,0 +1,80 @@
+{
+ "steps": {
+  "druggable genes in DGIdb": 4463,
+  "mapped to an Ensembl gene": 4448,
+  "with an eQTLGen probe": 2857,
+  "m_d, with a cis SNP at P < 5e-8 in the LD reference": 2502
+ },
+ "base (F77)": {
+  "nominations": 399,
+  "assays": 311,
+  "encoding genes": 286,
+  "assays whose encoding gene is druggable": 192,
+  "half-width of W at random status": 5.7,
+  "half-width of the difference at random status": 8.1
+ },
+ "coloc": {
+  "nominations": 197,
+  "assays": 169,
+  "encoding genes": 157,
+  "assays whose encoding gene is druggable": 100,
+  "half-width of W at random status": 8.1,
+  "half-width of the difference at random status": 9.9
+ },
+ "coloc, rule of Storm 2021": {
+  "nominations": 204,
+  "assays": 172,
+  "encoding genes": 160,
+  "assays whose encoding gene is druggable": 103,
+  "half-width of W at random status": 7.5,
+  "half-width of the difference at random status": 9.5
+ },
+ "druggable": {
+  "nominations": 173,
+  "assays": 161,
+  "encoding genes": 144,
+  "assays whose encoding gene is druggable": 142,
+  "half-width of W at random status": 7.6,
+  "half-width of the difference at random status": 10.7
+ },
+ "druggable and coloc": {
+  "nominations": 83,
+  "assays": 79,
+  "encoding genes": 72,
+  "assays whose encoding gene is druggable": 75,
+  "half-width of W at random status": 11.5,
+  "half-width of the difference at random status": 16.3
+ },
+ "replicated": {
+  "nominations": 312,
+  "assays": 257,
+  "encoding genes": 238,
+  "assays whose encoding gene is druggable": 154,
+  "half-width of W at random status": 6.4,
+  "half-width of the difference at random status": 8.8
+ },
+ "replicated, not colocalising": {
+  "nominations": 159,
+  "assays": 135,
+  "encoding genes": 128,
+  "assays whose encoding gene is druggable": 85,
+  "half-width of W at random status": 8.1,
+  "half-width of the difference at random status": 10.6
+ },
+ "coloc and replicated": {
+  "nominations": 153,
+  "assays": 136,
+  "encoding genes": 127,
+  "assays whose encoding gene is druggable": 75,
+  "half-width of W at random status": 8.1,
+  "half-width of the difference at random status": 10.7
+ },
+ "all steps": {
+  "nominations": 62,
+  "assays": 62,
+  "encoding genes": 55,
+  "assays whose encoding gene is druggable": 59,
+  "half-width of W at random status": 11.8,
+  "half-width of the difference at random status": 15.1
+ }
+}

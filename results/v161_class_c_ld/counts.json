@@ -1,0 +1,26 @@
+{
+ "class c calls": 839,
+ "ARIC_AA calls left out": 55,
+ "calls analysed (class c, ARIC_AA left out)": 784,
+ "by set": {
+  "first protein set (UKB-PPP, Sun 2018)": 421,
+  "replication (ARIC, MESA, EPIC)": 363
+ },
+ "MESA_ALL calls (multi-ethnic; European reference used)": 136,
+ "reference": "1000 Genomes Phase 3 European, 489 people",
+ "protein lead matched": 701,
+ "calls with an encoding-gene eQTL lead within 1 Mb": 784,
+ "calls with at least one matched encoding-gene lead": 771,
+ "calls analysable (protein lead and at least one encoding-gene lead matched)": 690,
+ "calls with no LD-reference match (either side)": 94,
+ "encoding-gene eQTL leads (rows), matched share": [
+  47142,
+  0.775571677060795
+ ],
+ "control: calls with a colocalising GTEx set of the called gene": 784,
+ "control: calls analysable (protein lead and a control lead matched)": 672,
+ "decidability": {
+  "predicted half-width of a share, points": 4.491253980665152,
+  "word undecidable only if a share lies within this of 50%": true
+ }
+}

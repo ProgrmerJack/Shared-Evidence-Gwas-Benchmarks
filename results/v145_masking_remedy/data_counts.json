@@ -1,0 +1,23 @@
+{
+ "gate_max_abs_diff": {
+  "eQtlColocClppMaximum": 0.0,
+  "eQtlColocH4Maximum": 0.0,
+  "sQtlColocClppMaximum": 0.0,
+  "sQtlColocH4Maximum": 0.0,
+  "pQtlColocClppMaximum": 0.0,
+  "pQtlColocH4Maximum": 0.0
+ },
+ "r2_rows": {
+  "GTEX": 16171,
+  "EQTL_OTHER": 6146
+ },
+ "r2_genes": {
+  "EQTL_OTHER": 1947,
+  "GTEX": 3672
+ },
+ "truth_loci": {
+  "v136": 11657,
+  "v138": 2840
+ },
+ "truth_genes": 2158
+}

@@ -1,0 +1,278 @@
+{
+ "papers of the rate that name only the called gene": {
+  "papers": 10,
+  "pairs": 7,
+  "by reason": {
+   "no independent evidence links the encoding gene to the trait": 6,
+   "called gene named, not put forward on eQTL evidence": 2,
+   "verified case": 1,
+   "variant only partly linked to the protein lead": 1
+  },
+  "list": [
+   {
+    "pair": "DOCK7/ANGPTL3",
+    "paper": "PMC11288879",
+    "trait": "serum creatinine and sepsis (shared)",
+    "why": "no independent evidence links the encoding gene to the trait"
+   },
+   {
+    "pair": "DOCK7/ANGPTL3",
+    "paper": "PMC13438822",
+    "trait": "salt restriction behaviour in hypertension",
+    "why": "no independent evidence links the encoding gene to the trait"
+   },
+   {
+    "pair": "TSPOAP1/MPO",
+    "paper": "PMC13816961",
+    "trait": "restless legs syndrome",
+    "why": "no independent evidence links the encoding gene to the trait"
+   },
+   {
+    "pair": "ARL14EP/FSHB",
+    "paper": "PMC12910984",
+    "trait": "endometriosis and bipolar disorder (shared locus)",
+    "why": "verified case"
+   },
+   {
+    "pair": "NRGN/ESAM",
+    "paper": "PMC6438700",
+    "trait": "schizophrenia",
+    "why": "no independent evidence links the encoding gene to the trait"
+   },
+   {
+    "pair": "NRGN/ESAM",
+    "paper": "PMC7797043",
+    "trait": "",
+    "why": "called gene named, not put forward on eQTL evidence"
+   },
+   {
+    "pair": "GSPT1/TNFRSF17",
+    "paper": "PMC4661791",
+    "trait": "age at natural menopause",
+    "why": "no independent evidence links the encoding gene to the trait"
+   },
+   {
+    "pair": "GSPT1/TNFRSF17",
+    "paper": "PMC3953017",
+    "trait": "",
+    "why": "called gene named, not put forward on eQTL evidence"
+   },
+   {
+    "pair": "TP53/TNFSF13",
+    "paper": "PMC8142426",
+    "trait": "anthropometric traits",
+    "why": "variant only partly linked to the protein lead"
+   },
+   {
+    "pair": "IGSF9B/JAM3",
+    "paper": "PMC12952675",
+    "trait": "obesity",
+    "why": "no independent evidence links the encoding gene to the trait"
+   }
+  ]
+ },
+ "encoding genes behind the rate": 28,
+ "cases by encoding gene": {
+  "ANGPTL3": 1,
+  "FSHB": 4
+ },
+ "cases among the papers of the rate": 1,
+ "all papers": {
+  "papers": 118,
+  "pairs": 46,
+  "called": {
+   "papers": 14,
+   "share %": [
+    11.9,
+    5.5,
+    19.0
+   ]
+  },
+  "encoding": {
+   "papers": 71,
+   "share %": [
+    60.2,
+    46.5,
+    73.1
+   ]
+  },
+  "both": {
+   "papers": 9,
+   "share %": [
+    7.6,
+    3.2,
+    12.8
+   ]
+  },
+  "other": {
+   "papers": 24,
+   "share %": [
+    20.3,
+    9.6,
+    33.0
+   ]
+  }
+ },
+ "gene named for the locus": {
+  "papers": 66,
+  "pairs": 32,
+  "called": {
+   "papers": 10,
+   "share %": [
+    15.2,
+    5.6,
+    26.4
+   ]
+  },
+  "encoding": {
+   "papers": 33,
+   "share %": [
+    50.0,
+    33.3,
+    65.5
+   ]
+  },
+  "both": {
+   "papers": 6,
+   "share %": [
+    9.1,
+    2.9,
+    16.7
+   ]
+  },
+  "other": {
+   "papers": 17,
+   "share %": [
+    25.8,
+    14.5,
+    38.3
+   ]
+  }
+ },
+ "gene chosen in advance": {
+  "papers": 52,
+  "pairs": 28,
+  "called": {
+   "papers": 4,
+   "share %": [
+    7.7,
+    0.0,
+    15.7
+   ]
+  },
+  "encoding": {
+   "papers": 38,
+   "share %": [
+    73.1,
+    57.1,
+    89.2
+   ]
+  },
+  "both": {
+   "papers": 3,
+   "share %": [
+    5.8,
+    0.0,
+    13.0
+   ]
+  },
+  "other": {
+   "papers": 7,
+   "share %": [
+    13.5,
+    0.0,
+    31.9
+   ]
+  }
+ },
+ "second reading": {
+  "papers": 40,
+  "same verdict": 34,
+  "called and encoding swapped": 0
+ },
+ "papers that name only the called gene, read again": [
+  {
+   "paper": "PMC12910984",
+   "pmid": "41578317",
+   "called gene": "ARL14EP",
+   "encoding gene": "FSHB",
+   "verdict": "case",
+   "note": "headline shared gene for endometriosis and bipolar disorder; FSHB not mentioned",
+   "r2 of its variant with the protein lead": 0.828
+  },
+  {
+   "paper": "PMC9345824",
+   "pmid": "35771237",
+   "called gene": "ARL14EP",
+   "encoding gene": "FSHB",
+   "verdict": "case",
+   "note": "TWAS gene shared by type 2 diabetes and polycystic ovary syndrome, suggested shared biology; FSHB not mentioned",
+   "r2 of its variant with the protein lead": 0.828
+  },
+  {
+   "paper": "PMC9464923",
+   "pmid": "36105080",
+   "called gene": "ARL14EP",
+   "encoding gene": "FSHB",
+   "verdict": "case",
+   "note": "named candidate gene for polycystic ovary syndrome; FSHB not mentioned; the paper's own colocalisation favoured distinct variants",
+   "r2 of its variant with the protein lead": 0.821
+  },
+  {
+   "paper": "PMC13696731",
+   "pmid": "42260106",
+   "called gene": "ARL14EP",
+   "encoding gene": "FSHB",
+   "verdict": "case",
+   "note": "TWAS gene prioritised across eight female reproductive disorders; FSHB not mentioned; the paper's colocalisation did not support it; found in the extension of v167, in no share",
+   "r2 of its variant with the protein lead": 1.0
+  },
+  {
+   "paper": "PMC9698476",
+   "pmid": "36430859",
+   "called gene": "DOCK7",
+   "encoding gene": "ANGPTL3",
+   "verdict": "case",
+   "note": "eQTL gene 'of particular interest' for omega-3 fatty acids and inflammatory bowel disease; ANGPTL3 not mentioned; extension, in no share",
+   "r2 of its variant with the protein lead": 0.945
+  },
+  {
+   "paper": "PMC12530597",
+   "pmid": "41100481",
+   "called gene": "DOCK7",
+   "encoding gene": "ANGPTL3",
+   "verdict": "not a case",
+   "note": "one name in a list of TWAS genes",
+   "r2 of its variant with the protein lead": 0.895
+  },
+  {
+   "paper": "PMC12533223",
+   "pmid": "41102141",
+   "called gene": "DOCK7",
+   "encoding gene": "ANGPTL3",
+   "verdict": "not a case",
+   "note": "one SMR result for pancreatic cancer, a trait without evidence for either gene",
+   "r2 of its variant with the protein lead": 0.918
+  },
+  {
+   "paper": "PMC7468106",
+   "pmid": "32879318",
+   "called gene": "DRC5 (TCTE1)",
+   "encoding gene": "NFKBIE",
+   "verdict": "not a case",
+   "note": "rheumatoid arthritis; supported by chromatin contacts as well as an eQTL",
+   "r2 of its variant with the protein lead": 1.0
+  },
+  {
+   "paper": "PMC6686932",
+   "pmid": "31186305",
+   "called gene": "DOCK7",
+   "encoding gene": "ANGPTL3",
+   "verdict": "not a case",
+   "note": "locus labelled DOCK7-ANGPTL3 in a table of variants",
+   "r2 of its variant with the protein lead": 0.918
+  }
+ ],
+ "cases": 5,
+ "lowest r2 of a case": 0.821
+}

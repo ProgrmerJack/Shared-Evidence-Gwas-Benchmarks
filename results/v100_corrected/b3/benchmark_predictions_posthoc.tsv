@@ -1,0 +1,5 @@
+benchmark	pct_positive_genes_reused	share_loci_reuse_1	share_loci_reuse_2	share_loci_reuse_3-4	share_loci_reuse_>=5	predicted_LOLO_inflation_pp	range_from_bin_CIs_pp
+OT_GS_2019	30.1	0.263	0.067	0.094	0.575	21.7	[13.4, 29.7]
+OT_GS_2023	39.8	0.318	0.233	0.178	0.271	14.5	[7.8, 21.2]
+FLAMES	24.0	0.544	0.234	0.134	0.088	7.3	[2.3, 12.3]
+E2G	59.0	0.15	0.148	0.281	0.422	20.5	[12.4, 28.5]

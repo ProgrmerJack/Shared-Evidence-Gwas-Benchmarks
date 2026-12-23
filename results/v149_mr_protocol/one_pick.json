@@ -1,0 +1,235 @@
+{
+ "rule": "PRIMARY: P_SMR < 0.05/m genome-wide, P_HEIDI >= 0.01, protein-coding candidate",
+ "m_genomewide": 15693,
+ "pick": "nominated gene with the smallest P_SMR at the assay",
+ "ALL NOMINATED ASSAYS": {
+  "set": "assays with at least one nomination",
+  "assays": 311,
+  "encoding_genes": 286,
+  "clusters": 178,
+  "W pick (protocol's best gene)": {
+   "est": 51.57342657342657,
+   "ci95": [
+    45.43791999768277,
+    57.24658994032395
+   ]
+  },
+  "W nearest gene": {
+   "est": 32.16783216783217,
+   "ci95": [
+    26.874949104234528,
+    37.87387999597302
+   ]
+  },
+  "difference pick - nearest": {
+   "est": 19.405594405594407,
+   "ci95": [
+    11.795557087773787,
+    26.7858533600356
+   ]
+  },
+  "assays where the two picks differ": 174,
+  "of these: protocol right, nearest wrong": 36,
+  "of these: nearest right, protocol wrong": 93,
+  "of these: both wrong": 45,
+  "where they differ: W pick": {
+   "est": 79.32098765432099,
+   "ci95": [
+    72.78410012982798,
+    85.11923598553345
+   ]
+  },
+  "where they differ: W nearest": {
+   "est": 45.370370370370374,
+   "ci95": [
+    37.5,
+    53.81944444444444
+   ]
+  },
+  "word": "the protocol's pick is wrong more often than the nearest gene"
+ },
+ "REPLICATED": {
+  "set": "assays with at least one nomination replicated in GTEx; pick = best replicated gene",
+  "assays": 257,
+  "encoding_genes": 238,
+  "clusters": 160,
+  "W pick (protocol's best gene)": {
+   "est": 50.21008403361345,
+   "ci95": [
+    43.42091726229153,
+    56.65430925221799
+   ]
+  },
+  "W nearest gene": {
+   "est": 33.8235294117647,
+   "ci95": [
+    28.09710273948454,
+    39.876213943467214
+   ]
+  },
+  "difference pick - nearest": {
+   "est": 16.386554621848745,
+   "ci95": [
+    8.071726810493983,
+    24.553571428571423
+   ]
+  },
+  "assays where the two picks differ": 138,
+  "of these: protocol right, nearest wrong": 28,
+  "of these: nearest right, protocol wrong": 69,
+  "of these: both wrong": 41,
+  "where they differ: W pick": {
+   "est": 79.23076923076923,
+   "ci95": [
+    71.8180292861501,
+    85.71428571428571
+   ]
+  },
+  "where they differ: W nearest": {
+   "est": 50.0,
+   "ci95": [
+    41.014670465225564,
+    59.8292349726776
+   ]
+  },
+  "word": "the protocol's pick is wrong more often than the nearest gene"
+ },
+ "study Sun_2018": {
+  "set": "Sun_2018",
+  "assays": 142,
+  "encoding_genes": 135,
+  "clusters": 101,
+  "W pick (protocol's best gene)": {
+   "est": 51.851851851851855,
+   "ci95": [
+    43.70848663232769,
+    59.8728021663679
+   ]
+  },
+  "W nearest gene": {
+   "est": 38.148148148148145,
+   "ci95": [
+    29.860707364341085,
+    46.875
+   ]
+  },
+  "difference pick - nearest": {
+   "est": 13.70370370370371,
+   "ci95": [
+    2.20547981966509,
+    24.84860248447199
+   ]
+  },
+  "assays where the two picks differ": 85,
+  "of these: protocol right, nearest wrong": 20,
+  "of these: nearest right, protocol wrong": 40,
+  "of these: both wrong": 25,
+  "where they differ: W pick": {
+   "est": 76.25,
+   "ci95": [
+    65.97883307742926,
+    85.3932584269663
+   ]
+  },
+  "where they differ: W nearest": {
+   "est": 53.125,
+   "ci95": [
+    41.42857142857143,
+    64.66764705882352
+   ]
+  },
+  "word": "the protocol's pick is wrong more often than the nearest gene"
+ },
+ "study EPIC": {
+  "set": "EPIC",
+  "assays": 169,
+  "encoding_genes": 169,
+  "clusters": 120,
+  "W pick (protocol's best gene)": {
+   "est": 50.29585798816568,
+   "ci95": [
+    42.28538961038961,
+    57.8234969663541
+   ]
+  },
+  "W nearest gene": {
+   "est": 28.402366863905325,
+   "ci95": [
+    22.02352875112309,
+    35.08771929824562
+   ]
+  },
+  "difference pick - nearest": {
+   "est": 21.893491124260354,
+   "ci95": [
+    12.962629896083133,
+    30.15895184889598
+   ]
+  },
+  "assays where the two picks differ": 89,
+  "of these: protocol right, nearest wrong": 16,
+  "of these: nearest right, protocol wrong": 53,
+  "of these: both wrong": 20,
+  "where they differ: W pick": {
+   "est": 82.02247191011236,
+   "ci95": [
+    73.5285258681786,
+    89.38086618396352
+   ]
+  },
+  "where they differ: W nearest": {
+   "est": 40.449438202247194,
+   "ci95": [
+    30.851063829787233,
+    50.53792981212336
+   ]
+  },
+  "word": "the protocol's pick is wrong more often than the nearest gene"
+ },
+ "ENCODING GENE TESTED (post hoc, after F79)": {
+  "set": "assays whose encoding gene was tested by SMR (has an eQTLGen instrument there)",
+  "assays": 267,
+  "encoding_genes": 247,
+  "clusters": 160,
+  "W pick (protocol's best gene)": {
+   "est": 43.927125506072876,
+   "ci95": [
+    37.5,
+    50.0
+   ]
+  },
+  "W nearest gene": {
+   "est": 29.554655870445345,
+   "ci95": [
+    23.83960111863409,
+    35.81847626058152
+   ]
+  },
+  "difference pick - nearest": {
+   "est": 14.372469635627532,
+   "ci95": [
+    6.277870658270967,
+    21.899145451308502
+   ]
+  },
+  "assays where the two picks differ": 137,
+  "of these: protocol right, nearest wrong": 36,
+  "of these: nearest right, protocol wrong": 72,
+  "of these: both wrong": 29,
+  "where they differ: W pick": {
+   "est": 74.03100775193798,
+   "ci95": [
+    66.10132645541637,
+    81.203007518797
+   ]
+  },
+  "where they differ: W nearest": {
+   "est": 46.89922480620155,
+   "ci95": [
+    38.27548725637181,
+    56.10915715096836
+   ]
+  },
+  "word": "the protocol's pick is wrong more often than the nearest gene"
+ }
+}

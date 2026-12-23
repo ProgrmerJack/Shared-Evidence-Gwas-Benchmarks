@@ -1,0 +1,49 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected .venv, got results/v126_headline/review/../../../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected .venv, got results/v126_headline/review/../../../.venv
+labels without a feature row (credit 0): 13
+
+strict clean: observed labels 67, traits with a label 43; label-weighted share, capped per trait: closed form 0.62, loci shifted 2-6 Mb 0.58; swapped gene sets of similar size 0.58 (traits 43, labels 67)
+   not capped, totals over ALL traits with a burden set: expected/observed closed 1.11, shift 0.92; in traits with a label 0.93, 0.76
+               loci  obs  exp  shift  genes
+efo                                        
+EFO_0004612     425    6  5.7    4.9     36
+EFO_0009188     217    4  5.2    4.4     61
+EFO_0000400     149    3  1.4    1.7     21
+EFO_0004541     304    3  5.8    4.4     49
+EFO_0004833     185    3  3.2    2.5     37
+EFO_0004574      78    3  1.2    1.1     33
+EFO_0005091     322    3  5.1    3.0     38
+EFO_0004587     158    2  4.0    1.1     53
+EFO_0004305     255    2  5.6    3.7     56
+OBA_VT0001253    74    2  1.4    1.3     53
+   nearest body names the label: all 0.29, traits with c<=0.25 0.53 (n 19), traits with c>=0.75 0.20 (n 35), chance 0.15; mixture estimate of the coincidental share 0.63
+
+wide clean: observed labels 353, traits with a label 110; label-weighted share, capped per trait: closed form 0.53, loci shifted 2-6 Mb 0.40; swapped gene sets of similar size 0.52 (traits 110, labels 353)
+   not capped, totals over ALL traits with a burden set: expected/observed closed 0.60, shift 0.44; in traits with a label 0.58, 0.43
+               loci  obs   exp  shift  genes
+efo                                         
+EFO_0004305     672   22  19.1   12.8     56
+EFO_0004612     785   19  12.5   10.5     36
+EFO_0009188     515   19  16.3   13.0     61
+EFO_0005091     749   13  15.1    8.7     38
+EFO_0004833     330   12   6.5    5.4     37
+EFO_0000400     471   11   5.1    4.0     21
+OBA_2050096     482   11   6.0    3.2     23
+OBA_VT0000217   877   11   6.2    4.0     14
+OBA_0003460     513   11  12.3    6.7     49
+EFO_0004509     300    9   6.3    4.8     39
+   nearest body names the label: all 0.40, traits with c<=0.25 0.47 (n 107), traits with c>=0.75 0.30 (n 121), chance 0.12; mixture estimate of the coincidental share 0.21
+strict clean overstatement if a share c of burden (and of CRISPRi) labels is wrong with zero gain:
+   burden 0 CRISPRi 0 +7.64 [+4.05, +11.39]
+   burden 0.3 CRISPRi 0 +7.70 [+3.71, +12.07]
+   burden 0.62 CRISPRi 0 +7.88 [+2.42, +14.15]
+   burden 0.62 CRISPRi 0.3 +7.78 [+1.87, +14.48]
+   burden 0.62 CRISPRi 0.62 +7.52 [-0.32, +15.68]
+   burden 0.8 CRISPRi 0 +8.23 [-0.78, +19.11]
+wide clean overstatement if a share c of burden (and of CRISPRi) labels is wrong with zero gain:
+   burden 0 CRISPRi 0 +7.17 [+4.98, +9.46]
+   burden 0.3 CRISPRi 0 +7.14 [+4.77, +9.67]
+   burden 0.62 CRISPRi 0 +7.04 [+3.96, +10.37]
+   burden 0.62 CRISPRi 0.3 +6.88 [+3.61, +10.31]
+   burden 0.62 CRISPRi 0.62 +6.41 [+2.44, +10.33]
+   burden 0.8 CRISPRi 0 +6.86 [+1.86, +12.14]

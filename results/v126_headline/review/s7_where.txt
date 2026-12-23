@@ -1,0 +1,86 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected .venv, got results/v126_headline/review/../../../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected .venv, got results/v126_headline/review/../../../.venv
+results/v126_headline/review/s7_where.py:38: RuntimeWarning: invalid value encountered in divide
+  u=L[q].assign(n=new[q],o=old[q]); uq=u.drop_duplicates(['studyLocusId','gene']); a,bb_=k1.m(new,q),k1.m(old,q); r=a/(a+bb_)*100; print(f'  changed, {t_}: rows {q.sum()} unique locus-gene {len(uq)} gene clusters {len(np.unique(CL[q]))}: new {fm(a)} old {fm(bb_)} neither {100-a[0]-bb_[0]:.0f}% | new among decided {fm(r)} (n {int((new+old)[q].sum())})')
+results/v126_headline/review/s7_where.py:38: RuntimeWarning: invalid value encountered in divide
+  u=L[q].assign(n=new[q],o=old[q]); uq=u.drop_duplicates(['studyLocusId','gene']); a,bb_=k1.m(new,q),k1.m(old,q); r=a/(a+bb_)*100; print(f'  changed, {t_}: rows {q.sum()} unique locus-gene {len(uq)} gene clusters {len(np.unique(CL[q]))}: new {fm(a)} old {fm(bb_)} neither {100-a[0]-bb_[0]:.0f}% | new among decided {fm(r)} (n {int((new+old)[q].sum())})')
+results/v126_headline/review/s7_where.py:38: RuntimeWarning: invalid value encountered in divide
+  u=L[q].assign(n=new[q],o=old[q]); uq=u.drop_duplicates(['studyLocusId','gene']); a,bb_=k1.m(new,q),k1.m(old,q); r=a/(a+bb_)*100; print(f'  changed, {t_}: rows {q.sum()} unique locus-gene {len(uq)} gene clusters {len(np.unique(CL[q]))}: new {fm(a)} old {fm(bb_)} neither {100-a[0]-bb_[0]:.0f}% | new among decided {fm(r)} (n {int((new+old)[q].sum())})')
+results/v126_headline/review/s7_where.py:38: RuntimeWarning: invalid value encountered in divide
+  u=L[q].assign(n=new[q],o=old[q]); uq=u.drop_duplicates(['studyLocusId','gene']); a,bb_=k1.m(new,q),k1.m(old,q); r=a/(a+bb_)*100; print(f'  changed, {t_}: rows {q.sum()} unique locus-gene {len(uq)} gene clusters {len(np.unique(CL[q]))}: new {fm(a)} old {fm(bb_)} neither {100-a[0]-bb_[0]:.0f}% | new among decided {fm(r)} (n {int((new+old)[q].sum())})')
+labels without a feature row (credit 0): 13
+
+== strict clean
+ share of rows by QTL pattern (p,e,s any candidate h4>=0.8):
+col_0        000   001   010   011   100  101   110   111
+label                                                    
+burden      0.69  0.04  0.09  0.15  0.03  0.0  0.00  0.00
+crispri     0.50  0.04  0.25  0.11  0.00  0.0  0.04  0.07
+eqtl_coloc  0.00  0.00  0.55  0.40  0.00  0.0  0.02  0.02
+metabolite  0.45  0.00  0.14  0.28  0.08  0.0  0.00  0.06
+pqtl_coloc  0.00  0.00  0.00  0.00  0.36  0.0  0.19  0.44
+sqtl_coloc  0.00  0.18  0.00  0.76  0.00  0.0  0.00  0.06
+ [all reference] plain +7.64 [+4.05, +11.39]
+   reference reweighted to the QTL pattern of the QTL labels: QTL +8.73 [+6.78, +10.93] ref +1.93 [-5.21, +9.76] diff +6.80 [-0.89, +14.29]; by type {'pqtl_coloc': '+10.58 [-6.34, +21.81]', 'sqtl_coloc': '+9.49 [+1.05, +20.58]', 'eqtl_coloc': '+0.32 [-9.52, +9.01]'} unmatched share [0.0, 0.0, 0.0] effective ref rows 45
+   reference reweighted to the QTL pattern x candidates of the QTL labels: QTL +8.73 [+6.78, +10.93] ref +2.69 [-3.19, +9.70] diff +6.04 [-0.86, +12.25]; by type {'pqtl_coloc': '+10.45 [-5.77, +21.34]', 'sqtl_coloc': '+7.67 [+0.70, +16.20]', 'eqtl_coloc': '-0.00 [-7.94, +6.47]'} unmatched share [0.48, 0.04, 0.02] effective ref rows 36
+   loci with a pQTL colocalisation: pqtl_coloc +16.94 [+11.39, +23.23] n252 | reference pooled +10.36 [-4.67, +32.50] n14 | diff +6.59 [-15.01, +22.60] || labelled gene carries it: 86% of reference labels
+   loci with a eQTL colocalisation: eqtl_coloc +3.53 [+2.65, +4.45] n1955 | reference pooled +2.50 [-4.73, +10.00] n60 | diff +1.03 [-6.62, +8.33] || labelled gene carries it: 67% of reference labels
+   loci with a sQTL colocalisation: sqtl_coloc +5.72 [+4.41, +7.07] n1552 | reference pooled -0.24 [-9.69, +8.88] n41 | diff +5.96 [-3.09, +15.62] || labelled gene carries it: 61% of reference labels
+ [burden traits with c<=0.25] plain +7.35 [+4.21, +10.59]
+   reference reweighted to the QTL pattern of the QTL labels: QTL +8.73 [+6.78, +10.93] ref +2.79 [-3.58, +10.29] diff +5.94 [-1.54, +12.52]; by type {'pqtl_coloc': '+12.78 [-1.31, +22.42]', 'sqtl_coloc': '+6.13 [-1.73, +16.42]', 'eqtl_coloc': '-1.08 [-12.92, +7.30]'} unmatched share [0.0, 0.0, 0.0] effective ref rows 27
+   reference reweighted to the QTL pattern x candidates of the QTL labels: QTL +8.73 [+6.78, +10.93] ref +2.44 [-2.56, +8.84] diff +6.29 [-0.07, +11.60]; by type {'pqtl_coloc': '+12.74 [-0.76, +22.01]', 'sqtl_coloc': '+5.70 [-1.73, +13.95]', 'eqtl_coloc': '+0.43 [-6.95, +5.79]'} unmatched share [0.48, 0.13, 0.02] effective ref rows 25
+   loci with a pQTL colocalisation: pqtl_coloc +16.94 [+11.39, +23.23] n252 | reference pooled +10.36 [-4.67, +32.50] n14 | diff +6.59 [-15.01, +22.60] || labelled gene carries it: 86% of reference labels
+   loci with a eQTL colocalisation: eqtl_coloc +3.53 [+2.65, +4.45] n1955 | reference pooled +4.02 [-3.04, +12.50] n46 | diff -0.49 [-9.19, +6.72] || labelled gene carries it: 80% of reference labels
+   loci with a sQTL colocalisation: sqtl_coloc +5.72 [+4.41, +7.07] n1552 | reference pooled +2.81 [-6.21, +13.08] n32 | diff +2.90 [-7.51, +12.05] || labelled gene carries it: 72% of reference labels
+ same loci [all] n 63 QTL +5.16 [+0.32, +11.17] ref +5.24 [+0.45, +11.39] diff -0.08 [-4.70, +4.77]; labels disagree at 22: +1.82 [-8.75, +14.29]; pick changes at 5 loci
+   reference gain where a QTL-built label also exists +5.16 [+0.52, +11.09] and where none exists -0.62 [-4.20, +2.66]
+ same loci [c<=0.25] n 51 QTL +4.41 [+0.10, +10.64] ref +5.20 [-0.19, +12.26] diff -0.78 [-4.68, +1.94]; labels disagree at 12: +0.42 [-1.18, +2.94]; pick changes at 3 loci
+   reference gain where a QTL-built label also exists +5.10 [-0.10, +12.00] and where none exists +0.51 [-3.68, +5.00]
+  changed, QTL-built: rows 293 unique locus-gene 238 gene clusters 182: new +76.45 [+70.49, +82.21] old +5.29 [+2.38, +8.58] neither 18% | new among decided +93.53 [+89.53, +97.09] (n 239)
+  changed, reference: rows 11 unique locus-gene 11 gene clusters 11: new +45.45 [+14.29, +75.00] old +18.18 [+0.00, +45.45] neither 36% | new among decided +71.43 [+30.00, +100.00] (n 7)
+  changed, reference, c<=0.25: rows 7 unique locus-gene 7 gene clusters 7: new +57.14 [+14.29, +100.00] old +14.29 [+0.00, +50.00] neither 29% | new among decided +80.00 [+33.33, +100.00] (n 5)
+  changed, pqtl_coloc: rows 46 unique locus-gene 45 gene clusters 36: new +91.30 [+82.61, +98.04] old +0.00 [+0.00, +0.00] neither 9% | new among decided +100.00 [+100.00, +100.00] (n 42)
+  changed, sqtl_coloc: rows 139 unique locus-gene 135 gene clusters 117: new +74.10 [+65.67, +82.25] old +6.12 [+2.19, +10.97] neither 20% | new among decided +92.38 [+86.34, +97.17] (n 111)
+  changed, eqtl_coloc: rows 108 unique locus-gene 105 gene clusters 95: new +73.15 [+63.36, +82.30] old +6.48 [+1.06, +13.40] neither 20% | new among decided +91.86 [+83.33, +98.63] (n 86)
+  WORTHLESS evidence 0: labels built from it: changed 307, new right 59%, old right 1% ; reference labels: changed 10, new 20%, old 50%
+  WORTHLESS evidence 1: labels built from it: changed 290, new right 59%, old right 2% ; reference labels: changed 11, new 18%, old 27%
+
+== wide clean
+ share of rows by QTL pattern (p,e,s any candidate h4>=0.8):
+col_0        000   001   010   011   100   101   110   111
+label                                                     
+burden      0.49  0.03  0.16  0.23  0.06  0.00  0.01  0.02
+crispri     0.20  0.01  0.21  0.51  0.01  0.00  0.01  0.05
+eqtl_coloc  0.00  0.00  0.52  0.40  0.00  0.00  0.05  0.03
+metabolite  0.31  0.00  0.13  0.39  0.05  0.01  0.02  0.08
+pqtl_coloc  0.00  0.00  0.00  0.00  0.30  0.01  0.26  0.43
+sqtl_coloc  0.00  0.13  0.00  0.80  0.00  0.00  0.00  0.06
+ [all reference] plain +7.17 [+4.98, +9.46]
+   reference reweighted to the QTL pattern of the QTL labels: QTL +8.42 [+7.05, +10.07] ref +2.05 [-0.75, +5.03] diff +6.37 [+3.18, +9.44]; by type {'pqtl_coloc': '+11.72 [+5.13, +18.36]', 'sqtl_coloc': '+5.20 [+1.10, +9.58]', 'eqtl_coloc': '+2.19 [-0.11, +4.29]'} unmatched share [0.0, 0.0, 0.0] effective ref rows 291
+   reference reweighted to the QTL pattern x candidates of the QTL labels: QTL +8.42 [+7.05, +10.07] ref +1.61 [-1.20, +4.40] diff +6.81 [+3.75, +9.94]; by type {'pqtl_coloc': '+13.53 [+6.89, +21.14]', 'sqtl_coloc': '+4.86 [+1.52, +8.10]', 'eqtl_coloc': '+2.04 [-0.11, +3.92]'} unmatched share [0.0, 0.0, 0.0] effective ref rows 241
+   loci with a pQTL colocalisation: pqtl_coloc +15.88 [+12.18, +20.27] n1315 | reference pooled +4.93 [-0.47, +11.25] n67 | diff +10.96 [+4.01, +17.84] || labelled gene carries it: 63% of reference labels
+   loci with a eQTL colocalisation: eqtl_coloc +3.74 [+3.08, +4.47] n7243 | reference pooled +1.44 [-1.34, +4.39] n383 | diff +2.30 [-0.69, +5.14] || labelled gene carries it: 63% of reference labels
+   loci with a sQTL colocalisation: sqtl_coloc +5.65 [+4.75, +6.59] n5783 | reference pooled +1.09 [-2.82, +5.04] n274 | diff +4.55 [+0.38, +8.56] || labelled gene carries it: 57% of reference labels
+ [burden traits with c<=0.25] plain +7.41 [+5.30, +9.59]
+   reference reweighted to the QTL pattern of the QTL labels: QTL +8.42 [+7.05, +10.07] ref +0.90 [-2.37, +4.03] diff +7.52 [+4.07, +11.21]; by type {'pqtl_coloc': '+15.57 [+8.24, +24.28]', 'sqtl_coloc': '+4.38 [+0.70, +7.64]', 'eqtl_coloc': '+2.63 [+0.39, +4.50]'} unmatched share [0.0, 0.0, 0.0] effective ref rows 150
+   reference reweighted to the QTL pattern x candidates of the QTL labels: QTL +8.42 [+7.05, +10.07] ref +0.03 [-4.20, +3.42] diff +8.39 [+4.65, +13.03]; by type {'pqtl_coloc': '+17.57 [+9.45, +28.48]', 'sqtl_coloc': '+4.86 [+1.48, +7.86]', 'eqtl_coloc': '+2.74 [+0.66, +4.47]'} unmatched share [0.07, 0.0, 0.01] effective ref rows 142
+   loci with a pQTL colocalisation: pqtl_coloc +15.88 [+12.18, +20.27] n1315 | reference pooled +4.26 [-1.77, +11.25] n54 | diff +11.62 [+3.98, +18.86] || labelled gene carries it: 67% of reference labels
+   loci with a eQTL colocalisation: eqtl_coloc +3.74 [+3.08, +4.47] n7243 | reference pooled +1.62 [-1.27, +4.93] n277 | diff +2.12 [-1.34, +5.07] || labelled gene carries it: 73% of reference labels
+   loci with a sQTL colocalisation: sqtl_coloc +5.65 [+4.75, +6.59] n5783 | reference pooled +1.81 [-2.11, +6.36] n199 | diff +3.84 [-0.83, +7.91] || labelled gene carries it: 65% of reference labels
+ same loci [all] n 306 QTL +6.99 [+3.96, +10.42] ref +1.09 [-1.26, +3.30] diff +5.90 [+2.13, +10.43]; labels disagree at 146: +12.67 [+5.13, +21.81]; pick changes at 26 loci
+   reference gain where a QTL-built label also exists +1.08 [-1.22, +3.30] and where none exists +1.17 [-1.09, +3.74]
+   power: 63 loci drawn from the 243 wide loci that are not strict (mean +7.4): middle 95% [0.0, 19.3], share at or below the strict value -0.08: 0.023
+ same loci [c<=0.25] n 216 QTL +4.65 [+2.28, +7.55] ref +0.90 [-1.05, +3.02] diff +3.75 [+0.98, +7.12]; labels disagree at 85: +10.06 [+3.35, +17.62]; pick changes at 13 loci
+   reference gain where a QTL-built label also exists +0.89 [-0.98, +2.95] and where none exists +2.24 [-1.15, +6.09]
+   power: 51 loci drawn from the 165 wide loci that are not strict (mean +5.2): middle 95% [-0.7, 12.7], share at or below the strict value -0.78: 0.024
+  changed, QTL-built: rows 1120 unique locus-gene 911 gene clusters 503: new +78.75 [+74.86, +82.31] old +4.96 [+3.28, +6.84] neither 16% | new among decided +94.08 [+91.76, +96.08] (n 937)
+  changed, reference: rows 63 unique locus-gene 62 gene clusters 44: new +31.75 [+17.81, +47.30] old +17.46 [+7.46, +29.79] neither 51% | new among decided +64.52 [+42.30, +84.00] (n 31)
+  changed, reference, c<=0.25: rows 34 unique locus-gene 33 gene clusters 24: new +38.24 [+16.00, +62.50] old +17.65 [+6.25, +32.26] neither 44% | new among decided +68.42 [+36.84, +88.89] (n 19)
+  changed, pqtl_coloc: rows 229 unique locus-gene 224 gene clusters 124: new +90.39 [+85.23, +94.71] old +0.00 [+0.00, +0.00] neither 10% | new among decided +100.00 [+100.00, +100.00] (n 207)
+  changed, sqtl_coloc: rows 495 unique locus-gene 487 gene clusters 320: new +75.35 [+70.19, +80.25] old +6.77 [+4.14, +9.81] neither 18% | new among decided +91.76 [+88.08, +94.97] (n 406)
+  changed, eqtl_coloc: rows 396 unique locus-gene 390 gene clusters 268: new +76.26 [+69.39, +82.44] old +5.56 [+2.67, +8.93] neither 18% | new among decided +93.21 [+89.00, +96.78] (n 324)
+  changed, burden: rows 31 unique locus-gene 31 gene clusters 25: new +22.58 [+9.09, +38.30] old +19.35 [+5.00, +37.93] neither 58% | new among decided +53.85 [+25.00, +85.71] (n 13)
+  changed, crispri: rows 24 unique locus-gene 23 gene clusters 14: new +33.33 [+4.55, +65.00] old +12.50 [+0.00, +28.57] neither 54% | new among decided +72.73 [+19.64, +100.00] (n 11)
+  changed, metabolite: rows 8 unique locus-gene 8 gene clusters 8: new +62.50 [+25.00, +100.00] old +25.00 [+0.00, +60.00] neither 12% | new among decided +71.43 [+33.33, +100.00] (n 7)
+  WORTHLESS evidence 0: labels built from it: changed 1184, new right 62%, old right 1% ; reference labels: changed 54, new 20%, old 24%
+  WORTHLESS evidence 1: labels built from it: changed 1168, new right 61%, old right 2% ; reference labels: changed 59, new 17%, old 24%

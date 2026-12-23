@@ -1,0 +1,290 @@
+{
+ "far 250 kb": {
+  "n": {
+   "A1": 5053,
+   "A2": 8820,
+   "B": 16510
+  },
+  "rho": {
+   "A1": 0.119,
+   "A2": 0.378,
+   "B": -0.161
+  },
+  "D": 0.28,
+  "D ci": [
+   -0.07,
+   0.797
+  ],
+  "D2": 0.538,
+  "D2 ci": [
+   0.154,
+   0.811
+  ],
+  "A1 gains": {
+   "L2G eQTL": 0.5,
+   "L2G sQTL": -0.3,
+   "L2G eQTL+sQTL": 0.89,
+   "L2G position": -0.1,
+   "L2G variant effect": 0.91,
+   "cS2G Exon": 3.44,
+   "cS2G Promoter": 0.81,
+   "cS2G GTeX_Finemapped": 0.02,
+   "cS2G eQTLGen_Finemapped": 0.15,
+   "cS2G EpiMap": -0.31,
+   "cS2G ABC": 0.33,
+   "cS2G Cicero": -0.14
+  }
+ },
+ "near 250 kb": {
+  "n": {
+   "A1": 2404,
+   "A2": 4785,
+   "B": 5227
+  },
+  "rho": {
+   "A1": 0.65,
+   "A2": 0.336,
+   "B": -0.098
+  },
+  "D": 0.748,
+  "D ci": [
+   0.343,
+   1.126
+  ],
+  "D2": 0.434,
+  "D2 ci": [
+   -0.049,
+   1.077
+  ],
+  "A1 gains": {
+   "L2G eQTL": -0.61,
+   "L2G sQTL": 0.24,
+   "L2G eQTL+sQTL": 0.72,
+   "L2G position": 1.84,
+   "L2G variant effect": 1.29,
+   "cS2G Exon": 5.08,
+   "cS2G Promoter": -0.12,
+   "cS2G GTeX_Finemapped": -0.29,
+   "cS2G eQTLGen_Finemapped": -0.7,
+   "cS2G EpiMap": -0.49,
+   "cS2G ABC": 0.11,
+   "cS2G Cicero": -0.38
+  }
+ },
+ "far 500 kb": {
+  "n": {
+   "A1": 4043,
+   "A2": 7000,
+   "B": 13684
+  },
+  "rho": {
+   "A1": 0.252,
+   "A2": 0.294,
+   "B": -0.161
+  },
+  "D": 0.413,
+  "D ci": [
+   -0.084,
+   0.916
+  ],
+  "D2": 0.455,
+  "D2 ci": [
+   0.063,
+   0.776
+  ],
+  "A1 gains": {
+   "L2G eQTL": 0.24,
+   "L2G sQTL": -0.39,
+   "L2G eQTL+sQTL": 0.53,
+   "L2G position": 0.2,
+   "L2G variant effect": 0.59,
+   "cS2G Exon": 3.06,
+   "cS2G Promoter": 0.52,
+   "cS2G GTeX_Finemapped": -0.16,
+   "cS2G eQTLGen_Finemapped": 0.08,
+   "cS2G EpiMap": -0.47,
+   "cS2G ABC": 0.35,
+   "cS2G Cicero": -0.17
+  }
+ },
+ "near 500 kb": {
+  "n": {
+   "A1": 3414,
+   "A2": 6605,
+   "B": 8053
+  },
+  "rho": {
+   "A1": 0.531,
+   "A2": 0.462,
+   "B": -0.175
+  },
+  "D": 0.706,
+  "D ci": [
+   0.287,
+   1.056
+  ],
+  "D2": 0.636,
+  "D2 ci": [
+   0.049,
+   1.105
+  ],
+  "A1 gains": {
+   "L2G eQTL": 0.0,
+   "L2G sQTL": 0.18,
+   "L2G eQTL+sQTL": 1.16,
+   "L2G position": 0.94,
+   "L2G variant effect": 1.53,
+   "cS2G Exon": 5.01,
+   "cS2G Promoter": 0.47,
+   "cS2G GTeX_Finemapped": 0.0,
+   "cS2G eQTLGen_Finemapped": -0.37,
+   "cS2G EpiMap": -0.25,
+   "cS2G ABC": 0.16,
+   "cS2G Cicero": -0.28
+  }
+ },
+ "far 1000 kb": {
+  "n": {
+   "A1": 2890,
+   "A2": 4876,
+   "B": 10037
+  },
+  "rho": {
+   "A1": -0.014,
+   "A2": 0.503,
+   "B": -0.126
+  },
+  "D": 0.112,
+  "D ci": [
+   -0.21,
+   0.755
+  ],
+  "D2": 0.629,
+  "D2 ci": [
+   0.07,
+   0.888
+  ],
+  "A1 gains": {
+   "L2G eQTL": 0.4,
+   "L2G sQTL": -0.53,
+   "L2G eQTL+sQTL": 0.81,
+   "L2G position": -0.32,
+   "L2G variant effect": 0.85,
+   "cS2G Exon": 3.28,
+   "cS2G Promoter": 0.47,
+   "cS2G GTeX_Finemapped": -0.26,
+   "cS2G eQTLGen_Finemapped": 0.47,
+   "cS2G EpiMap": -0.86,
+   "cS2G ABC": 0.06,
+   "cS2G Cicero": -0.18
+  }
+ },
+ "near 1000 kb": {
+  "n": {
+   "A1": 4567,
+   "A2": 8729,
+   "B": 11700
+  },
+  "rho": {
+   "A1": 0.643,
+   "A2": 0.266,
+   "B": -0.238
+  },
+  "D": 0.881,
+  "D ci": [
+   0.336,
+   1.112
+  ],
+  "D2": 0.503,
+  "D2 ci": [
+   0.028,
+   0.902
+  ],
+  "A1 gains": {
+   "L2G eQTL": -0.03,
+   "L2G sQTL": 0.12,
+   "L2G eQTL+sQTL": 0.85,
+   "L2G position": 1.06,
+   "L2G variant effect": 1.15,
+   "cS2G Exon": 4.4,
+   "cS2G Promoter": 0.52,
+   "cS2G GTeX_Finemapped": 0.02,
+   "cS2G eQTLGen_Finemapped": -0.49,
+   "cS2G EpiMap": -0.08,
+   "cS2G ABC": 0.37,
+   "cS2G Cicero": -0.25
+  }
+ },
+ "far 2000 kb": {
+  "n": {
+   "A1": 1785,
+   "A2": 2898,
+   "B": 6194
+  },
+  "rho": {
+   "A1": 0.063,
+   "A2": 0.434,
+   "B": -0.028
+  },
+  "D": 0.091,
+  "D ci": [
+   -0.189,
+   0.657
+  ],
+  "D2": 0.462,
+  "D2 ci": [
+   -0.105,
+   0.79
+  ],
+  "A1 gains": {
+   "L2G eQTL": 0.47,
+   "L2G sQTL": 0.11,
+   "L2G eQTL+sQTL": 0.98,
+   "L2G position": -0.47,
+   "L2G variant effect": 1.21,
+   "cS2G Exon": 2.96,
+   "cS2G Promoter": -0.14,
+   "cS2G GTeX_Finemapped": 0.6,
+   "cS2G eQTLGen_Finemapped": -0.1,
+   "cS2G EpiMap": -1.12,
+   "cS2G ABC": 0.02,
+   "cS2G Cicero": -0.15
+  }
+ },
+ "near 2000 kb": {
+  "n": {
+   "A1": 5672,
+   "A2": 10707,
+   "B": 15543
+  },
+  "rho": {
+   "A1": 0.476,
+   "A2": 0.266,
+   "B": -0.182
+  },
+  "D": 0.657,
+  "D ci": [
+   0.196,
+   1.126
+  ],
+  "D2": 0.448,
+  "D2 ci": [
+   0.105,
+   0.972
+  ],
+  "A1 gains": {
+   "L2G eQTL": 0.03,
+   "L2G sQTL": -0.18,
+   "L2G eQTL+sQTL": 0.79,
+   "L2G position": 0.84,
+   "L2G variant effect": 0.99,
+   "cS2G Exon": 4.27,
+   "cS2G Promoter": 0.68,
+   "cS2G GTeX_Finemapped": -0.27,
+   "cS2G eQTLGen_Finemapped": -0.14,
+   "cS2G EpiMap": -0.16,
+   "cS2G ABC": 0.32,
+   "cS2G Cicero": -0.24
+  }
+ }
+}

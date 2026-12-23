@@ -1,0 +1,10 @@
+{
+ "efo": "OBA_0003460",
+ "study": "GCST90002397",
+ "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90002001-GCST90003000/GCST90002397/harmonised/32888494-GCST90002397-EFO_0004526.h.tsv.gz",
+ "start_utc": "2026-12-12T13:06:37Z",
+ "pops_seconds": 1258.6,
+ "status": "ok",
+ "end_utc": "2026-12-12T13:27:36Z",
+ "free_gb_after": 76.68
+}

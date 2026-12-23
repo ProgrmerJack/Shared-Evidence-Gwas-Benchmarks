@@ -1,0 +1,226 @@
+{
+ "burden": {
+  "single_call_loci": {
+   "UKB": 1205,
+   "FinnGen": 56
+  },
+  "alternatives": {
+   "drop haemoglobin concentration mapped to MCHC": {
+    "single_call_loci": {
+     "UKB": 1201,
+     "FinnGen": 56
+    },
+    "loci_changed": {
+     "UKB": 8,
+     "FinnGen": 0
+    }
+   },
+   "drop all four mismatched trait mappings": {
+    "single_call_loci": {
+     "UKB": 1173,
+     "FinnGen": 56
+    },
+    "loci_changed": {
+     "UKB": 42,
+     "FinnGen": 0
+    }
+   }
+  },
+  "masks": [
+   "missense|LC",
+   "pLoF",
+   "pLoF|missense|LC"
+  ],
+  "largest_P": 6.689e-07,
+  "pairs_in_mismatched_mappings": 123,
+  "ancestry": {
+   "EUR": 5270
+  }
+ },
+ "clingen": {
+  "single_call_loci": {
+   "UKB": 79,
+   "FinnGen": 164
+  },
+  "alternatives": {
+   "no parent diseases": {
+    "single_call_loci": {
+     "UKB": 78,
+     "FinnGen": 162
+    },
+    "loci_changed": {
+     "UKB": 1,
+     "FinnGen": 2
+    }
+   },
+   "same disease term only": {
+    "single_call_loci": {
+     "UKB": 1,
+     "FinnGen": 11
+    },
+    "loci_changed": {
+     "UKB": 90,
+     "FinnGen": 173
+    }
+   }
+  }
+ },
+ "chembl": {
+  "single_call_loci": {
+   "UKB": 184,
+   "FinnGen": 360
+  },
+  "alternatives": {
+   "no parent diseases": {
+    "single_call_loci": {
+     "UKB": 160,
+     "FinnGen": 301
+    },
+    "loci_changed": {
+     "UKB": 29,
+     "FinnGen": 74
+    }
+   },
+   "same disease term only": {
+    "single_call_loci": {
+     "UKB": 90,
+     "FinnGen": 143
+    },
+    "loci_changed": {
+     "UKB": 119,
+     "FinnGen": 272
+    }
+   },
+   "no protein families or groups": {
+    "single_call_loci": {
+     "UKB": 135,
+     "FinnGen": 283
+    },
+    "loci_changed": {
+     "UKB": 78,
+     "FinnGen": 137
+    }
+   }
+  },
+  "disease_efficacy_values": [
+   1
+  ],
+  "direct_interaction_values": [
+   1
+  ],
+  "target_types": {
+   "PROTEIN FAMILY": 3197,
+   "SINGLE PROTEIN": 2977,
+   "PROTEIN COMPLEX GROUP": 2075,
+   "PROTEIN COMPLEX": 689,
+   "PROTEIN NUCLEIC-ACID COMPLEX": 156,
+   "CHIMERIC PROTEIN": 68,
+   "SELECTIVITY GROUP": 20,
+   "PROTEIN-PROTEIN INTERACTION": 4
+  }
+ },
+ "crispri": {
+  "single_call_loci": {
+   "UKB": 153,
+   "FinnGen": 30
+  },
+  "pairs": 471,
+  "largest_FDR": 0.0496934492905366,
+  "pairs_effect_below_5pct": 71,
+  "pairs_symbol_not_in_gencode_v38": 15,
+  "alternatives": {
+   "blood-cell traits only (by trait name)": {
+    "single_call_loci": {
+     "UKB": 78,
+     "FinnGen": 1
+    }
+   }
+  }
+ },
+ "loci": {
+  "largest_P": 5e-08,
+  "confidence": {
+   "SuSiE fine-mapped credible set with out-of-sample LD": 69410,
+   "SuSiE fine-mapped credible set with in-sample LD": 13398
+  }
+ },
+ "coding_own": {
+  "single_call_loci": {
+   "UKB": 3671,
+   "FinnGen": 600
+  },
+  "alternatives": {
+   "canonical transcripts only": {
+    "single_call_loci": {
+     "UKB": 3671,
+     "FinnGen": 600
+    },
+    "loci_changed": {
+     "UKB": 0,
+     "FinnGen": 0
+    }
+   }
+  },
+  "variant_classes": {
+   "SO_0001583": 874,
+   "SO_0001587": 37,
+   "SO_0001589": 21,
+   "SO_0001575": 8,
+   "SO_0001822": 8,
+   "SO_0001821": 3,
+   "SO_0002012": 1
+  }
+ },
+ "coding_ind": {
+  "single_call_loci": {
+   "UKB": 2279,
+   "FinnGen": 130
+  },
+  "on_loci_shared_with_v112": {
+   "UKB": {
+    "single": 1288,
+    "same_call_within_the_lead_study": 922
+   },
+   "FinnGen": {
+    "single": 79,
+    "same_call_within_the_lead_study": 79
+   }
+  }
+ },
+ "pqtl_coloc": {
+  "single_call_loci": {
+   "UKB": 4926,
+   "FinnGen": 696
+  },
+  "alternatives": {
+   "pQTL P <= 5e-8": {
+    "single_call_loci": {
+     "UKB": 4847,
+     "FinnGen": 680
+    },
+    "loci_changed": {
+     "UKB": 89,
+     "FinnGen": 23
+    }
+   },
+   "shared-variant probability (clpp) >= 0.01": {
+    "single_call_loci": {
+     "UKB": 4533,
+     "FinnGen": 594
+    },
+    "loci_changed": {
+     "UKB": 525,
+     "FinnGen": 133
+    }
+   }
+  },
+  "largest_pQTL_P_used": 9.78141365654657e-06,
+  "confidence": {
+   "SuSiE fine-mapped credible set with out-of-sample LD": 12408
+  },
+  "single_calls_where_lead_variant_is_coding_in_that_gene": {
+   "UKB": 843,
+   "FinnGen": 102
+  }
+ }
+}

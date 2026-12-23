@@ -1,0 +1,30 @@
+family units {'burden': 354, 'crispri': 252, 'mendelian': 222, 'metabolite': 141} lost {'burden': 15, 'mendelian': 1} sec 613
+tied % {'LITTLE': 0.0, 'QTL': 0.13, 'EQTL': 19.96, 'SQTL': 18.27, 'PQTL': 14.4, 'LITTLE_noE': 0.05, 'EQTL_noE': 0.04, 'LITTLE_noS': 0.0, 'SQTL_noS': 0.01, 'LITTLE_noP': 0.0, 'PQTL_noP': 0.0, 'LITTLE_noES': 0.06, 'EQTL_noES': 0.13, 'SQTL_noES': 0.14}
+
+PRIMARY genes 747 windows 396 | nearest body 62.9 | LITTLE 63.8  QTL 58.4  EQTL 60.3  SQTL 60.6  PQTL 64.0  LITTLE_noE 63.7  EQTL_noE 62.7  LITTLE_noS 63.9  SQTL_noS 61.4  LITTLE_noP 63.9  PQTL_noP 64.7  LITTLE_noES 63.8  EQTL_noES 63.6  SQTL_noES 63.6
+   cost             +5.44 [2.09, 8.33] seed sd 0.76 boot mean +5.18 sd 1.64
+   cost EQTL        +3.52 [0.63, 5.55] seed sd 0.65 boot mean +3.22 sd 1.29
+   cost SQTL        +3.19 [0.08, 5.56] seed sd 0.68 boot mean +2.96 sd 1.39
+   cost PQTL        -0.21 [-3.55, 1.46] seed sd 0.6 boot mean -0.70 sd 1.40
+   cost LITTLE_noE  +0.08 [-0.93, 1.16] seed sd 0.28 boot mean +0.02 sd 0.52
+   cost EQTL_noE    +1.15 [-1.53, 3.02] seed sd 0.79 boot mean +1.02 sd 1.16
+   cost LITTLE_noS  -0.05 [-1.0, 0.76] seed sd 0.3 boot mean -0.07 sd 0.46
+   cost SQTL_noS    +2.43 [-0.48, 4.18] seed sd 0.78 boot mean +2.03 sd 1.22
+   cost LITTLE_noP  -0.04 [-0.9, 0.83] seed sd 0.22 boot mean +0.00 sd 0.44
+   cost PQTL_noP    -0.86 [-3.28, 0.85] seed sd 0.73 boot mean -1.05 sd 1.04
+   cost LITTLE_noES +0.04 [-1.25, 1.31] seed sd 0.39 boot mean +0.01 sd 0.61
+   cost EQTL_noES   +0.19 [-2.23, 1.88] seed sd 0.51 boot mean -0.01 sd 1.05
+   cost SQTL_noES   +0.22 [-2.49, 1.55] seed sd 0.65 boot mean -0.22 sd 1.02
+
+burden genes 354 windows 256 | nearest body 65.1 | LITTLE 66.2  QTL 61.4  EQTL 63.6  SQTL 63.7  PQTL 65.7  LITTLE_noE 66.3  EQTL_noE 64.9  LITTLE_noS 66.4  SQTL_noS 65.7  LITTLE_noP 66.3  PQTL_noP 67.8  LITTLE_noES 66.4  EQTL_noES 66.7  SQTL_noES 67.5
+   cost             +4.87 [0.34, 9.98] seed sd 1.17 boot mean +4.76 sd 2.44
+
+crispri genes 252 windows 200 | nearest body 53.2 | LITTLE 53.9  QTL 48.9  EQTL 49.8  SQTL 50.6  PQTL 53.6  LITTLE_noE 53.7  EQTL_noE 52.9  LITTLE_noS 53.8  SQTL_noS 49.7  LITTLE_noP 53.8  PQTL_noP 53.7  LITTLE_noES 53.7  EQTL_noES 53.2  SQTL_noES 52.0
+   cost             +5.00 [-0.73, 8.92] seed sd 0.65 boot mean +4.68 sd 2.45
+
+metabolite genes 141 windows 121 | nearest body 74.3 | LITTLE 75.4  QTL 67.8  EQTL 70.7  SQTL 70.9  PQTL 78.6  LITTLE_noE 75.1  EQTL_noE 74.6  LITTLE_noS 75.4  SQTL_noS 71.5  LITTLE_noP 75.6  PQTL_noP 76.3  LITTLE_noES 75.1  EQTL_noES 74.4  SQTL_noES 74.5
+   cost             +7.64 [-0.71, 13.02] seed sd 1.77 boot mean +7.08 sd 3.66
+
+mendelian genes 222 windows 192 | nearest body 61.6 | LITTLE 64.3  QTL 60.4  EQTL 60.5  SQTL 61.9  PQTL 63.2  LITTLE_noE 63.9  EQTL_noE 64.1  LITTLE_noS 64.1  SQTL_noS 62.3  LITTLE_noP 64.1  PQTL_noP 65.5  LITTLE_noES 63.6  EQTL_noES 63.6  SQTL_noES 63.9
+   cost             +3.83 [-2.29, 8.9] seed sd 1.18 boot mean +3.33 sd 2.80
+done 614 s

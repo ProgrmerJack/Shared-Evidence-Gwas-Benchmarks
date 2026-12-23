@@ -1,0 +1,12 @@
+{
+ "assays_run": 1662,
+ "assays_with_output": 1659,
+ "assays_failed_or_no_probe": 3,
+ "messages_failed": {
+  "Sun_2018|SLITRK3.10565.19.3..1": "--thread-num 1 | GWAS summary data of 8225 SNPs to be included from [data_cache/v149_mr_protocol/ma/Sun_2018/SLITRK3.10565.19.3..1.ma]. | Error: no SNPs in common.",
+  "EPIC|invn_Xbche_30717": "--thread-num 1 | GWAS summary data of 4475 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xbche_30717.ma]. | Error: no SNPs in common.",
+  "EPIC|invn_Xslitrk6_20094": "--thread-num 1 | GWAS summary data of 3973 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xslitrk6_20094.ma]. | Error: no SNPs in common."
+ },
+ "rows": 41629,
+ "runtime_s": 11759
+}

@@ -1,0 +1,310 @@
+{
+ "rows": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "single GTEx calls (own)": 1568,
+   "nearest = rank 0 agrees with own nearest, share": 1.0,
+   "cS2G vs nearest": {
+    "signals (own, stored)": [
+     1568,
+     1568
+    ],
+    "d_a (own, stored)": [
+     2.855734767025089,
+     2.8557347670250888
+    ],
+    "d_b (own, stored)": [
+     2.400537634408602,
+     2.400537634408602
+    ],
+    "DiD (own, stored)": [
+     0.4551971326164872,
+     0.45519713261648675
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -1.8123500045630674,
+      2.6551711202272283
+     ],
+     [
+      -1.8242422208117695,
+      2.621564482029598
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   },
+   "L2G vs nearest": {
+    "signals (own, stored)": [
+     1568,
+     1568
+    ],
+    "d_a (own, stored)": [
+     5.7980798771121345,
+     5.7980798771121345
+    ],
+    "d_b (own, stored)": [
+     3.267025089605735,
+     3.2670250896057342
+    ],
+    "DiD (own, stored)": [
+     2.5310547875063993,
+     2.5310547875064002
+    ],
+    "DiD interval (own, stored)": [
+     [
+      0.49195266386487807,
+      4.58711932834851
+     ],
+     [
+      0.5989979810853115,
+      4.449276236725752
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   },
+   "FLAMES vs nearest": {
+    "signals (own, stored)": [
+     1568,
+     1568
+    ],
+    "d_a (own, stored)": [
+     -5.527777777777779,
+     -5.527777777777778
+    ],
+    "d_b (own, stored)": [
+     -5.809139784946237,
+     -5.809139784946237
+    ],
+    "DiD (own, stored)": [
+     0.2813620071684584,
+     0.28136200716845927
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -2.242745923173636,
+      3.0081608105497892
+     ],
+     [
+      -2.2720711986535855,
+      2.9229993438111372
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   },
+   "cS2G vs L2G": {
+    "signals (own, stored)": [
+     1568,
+     1568
+    ],
+    "d_a (own, stored)": [
+     -2.9423451100870457,
+     -2.942345110087046
+    ],
+    "d_b (own, stored)": [
+     -0.8664874551971327,
+     -0.8664874551971327
+    ],
+    "DiD (own, stored)": [
+     -2.075857654889913,
+     -2.0758576548899135
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -4.590844981601449,
+      0.4173899501661118
+     ],
+     [
+      -4.538144558336577,
+      0.3300934152451219
+     ]
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   },
+   "FLAMES vs L2G": {
+    "signals (own, stored)": [
+     1568,
+     1568
+    ],
+    "d_a (own, stored)": [
+     -11.325857654889912,
+     -11.325857654889914
+    ],
+    "d_b (own, stored)": [
+     -9.07616487455197,
+     -9.076164874551973
+    ],
+    "DiD (own, stored)": [
+     -2.2496927803379414,
+     -2.2496927803379414
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -5.130993035637536,
+      0.6665006348659105
+     ],
+     [
+      -4.87129961741931,
+      0.6079309969369824
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   },
+   "FLAMES vs cS2G": {
+    "signals (own, stored)": [
+     1568,
+     1568
+    ],
+    "d_a (own, stored)": [
+     -8.383512544802867,
+     -8.383512544802867
+    ],
+    "d_b (own, stored)": [
+     -8.209677419354838,
+     -8.209677419354838
+    ],
+    "DiD (own, stored)": [
+     -0.17383512544802926,
+     -0.17383512544802926
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -3.0273541674376188,
+      2.554311730831058
+     ],
+     [
+      -2.9727782132884046,
+      2.6990749513837975
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "single GTEx calls (own)": 2221,
+   "nearest = rank 0 agrees with own nearest, share": 1.0,
+   "cS2G vs nearest": {
+    "signals (own, stored)": [
+     2221,
+     2221
+    ],
+    "d_a (own, stored)": [
+     4.2611729079619,
+     4.261172907961899
+    ],
+    "d_b (own, stored)": [
+     1.2889061895178102,
+     1.2889061895178102
+    ],
+    "DiD (own, stored)": [
+     2.9722667184440894,
+     2.9722667184440885
+    ],
+    "DiD interval (own, stored)": [
+     [
+      0.07406810748226271,
+      5.745670740543442
+     ],
+     [
+      0.3477308567010623,
+      5.711813778057379
+     ]
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   },
+   "L2G vs nearest": {
+    "signals (own, stored)": [
+     890,
+     890
+    ],
+    "d_a (own, stored)": [
+     5.553948161543098,
+     5.553948161543098
+    ],
+    "d_b (own, stored)": [
+     4.163050030138638,
+     4.163050030138638
+    ],
+    "DiD (own, stored)": [
+     1.3908981314044597,
+     1.3908981314044597
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -1.091151479935842,
+      3.8188574952189143
+     ],
+     [
+      -0.917339415604953,
+      3.856741317027901
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   },
+   "cS2G vs L2G": {
+    "signals (own, stored)": [
+     890,
+     890
+    ],
+    "d_a (own, stored)": [
+     -2.6515973477998793,
+     -2.6515973477998793
+    ],
+    "d_b (own, stored)": [
+     -3.9430379746835444,
+     -3.9430379746835444
+    ],
+    "DiD (own, stored)": [
+     1.2914406268836651,
+     1.2914406268836651
+    ],
+    "DiD interval (own, stored)": [
+     [
+      -2.241472727464107,
+      4.988096823987145
+     ],
+     [
+      -2.147242560510412,
+      4.72829658199574
+     ]
+    ],
+    "word (own, stored)": [
+     "same winner",
+     "same winner"
+    ],
+    "match": true
+   }
+  }
+ },
+ "verified": true
+}

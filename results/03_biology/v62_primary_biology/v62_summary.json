@@ -1,0 +1,152 @@
+{
+  "primary_n": 44,
+  "canonical_n": 25,
+  "overlap_n": 4,
+  "overlap_genes": [
+    "CDK6",
+    "FGFR3",
+    "GATA2",
+    "ZFP36L2"
+  ],
+  "primary_genes": [
+    "ATP1B3",
+    "BPGM",
+    "CD33",
+    "CD9",
+    "CDK6",
+    "CERS2",
+    "COL18A1",
+    "COPZ1",
+    "CSTB",
+    "DAZAP1",
+    "DDX46",
+    "DNAJC4",
+    "E2F1",
+    "ELAVL1",
+    "EMID1",
+    "EREG",
+    "EZH1",
+    "FADS3",
+    "FAM102B",
+    "FGFR3",
+    "FHL2",
+    "FUT1",
+    "GATA2",
+    "GFI1B",
+    "GNPDA1",
+    "GSTP1",
+    "HBZ",
+    "HMGA1",
+    "IL6",
+    "JUP",
+    "KRT10",
+    "LY6E",
+    "MKNK2",
+    "MS4A4A",
+    "PLA2G12A",
+    "PLIN3",
+    "RPLP0",
+    "RPN1",
+    "SLC25A39",
+    "ST7",
+    "SYNGR1",
+    "TPST2",
+    "WDR3",
+    "ZFP36L2"
+  ],
+  "lambert_primary": {
+    "n_tf": 4,
+    "n_total": 44,
+    "pct": 0.09090909090909091,
+    "genome_baseline": 0.08195,
+    "hypergeom_P": 0.4916343386785678,
+    "fisher_OR": 1.1205504587155963,
+    "fisher_P": 0.4916343386785678,
+    "tfs": [
+      "E2F1",
+      "GATA2",
+      "GFI1B",
+      "HMGA1"
+    ]
+  },
+  "lambert_canonical": {
+    "n_tf": 10,
+    "n_total": 25,
+    "pct": 0.4,
+    "genome_baseline": 0.08195,
+    "hypergeom_P": 1.3799921536724723e-05,
+    "fisher_OR": 7.508082668303663,
+    "fisher_P": 1.3799921536724723e-05,
+    "tfs": [
+      "ARNT",
+      "FLI1",
+      "GATA2",
+      "IKZF1",
+      "KLF1",
+      "MEIS1",
+      "NFE2",
+      "NFE2L2",
+      "RUNX1",
+      "SMAD5"
+    ]
+  },
+  "lambert_primary_only": {
+    "n_tf": 3,
+    "n_total": 40,
+    "pct": 0.075,
+    "genome_baseline": 0.08195,
+    "hypergeom_P": 0.6474678036167889,
+    "fisher_OR": 0.9081477565585145,
+    "fisher_P": 0.6474678036167889,
+    "tfs": [
+      "E2F1",
+      "GFI1B",
+      "HMGA1"
+    ]
+  },
+  "constraint_primary": {
+    "n": 44,
+    "median_loeuf": 0.7065,
+    "genome_median": 0.911,
+    "mwu_P": 0.03986703709497686,
+    "n_loeuf_lt06": 16,
+    "n_pli_gt09": 9,
+    "pct_loeuf_lt06": 0.36363636363636365,
+    "pct_pli_gt09": 0.20454545454545456
+  },
+  "constraint_canonical": {
+    "n": 25,
+    "median_loeuf": 0.292,
+    "genome_median": 0.911,
+    "mwu_P": 1.786305045327308e-08,
+    "n_loeuf_lt06": 20,
+    "n_pli_gt09": 15,
+    "pct_loeuf_lt06": 0.8,
+    "pct_pli_gt09": 0.6
+  },
+  "drug_overlap_primary_demo": [
+    "CDK6",
+    "EREG",
+    "FGFR3",
+    "GSTP1",
+    "IL6"
+  ],
+  "drug_overlap_canonical_demo": [
+    "CDK6",
+    "EED",
+    "FGFR3",
+    "IKZF1",
+    "JAK2",
+    "NFE2L2"
+  ],
+  "reviewer_headline": {
+    "primary_rescue_44_genes_lambert_TF_fraction": 0.09090909090909091,
+    "primary_rescue_44_genes_lambert_TF_fisher_OR": 1.1205504587155963,
+    "primary_rescue_44_genes_lambert_TF_P": 0.4916343386785678,
+    "primary_rescue_44_genes_LOEUF_median": 0.7065,
+    "primary_rescue_44_genes_LOEUF_MWU_P": 0.03986703709497686,
+    "primary_rescue_44_genes_pct_LOEUF_lt06": 0.36363636363636365,
+    "primary_rescue_44_genes_pct_pLI_gt09": 0.20454545454545456,
+    "overlap_with_canonical_25": 4
+  }
+}

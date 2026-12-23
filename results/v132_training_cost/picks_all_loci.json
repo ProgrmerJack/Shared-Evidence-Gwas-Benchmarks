@@ -1,0 +1,28 @@
+{
+ "what": "v132_06 \u2014 the genes that the trained models of Amendment 39 name at ALL GWAS loci of v112 (for Amendment 41). No label of a scored locus is compared with anything here.\nSame training code, sizes and ties as v132_03; every locus is scored by models that never saw its chromosome group. LITTLE_<type> = trained on the little-shared labels allowed for that test type; LITTLE_ALL = on all three (burden, CRISPRi, metabolite). 20 seeds (xgb, logit), 5 (forest, mlp); the score is the mean over seeds of the log odds.\nWrites results/v132_training_cost/picks_all_loci_<model>.parquet (studyLocusId; per arm: gene, score margin over the second gene, share of seeds that name the same gene) picks_all_loci_<model>_seeds.npz (per seed and arm the position of the named gene within the locus) and picks_all_loci.json (description).",
+ "loci": "results/v112/loci.parquet, one row per studyLocusId",
+ "columns": {
+  "gene_<arm>": "named gene (Ensembl)",
+  "margin_<arm>": "mean log odds of the named gene minus that of the next gene; inf if it is the only candidate",
+  "votes_<arm>": "share of seeds that name the same gene"
+ },
+ "arms": {
+  "LITTLE_ALL": "trained as LITTLE with the little-shared pool of ALL",
+  "LITTLE_BURDEN": "trained as LITTLE with the little-shared pool of BURDEN",
+  "LITTLE_CRISPRI": "trained as LITTLE with the little-shared pool of CRISPRI",
+  "LITTLE_METAB": "trained as LITTLE with the little-shared pool of METAB",
+  "LITTLE_MENDEL": "trained as LITTLE with the little-shared pool of MENDEL",
+  "QTL": "trained as QTL with the little-shared pool of ALL",
+  "LITTLE_ALL_noQ": "trained as LITTLE_noQ with the little-shared pool of ALL",
+  "QTL_noQ": "trained as QTL_noQ with the little-shared pool of ALL",
+  "PUBLISHED": "trained as PUBLISHED with the little-shared pool of ALL",
+  "FALSEb": "trained as FALSEb with the little-shared pool of ALL"
+ },
+ "use": "for outcomes based on burden, use LITTLE_BURDEN or LITTLE_CRISPRI as fits: LITTLE_<type> never trained on labels of that type",
+ "seeds": {
+  "xgb": 20,
+  "logit": 20,
+  "forest": 5,
+  "mlp": 5
+ }
+}

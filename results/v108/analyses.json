@@ -1,0 +1,523 @@
+{
+ "P0b": {
+  "UKB": {
+   "n_loci": 1979,
+   "rater_by_source": {
+    "pqtl_coloc": {
+     "n": 1429,
+     "TSS": 0.5633,
+     "body": 0.6735,
+     "L2G": 0.718,
+     "cS2G": 0.669
+    },
+    "coding_ind": {
+     "n": 636,
+     "TSS": 0.5401,
+     "body": 0.6108,
+     "L2G": 0.6619,
+     "cS2G": 0.6313
+    },
+    "coding_own": {
+     "n": 1590,
+     "TSS": 0.7642,
+     "body": 0.9759,
+     "L2G": 0.9962,
+     "cS2G": 0.989
+    },
+    "burden": {
+     "n": 429,
+     "TSS": 0.5163,
+     "body": 0.6474,
+     "L2G": 0.7063,
+     "cS2G": 0.7028
+    },
+    "crispri": {
+     "n": 9,
+     "TSS": 0.4444,
+     "body": 0.5185,
+     "L2G": 0.5556,
+     "cS2G": 0.4444
+    },
+    "clingen": {
+     "n": 28,
+     "TSS": 0.3929,
+     "body": 0.4107,
+     "L2G": 0.4643,
+     "cS2G": 0.5357
+    },
+    "chembl": {
+     "n": 39,
+     "TSS": 0.6923,
+     "body": 0.641,
+     "L2G": 0.7179,
+     "cS2G": 0.7179
+    }
+   },
+   "primary": {
+    "n": 310,
+    "L2G": {
+     "D_pp": 9.84,
+     "ci95_pp": [
+      5.16,
+      17.38
+     ],
+     "minus_body_vs_pqtl_label_pp": 16.13,
+     "minus_body_vs_independent_label_pp": 6.29,
+     "decision": "advantage depends on the label source"
+    },
+    "cS2G": {
+     "D_pp": -4.84,
+     "ci95_pp": [
+      -14.56,
+      4.49
+     ],
+     "minus_body_vs_pqtl_label_pp": -3.23,
+     "minus_body_vs_independent_label_pp": 1.61,
+     "decision": "difference not shown"
+    }
+   },
+   "sensitivity_L2G_exclusions": {
+    "n": 127,
+    "L2G": {
+     "D_pp": 14.17,
+     "ci95_pp": [
+      5.94,
+      26.45
+     ],
+     "minus_body_vs_pqtl_label_pp": 22.83,
+     "minus_body_vs_independent_label_pp": 8.66,
+     "decision": "advantage depends on the label source"
+    },
+    "cS2G": {
+     "D_pp": 2.36,
+     "ci95_pp": [
+      -3.45,
+      8.97
+     ],
+     "minus_body_vs_pqtl_label_pp": 11.02,
+     "minus_body_vs_independent_label_pp": 8.66,
+     "decision": "difference not shown"
+    }
+   }
+  },
+  "FinnGen": {
+   "n_loci": 201,
+   "rater_by_source": {
+    "pqtl_coloc": {
+     "n": 147,
+     "TSS": 0.6871,
+     "body": 0.7857,
+     "L2G": 0.9048,
+     "cS2G": 0.8571
+    },
+    "coding_ind": {
+     "n": 34,
+     "TSS": 0.7647,
+     "body": 0.9118,
+     "L2G": 0.9118,
+     "cS2G": 0.7941
+    },
+    "coding_own": {
+     "n": 141,
+     "TSS": 0.8156,
+     "body": 0.9929,
+     "L2G": 1.0,
+     "cS2G": 1.0
+    },
+    "burden": {
+     "n": 17,
+     "TSS": 0.7059,
+     "body": 0.6471,
+     "L2G": 0.6471,
+     "cS2G": 0.6471
+    },
+    "crispri": {
+     "n": 3,
+     "TSS": 0.0,
+     "body": 0.0,
+     "L2G": 0.0,
+     "cS2G": 0.0
+    },
+    "clingen": {
+     "n": 38,
+     "TSS": 0.3684,
+     "body": 0.4868,
+     "L2G": 0.6053,
+     "cS2G": 0.5263
+    },
+    "chembl": {
+     "n": 52,
+     "TSS": 0.5385,
+     "body": 0.6731,
+     "L2G": 0.7885,
+     "cS2G": 0.75
+    }
+   },
+   "primary": {
+    "n": 20,
+    "L2G": {
+     "D_pp": 15.0,
+     "ci95_pp": [
+      0.0,
+      54.55
+     ],
+     "minus_body_vs_pqtl_label_pp": 15.0,
+     "minus_body_vs_independent_label_pp": 0.0,
+     "decision": "difference not shown"
+    },
+    "cS2G": {
+     "D_pp": 15.0,
+     "ci95_pp": [
+      0.0,
+      54.55
+     ],
+     "minus_body_vs_pqtl_label_pp": 0.0,
+     "minus_body_vs_independent_label_pp": -15.0,
+     "decision": "difference not shown"
+    }
+   },
+   "sensitivity_L2G_exclusions": {
+    "n": 1
+   }
+  }
+ },
+ "P1a": {
+  "n": 6146,
+  "gap_pp": 12.2,
+  "gap_ci95_pp": [
+   8.53,
+   16.35
+  ],
+  "strata": {
+   "coding_in_cs": {
+    "n": 3388,
+    "share": 0.5513,
+    "TSS": 0.5012,
+    "body": 0.7056,
+    "body_minus_TSS_pp": 20.44,
+    "ci95_pp": [
+     14.2,
+     27.61
+    ],
+    "contribution_pp": 11.27,
+    "by_source_n": {
+     "coding_own": 1711,
+     "pqtl_coloc": 1228,
+     "coding_ind": 261,
+     "burden": 172,
+     "crispri": 16
+    }
+   },
+   "intergenic": {
+    "n": 1038,
+    "share": 0.1689,
+    "TSS": 0.4663,
+    "body": 0.4913,
+    "body_minus_TSS_pp": 2.5,
+    "ci95_pp": [
+     0.1,
+     5.3
+    ],
+    "contribution_pp": 0.42,
+    "by_source_n": {
+     "pqtl_coloc": 681,
+     "coding_ind": 178,
+     "burden": 106,
+     "crispri": 73
+    }
+   },
+   "intragenic_noncoding": {
+    "n": 1720,
+    "share": 0.2799,
+    "TSS": 0.4439,
+    "body": 0.4621,
+    "body_minus_TSS_pp": 1.82,
+    "ci95_pp": [
+     -1.2,
+     4.67
+    ],
+    "contribution_pp": 0.51,
+    "by_source_n": {
+     "pqtl_coloc": 972,
+     "coding_ind": 493,
+     "burden": 227,
+     "crispri": 28
+    }
+   }
+  }
+ },
+ "P1b": {
+  "UKB": {
+   "primary_with_L2G_exclusions": {
+    "n": 174,
+    "n_clusters": 29,
+    "top1": {
+     "TSS": 0.1954,
+     "body": 0.1034,
+     "L2G": 0.1552,
+     "cS2G": 0.1552
+    },
+    "ranking": [
+     "TSS",
+     "L2G",
+     "cS2G",
+     "body"
+    ],
+    "ranking_ties": [
+     "L2G",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": 5.17,
+     "ci95_pp": [
+      1.23,
+      15.09
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 5.17,
+     "ci95_pp": [
+      1.04,
+      15.38
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": -4.02,
+     "ci95_pp": [
+      -20.76,
+      8.11
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": -4.02,
+     "ci95_pp": [
+      -19.51,
+      6.82
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -9.2,
+     "ci95_pp": [
+      -28.3,
+      -0.86
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -5.51,
+      5.56
+     ]
+    },
+    "decision": {
+     "L2G": "beats neither",
+     "cS2G": "beats neither"
+    },
+    "note": "registered words have no 'beats body only' case; read with the contrasts: L2G-body CI [1.23, 15.09], L2G-TSS CI [-20.76, 8.11]; cS2G-body CI [1.04, 15.38], cS2G-TSS CI [-19.51, 6.82]"
+   },
+   "sensitivity_no_exclusions": {
+    "n": 240,
+    "n_clusters": 44,
+    "top1": {
+     "TSS": 0.2792,
+     "body": 0.2083,
+     "L2G": 0.2708,
+     "cS2G": 0.2708
+    },
+    "ranking": [
+     "TSS",
+     "L2G",
+     "cS2G",
+     "body"
+    ],
+    "ranking_ties": [
+     "L2G",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": 6.25,
+     "ci95_pp": [
+      2.08,
+      14.84
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 6.25,
+     "ci95_pp": [
+      1.91,
+      15.2
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": -0.83,
+     "ci95_pp": [
+      -10.68,
+      8.24
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": -0.83,
+     "ci95_pp": [
+      -10.0,
+      7.97
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -7.08,
+     "ci95_pp": [
+      -18.73,
+      -0.65
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -3.27,
+      3.15
+     ]
+    },
+    "decision": {
+     "L2G": "beats neither",
+     "cS2G": "beats neither"
+    },
+    "note": "registered words have no 'beats body only' case; read with the contrasts: L2G-body CI [2.08, 14.84], L2G-TSS CI [-10.68, 8.24]; cS2G-body CI [1.91, 15.2], cS2G-TSS CI [-10.0, 7.97]"
+   }
+  },
+  "FinnGen": {
+   "primary_with_L2G_exclusions": {
+    "n": 27,
+    "n_clusters": 8,
+    "top1": {
+     "TSS": 0.2222,
+     "body": 0.1852,
+     "L2G": 0.1852,
+     "cS2G": 0.2593
+    },
+    "ranking": [
+     "cS2G",
+     "TSS",
+     "L2G",
+     "body"
+    ],
+    "ranking_ties": [
+     "L2G",
+     "body"
+    ],
+    "L2G-body": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 7.41,
+     "ci95_pp": [
+      0.0,
+      23.08
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": -3.7,
+     "ci95_pp": [
+      -20.0,
+      25.0
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 3.7,
+     "ci95_pp": [
+      0.0,
+      25.0
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -3.7,
+     "ci95_pp": [
+      -20.0,
+      25.0
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": -7.41,
+     "ci95_pp": [
+      -23.08,
+      0.0
+     ]
+    },
+    "decision": {
+     "L2G": "beats neither",
+     "cS2G": "beats neither"
+    },
+    "note": "registered words have no 'beats body only' case; read with the contrasts: L2G-body CI [0.0, 0.0], L2G-TSS CI [-20.0, 25.0]; cS2G-body CI [0.0, 23.08], cS2G-TSS CI [0.0, 25.0]"
+   },
+   "sensitivity_no_exclusions": {
+    "n": 48,
+    "n_clusters": 17,
+    "top1": {
+     "TSS": 0.2083,
+     "body": 0.1875,
+     "L2G": 0.2292,
+     "cS2G": 0.2292
+    },
+    "ranking": [
+     "L2G",
+     "cS2G",
+     "TSS",
+     "body"
+    ],
+    "ranking_ties": [
+     "L2G",
+     "cS2G"
+    ],
+    "L2G-body": {
+     "diff_pp": 4.17,
+     "ci95_pp": [
+      0.0,
+      13.8
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 4.17,
+     "ci95_pp": [
+      -5.89,
+      14.64
+     ]
+    },
+    "L2G-TSS": {
+     "diff_pp": 2.08,
+     "ci95_pp": [
+      -9.43,
+      17.39
+     ]
+    },
+    "cS2G-TSS": {
+     "diff_pp": 2.08,
+     "ci95_pp": [
+      -6.25,
+      11.43
+     ]
+    },
+    "body-TSS": {
+     "diff_pp": -2.08,
+     "ci95_pp": [
+      -12.5,
+      7.69
+     ]
+    },
+    "L2G-cS2G": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      -10.34,
+      13.79
+     ]
+    },
+    "decision": {
+     "L2G": "beats neither",
+     "cS2G": "beats neither"
+    },
+    "note": "registered words have no 'beats body only' case; read with the contrasts: L2G-body CI [0.0, 13.8], L2G-TSS CI [-9.43, 17.39]; cS2G-body CI [-5.89, 14.64], cS2G-TSS CI [-6.25, 11.43]"
+   }
+  }
+ }
+}

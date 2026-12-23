@@ -1,0 +1,13 @@
+{
+ "runs": 3899,
+ "runs_with_output": 3728,
+ "runs_without_output": 171,
+ "without_output_by_last_message": {
+  "ERROR: the analysis stopped because more than 5.00% of the SNPs were removed by the allele frequency difference check. You can change the proportion threshold by the flag --diff-freq-prop.": 166,
+  "ERROR: no data are included in the analysis.": 3,
+  "Error: no SNPs in common.": 1,
+  "Error: No SNP passed Allele Frequency check. please check the frequecny colomn in your GWAS summmay data and your .esi file.": 1
+ },
+ "rows": 47638,
+ "runtime_s": 1398
+}

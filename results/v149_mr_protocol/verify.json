@@ -1,0 +1,68 @@
+{
+ "status": "VERIFIED",
+ "differences": [],
+ "recomputed": {
+  "pairs": 399,
+  "assays": 311,
+  "encoding_genes": 286,
+  "replicated pairs": 312,
+  "W_nom (P1)": {
+   "est": 54.399766899766895,
+   "ci95": [
+    48.452050264550266,
+    59.905402159511084
+   ]
+  },
+  "W_near, index signal of the same assays": {
+   "est": 32.16783216783217,
+   "ci95": [
+    26.38414081359434,
+    37.98602223087838
+   ]
+  },
+  "W_rep": {
+   "est": 52.78711484593837,
+   "ci95": [
+    46.43727516701879,
+    59.03225806451613
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 22.23193473193473,
+   "ci95": [
+    14.74264705882353,
+    29.316002710506854
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 1.6126520538285263,
+   "ci95": [
+    -1.8063050848126805,
+    4.664380969015846
+   ]
+  },
+  "P2 D = 0.5 W_nom - W_rep + 0.5 W_near": {
+   "est": -9.503315312138838,
+   "ci95": [
+    -13.929346872917325,
+    -4.833945186740942
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often",
+  "P2 word": "replication does not protect (it closes less than half of the gap to the nearest-gene rule)"
+ },
+ "smr_statistic_check": {
+  "rows": 399,
+  "rows compared": 399,
+  "max abs difference in log10 p_SMR": 0.00031573558136699376,
+  "rows off by more than 0.01 in log10": 0,
+  "rows printed as p_SMR = 0": 0,
+  "of which recomputed p above 1e-300": 0
+ },
+ "raw_outcome_check": {
+  "nominated rows checked against the raw outcome file": 399,
+  "differing": 0,
+  "not found once (multi-allelic or position not unique)": 0
+ },
+ "tolerances": "estimates 0.05 points, interval ends 1.0 point, words equal; separate seed and 2,000 draws"
+}

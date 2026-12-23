@@ -1,0 +1,9 @@
+# Labels of the new panel (v121, v125), frozen 2026-12-13T09:12:19Z for Amendment 32. Separate from LABEL_HASHES.txt, which is unchanged. Label columns: set, studyLocusId, gene.
+49681316953a9685bbb30af6c77c2dbcb94a6303c0ffdd0a0c2d8c614f04f32d  results/v121_where_which/metabolite_loci.parquet
+67cdc9fb200d63bd6488e5d0524bff56b19b954aa5452e95801db4324d60eb78  results/v121_where_which/loci.parquet
+de1b57da707416ece32b46360d09e1011aad4756452afd067a9e33a27cb37ad1  results/v125_qtl_new_labels/panel.parquet
+71067d161233ff7fe6a6a09efc20de6859aea13b4b41adf4bc90d0aa9a1f1096  Data/rhea_metabolite_labels/rhea_reactions.tsv
+daeb374f4327c38808006613ca8bbef56d048f907a09ab9c55038baba2cf94f9  Data/rhea_metabolite_labels/rhea-directions.tsv
+eb690b1d5eda4014c0493cedd6779e63fe84436bc0df227d08d9adf67b37d687  Data/rhea_metabolite_labels/uniprot_human_reviewed.tsv.gz
+db7afc6bea84fe50f5692a8c5c7899e3e675e999136ef5ff0e6e5ee22bdda75a  Data/rhea_metabolite_labels/chebi_names.tsv.gz
+99b04938a37ad6432cea67d4ea4df00323779700661ae34429564d6b6fe25170  Data/rhea_metabolite_labels/chebi_pH7_3_mapping.tsv

@@ -1,0 +1,70 @@
+{
+ "run_utc": "2026-12-11T18:04:47Z",
+ "queries": {
+  "E1": {
+   "query": "(\"locus-to-gene\" OR \"locus to gene\" OR \"L2G\") AND (GWAS) AND (\"machine learning\" OR \"gradient boosting\" OR XGBoost OR supervised OR classifier)",
+   "date_filter": "FIRST_PDATE:[2019-01-01 TO 2026-12-11]",
+   "hitCount": 319,
+   "retrieved": 319
+  },
+  "E2": {
+   "query": "(\"causal gene\" OR \"effector gene\" OR \"target gene\") AND (GWAS) AND (prioritization OR prioritisation) AND (\"gold standard\" OR benchmark) AND (\"machine learning\" OR XGBoost OR \"random forest\" OR \"logistic regression\" OR supervised)",
+   "date_filter": "FIRST_PDATE:[2019-01-01 TO 2026-12-11]",
+   "hitCount": 290,
+   "retrieved": 290
+  },
+  "E3": {
+   "query": "(\"gene prioritization\" OR \"gene prioritisation\") AND (GWAS) AND (\"cross-validation\" OR \"held-out\" OR \"leave-one-chromosome-out\" OR \"leave-one-trait-out\")",
+   "date_filter": "FIRST_PDATE:[2019-01-01 TO 2026-12-11]",
+   "hitCount": 338,
+   "retrieved": 338
+  },
+  "E4": {
+   "query": "(\"variant-to-gene\" OR \"SNP-to-gene\" OR \"V2G\" OR \"S2G\") AND (GWAS) AND (\"gold standard\" OR benchmark) AND (model OR learning)",
+   "date_filter": "FIRST_PDATE:[2019-01-01 TO 2026-12-11]",
+   "hitCount": 442,
+   "retrieved": 442
+  },
+  "arXiv": {
+   "retrieved_2019_2026": 3
+  }
+ },
+ "seeds": {
+  "L2G_Mountjoy2021": {
+   "source": "MED",
+   "id": "34711957",
+   "references": 48,
+   "citations": 524
+  },
+  "OT_Platform_2025_L2G_gentropy": {
+   "source": "MED",
+   "id": "39657122",
+   "references": 61,
+   "citations": 240
+  },
+  "PoPS_Weeks2023": {
+   "source": "MED",
+   "id": "37443254",
+   "references": 61,
+   "citations": 304
+  },
+  "FLAMES_Schipper2025": {
+   "source": "MED",
+   "id": "39930082",
+   "references": 45,
+   "citations": 40
+  },
+  "cS2G_Gazal2022": {
+   "source": "MED",
+   "id": "35668300",
+   "references": 82,
+   "citations": 163
+  },
+  "CALDERA_Schipper2026": {
+   "source": "MED",
+   "id": "41843578",
+   "references": 67,
+   "citations": 3
+  }
+ }
+}

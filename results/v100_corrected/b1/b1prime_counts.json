@@ -1,0 +1,144 @@
+{
+ "definition": [
+  "Pools the v100_10 candidate tables (OT_GS_2019, OT_GS_2023, Genebass) and deduplicates loci that share the same lead",
+  "variant: one locus per distinct GRCh38 (chromosome, position) across studies, traits and label sources; positives = union;",
+  "trait = most frequent trait among the merged records (ties: lexicographically first). Reports counts with and without"
+ ],
+ "without_variant_dedup": {
+  "n_loci": 3857,
+  "n_candidate_rows": 64578,
+  "candidates_per_locus_median": 12.0,
+  "n_positive_labels": 4398,
+  "n_positive_genes": 1443,
+  "loci_with_ge2_positives": 345,
+  "n_gene_components": 1175,
+  "largest_component_loci": 47,
+  "unique_gene_loci": 591,
+  "n_traits": 446,
+  "n_chromosomes": 23,
+  "pct_positive_genes_reused_ge2": 52.46,
+  "loci_per_positive_gene": 3.05,
+  "pct_loci_with_reused_positive": 84.68,
+  "projection": {
+   "FinnGen": {
+    "half_width_by_loci_pp": 2.13,
+    "ratio_by_loci": 2.35,
+    "half_width_by_components_pp": 2.13,
+    "ratio_by_components": 2.34
+   },
+   "E2G": {
+    "half_width_by_loci_pp": 1.12,
+    "ratio_by_loci": 4.47,
+    "half_width_by_components_pp": 1.23,
+    "ratio_by_components": 4.07
+   }
+  }
+ },
+ "with_variant_dedup": {
+  "n_loci": 3015,
+  "n_candidate_rows": 51525,
+  "candidates_per_locus_median": 12.0,
+  "n_positive_labels": 3524,
+  "n_positive_genes": 1443,
+  "loci_with_ge2_positives": 313,
+  "n_gene_components": 1148,
+  "largest_component_loci": 36,
+  "unique_gene_loci": 633,
+  "n_traits": 427,
+  "n_chromosomes": 23,
+  "pct_positive_genes_reused_ge2": 48.58,
+  "loci_per_positive_gene": 2.44,
+  "pct_loci_with_reused_positive": 79.0,
+  "loci_by_label_source": {
+   "OT_GS": 1502,
+   "Genebass": 1452,
+   "Genebass+OT_GS": 61
+  },
+  "projection": {
+   "FinnGen": {
+    "half_width_by_loci_pp": 2.4,
+    "ratio_by_loci": 2.08,
+    "half_width_by_components_pp": 2.16,
+    "ratio_by_components": 2.32
+   },
+   "E2G": {
+    "half_width_by_loci_pp": 1.27,
+    "ratio_by_loci": 3.95,
+    "half_width_by_components_pp": 1.24,
+    "ratio_by_components": 4.02
+   }
+  }
+ },
+ "with_signal_merge_10kb": {
+  "n_loci": 2400,
+  "n_candidate_rows": 40557,
+  "candidates_per_locus_median": 12.0,
+  "n_positive_labels": 2865,
+  "n_positive_genes": 1443,
+  "loci_with_ge2_positives": 276,
+  "n_gene_components": 1148,
+  "largest_component_loci": 21,
+  "unique_gene_loci": 685,
+  "n_traits": 398,
+  "n_chromosomes": 23,
+  "pct_positive_genes_reused_ge2": 43.94,
+  "loci_per_positive_gene": 1.99,
+  "pct_loci_with_reused_positive": 71.46,
+  "projection": {
+   "FinnGen": {
+    "half_width_by_loci_pp": 2.7,
+    "ratio_by_loci": 1.86,
+    "half_width_by_components_pp": 2.16,
+    "ratio_by_components": 2.32
+   },
+   "E2G": {
+    "half_width_by_loci_pp": 1.42,
+    "ratio_by_loci": 3.52,
+    "half_width_by_components_pp": 1.24,
+    "ratio_by_components": 4.02
+   }
+  }
+ },
+ "with_signal_merge_50kb": {
+  "n_loci": 1906,
+  "n_candidate_rows": 32124,
+  "candidates_per_locus_median": 12.0,
+  "n_positive_labels": 2321,
+  "n_positive_genes": 1443,
+  "loci_with_ge2_positives": 237,
+  "n_gene_components": 1148,
+  "largest_component_loci": 12,
+  "unique_gene_loci": 761,
+  "n_traits": 377,
+  "n_chromosomes": 23,
+  "pct_positive_genes_reused_ge2": 37.56,
+  "loci_per_positive_gene": 1.61,
+  "pct_loci_with_reused_positive": 60.07,
+  "projection": {
+   "FinnGen": {
+    "half_width_by_loci_pp": 3.02,
+    "ratio_by_loci": 1.65,
+    "half_width_by_components_pp": 2.16,
+    "ratio_by_components": 2.32
+   },
+   "E2G": {
+    "half_width_by_loci_pp": 1.59,
+    "ratio_by_loci": 3.14,
+    "half_width_by_components_pp": 1.24,
+    "ratio_by_components": 4.02
+   }
+  }
+ },
+ "reference_noise": {
+  "FinnGen": {
+   "half_width_pp": 6.765000000000001,
+   "n_loci": 381,
+   "n_components": 117
+  },
+  "E2G": {
+   "half_width_pp": 2.95,
+   "n_loci": 555,
+   "n_components": 204
+  }
+ }
+}

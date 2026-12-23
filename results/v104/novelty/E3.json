@@ -1,0 +1,290 @@
+[
+ {
+  "id": "42900515",
+  "source": "MED",
+  "doi": "10.1093/bioinformatics/btag788",
+  "year": "2026",
+  "title": "ct-validation: an open framework for benchmarking target-indication evidence against clinical trial outcomes.",
+  "journal": "Bioinformatics (Oxford, England)",
+  "abstract": "<h4>Summary</h4>Human genetic evidence provides a strong foundation for selecting drug targets. However, consistent benchmarking of target-indication evidence against clinical trial outcomes has been hindered by proprietary data and customized pipelines. To address this, we present the Python package ct-validation, which evaluates whether target-indication pairs supported by specific evidence sources are enriched for clinical progression. This package computes relative success (RS) and odds ratios with confidence intervals across clinical phase transitions. It also supports ontology-based semantic disease matching and offers interfaces in Python, on the command line, and via the Model Context Protocol. By remapping the benchmark from Minikel et\u00a0al. (2024) to the Experimental Factor Ontology, we reproduced their per-transition enrichment, with a maximum difference of only 1.4% across any transition. In a systematic 3\u2009\u00d7\u20093 benchmark that independently varies the genetic evidence and clinical trial sources, we found that a single curated open clinical trial source reproduces the signal of the proprietary comparator (RS = 2.92 versus 2.65; 2.34 versus 2.55 without oncology). However, aggregating open clinical trial registries compresses this signal (RS = 1.52); this loss is primarily driven by the breadth of the indication data rather than the genetic evidence.<h4>Availability and implementation</h4>ct-validation is implemented in Python (version 3.11 or higher), distributed via pip, and freely available at https://github.com/gero-science/ct-validation, with support for Python, command-line, and Model Context Protocol interfaces. Archived code: https://doi.org/10.5281/zenodo.22901497. Benchmark data: https://doi.org/10.5281/zenodo.22901451."
+ },
+ {
+  "id": "43034202",
+  "source": "MED",
+  "doi": "10.1038/s44386-026-00091-0",
+  "year": "2026",
+  "title": "Benchmarking genome-wide association study causal gene prioritization for drug discovery.",
+  "journal": "npj drug discovery",
+  "abstract": "Drug discovery is costly, with billions spent on failed trials. Drugs with genetic support from genome-wide association studies (GWAS) have substantially greater odds of success, but how best to use GWAS to prioritize drug targets remains unclear. We evaluated the performance of GWAS causal gene prioritization methods from the Open Targets consortium by cross-referencing their predictions with drug trial outcomes for 445 diseases. We found that neither expression quantitative trait locus colocalization nor Open Targets' locus-to-gene (L2G) score outperformed the simple nearest-gene method at prioritizing which genes would become approved drug targets. Our findings inform the use of genetic evidence in drug discovery."
+ },
+ {
+  "id": "PPR1267918",
+  "source": "PPR",
+  "doi": "10.64898/2026.02.23.26346731",
+  "year": "2026",
+  "title": "Impact of proteogenomic evidence on clinical success",
+  "journal": "medRxiv",
+  "abstract": "We assessed the impact of plasma protein quantitative trait loci (pQTL) on genetically supported therapeutic hypotheses. We show that pQTL-supported target-indication pairs were 4.4 times more likely to advance from Phase I to launch, compared to a 2.6-fold increase observed with other human genetic evidence. Moreover, pQTL-based enrichment was prominent in druggable protein families which had limited enrichment from other genetic evidence sources."
+ },
+ {
+  "id": "40163513",
+  "source": "MED",
+  "doi": "10.1371/journal.pgen.1011638",
+  "year": "2025",
+  "title": "Human genetic evidence enriched for side effects of approved drugs.",
+  "journal": "PLoS genetics",
+  "abstract": "Safety failures are an important factor in low drug development success rates. Human genetic evidence can select drug targets causal in disease and enrich for successful programs. Here, we sought to determine whether human genetic evidence can also enrich for labeled side effects (SEs) of approved drugs. We combined the SIDER database of SEs with human genetic evidence from genome-wide association studies, Mendelian disease, and somatic mutations. SEs were 2.0 times more likely to occur for drugs whose target possessed human genetic evidence for a trait similar to the SE. Enrichment was highest when the trait and SE were most similar to each other, and was robust to removing drugs where the approved indication was also similar to the SE. The enrichment of genetic evidence was greatest for SEs that were more drug specific, affected more people, and were more severe. There was significant heterogeneity among disease areas the SEs mapped to, with the highest positive predictive value for cardiovascular SEs. This supports the integration of human genetic evidence early in the drug discovery process to identify potential SE risks to be monitored or mitigated in the course of drug development."
+ },
+ {
+  "id": "42309052",
+  "source": "MED",
+  "doi": "10.1016/j.xgen.2026.101282",
+  "year": "2026",
+  "title": "Translating genome-wide association studies at multiple scales: Drug target prioritization, cellular architectures, and organ imaging.",
+  "journal": "Cell genomics",
+  "abstract": "With a vast corpus of findings from nearly two decades of genome-wide association studies (GWASs), many studies now focus on translating these genetic associations into biological insights at multiple scales, from proteins and cells to entire organs. This approach will help build the foundation for the next generation of treatments. In this review, we highlight key recent studies that have informed target prioritization and drug repurposing, linked genetic variants to gene regulation in cellular contexts, and uncovered the genetic architecture of organ structure and function. Nearly 25 years after the initial draft of the human genome, it is clear that genomics is driving tangible advances in therapies and opening new ways to understand multi-scale biology."
+ },
+ {
+  "id": "PPR1212390",
+  "source": "PPR",
+  "doi": "10.64898/2026.04.28.721048",
+  "year": "2026",
+  "title": "The Human Pleiotropic Map of GWAS Associations and Therapeutic Implications",
+  "journal": "bioRxiv",
+  "abstract": "Genetic support for drug targets substantially increases clinical success rates, establishing genome-wide association studies (GWAS) as central to therapeutic hypothesis generation. However, the same genetic evidence that reveals causal gene\u2013disease relationships simultaneously exposes organism-level safety liabilities\u2014a dimension requiring principled, genome-wide quantification. Here we systematically analyse 100,526 GWAS to yield 789,453 credible sets and gene prioritisations for 15,641 genes, with discovery showing no saturation as GWAS expand and increase diversity. We find that 64% of GWAS-implicated genes are pleiotropic, associated with traits across multiple diseases and showing a non-linear relationship between the degree of pleiotropy and clinical success. Highly pleiotropic genes\u2014concentrated in immune, inflammatory, and oncogenic signalling programmes\u2014are enriched in safety-terminated clinical programmes, mouse lethal knockouts, and cancer driver genes, establishing gene-level pleiotropy as a potential measure of genetically-informed organism-level safety liability. Protein-altering variant (PAV) support amplifies therapeutic signal (OR = 6.0), yet PAV targets show higher average pleiotropy, introducing a competing safety liability. Combining PAV support with intermediate pleiotropy (2\u20135 therapeutic areas) resolves this tension, yielding OR = 10.3 and relative success = 4.8\u2014a profile already satisfied by 52 approved therapies. As GWAS continue to expand in scale and resolution, these findings lay the groundwork for increasingly sophisticated target discovery strategies that yield safer and more effective therapeutic hypotheses."
+ },
+ {
+  "id": "41946833",
+  "source": "MED",
+  "doi": "10.1038/s41380-026-03571-x",
+  "year": "2026",
+  "title": "Convergent coexpression reveals shared biological mechanisms underlying common and rare variant risk in six neuropsychiatric disorders.",
+  "journal": "Molecular psychiatry",
+  "abstract": "Genome-wide association studies (GWAS) and large-scale rare variant burden analyses have identified both common and rare loss-of-function variants associated with neuropsychiatric and neurodegenerative disorders. Yet, the shared biological processes influenced by both classes of variation remain poorly characterized. In this study, we utilized transcriptomic data from 933 post-mortem brain samples to identify genes that show convergent coexpression with GWAS and rare variant burden risk genes across six brain disorders. Despite largely distinct sets of significant risk genes from GWAS and rare variant burden studies, we found a significant overlap in their convergently coexpressed genes. These convergent genes showed enrichment for common and rare variant heritability and highlighted key biological pathways and cell-type markers impacted by both types of genetic variation. Compared to genes coexpressed with one variant class, shared convergent genes exhibited stronger evolutionary constraint and greater enrichment for known drug targets, underscoring their potential therapeutic relevance. Collectively, our results establish a systematic and generalizable framework for integrating coexpression data with genetic risk to reveal transcriptional programs supported by both common and rare variant evidence, offering mechanistic insights into neuropsychiatric diseases."
+ },
+ {
+  "id": "42033217",
+  "source": "MED",
+  "doi": "10.1093/nar/gkag287",
+  "year": "2026",
+  "title": "Divalent siRNA for prion disease.",
+  "journal": "Nucleic acids research",
+  "abstract": "Prion protein (PrP) lowering is effective in animal models of prion disease and is being tested clinically in prion disease patients, but there remains a need for more potent PrP-lowering drug candidates. Inspired by the reported potency and duration of action of divalent short interfering RNA (siRNA), a new oligonucleotide drug modality for the central nervous system, we sought to discover and develop a new PrP-lowering drug candidate. Herein we identify a mouse Prnp-targeting divalent siRNA molecule, 1682-s4, that lowers PrP to 49% residual brain expression in wild-type mice, and, in the context of intracerebral infection with Rocky Mountain Laboratories prions, achieves a 2.7-fold increase in survival time with pre-symptomatic chronic treatment and 64% increase in survival time with a single dose after symptom onset. We describe the generation of two transgenic mouse lines, Tg25109 and Tg26372, expressing the full human\u00a0PRNP gene and its noncoding sequence, and demonstrate their utility for in vivo discovery of potent human PRNP-targeting oligonucleotides. We discover siRNA sequence 2439 against human PRNP and compare its potency in different divalent siRNA chemical scaffolds. We determine that both the fixed UU tail and extended nucleic acid linkages of scaffold s4 contribute to superior potency compared to other scaffolds tested, offering 9.4 and 15.9 percentage points respectively of additional PrP knockdown. A single dose of 348 \u00b5g of 2439-s4 lowered whole brain hemisphere human PrP in transgenic mice to 17% residual after 30 days, while 52 \u00b5g lowered PrP to 49% residual. A total of 1%-2% of the dose of 2439-s4 delivered into cerebrospinal fluid is retained in the brain, and the median effective tissue concentration is estimated at 1.2 \u03bcg per gram of tissue. Good Laboratory Practices toxicology studies identified no significant liabilities, and the US FDA has cleared an Investigational New Drug application to bring 2439-s4 into clinical trials."
+ },
+ {
+  "id": "PPR833037",
+  "source": "PPR",
+  "doi": "10.1101/2024.04.04.24305313",
+  "year": "2024",
+  "title": "Estimating the impact of single-cell RNA sequencing of human tissues on drug target validation",
+  "journal": "medRxiv",
+  "abstract": "Whilst the use of single-cell RNA sequencing (scRNA-seq) to understand target biology is well established, its predictive role in increasing the clinical success of therapeutic targets remains underexplored. Inspired by previous work on an association between genetic evidence and clinical success, we used retrospective analysis of known drug target genes to identify potential predictors of target clinical success from scRNA-seq data. We investigated whether successful drug targets are associated with cell type specific expression in a disease-relevant tissue (cell type specificity), and with cell type specific over-expression in disease patients compared to healthy controls (disease cell specificity). Analysing scRNA-seq data across diseases and tissues, we found that both cell type and disease cell specificity are features enriched in targets entering clinical development, and that cell type specificity in the disease-relevant tissue is robustly predictive of target progression from Phase I to II. While scRNA-seq analysis identifies a larger and complementary target space to that of direct genetic evidence, its association with specificity and drug approval appears less clear. We discuss how further expansion and harmonization of single-cell datasets, more sophisticated integration of this data in target discovery, and improved methods for tracking clinical trial outcomes could enhance our ability to leverage scRNA-seq insights in drug development in future."
+ },
+ {
+  "id": "43135389",
+  "source": "MED",
+  "doi": "10.3389/fphar.2026.2008707",
+  "year": "2026",
+  "title": "Advances in drug development for chronic pain: from traditional drugs to targeted antibodies and small molecules-a narrative review.",
+  "journal": "Frontiers in pharmacology",
+  "abstract": "Pain is a common and complex pathological condition that increasingly affects the physical and mental health of populations worldwide. Based on its duration, pain is classified as acute or chronic; chronic pain is further subdivided, according to underlying pathophysiological mechanisms, into nociceptive pain, neuropathic pain, and nociplastic pain. Modern medical research has established chronic pain as a disease entity in its own right, one that, like hypertension and diabetes, warrants active and specialized management. In this Review, we provide a comprehensive overview of the pathogenesis of chronic pain, covering key molecular players involved in pain signal transduction-including ion channels, cytokines, and neurotransmitters. We critically evaluate the benefits and limitations of current first-line analgesics, systematically categorize the most promising therapeutic targets under investigation, and summarize their corresponding clinical pipelines. Finally, we offer a forward-looking perspective on future directions in analgesic drug discovery."
+ },
+ {
+  "id": "38632401",
+  "source": "MED",
+  "doi": "10.1038/s41586-024-07316-0",
+  "year": "2024",
+  "title": "Refining the impact of genetic evidence on clinical success.",
+  "journal": "Nature",
+  "abstract": "The cost of drug discovery and development is driven primarily by failure<sup>1</sup>, with only about 10% of clinical programmes eventually receiving approval<sup>2-4</sup>. We previously estimated that human genetic evidence doubles the success rate from clinical development to approval<sup>5</sup>. In this study we leverage the growth in genetic evidence over the past decade to better understand the characteristics that distinguish clinical success and failure. We estimate the probability of success for drug mechanisms with genetic support is 2.6 times greater than those without. This relative success varies among therapy areas and development phases, and improves with increasing confidence in the causal gene, but is largely unaffected by genetic effect size, minor allele frequency or year of discovery. These results indicate we are far from reaching peak genetic insights to aid the discovery of targets for more effective drugs."
+ },
+ {
+  "id": "41027901",
+  "source": "MED",
+  "doi": "10.1038/s41467-025-63762-y",
+  "year": "2025",
+  "title": "Development of a genetic priority score to predict drug side effects using human genetic evidence.",
+  "journal": "Nature communications",
+  "abstract": "Many drug failures in clinical trials are due to inadequate safety profiles. We developed an in-silico side effect genetic priority score (SE-GPS) that leverages human genetic evidence to inform side effect risk for a given drug target. We construct the SE-GPS in the Open Target dataset using post-marketing side effect data, externally test it in OnSIDES using side effects reported from drug labels and then generate a SE-GPS for 19,422 protein coding genes and 502 phecodes, of which 1.7% had a SE-GPS\u2009>\u20090. To consider drug mechanism, we incorporated the direction of genetic effect into a directional version of the score called the SE-GPS-DOE. We observe that restricting to at least two lines of genetic evidence conferred a 2.3- and 2.5-fold increased risk in side effects in Open Targets and OnSIDES respectively, with increased enrichments in severe drugs. We make all predictions publicly available in a web portal."
+ },
+ {
+  "id": "PPR773702",
+  "source": "PPR",
+  "doi": "10.1101/2023.12.12.23299869",
+  "year": "2023",
+  "title": "Human genetic evidence enriched for side effects of approved drugs",
+  "journal": "medRxiv",
+  "abstract": "Safety failures are an important factor in low drug development success rates. Human genetic evidence can select drug targets causal in disease and enrich for successful programs. Here, we sought to determine whether human genetic evidence can also enrich for labeled side effects (SEs) of approved drugs. We combined the SIDER database of SEs with human genetic evidence from genome-wide association studies, Mendelian disease, and somatic mutations. SEs were 2.0 times more likely to occur for drugs whose target possessed human genetic evidence for a trait similar to the SE. Enrichment was highest when the trait and SE were most similar to each other, and was robust to removing drugs where the approved indication was also similar to the SE. The enrichment of genetic evidence was greatest for SEs that were more drug specific, affected more people, and were more severe. There was significant heterogeneity among disease areas the SEs mapped to, with the highest positive predictive value for cardiovascular SEs. This supports the integration of human genetic evidence early in the drug discovery process to identify potential SE risks to be monitored or mitigated in the course of drug development."
+ },
+ {
+  "id": "42756044",
+  "source": "MED",
+  "doi": "10.3389/fnins.2026.1924347",
+  "year": "2026",
+  "title": "Therapeutic strategies in prion disease: current evidence, translational challenges, and emerging directions.",
+  "journal": "Frontiers in neuroscience",
+  "abstract": "<h4>Background</h4>Prion diseases are rare, transmissible, and invariably fatal neurodegenerative disorders caused by the conformational conversion of cellular prion protein (PrP<sup>C</sup>) into its pathogenic isoform (PrP<sup>Sc</sup>). Despite decades of research, no licensed disease-modifying therapies are currently available. This reflects the rapid clinical course of these disorders, the difficulty of early diagnosis, and the biological challenge of targeting a self-propagating protein misfolding process within the central nervous system.<h4>Results</h4>This narrative scoping review maps the current therapeutic landscape in prion disease, with emphasis on the molecular mechanisms of pathogenesis, historical and emerging treatment strategies, and other exploratory therapeutic candidates. The included literature covers PrP-lowering strategies, anti-PrP immunotherapy, downstream modulation of glial dysfunction, and broader translational barriers that continue to limit clinical development. Overall, therapeutic research has shifted from repurposed small molecules toward more mechanism-based strategies. These include <i>PRNP</i>-targeting strategies using antisense oligonucleotides, siRNA, and genomic editing technologies, as well as anti-PrP immunotherapy. Collectively, these strategies provide a stronger biological rationale than earlier compounds, although evidence from human trials remains limited, early-phase, or absent. In parallel, increasing evidence indicates that maladaptive glial cell activation and chronic neuroinflammation contribute substantially to disease progression and may represent additional therapeutic targets.<h4>Conclusion</h4>Current evidence supports increasing emphasis on integrated, mechanism-based strategies that combine suppression of prion propagation with modulation of downstream tissue injury. However, evidence of clinical efficacy in human patients is lacking. Future progress will depend on earlier diagnosis, improved translational models, and more rigorous human evaluation."
+ },
+ {
+  "id": "41712761",
+  "source": "MED",
+  "doi": "10.1093/toxsci/kfag021",
+  "year": "2026",
+  "title": "Safetyome and specialized panels for over 3,000 phenotypes: a systematic and translational approach using human genetics and pharmacology.",
+  "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+  "abstract": "Drug candidates are often evaluated for their activities against unexpected targets (off-targets), to either prospectively flag potential hazards or to provide mechanistic insights for a given phenotype. The in vitro to in vivo translatability is critical when selecting which \"phenotypically consequential\" off-targets to screen. To this end, human genetics and indication-based pharmacology offer unraveled insights. Enhanced natural language processing tools were applied to harness the power of large data obtained from 7 genetics and 2 pharmacology databases. Mapping biological roles to organ systems, we curated targets implicated in 22 organ systems of safety concerns, resulting in a safetyome composed of over \u223c11,000 proteins. This is a significant expansion from our previously proposed screen, whose scope included phenotypes affecting 5 organ systems. Prioritization of the large panel using expression pattern and gene conservation across species resulted in a core panel of 500 targets. Mapping biological roles obtained from the databases to specific terms allowed us to systematically generate over 3,000 phenotype-based (specialized) panels, which can be used as gene or protein sets for issue resolution. All three components: The full safetyome, the core panel of 500 targets, and the over 3,000+ specialized panels, were systematically and orthogonally tested using independent data source, i.e., gene expression data from the Comparative Toxicogenomics Database. All panels, together with a user-friendly App, are published to aid effective safety assessment and issue resolution with strong \"translational\" focus."
+ },
+ {
+  "id": "PPR1259953",
+  "source": "PPR",
+  "doi": "10.64898/2026.02.19.26346618",
+  "year": "2026",
+  "title": "Building The Human Genotype-Phenotype Map to Harness Pleiotropy and Refine Disease Mechanisms",
+  "journal": "medRxiv",
+  "abstract": "Mapping the pleiotropic effect of genetic variation on biological processes and complex phenotypes is fundamental to extracting translational insight from genome-wide association studies (GWAS). Here we present The Human Genotype-Phenotype Map (GPMap), a repository of colocalizing genetic associations across 15,997 complex traits and 2.7 million molecular measurements, leveraging common and rare variants and  cis -and  trans -acting effects across disaggregated tissue types and single cell datasets to trace the complex pathways through which they act. We identify over 49.3 million colocalizing trait pairs, which aggregate into 97,393 colocalization groups, representing distinct pleiotropic variants based on shared genetic signals, with 55.8% of genome-wide significant disease-associated loci colocalizing with at least one molecular trait. This insight facilitates clustering of complex health and disease phenotypes based on genetic architecture, and the dissection of polygenic traits reflecting the composite impact of many underlying processes. We show that leveraging pleiotropic information can enhance the selection of genetic instruments for causal inference approaches and improves prediction of drug trial success. This open-source resource is available at  https://gpmap.opengwas.io , with functionality for user GWAS upload."
+ },
+ {
+  "id": "42948828",
+  "source": "MED",
+  "doi": "10.3389/fgene.2026.1812905",
+  "year": "2026",
+  "title": "Revisiting the genetic support of leukotriene pathway drug targets in atherosclerotic cardiovascular disease.",
+  "journal": "Frontiers in genetics",
+  "abstract": "Arachidonate 5-lipoxygenase (5-LO) and its activating protein, encoded by <i>ALOX5</i> and <i>ALOX5AP</i> respectively, are two leukotriene pathway proteins suspected to play a role in atherosclerotic cardiovascular disease (ASCVD) through inflammatory mechanisms. Prior genetic association studies linking <i>ALOX5</i> and <i>ALOX5AP</i> to ASCVD have motivated clinical trials of 5-LO inhibitors, such as atreleuton, which was associated with reduced atherosclerotic plaque progression in patients with a recent acute coronary syndrome in a phase II trial. However, the effect of 5-LO inhibition on ASCVD clinical outcomes remains unclear. Using data from the UK Biobank, we revisit previously reported genetic associations of <i>ALOX5</i> and <i>ALOX5AP</i> with ASCVD using a multi-ancestry meta-analysis including data from 378,962 participants. We characterize ancestral differences in previously studied <i>ALOX5</i> and <i>ALOX5AP</i> polymorphisms which could have led to population stratification. When adequately accounting for ancestry, these previous associations were not replicated. In addition to our replication efforts, we used association scans and transcriptome-wide association studies to test the involvement of leukotriene pathway genes with ASCVD. Overall, our results do not support a role for genetic variation in <i>ALOX5</i> or its activating protein in ASCVD risk."
+ },
+ {
+  "id": "42277932",
+  "source": "MED",
+  "doi": "10.1186/s13073-026-01671-5",
+  "year": "2026",
+  "title": "Genetically supported drug target prioritization for rare diseases.",
+  "journal": "Genome medicine",
+  "abstract": "RareGPS is a machine-learning framework prioritizing drug targets for rare and uncommon diseases, integrating 11 genetic, clinical, and experimental evidence sources. It uses the full distribution of genetic associations across allele-frequency bins in an allelic-series model. Across 161 phenotypes, RareGPS outperforms existing resources for predicting drug indications and clinical trial progression; top 1% targets show 58-fold higher likelihood of advancing from nonindicated to phase IV and 8-fold from phase I to IV versus the middle 50%. We validated RareGPS using prescriptome analyses in two million patients and an independent literature evaluation tool (AMELIE). We publish predictions for 3,021,965 gene-phenotype pairs."
+ },
+ {
+  "id": "PPR869119",
+  "source": "PPR",
+  "doi": "10.1101/2024.06.17.24309059",
+  "year": "2024",
+  "title": "The impact on clinical success from the 23andMe cohort",
+  "journal": "medRxiv",
+  "abstract": "90% of therapeutic programs that enter clinical trials ultimately fail. Human genetic variation provides a set of \u201cnatural experiments\u201d that can inform successful strategies for therapeutic discovery. Previous work has estimated that drug targets with human genetics supported mechanisms have a 2-3x increased likelihood of succeeding in the clinic compared to those without. 23andMe, Inc. is a direct-to-consumer genetics company that has created a human genetics dataset approximately an order of magnitude larger in sample size than current publically available cohorts. As of 2024, 23andMe has approximately 15 million individuals with genotype and phenotype data, of which \u223c80% consent to participation in research. In this work, we explore how both the scale of the genetic data and improved methods to link genetic associations to putative causal genes impact the prediction of clinical success. Comparing the total number of target-indication pairs that have reached at least phase I that are also supported by genetic evidence, the number of target-indication pairs with support from 23andMe is 60% greater than that with support from all GWAS datasets in the public domain. Including 23andMe genetic evidence approximately doubles the number of target-indication pairs in the clinic that are supported by human genetics. Furthermore, we show that genetic associations derived from entirely self-reported phenotypes are 2-3x enriched for clinical success, just as for clinically derived phenotypes. In contrast to conclusions from the recent publication of Minikel  et al. , we found that minor allele frequencies and effect sizes from GWAS influence the relative success estimates for program approvals, and that drug programs supported by rare and large effect associations have greater (3-4x) likelihood to be approved compared to common variant associations with small effects. Finally, improved gene mapping to identify the likely causal genes underlying genetic associations can result in up to 4-5x enrichment for trial success. With the increased power and scale of the 23andMe genetic dataset, we identify an expansive set of opportunities that may be pursued in the clinic, emphasizing the importance of cohort size and gene mapping confidence in deriving clinical value."
+ },
+ {
+  "id": "41811207",
+  "source": "MED",
+  "doi": "10.1111/acer.70247",
+  "year": "2026",
+  "title": "Bridging genomics and pharmacoepidemiology to expand treatment options for alcohol use disorder.",
+  "journal": "Alcohol, clinical & experimental research",
+  "abstract": "<h4>Background</h4>Alcohol use disorder (AUD) is a chronic, relapsing condition and a major public health problem. However, few medications are approved to treat AUD, and those available show limited efficacy. Drug repurposing is a cost-effective strategy to identify novel therapeutic uses for existing medications. Here, we describe a pipeline that integrates genetic and electronic health record (EHR) data to identify and evaluate drugs to be repurposed for treating AUD.<h4>Methods</h4>Our approach comprises (1) alcohol-associated gene identification and biological network generation; (2) mapping drugs to target proteins; (3) filtering promising repurposing candidates; and (4) an exemplar pharmacoepidemiologic analysis of the effect of an identified drug (i.e., baclofen) on alcohol consumption.<h4>Results</h4>Linking loci to genes from a genome-wide association study (GWAS) of problematic alcohol use identified 94 genes, which we expanded to 327 alcohol-related genes through network-based analyses. Across these analyses, 52 genes were linked to 195 FDA-approved drugs, including four already approved or used off-label to treat AUD. After filtering for safety, relevance, and data availability, 26 candidate drugs, including baclofen, were selected for further evaluation. An evaluation of the real-world effectiveness of baclofen using national EHR data from the United States Department of Veterans Affairs provided evidence that baclofen-exposed patients reduced alcohol consumption more than propensity-score-matched unexposed patients.<h4>Conclusions</h4>This approach, which aligns genomic findings with real-world clinical data, provides an efficient method for identifying promising drug repurposing candidates and prioritizing those that merit evaluation in randomized trials to ultimately advance pharmacotherapies for AUD."
+ },
+ {
+  "id": "41609417",
+  "source": "MED",
+  "doi": "10.1093/gigascience/giag011",
+  "year": "2026",
+  "title": "Expression-driven genetic dependency reveals targets for precision oncology.",
+  "journal": "GigaScience",
+  "abstract": "<h4>Background</h4>Cancer cells are heterogeneous, each harboring distinct molecular aberrations and being dependent on different genes for their survival and proliferation. While targeted therapies based on driver DNA mutations have shown success, many tumors lack druggable mutations, limiting treatment options. We hypothesize that new precision oncology targets may be identified through \"expression-driven dependency,\" where cancer cells with high expression of specific genes are more vulnerable to the knockout of those same genes.<h4>Results</h4>We developed BEACON, a Bayesian approach to identify expression-driven dependency targets by analyzing global transcriptomic and proteomic profiles alongside genetic dependency data from cancer cell lines across 17 tissue lineages. BEACON successfully identified known druggable genes, including BCL2, ERBB2, EGFR, ESR1, and MYC, while revealing novel targets confirmed by both mRNA- and protein-expression-driven dependency. The identified genes showed a 3.8-fold enrichment for approved drug targets and a 7- to 10-fold enrichment for druggable oncology targets. Experimental validation demonstrated that depletion of GRHL2, TP63, and PAX5 effectively reduced tumor cell growth and survival in their dependent cells.<h4>Conclusions</h4>Our approach provides a systematic method to identify precision oncology targets based on expression-driven dependency patterns. By integrating multi-omics data with genetic dependency screens, we have created a comprehensive catalog of potential therapeutic targets that may expand treatment options for cancer patients lacking druggable mutations. This resource offers new opportunities for precision oncology target discovery beyond mutation-based approaches."
+ },
+ {
+  "id": "40929146",
+  "source": "MED",
+  "doi": "10.1093/bioinformatics/btaf498",
+  "year": "2025",
+  "title": "Integrating population-level and cell-based signatures for drug repositioning.",
+  "journal": "Bioinformatics (Oxford, England)",
+  "abstract": "<h4>Motivation</h4>Drug repositioning presents a streamlined and cost-efficient way to expand the range of therapeutic possibilities. Drugs with human genetic evidence are more likely to advance successfully through clinical trials toward Food and Drug Administration approval. Single gene-based drug repositioning methods have been implemented, but approaches leveraging a broad spectrum of molecular signatures remain underexplored.<h4>Results</h4>We propose a framework called \"Transcriptome-informed Reversal Distance\" (TReD) that embeds the disease signatures and drug response profiles into a high-dimensional normed space to quantify the reversal potential of candidate drugs in a disease-related cell-based screening. We applied TReD to COVID-19, type 2 diabetes, and Alzheimer's disease (AD), identifying 36, 16, and 11 candidate drugs, respectively. Among these, literature supports 69% (25/36), 31% (5/16), and 64% (7/11) of the drugs, with clinical trials conducted for seven COVID-19 candidates and three AD candidates. In summary, we propose a comprehensive genetics-anchored framework integrating population-level signatures and cell-based screening that has the potential to accelerate the search for new therapeutic strategies.<h4>Availability and implementation</h4>Source code and datasets considered in this study are available at Github (https://github.com/zdangm/TReD). An archived snapshot is deposited at Zenodo (https://doi.org/10.5281/zenodo.16791909)."
+ },
+ {
+  "id": "40225702",
+  "source": "MED",
+  "doi": "10.1016/j.bonr.2025.101839",
+  "year": "2025",
+  "title": "Can AI reveal the next generation of high-impact bone genomics targets?",
+  "journal": "Bone reports",
+  "abstract": "Genetic studies have revealed hundreds of loci associated with bone-related phenotypes, including bone mineral density (BMD) and fracture risk. However, translating discovered loci into effective new therapies remains challenging. We review success stories including PCSK9-related drugs in cardiovascular disease and evidence supporting the use of human genetics to guide drug discovery, while highlighting advances in artificial intelligence and machine learning with the potential to improve target discovery in skeletal biology. These strategies are poised to improve how we integrate diverse data types, from genetic and electronic health records data to single-cell profiles and knowledge graphs. Such emerging computational methods can position bone genomics for a future of more precise, effective treatments, ultimately improving the outcomes for patients with common and rare skeletal disorders."
+ },
+ {
+  "id": "41041830",
+  "source": "MED",
+  "doi": "10.1111/jsr.70210",
+  "year": "2025",
+  "title": "Sleep Related Movement Disorders: What's New and Changing Clinical Practice.",
+  "journal": "Journal of sleep research",
+  "abstract": "Restless legs syndrome (RLS) is a common sensorimotor disorder, and the most common sleep-related movement disorder with a prevalence of up to 15% in the European and US population. This review addresses key aspects of RLS, focusing on novel data that have or will likely have an impact on clinical practice. These include novel insights into pathophysiology and motor activity during sleep, with a key focus on implications for RLS treatment. Along this line, we discuss the problem of augmentation before introducing new treatment paradigms and insights into new drug targets from genetics. Besides RLS, restless sleep disorder, neck myoclonus, fragmentary myoclonus, propriospinal myoclonus at the wake-sleep transition, and facio-mandibular myoclonus are discussed. This review provides an overview of the most recent insights into sleep-related movement disorders, and of how they are changing clinical practice."
+ },
+ {
+  "id": "39258224",
+  "source": "MED",
+  "doi": "10.1017/pcm.2024.4",
+  "year": "2024",
+  "title": "AI approaches for the discovery and validation of drug targets.",
+  "journal": "Cambridge prisms. Precision medicine",
+  "abstract": "Artificial intelligence (AI) holds immense promise for accelerating and improving all aspects of drug discovery, not least target discovery and validation. By integrating a diverse range of biological data modalities, AI enables the accurate prediction of drug target properties, ultimately illuminating biological mechanisms of disease and guiding drug discovery strategies. Despite the indisputable potential of AI in drug target discovery, there are many challenges and obstacles yet to be overcome, including dealing with data biases, model interpretability and generalisability, and the validation of predicted drug targets, to name a few. By exploring recent advancements in AI, this review showcases current applications of AI for drug target discovery and offers perspectives on the future of AI for the discovery and validation of drug targets, paving the way for the generation of novel and safer pharmaceuticals."
+ },
+ {
+  "id": "41424006",
+  "source": "MED",
+  "doi": "10.4062/biomolther.2025.239",
+  "year": "2026",
+  "title": "Gene Editing of Pluripotent Stem Cell-Derived Hepatic Cells for Liver Disease Modeling and Therapeutic Development.",
+  "journal": "Biomolecules & therapeutics",
+  "abstract": "The growing demand for physiologically relevant human liver models has driven significant progress in generating hepatic cells and organoids derived from pluripotent stem cells. These regenerative cell sources serve as powerful platforms for elucidating the mechanisms underlying liver diseases and for evaluating drug responses under human-relevant conditions. Moreover, they hold tremendous promise as cell-based therapeutics for various hepatic disorders. The utility of these regenerative cell technologies is further expanded when combined with gene-editing techniques, which enable precise modeling of pathogenic variants and targeted correction of disease-associated mutations. Gene editing can also be leveraged to enhance the functionality and therapeutic potential of regenerative hepatocyte products. In this review, we summarize recent advances at the interface of gene editing and hepatic cell regeneration, emphasizing their applications in genetic disease modeling, therapeutic gene correction, drug testing, and cell-based therapies for liver disorders. We also provide an overview of major gene-editing tools and practical guidance for implementing them in pluripotent stem cells-based regenerative workflows, concluding with future perspectives on the integration of gene editing and regenerative hepatocyte technologies."
+ },
+ {
+  "id": "42540428",
+  "source": "MED",
+  "doi": "10.3389/fcell.2026.1862366",
+  "year": "2026",
+  "title": "Biological characteristics of ATP5A1 and its pathogenic mechanisms in human diseases: advances in clinical translation.",
+  "journal": "Frontiers in cell and developmental biology",
+  "abstract": "ATP5A1 acts as a crucial gene that encodes the core \u03b1 subunit of the mitochondrial F1-ATPase complex to regulate cellular oxidative phosphorylation (OXPHOS) and maintain energy homeostasis. Consequently, its dysregulation-whether through aberrant expression, genomic alterations, or aberrant post-translational modifications-is hypothesized to be a key potential molecular event contributing to the pathogenesis of malignant tumors, neurodegenerative lesions, and metabolic dysregulation.This review systematically summarizes the molecular structure, biological functions, and regulatory networks of ATP5A1. A comprehensive overview of its expression patterns and pathogenic mechanisms across various diseases, including lung, colorectal, liver, and gastric cancers, as well as non-neoplastic conditions, is provided. Besides, emphasis is placed on the clinical translational potential of ATP5A1 as a diagnostic biomarker and therapeutic target, with recent advances in this area critically evaluated. Furthermore, current challenges and limitations in ATP5A1-related research are discussed, and future directions are proposed to facilitate mechanistic investigations and clinical applications. Collectively, this review establishes a comprehensive theoretical framework for understanding the role of ATP5A1 in disease pathogenesis and supports its potential utility in precision diagnostics and therapeutics."
+ },
+ {
+  "id": "42663742",
+  "source": "MED",
+  "doi": "10.1007/s11103-026-01727-5",
+  "year": "2026",
+  "title": "Characterization of disomic alien addition lines from an intersubgeneric cross between Glycine max and G. tomentella and phenotypic variation within those lines and their progenies.",
+  "journal": "Plant molecular biology",
+  "abstract": "Disomic alien addition lines (DAALs, 2n\u2009=\u200942) were obtained from an intersubgeneric cross between Glycine max [L.] Merr. cv. Dwight (2n\u2009=\u200940, G1G1) and Glycine tomentella Hayata (PI 441001, 2n\u2009=\u200978, D3D3CC). These DAALs had two homologous G. tomentella chromosomes. In some progenies of the DAALs the extra G. tomentella chromosomes were eliminated. One objective of this research was to identify differences in gene expression between a DAAL (LG13-7552) and one of its 2n\u2009=\u200940 progenies (LG12-7063). RNA-sequencing documented that many genes critical to fundamental plant growth and related to stress and defense responses were differentially expressed. DNA and RNA-sequencing data showed that the gray pubescence of LG12-7063 was due to a novel adenine deletion in the T locus. When the DAALs were grown in the field, progeny were identified that possessed characteristics that were absent in both parents. Additional objectives of this research were to document this phenotypic variation and to determine the cause of these changes. All off-type progenies lost their G. tomentella chromosomes and reverted to the normal soybean chromosomal state (2n\u2009=\u200940). Significant variation was observed among the 2n\u2009=\u200940 progenies for the several qualitative and quantitative traits. Field research documented an average reversion frequency within the DAAL rows of 4%. Genotypic data showed that the revertants (2n\u2009=\u200940) differed from the sister DAAL lines by mostly heterozygous polymorphisms throughout the genome.Natural cross-pollination was the most probable cause of observed variation but the reasons for the elevated level of cross pollination and the mechanisms for long distance pollen transfer remain unknown."
+ },
+ {
+  "id": "42775169",
+  "source": "MED",
+  "doi": "10.3389/fnagi.2026.1831375",
+  "year": "2026",
+  "title": "CRISPR-based functional genomic screening in neurodegeneration: mechanistic insights into AD, PD, and ALS.",
+  "journal": "Frontiers in aging neuroscience",
+  "abstract": "Neurodegenerative diseases, including Alzheimer's disease (AD), Parkinson's disease (PD), and amyotrophic lateral sclerosis (ALS), are characterized by pronounced clinical and molecular heterogeneity, as well as highly interconnected pathogenic pathways. This biological complexity has long hindered efforts to systematically define disease mechanisms and to develop effective, targeted therapies. In recent years, clustered regularly interspaced short palindromic repeats (CRISPR) based functional genomic screening technologies have emerged as powerful tools for large-scale genetic perturbation in cellular, organoid, and <i>in vivo</i> models, enabling unbiased interrogation of disease relevant genetic networks and the identification of potential therapeutic targets. In this review, we summarize CRISPR knockout, CRISPR interference, CRISPR activation, and <i>in vivo</i> screening studies in AD, PD, and ALS, with emphasis on pathological phenotypes, experimental models, cell types, validation strategies, and evidence strength. In AD, these screens have identified regulators of amyloid-\u03b2 (A\u03b2) production, Tau homeostasis and propagation, microglial states, neuronal aging, and stress responses. In PD, they have provided insights into \u03b1-synuclein (\u03b1-syn) homeostasis, mitochondrial quality control, lysosomal trafficking, and transplanted dopaminergic neuron survival. In ALS, they have identified modifiers of C9orf72-associated toxicity, repeat-associated non-AUG translation, TAR DNA-binding protein 43 (TDP-43) inclusion formation, and ATXN2 homeostasis. Cross-disease comparison indicates recurring involvement of proteostasis, endolysosomal function, mitochondrial regulation, and cellular stress responses, although individual screening hits show limited overlap and remain strongly influenced by experimental context. Overall, CRISPR-based screening provides a useful framework for identifying candidate disease modifiers, but further validation across complementary human-relevant and <i>in vivo</i> models is required before therapeutic translation."
+ },
+ {
+  "id": "41127809",
+  "source": "MED",
+  "doi": "10.3389/fphys.2025.1674714",
+  "year": "2025",
+  "title": "Hippo in smooth muscle - a therapeutic target in vascular diseases driven by aging and hypertension.",
+  "journal": "Frontiers in physiology",
+  "abstract": "<h4>Introduction</h4>The Hippo signaling pathway is a key regulator of cellular growth and organ size, acting through the transcriptional coactivators YAP and TAZ. These proteins shuttle between the nucleus and cytoplasm in response to Hippo pathway activity, which, when active, leads to cytoplasmic sequestration and degradation of YAP/TAZ, preventing them from initiating gene transcription. Although initially studied in development and cancer, recent research has revealed crucial functions for YAP and TAZ in the adult vascular wall.<h4>Scope of the review</h4>This review discusses emerging insights into the roles of Hippo signaling and its downstream effectors YAP and TAZ in adult vascular smooth muscle cells (SMCs) and endothelial cells (ECs), with an emphasis on their physiological and pathological relevance.<h4>Key findings</h4>In SMCs, YAP and TAZ are vital for maintaining contractile identity by regulating expression of SMC contractile proteins. Inducible deletion of YAP/TAZ in adult SMCs results in impaired contractility, hypotension, and spontaneous arterial aneurysms. Despite these findings, the role of upstream Hippo signaling in SMCs remains poorly understood, and its therapeutic potential is underexplored. In ECs, YAP and TAZ respond to disturbed flow patterns by promoting a pro-atherogenic gene expression profile, contributing to increased atherosclerotic burden in hypercholesterolemic conditions.<h4>Discussion and conclusion</h4>Targeting Hippo-YAP/TAZ signaling in vascular cells represents a promising yet complex strategy for treating vascular diseases. The key challenge lies in achieving precise, cell-specific, and temporally controlled modulation that enhances beneficial effects, such as aneurysm protection and arterial repair, while minimizing off-target or adverse effects in non-vascular tissues."
+ },
+ {
+  "id": "PPR950054",
+  "source": "PPR",
+  "doi": "10.21203/rs.3.rs-5499857/v1",
+  "year": "2024",
+  "title": "Immunotherapy drug target identification using machine learning and patient-derived tumour explant validation",
+  "journal": "Research Square",
+  "abstract": "<title>Abstract</title>  <p>  Immunotherapy has revolutionised cancer treatment, yet few patients respond clinically, necessitating alternative strategies that can benefit these patients. Novel immune-oncology targets can achieve this through bypassing resistance mechanisms to standard therapies. To address this, we introduce MIDAS, a multimodal graph neural network system for immune-oncology target discovery that leverages gene interactions, multi-omic patient profiles, immune cell biology, antigen processing, disease associations, and phenotypic consequences of genetic perturbations. MIDAS generalises to time-sliced data, outcompetes existing methods, including OpenTargets, and distinguishes approved from prospective targets. Moreover, MIDAS recovers immunotherapy response-associated genes in unseen trials, thus capturing tumour-immune dynamics within human tumours. Interpretability analyses reveal a reliance on autoimmunity, regulatory networks, and relevant biological pathways. Functionally perturbing the OSM-OSMR axis, a proposed target, in TRACERx melanoma patient-derived explants yielded reduced dysfunctional CD8  <sup>+</sup>  T cells, which associate with immunotherapy response. Our results present a machine learning framework for analysing multimodal data for immune-oncology discovery.  </p>"
+ },
+ {
+  "id": "41328434",
+  "source": "MED",
+  "doi": "10.3389/fgene.2025.1634874",
+  "year": "2025",
+  "title": "Potential marker genes for psoriasis revealed based on single-cell sequencing and Mendelian randomization analysis.",
+  "journal": "Frontiers in genetics",
+  "abstract": "<h4>Background</h4>Psoriasis is a chronic immune-mediated skin disorder characterized by excessive keratinocyte proliferation and localized inflammation. A comprehensive understanding of its molecular mechanisms is crucial for improving disease management and developing targeted therapies.<h4>Objective</h4>This study aimed to investigate the molecular mechanisms underlying psoriasis by integrating single-cell RNA sequencing with Mendelian randomization (MR) analysis.<h4>Methods</h4>Single-cell transcriptomic data from 174 skin samples (92 from psoriasis patients and 82 from healthy controls) were obtained from the GEO database. Data processing was conducted using the Seurat package, including quality control, normalization, dimensionality reduction, and cell-type annotation, ultimately identifying 11 distinct cell populations. MR analysis was then performed using summary statistics from the EBI database (n = 484,598) to assess the putative relationships between candidate genes and psoriasis risk.<h4>Results</h4>Seven genetically informed candidate genes were identified as being significantly associated with psoriasis susceptibility. Among them, BIN2 and CAPN12 were linked to an increased risk, while genes such as CXXC5 and KLRD1 were associated with decreased risk. These genes were predominantly expressed in CD4<sup>+</sup> T cells. Functional enrichment analyses, including Gene Set Enrichment Analysis (GSEA) and Gene Set Variation Analysis (GSVA), revealed their involvement in critical immune-related pathways, such as the IL-17 signaling and NOD-like receptor signaling pathways. Immune infiltration analysis demonstrated an elevated abundance of various immune cell types in psoriasis lesions. Moreover, transcription factor regulatory network analysis suggested that specific transcription factors may regulate the expression of these core genes, thereby contributing to psoriasis pathogenesis.<h4>Conclusion</h4>By integrating single-cell RNA sequencing with MR analysis, we identified seven psoriasis-related genes (BIN2, CAPN12, CXXC5, KLRC1, KLRD1, PRF1, and SLFN5) that are highly expressed in CD4<sup>+</sup> T cells. These genes hold promise as potential biomarkers for psoriasis diagnosis and as novel therapeutic targets."
+ }
+]

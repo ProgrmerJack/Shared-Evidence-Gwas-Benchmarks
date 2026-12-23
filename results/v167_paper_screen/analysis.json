@@ -1,0 +1,160 @@
+{
+ "pairs": {
+  "error-map pairs": 851,
+  "eligible": 214,
+  "tier lead": 195,
+  "tier weaker": 19,
+  "trait-matched": 50,
+  "searched": 214,
+  "with a paper read": 100,
+  "trait-matched pairs with a paper read": 45
+ },
+ "search": {
+  "queries": 610,
+  "dates": [
+   "2026-12-19"
+  ],
+  "hits": {
+   "S1": 1497,
+   "S2": 10026,
+   "S3": 942
+  },
+  "distinct records screened by level 1": 3249,
+  "of these full text": 2751,
+  "papers passing level 1": 1971
+ },
+ "read (main screen)": {
+  "paper-pair rows": 523,
+  "distinct papers": 500,
+  "distinct papers by level": {
+   "passages of the full text": 449,
+   "title and abstract": 51
+  },
+  "read completely": 0
+ },
+ "called gene put forward (main screen)": {
+  "rows": 161,
+  "distinct papers": 155,
+  "strength": {
+   "headline": 77,
+   "list": 50,
+   "text": 34
+  },
+  "signal of the paper's variant": {
+   "no variant in the text read": 70,
+   "other": 34,
+   "partial": 26,
+   "same": 26,
+   "variant not in the reference": 5
+  },
+  "same signal, tier": {
+   "B": 13,
+   "C": 13
+  },
+  "same signal, encoding gene not named as a candidate": 15,
+  "tier A or B, encoding gene not named as a candidate": 5,
+  "distinct papers, tier A or B": 13,
+  "variant from a supplementary file": 27
+ },
+ "denominator (S3 papers, same signal)": {
+  "papers read": 184,
+  "naming a gene for a trait": 117,
+  "all pairs": {
+   "called": {
+    "papers": 13,
+    "share %": 11.1,
+    "95% interval": [
+     5.1,
+     18.0
+    ]
+   },
+   "encoding": {
+    "papers": 71,
+    "share %": 60.7,
+    "95% interval": [
+     47.7,
+     73.3
+    ]
+   },
+   "both": {
+    "papers": 9,
+    "share %": 7.7,
+    "95% interval": [
+     3.2,
+     12.7
+    ]
+   },
+   "other": {
+    "papers": 24,
+    "share %": 20.5,
+    "95% interval": [
+     9.6,
+     33.3
+    ]
+   },
+   "papers": 117,
+   "pairs": 45
+  },
+  "trait-matched pairs": {
+   "called": {
+    "papers": 10,
+    "share %": 10.1,
+    "95% interval": [
+     3.7,
+     17.4
+    ]
+   },
+   "encoding": {
+    "papers": 62,
+    "share %": 62.6,
+    "95% interval": [
+     47.2,
+     76.9
+    ]
+   },
+   "both": {
+    "papers": 8,
+    "share %": 8.1,
+    "95% interval": [
+     3.2,
+     13.9
+    ]
+   },
+   "other": {
+    "papers": 19,
+    "share %": 19.2,
+    "95% interval": [
+     7.3,
+     33.9
+    ]
+   },
+   "papers": 99,
+   "pairs": 27
+  },
+  "of 'encoding': papers on the ADH1C lead that name ADH1B": 8,
+  "position label only": {
+   "label_called": 3,
+   "label_encoding": 11,
+   "label_both": 3
+  },
+  "encoded protein is the trait": 6,
+  "no gene named (mostly instruments)": 44,
+  "papers naming the called gene, of these on eQTL-type evidence": [
+   22,
+   13
+  ]
+ },
+ "extension (read after the main screen, not in any share)": {
+  "papers": 27,
+  "put forward": 15,
+  "same signal": {
+   "B": 5
+  },
+  "partial": 3,
+  "tier A or B, encoding gene not named as a candidate": 4
+ },
+ "second reading": {
+  "cases read again": 19,
+  "verdict changed": 1
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "UKB": {
+  "theta": 0.6971,
+  "q": {
+   "pqtl_coloc": 0.7952947927126667,
+   "coding_ind": 0.7349017357624443,
+   "coding_own": 1.0,
+   "burden": 0.6811074451298235,
+   "crispri": 0.9826423755558743,
+   "clingen": 0.6250179314302108,
+   "chembl": 0.8215464065413857
+  },
+  "r": {
+   "pqtl_coloc": 0.5544,
+   "coding_ind": 0.5123,
+   "coding_own": 0.6971,
+   "burden": 0.4748,
+   "crispri": 0.685,
+   "clingen": 0.4357,
+   "chembl": 0.5727
+  },
+  "se_r": {
+   "pqtl_coloc": 0.039,
+   "coding_ind": 0.0346,
+   "coding_own": 0.0445,
+   "burden": 0.0296,
+   "crispri": 0.1141,
+   "clingen": 0.069,
+   "chembl": 0.127
+  },
+  "positivity_ok": [
+   "pqtl_coloc",
+   "coding_ind",
+   "coding_own",
+   "burden",
+   "crispri"
+  ],
+  "pairs": {
+   "pqtl_coloc|coding_ind": {
+    "n_cocovered": 244,
+    "null_independent": 0.0808,
+    "pred_single_causal": 0.5895
+   },
+   "pqtl_coloc|coding_own": {
+    "n_cocovered": 1219,
+    "null_independent": 0.0745,
+    "pred_single_causal": 0.7953
+   },
+   "pqtl_coloc|burden": {
+    "n_cocovered": 115,
+    "null_independent": 0.0896,
+    "pred_single_causal": 0.5487
+   },
+   "pqtl_coloc|crispri": {
+    "n_cocovered": 6,
+    "null_independent": 0.1147,
+    "pred_single_causal": 0.782
+   },
+   "pqtl_coloc|clingen": {
+    "n_cocovered": 13,
+    "null_independent": 0.0805,
+    "pred_single_causal": 0.5039
+   },
+   "pqtl_coloc|chembl": {
+    "n_cocovered": 22,
+    "null_independent": 0.0729,
+    "pred_single_causal": 0.6563
+   },
+   "coding_ind|coding_own": {
+    "n_cocovered": 351,
+    "null_independent": 0.0948,
+    "pred_single_causal": 0.7349
+   },
+   "coding_ind|burden": {
+    "n_cocovered": 282,
+    "null_independent": 0.1352,
+    "pred_single_causal": 0.5147
+   },
+   "coding_ind|clingen": {
+    "n_cocovered": 3,
+    "null_independent": 0.2889,
+    "pred_single_causal": 0.5007
+   },
+   "coding_ind|chembl": {
+    "n_cocovered": 3,
+    "null_independent": 0.0672,
+    "pred_single_causal": 0.6072
+   },
+   "coding_own|burden": {
+    "n_cocovered": 248,
+    "null_independent": 0.0992,
+    "pred_single_causal": 0.6811
+   },
+   "coding_own|clingen": {
+    "n_cocovered": 12,
+    "null_independent": 0.0918,
+    "pred_single_causal": 0.625
+   },
+   "coding_own|chembl": {
+    "n_cocovered": 14,
+    "null_independent": 0.0849,
+    "pred_single_causal": 0.8215
+   },
+   "burden|crispri": {
+    "n_cocovered": 3,
+    "null_independent": 0.0988,
+    "pred_single_causal": 0.67
+   },
+   "burden|clingen": {
+    "n_cocovered": 3,
+    "null_independent": 0.1348,
+    "pred_single_causal": 0.4486
+   },
+   "burden|chembl": {
+    "n_cocovered": 4,
+    "null_independent": 0.0576,
+    "pred_single_causal": 0.5631
+   },
+   "clingen|chembl": {
+    "n_cocovered": 11,
+    "null_independent": 0.0886,
+    "pred_single_causal": 0.5202
+   }
+  }
+ },
+ "FinnGen": {
+  "theta": 0.669,
+  "q": {
+   "pqtl_coloc": 0.8530642750373691,
+   "coding_ind": 0.6503736920777279,
+   "coding_own": 1.0,
+   "burden": 0.9708520179372196,
+   "crispri": 0.24857997010463379,
+   "clingen": 0.3985052316890882,
+   "chembl": 0.6754857997010464
+  },
+  "r": {
+   "pqtl_coloc": 0.5707,
+   "coding_ind": 0.4351,
+   "coding_own": 0.669,
+   "burden": 0.6495,
+   "crispri": 0.1663,
+   "clingen": 0.2666,
+   "chembl": 0.4519
+  },
+  "se_r": {
+   "pqtl_coloc": 0.0349,
+   "coding_ind": 0.0937,
+   "coding_own": 0.0767,
+   "burden": 0.0943,
+   "crispri": 0.1007,
+   "clingen": 0.0439,
+   "chembl": 0.0562
+  },
+  "positivity_ok": [
+   "pqtl_coloc",
+   "coding_own"
+  ],
+  "pairs": {
+   "pqtl_coloc|coding_ind": {
+    "n_cocovered": 14,
+    "null_independent": 0.0407,
+    "pred_single_causal": 0.557
+   },
+   "pqtl_coloc|coding_own": {
+    "n_cocovered": 111,
+    "null_independent": 0.0595,
+    "pred_single_causal": 0.8531
+   },
+   "pqtl_coloc|burden": {
+    "n_cocovered": 5,
+    "null_independent": 0.0727,
+    "pred_single_causal": 0.8285
+   },
+   "pqtl_coloc|crispri": {
+    "n_cocovered": 1,
+    "null_independent": 0.0312,
+    "pred_single_causal": 0.2156
+   },
+   "pqtl_coloc|clingen": {
+    "n_cocovered": 16,
+    "null_independent": 0.077,
+    "pred_single_causal": 0.3475
+   },
+   "pqtl_coloc|chembl": {
+    "n_cocovered": 30,
+    "null_independent": 0.0766,
+    "pred_single_causal": 0.5802
+   },
+   "coding_ind|coding_own": {
+    "n_cocovered": 41,
+    "null_independent": 0.1061,
+    "pred_single_causal": 0.6504
+   },
+   "coding_ind|burden": {
+    "n_cocovered": 4,
+    "null_independent": 0.1169,
+    "pred_single_causal": 0.6329
+   },
+   "coding_ind|clingen": {
+    "n_cocovered": 4,
+    "null_independent": 0.1034,
+    "pred_single_causal": 0.2844
+   },
+   "coding_ind|chembl": {
+    "n_cocovered": 2,
+    "null_independent": 0.0833,
+    "pred_single_causal": 0.4496
+   },
+   "coding_own|burden": {
+    "n_cocovered": 8,
+    "null_independent": 0.1147,
+    "pred_single_causal": 0.9709
+   },
+   "coding_own|crispri": {
+    "n_cocovered": 1,
+    "null_independent": 0.1667,
+    "pred_single_causal": 0.2486
+   },
+   "coding_own|clingen": {
+    "n_cocovered": 21,
+    "null_independent": 0.0926,
+    "pred_single_causal": 0.3985
+   },
+   "coding_own|chembl": {
+    "n_cocovered": 21,
+    "null_independent": 0.1187,
+    "pred_single_causal": 0.6755
+   },
+   "burden|clingen": {
+    "n_cocovered": 8,
+    "null_independent": 0.0637,
+    "pred_single_causal": 0.3882
+   },
+   "burden|chembl": {
+    "n_cocovered": 7,
+    "null_independent": 0.0681,
+    "pred_single_causal": 0.6565
+   },
+   "crispri|chembl": {
+    "n_cocovered": 1,
+    "null_independent": 0.0833,
+    "pred_single_causal": 0.1901
+   },
+   "clingen|chembl": {
+    "n_cocovered": 21,
+    "null_independent": 0.0713,
+    "pred_single_causal": 0.2846
+   }
+  }
+ }
+}

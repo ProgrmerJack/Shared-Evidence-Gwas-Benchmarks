@@ -1,0 +1,2 @@
+total_pairs	positive_pairs	negative_pairs	excluded_underpowered	unique_genes_positive	unique_genes_negative	fdr_threshold	min_power_threshold	datasets	median_distance_positive	median_distance_negative
+10356	546	9810	0	355	1899	0.05	0.5	Nasser2021, Gasperini2019, Schraivogel2020	32841.5	387103.0

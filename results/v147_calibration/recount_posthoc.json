@@ -1,0 +1,10 @@
+{
+ "released >= 0.5": {
+  "pairs": 302491,
+  "resting only on QTL-dependent picks": 10251
+ },
+ "recalibrated >= 0.5": {
+  "pairs": 376067,
+  "resting only on QTL-dependent picks": 6924
+ }
+}

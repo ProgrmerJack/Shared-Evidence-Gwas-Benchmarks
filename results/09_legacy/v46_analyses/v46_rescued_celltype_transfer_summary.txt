@@ -1,0 +1,13 @@
+V46 CROSS-CELL-TYPE RESCUED-GENE TRANSFER
+==========================================
+
+cell_type  n_tested_total  n_sig_total  rescued_tested  rescued_sig  bg_sig_rate  resc_sig_rate  odds_ratio  p_fisher rescued_sig_genes
+  GM12878               9            8               0            0     0.888889            NaN         NaN       NaN                  
+   HCT116               5            5               0            0     1.000000            NaN         NaN       NaN                  
+   Jurkat               6            5               0            0     0.833333            NaN         NaN       NaN                  
+     K562             424          142               1            1     0.333333            1.0         inf  0.334906              JAK2
+    WTC11             117           19               0            0     0.162393            NaN         NaN       NaN                  
+
+Rescued genes validated in >=1 non-K562 cell type: 1
+Rescued genes validated in >=2 cell types: 0
+Genes: 

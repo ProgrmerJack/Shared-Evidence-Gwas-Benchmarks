@@ -1,0 +1,31 @@
+{
+ "trait_names_tried": 6718,
+ "with_a_human_gene": 243,
+ "dropped_more_than_cap_genes": [
+  "1-palmitoyl-gpc (16:0)",
+  "acetate",
+  "adenosine triphosphate",
+  "alpha-ketoglutarate",
+  "chloride",
+  "cholesterol",
+  "cysteine",
+  "glutamate",
+  "glutamine",
+  "linoleic acid",
+  "phosphate",
+  "phosphatidylcholine",
+  "serine",
+  "succinate",
+  "threonine",
+  "tyrosine"
+ ],
+ "metabolite_loci": 4035,
+ "metabolites": 227,
+ "one_labelled_gene": 180,
+ "several": 23,
+ "share_labelled": 0.0446,
+ "share_labelled_by_chance": 0.0098,
+ "labelled_genes": 121,
+ "labelled_metabolites": 100,
+ "genes_per_metabolite_median": 5.0
+}

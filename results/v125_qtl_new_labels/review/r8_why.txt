@@ -1,0 +1,49 @@
+
+E+S gain by stratum
+  all                                R n=1326 +0.23 [-0.71, +1.25] | protein n=569 +2.60 [+1.10, +4.17] | metabolite n=180 +0.53 [-1.57, +2.69] | pQTLcoloc n=5691 +2.57 [+0.36, +5.28]  || protein-R +2.37 [+0.50, +4.28]  metab-R +0.29 [-2.00, +2.71]
+  any E/S coloc                      R n=682 +0.26 [-1.24, +1.72] | protein n=403 +3.45 [+1.37, +5.61] | metabolite n=116 +0.82 [-2.42, +4.18] | pQTLcoloc n=3797 +2.38 [+0.00, +5.27]  || protein-R +3.19 [+0.57, +5.84]  metab-R +0.56 [-2.85, +4.25]
+  E/S h4>=0.8                        R n=657 +0.27 [-1.29, +1.78] | protein n=393 +3.54 [+1.40, +5.76] | metabolite n=112 +0.85 [-2.48, +4.32] | pQTLcoloc n=3708 +2.50 [+0.06, +5.43]  || protein-R +3.26 [+0.55, +6.02]  metab-R +0.57 [-2.97, +4.46]
+  no E/S h4>=0.8                     R n=669 +0.19 [-0.82, +1.47] | protein n=176 +0.51 [-0.27, +1.55] | metabolite n=68 +0.00 [+0.00, +0.00] | pQTLcoloc n=1983 +2.71 [-0.45, +8.58]  || protein-R +0.32 [-1.16, +1.84]  metab-R -0.19 [-1.47, +0.82]
+  coding (vepMax>=0.66)              R n=402 +1.50 [+0.15, +3.03] | protein n=131 +0.69 [-1.55, +3.32] | metabolite n=49 -1.02 [-3.98, +1.09] | pQTLcoloc n=2240 +0.60 [-1.13, +2.85]  || protein-R -0.82 [-3.48, +2.25]  metab-R -2.53 [-5.85, +0.07]
+  not coding                         R n=924 -0.32 [-1.56, +1.04] | protein n=438 +3.17 [+1.29, +5.09] | metabolite n=131 +1.11 [-1.54, +4.05] | pQTLcoloc n=3451 +3.85 [+0.58, +8.42]  || protein-R +3.49 [+1.16, +5.78]  metab-R +1.43 [-1.58, +4.65]
+  not coding & E/S h4>=0.8           R n=518 -0.68 [-2.36, +1.02] | protein n=310 +4.42 [+1.82, +7.10] | metabolite n=86 +1.69 [-2.33, +6.10] | pQTLcoloc n=2541 +3.12 [+0.33, +6.42]  || protein-R +5.10 [+1.83, +8.32]  metab-R +2.36 [-1.96, +7.09]
+  nearest body is label              R n=725 -0.03 [-1.59, +1.59] | protein n=393 +1.26 [-0.07, +2.81] | metabolite n=131 -0.57 [-2.57, +0.81] | pQTLcoloc n=3302 +2.95 [-0.11, +7.06]  || protein-R +1.29 [-0.85, +3.35]  metab-R -0.54 [-3.03, +1.55]
+  nearest body is not label          R n=601 +0.56 [-0.55, +1.80] | protein n=176 +5.60 [+1.82, +9.40] | metabolite n=49 +3.47 [-1.76, +10.42] | pQTLcoloc n=2389 +2.05 [-0.50, +5.37]  || protein-R +5.04 [+0.88, +8.97]  metab-R +2.91 [-2.52, +10.02]
+  <=10 candidates                    R n=596 +0.93 [-0.76, +2.90] | protein n=246 +2.60 [+0.53, +4.95] | metabolite n=80 +0.81 [+0.00, +2.26] | pQTLcoloc n=2261 +0.53 [-0.88, +2.23]  || protein-R +1.67 [-1.08, +4.57]  metab-R -0.12 [-2.34, +2.11]
+  >10 candidates                     R n=730 -0.34 [-1.40, +0.69] | protein n=323 +2.60 [+0.51, +4.86] | metabolite n=100 +0.30 [-3.30, +4.21] | pQTLcoloc n=3430 +3.92 [+0.47, +7.96]  || protein-R +2.94 [+0.56, +5.44]  metab-R +0.64 [-2.97, +4.63]
+  SuSiE in-sample LD (conf max)      R n=1326 +0.23 [-0.71, +1.25] | protein n=569 +2.60 [+1.10, +4.17] | metabolite n=180 +0.53 [-1.57, +2.69] | pQTLcoloc n=5691 +2.57 [+0.36, +5.28]  || protein-R +2.37 [+0.50, +4.28]  metab-R +0.29 [-2.00, +2.71]
+  QTL gene != nearest body           R n=266 +2.05 [-0.90, +5.44] | protein n=125 +6.48 [+1.37, +11.61] | metabolite n=41 +5.12 [-0.41, +13.45] | pQTLcoloc n=1572 +2.02 [-2.23, +7.45]  || protein-R +4.43 [-1.84, +10.86]  metab-R +3.07 [-3.53, +11.79]
+    and QTL gene is label            R n=35 +18.71 [+6.00, +32.64] | protein n=48 +16.25 [+5.71, +27.00] | metabolite n=9 +11.67 [+0.00, +40.00] | pQTLcoloc n=410 +16.74 [+5.12, +31.12]  || protein-R -2.46 [-20.17, +15.46]  metab-R -7.05 [-28.15, +22.57]
+    and QTL gene is not label        R n=231 -0.48 [-3.30, +2.43] | protein n=77 +0.39 [-4.25, +5.25] | metabolite n=32 +3.28 [-1.07, +11.07] | pQTLcoloc n=1162 -3.17 [-6.72, -0.48]  || protein-R +0.87 [-4.57, +6.38]  metab-R +3.76 [-1.70, +12.31]
+
+shares:
+              any   call    cod     bk   disc      nc  conf
+grp                                                        
+R           0.514  0.495  0.303  0.547  0.201  16.554  0.75
+metabolite  0.644  0.622  0.272  0.728  0.228  16.194  0.75
+pQTLcoloc   0.667  0.652  0.394  0.580  0.276  18.049  0.75
+protein     0.708  0.691  0.230  0.691  0.220  15.764  0.75
+               n    qtl   body
+grp                           
+R            266  0.132  0.338
+metabolite    41  0.220  0.354
+pQTLcoloc   1572  0.261  0.216
+protein      125  0.384  0.312
+
+how often the pick moves, and net right moves per move
+               n   moved     net      up    down  net per move
+grp                                                           
+R           1326  0.0711  0.0023  0.0159  0.0136        0.0329
+metabolite   180  0.0439  0.0053  0.0147  0.0094        0.1203
+pQTLcoloc   5691  0.0969  0.0257  0.0437  0.0180        0.2653
+protein      569  0.0712  0.0260  0.0379  0.0119        0.3654
+QTL gene is the label, protein vs R: at discordant loci 38% vs 13%, diff +25.24 [+15.03, +34.99]; given label is QTL gene or nearest 55% vs 27%, diff +28.03 [+13.00, +41.68]
+QTL gene is the label, metabolite vs R: at discordant loci 22% vs 13%, diff +8.79 [-4.72, +23.84]; given label is QTL gene or nearest 38% vs 27%, diff +10.98 [-10.50, +34.07]
+QTL gene is the label, pQTLcoloc vs R: at discordant loci 26% vs 13%, diff +12.92 [+0.68, +28.21]; given label is QTL gene or nearest 54% vs 27%, diff +27.22 [+8.73, +43.89]
+QTL gene is the label, protein vs pQTLcoloc: at discordant loci 38% vs 26%, diff +12.32 [-4.09, +26.75]; given label is QTL gene or nearest 55% vs 54%, diff +0.81 [-16.26, +19.22]
+R reweighted to protein on ['cod', 'call']: R +0.24 [-0.93, +1.46]; protein +2.60 [+1.10, +4.17]; diff +2.36 [+0.40, +4.38]; target share without R support 0.000
+R reweighted to metabolite on ['cod', 'call']: R +0.30 [-0.78, +1.43]; metabolite +0.53 [-1.57, +2.69]; diff +0.23 [-2.05, +2.70]; target share without R support 0.000
+R reweighted to protein on ['cod', 'call', 'big']: R +0.20 [-0.96, +1.41]; protein +2.60 [+1.10, +4.17]; diff +2.40 [+0.44, +4.41]; target share without R support 0.000
+R reweighted to metabolite on ['cod', 'call', 'big']: R +0.24 [-0.84, +1.35]; metabolite +0.53 [-1.57, +2.69]; diff +0.29 [-1.95, +2.76]; target share without R support 0.000
+R reweighted to protein on ['cod', 'call', 'big', 'bk']: R -0.14 [-1.68, +1.40]; protein +2.60 [+1.10, +4.17]; diff +2.74 [+0.53, +4.96]; target share without R support 0.000
+R reweighted to metabolite on ['cod', 'call', 'big', 'bk']: R -0.05 [-1.51, +1.44]; metabolite +0.53 [-1.57, +2.69]; diff +0.57 [-1.92, +3.21]; target share without R support 0.000

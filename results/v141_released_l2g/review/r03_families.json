@@ -1,0 +1,1071 @@
+{
+ "QTL (registered: noQTL seed 777 differs)": {
+  "flagged loci/genes": [
+   221,
+   90
+  ],
+  "prec flagged": 53.3,
+  "prec others": 75.9,
+  "stated flagged": "70.0",
+  "stated others": "75.8",
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -2.3,
+   [
+    -15.4,
+    11.3
+   ]
+  ],
+  "coverage of flagged weight": 0.99
+ },
+ "seed agreement": {
+  "registered D loci": 221,
+  "D under all 6 noQTL seeds": 193,
+  "D under any noQTL seed": 268,
+  "picks changed by a FULL refit with another seed (any of 5)": 44,
+  "per seed": [
+   25,
+   16,
+   19,
+   21,
+   17
+  ],
+  "registered D loci also changed by a FULL reseed": 14
+ },
+ "QTL robust: D under all 6 seeds and unchanged by any FULL reseed": {
+  "flagged loci/genes": [
+   180,
+   62
+  ],
+  "prec flagged": 46.8,
+  "prec others": 75.9,
+  "stated flagged": "71.2",
+  "stated others": "75.7",
+  "Delta raw": [
+   -29.1,
+   [
+    -41.3,
+    -15.9
+   ]
+  ],
+  "Delta standardised": [
+   -6.3,
+   [
+    -23.4,
+    9.8
+   ]
+  ],
+  "coverage of flagged weight": 0.98
+ },
+ "QTL majority (>= 4 of 6 seeds)": {
+  "flagged loci/genes": [
+   217,
+   85
+  ],
+  "prec flagged": 51.2,
+  "prec others": 76.0,
+  "stated flagged": "70.5",
+  "stated others": "75.8",
+  "Delta raw": [
+   -24.8,
+   [
+    -35.2,
+    -14.0
+   ]
+  ],
+  "Delta standardised": [
+   -3.3,
+   [
+    -17.2,
+    9.9
+   ]
+  ],
+  "coverage of flagged weight": 0.99
+ },
+ "NOISE: pick changed by a FULL reseed (no feature removed)": {
+  "flagged loci/genes": [
+   44,
+   33
+  ],
+  "prec flagged": 19.7,
+  "prec others": 75.8,
+  "stated flagged": "67.9",
+  "stated others": "75.6",
+  "Delta raw": [
+   -56.1,
+   [
+    -68.1,
+    -42.6
+   ]
+  ],
+  "Delta standardised": [
+   -37.3,
+   [
+    -51.2,
+    -21.1
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "PQTL-dependent (noPQTL_777 differs)": {
+  "flagged loci/genes": [
+   192,
+   67
+  ],
+  "prec flagged": 44.0,
+  "prec others": 76.0,
+  "stated flagged": "69.8",
+  "stated others": "75.8",
+  "Delta raw": [
+   -32.0,
+   [
+    -43.9,
+    -19.4
+   ]
+  ],
+  "Delta standardised": [
+   -9.0,
+   [
+    -26.0,
+    8.5
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "ESQTL-dependent (noESQTL_777 differs)": {
+  "flagged loci/genes": [
+   40,
+   34
+  ],
+  "prec flagged": 32.4,
+  "prec others": 75.8,
+  "stated flagged": "62.4",
+  "stated others": "75.7",
+  "Delta raw": [
+   -43.4,
+   [
+    -60.2,
+    -27.3
+   ]
+  ],
+  "Delta standardised": [
+   -22.5,
+   [
+    -41.6,
+    -2.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST-dependent (noDIST_777 differs)": {
+  "flagged loci/genes": [
+   187,
+   99
+  ],
+  "prec flagged": 37.5,
+  "prec others": 76.4,
+  "stated flagged": "67.3",
+  "stated others": "75.9",
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -22.4,
+   [
+    -33.0,
+    -10.3
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP-dependent (noVEP_777 differs)": {
+  "flagged loci/genes": [
+   78,
+   56
+  ],
+  "prec flagged": 47.3,
+  "prec others": 75.6,
+  "stated flagged": "67.8",
+  "stated others": "75.7",
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -19.3,
+   [
+    -32.3,
+    -5.6
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G-dependent (noE2G_777 differs)": {
+  "flagged loci/genes": [
+   80,
+   60
+  ],
+  "prec flagged": 38.3,
+  "prec others": 75.9,
+  "stated flagged": "64.4",
+  "stated others": "75.7",
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -20.3,
+   [
+    -35.2,
+    -3.6
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "CONTEXT-dependent (noCONTEXT_777 differs)": {
+  "flagged loci/genes": [
+   54,
+   36
+  ],
+  "prec flagged": 29.7,
+  "prec others": 75.9,
+  "stated flagged": "64.8",
+  "stated others": "75.7",
+  "Delta raw": [
+   -46.1,
+   [
+    -60.1,
+    -30.1
+   ]
+  ],
+  "Delta standardised": [
+   -18.9,
+   [
+    -34.9,
+    -1.2
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST-dependent, all 3 seeds": {
+  "flagged loci/genes": [
+   128,
+   78
+  ],
+  "prec flagged": 33.9,
+  "prec others": 76.4,
+  "stated flagged": "63.5",
+  "stated others": "75.8",
+  "Delta raw": [
+   -42.5,
+   [
+    -52.8,
+    -31.8
+   ]
+  ],
+  "Delta standardised": [
+   -25.3,
+   [
+    -37.4,
+    -12.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP-dependent, all 3 seeds": {
+  "flagged loci/genes": [
+   46,
+   36
+  ],
+  "prec flagged": 47.2,
+  "prec others": 75.6,
+  "stated flagged": "63.4",
+  "stated others": "75.7",
+  "Delta raw": [
+   -28.4,
+   [
+    -44.5,
+    -11.9
+   ]
+  ],
+  "Delta standardised": [
+   -15.9,
+   [
+    -32.8,
+    2.8
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "any non-QTL family changes the pick (DIST, VEP, E2G, CONTEXT), QTL does not": {
+  "flagged loci/genes": [
+   242,
+   141
+  ],
+  "prec flagged": 45.7,
+  "prec others": 76.8,
+  "stated flagged": "64.6",
+  "stated others": "76.1",
+  "Delta raw": [
+   -31.2,
+   [
+    -39.3,
+    -23.1
+   ]
+  ],
+  "Delta standardised": [
+   -21.7,
+   [
+    -30.9,
+    -11.1
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "SHAP: QTL share of |contributions| of the pick >= 0.25": {
+  "flagged loci/genes": [
+   1752,
+   560
+  ],
+  "prec flagged": 85.5,
+  "prec others": 69.4,
+  "stated flagged": "84.3",
+  "stated others": "71.6",
+  "Delta raw": [
+   16.1,
+   [
+    12.2,
+    20.0
+   ]
+  ],
+  "Delta standardised": [
+   14.8,
+   [
+    9.3,
+    20.4
+   ]
+  ],
+  "coverage of flagged weight": 0.97
+ },
+ "SHAP: QTL share of |contributions| of the pick >= 0.4": {
+  "flagged loci/genes": [
+   839,
+   309
+  ],
+  "prec flagged": 82.1,
+  "prec others": 73.9,
+  "stated flagged": "80.6",
+  "stated others": "74.7",
+  "Delta raw": [
+   8.2,
+   [
+    3.6,
+    12.7
+   ]
+  ],
+  "Delta standardised": [
+   11.9,
+   [
+    6.8,
+    17.8
+   ]
+  ],
+  "coverage of flagged weight": 0.96
+ },
+ "SHAP: QTL share of |contributions| of the pick >= 0.5": {
+  "flagged loci/genes": [
+   354,
+   117
+  ],
+  "prec flagged": 69.3,
+  "prec others": 75.4,
+  "stated flagged": "76.1",
+  "stated others": "75.5",
+  "Delta raw": [
+   -6.2,
+   [
+    -14.3,
+    2.8
+   ]
+  ],
+  "Delta standardised": [
+   8.6,
+   [
+    -2.5,
+    18.3
+   ]
+  ],
+  "coverage of flagged weight": 0.94
+ },
+ "SHAP: QTL share >= 0.4 but pick NOT changed by the refit": {
+  "flagged loci/genes": [
+   645,
+   262
+  ],
+  "prec flagged": 89.5,
+  "prec others": 73.4,
+  "stated flagged": "83.4",
+  "stated others": "74.5",
+  "Delta raw": [
+   16.1,
+   [
+    12.0,
+    20.2
+   ]
+  ],
+  "Delta standardised": [
+   14.7,
+   [
+    9.7,
+    19.2
+   ]
+  ],
+  "coverage of flagged weight": 0.99
+ },
+ "score drop of the pick without QTL >= 0.2": {
+  "flagged loci/genes": [
+   773,
+   280
+  ],
+  "prec flagged": 75.0,
+  "prec others": 75.0,
+  "stated flagged": "80.1",
+  "stated others": "74.8",
+  "Delta raw": [
+   -0.1,
+   [
+    -5.1,
+    5.2
+   ]
+  ],
+  "Delta standardised": [
+   5.4,
+   [
+    0.1,
+    12.3
+   ]
+  ],
+  "coverage of flagged weight": 0.98
+ },
+ "score drop of the pick without QTL >= 0.3": {
+  "flagged loci/genes": [
+   532,
+   186
+  ],
+  "prec flagged": 69.0,
+  "prec others": 75.6,
+  "stated flagged": "79.7",
+  "stated others": "75.1",
+  "Delta raw": [
+   -6.6,
+   [
+    -13.2,
+    0.1
+   ]
+  ],
+  "Delta standardised": [
+   0.1,
+   [
+    -7.1,
+    9.9
+   ]
+  ],
+  "coverage of flagged weight": 0.96
+ },
+ "score drop >= 0.3 but pick NOT changed": {
+  "flagged loci/genes": [
+   337,
+   131
+  ],
+  "prec flagged": 79.4,
+  "prec others": 75.2,
+  "stated flagged": "84.5",
+  "stated others": "75.0",
+  "Delta raw": [
+   4.2,
+   [
+    -2.7,
+    10.6
+   ]
+  ],
+  "Delta standardised": [
+   5.7,
+   [
+    -3.3,
+    13.7
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL, standardised on score bin only": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -17.6,
+   [
+    -28.2,
+    -6.6
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST, standardised on score bin only": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -28.6,
+   [
+    -38.9,
+    -18.0
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP, standardised on score bin only": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -21.5,
+   [
+    -34.0,
+    -9.1
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G, standardised on score bin only": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -29.5,
+   [
+    -41.0,
+    -17.1
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL, standardised on nearest only": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -6.9,
+   [
+    -18.5,
+    5.0
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST, standardised on nearest only": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -32.5,
+   [
+    -42.3,
+    -22.3
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP, standardised on nearest only": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -20.2,
+   [
+    -32.6,
+    -7.2
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G, standardised on nearest only": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -21.4,
+   [
+    -34.7,
+    -7.6
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL, standardised on coding only": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -19.1,
+   [
+    -29.3,
+    -8.4
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST, standardised on coding only": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -35.0,
+   [
+    -44.6,
+    -25.4
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP, standardised on coding only": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -30.0,
+   [
+    -42.3,
+    -17.8
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G, standardised on coding only": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -34.1,
+   [
+    -45.3,
+    -21.7
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL, standardised on n-cand bin only": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -21.5,
+   [
+    -31.3,
+    -10.8
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST, standardised on n-cand bin only": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -39.9,
+   [
+    -49.2,
+    -30.4
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP, standardised on n-cand bin only": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -28.0,
+   [
+    -41.0,
+    -14.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G, standardised on n-cand bin only": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -38.3,
+   [
+    -49.8,
+    -25.7
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL, standardised on inside gene only": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -16.2,
+   [
+    -26.9,
+    -5.3
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST, standardised on inside gene only": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -32.9,
+   [
+    -42.4,
+    -23.1
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP, standardised on inside gene only": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -27.3,
+   [
+    -39.6,
+    -14.5
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G, standardised on inside gene only": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -31.4,
+   [
+    -43.4,
+    -19.0
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL, standardised on score bin x nearest": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -4.8,
+   [
+    -17.0,
+    7.7
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST, standardised on score bin x nearest": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -23.2,
+   [
+    -33.5,
+    -12.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP, standardised on score bin x nearest": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -14.4,
+   [
+    -26.8,
+    -1.8
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G, standardised on score bin x nearest": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -15.4,
+   [
+    -28.5,
+    -2.0
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "profile D vs I": [
+  {
+   "dep": false,
+   "loci": 5388,
+   "score": 0.7579658627510071,
+   "nearest": 0.9439495174461767,
+   "inside": 0.6646250927988122,
+   "coding": 0.27783964365256125,
+   "n_cand": 10.0,
+   "conf": 0.6539532542228699
+  },
+  {
+   "dep": true,
+   "loci": 221,
+   "score": 0.6999424695968628,
+   "nearest": 0.13122171945701358,
+   "inside": 0.06787330316742081,
+   "coding": 0.03167420814479638,
+   "n_cand": 17.0,
+   "conf": 0.6911764740943909
+  }
+ ],
+ "QTL within: pick is the nearest gene": {
+  "flagged loci/genes": [
+   29,
+   27
+  ],
+  "prec flagged": 66.7,
+  "prec others": 76.9,
+  "stated flagged": "64.8",
+  "stated others": "76.2",
+  "Delta raw": [
+   -10.3,
+   [
+    -29.2,
+    7.3
+   ]
+  ],
+  "Delta standardised": [
+   -1.3,
+   [
+    -20.4,
+    16.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL within: pick is NOT the nearest gene": {
+  "flagged loci/genes": [
+   192,
+   67
+  ],
+  "prec flagged": 44.8,
+  "prec others": 54.4,
+  "stated flagged": "70.8",
+  "stated others": "68.9",
+  "Delta raw": [
+   -9.6,
+   [
+    -23.1,
+    4.4
+   ]
+  ],
+  "Delta standardised": [
+   -9.7,
+   [
+    -24.5,
+    6.5
+   ]
+  ],
+  "coverage of flagged weight": 0.99
+ },
+ "QTL within: pick has no coding variant": {
+  "flagged loci/genes": [
+   214,
+   84
+  ],
+  "prec flagged": 53.6,
+  "prec others": 71.1,
+  "stated flagged": "69.7",
+  "stated others": "72.5",
+  "Delta raw": [
+   -17.5,
+   [
+    -27.7,
+    -7.3
+   ]
+  ],
+  "Delta standardised": [
+   -0.7,
+   [
+    -12.6,
+    12.6
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL within: n candidates > 15": {
+  "flagged loci/genes": [
+   112,
+   43
+  ],
+  "prec flagged": 41.9,
+  "prec others": 71.3,
+  "stated flagged": "63.4",
+  "stated others": "73.5",
+  "Delta raw": [
+   -29.5,
+   [
+    -44.1,
+    -13.5
+   ]
+  ],
+  "Delta standardised": [
+   -6.0,
+   [
+    -26.6,
+    10.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL within: n candidates <= 15": {
+  "flagged loci/genes": [
+   109,
+   47
+  ],
+  "prec flagged": 63.8,
+  "prec others": 76.9,
+  "stated flagged": "76.8",
+  "stated others": "76.7",
+  "Delta raw": [
+   -13.0,
+   [
+    -27.4,
+    0.9
+   ]
+  ],
+  "Delta standardised": [
+   3.0,
+   [
+    -13.8,
+    21.8
+   ]
+  ],
+  "coverage of flagged weight": 0.98
+ }
+}

@@ -1,0 +1,65 @@
+{
+  "trend": {
+    "per_locus_spearman_rho": 0.4802638815175936,
+    "per_locus_spearman_p_twosided": 2.0824192689117032e-16,
+    "per_locus_kendall_tau": 0.4150819663516571,
+    "per_locus_kendall_p_twosided": 1.0829621280091295e-14,
+    "per_locus_linreg_slope_adv_per_reuse": 0.06998119908084394,
+    "per_locus_linreg_p_twosided": 7.344735643809868e-14,
+    "per_locus_linreg_r2": 0.195364180767356,
+    "bin_linreg_slope_pp_per_bin": 10.984896161107617,
+    "bin_linreg_p_twosided": 0.009264343715436052,
+    "bin_linreg_r2": 0.9815571406336057,
+    "bins_summary": [
+      {
+        "reuse_bin": "1",
+        "n": 37,
+        "lolo_correct": 18,
+        "gb_correct": 18,
+        "lolo_prec": 0.4864864864864865,
+        "gb_prec": 0.4864864864864865,
+        "inflation_pp": 0.0,
+        "bin_code": 1.0
+      },
+      {
+        "reuse_bin": "2",
+        "n": 24,
+        "lolo_correct": 15,
+        "gb_correct": 14,
+        "lolo_prec": 0.625,
+        "gb_prec": 0.5833333333333334,
+        "inflation_pp": 4.1666666666666625,
+        "bin_code": 2.0
+      },
+      {
+        "reuse_bin": "3-4",
+        "n": 84,
+        "lolo_correct": 62,
+        "gb_correct": 44,
+        "lolo_prec": 0.7380952380952381,
+        "gb_prec": 0.5238095238095238,
+        "inflation_pp": 21.42857142857143,
+        "bin_code": 3.5
+      },
+      {
+        "reuse_bin": ">=5",
+        "n": 115,
+        "lolo_correct": 100,
+        "gb_correct": 39,
+        "lolo_prec": 0.8695652173913043,
+        "gb_prec": 0.3391304347826087,
+        "inflation_pp": 53.04347826086957,
+        "bin_code": 6.0
+      }
+    ]
+  },
+  "ot_reanalysis": {
+    "columns_detected": {
+      "ens": null,
+      "dist": null,
+      "gene": null,
+      "trait": null
+    },
+    "n_loci": 0
+  }
+}

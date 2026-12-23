@@ -1,0 +1,10 @@
+# All locations used by the code and by `python -m reproduce`. Paths are relative to the repository root unless absolute.
+# Every analysis script resolves Data/ and results/ from its own location (repository root = three folders above the
+# script), so data_dir and results_dir are fixed names: put the data at Data/ (a symbolic link to another disk works).
+data_dir: Data              # raw and downloaded inputs (Zenodo bundle part "data", then reproduce/fetch_data.py)
+results_dir: results        # every result and intermediate; the files cited in FINDINGS.md live here
+external_root: ../New-Bio-analysis   # inputs kept outside the repository (data/external/...); environment variable NEWBIO_ROOT overrides
+work_dir: ~/.cache/flames-check      # scratch copies used by `python -m reproduce check`; FLAMES_WORK_DIR overrides
+python: .venv/bin/python             # main environment (requirements.txt)
+python_xgb341: .venv_xgb341/bin/python  # second environment for the steps marked python: .venv_xgb341 (requirements-xgb341.txt)
+memory_max: 5G              # memory cap per step (systemd-run --user --scope -p MemoryMax=...), if systemd-run exists

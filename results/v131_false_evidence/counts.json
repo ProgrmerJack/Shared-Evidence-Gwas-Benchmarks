@@ -1,0 +1,389 @@
+{
+ "label_gate_against_v122": {
+  "gtex": {
+   "rows_v122": 19446,
+   "same": 19446,
+   "only_one_side": 0
+  },
+  "eother": {
+   "rows_v122": 20018,
+   "same": 20018,
+   "only_one_side": 0
+  },
+  "pqtl": {
+   "rows_v122": 5622,
+   "same": 5622,
+   "only_one_side": 0
+  },
+  "sqtl": {
+   "rows_v122": 17838,
+   "same": 17838,
+   "only_one_side": 0
+  }
+ },
+ "master_rows": 607891,
+ "loci": 47314,
+ "labels": {
+  "FinnGen|eother": {
+   "rows": 3224,
+   "genes": 1326
+  },
+  "FinnGen|eqtl": {
+   "rows": 3730,
+   "genes": 1442,
+   "random": {
+    "movable": 3622,
+    "real_label_is_nearest_pct": 66.0,
+    "false_label_is_nearest_pct": 5.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 3622,
+    "real_label_is_nearest_pct": 66.0,
+    "false_label_is_nearest_pct": 13.1,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 3604,
+    "real_label_is_nearest_pct": 65.8,
+    "false_label_is_nearest_pct": 5.9,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|eqtl26": {
+   "rows": 3943,
+   "genes": 1518,
+   "random": {
+    "movable": 3733,
+    "real_label_is_nearest_pct": 72.4,
+    "false_label_is_nearest_pct": 5.7,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 3733,
+    "real_label_is_nearest_pct": 72.4,
+    "false_label_is_nearest_pct": 12.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 3713,
+    "real_label_is_nearest_pct": 72.2,
+    "false_label_is_nearest_pct": 4.3,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|gtex": {
+   "rows": 3005,
+   "genes": 1228,
+   "random": {
+    "movable": 2940,
+    "real_label_is_nearest_pct": 66.5,
+    "false_label_is_nearest_pct": 4.3,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 2940,
+    "real_label_is_nearest_pct": 66.5,
+    "false_label_is_nearest_pct": 13.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 2898,
+    "real_label_is_nearest_pct": 66.1,
+    "false_label_is_nearest_pct": 4.3,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|pqtl": {
+   "rows": 696,
+   "genes": 253,
+   "random": {
+    "movable": 681,
+    "real_label_is_nearest_pct": 58.9,
+    "false_label_is_nearest_pct": 4.0,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 681,
+    "real_label_is_nearest_pct": 58.9,
+    "false_label_is_nearest_pct": 10.7,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 504,
+    "real_label_is_nearest_pct": 54.2,
+    "false_label_is_nearest_pct": 3.4,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|pqtl26": {
+   "rows": 696,
+   "genes": 253,
+   "random": {
+    "movable": 681,
+    "real_label_is_nearest_pct": 58.9,
+    "false_label_is_nearest_pct": 4.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 681,
+    "real_label_is_nearest_pct": 58.9,
+    "false_label_is_nearest_pct": 10.7,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 504,
+    "real_label_is_nearest_pct": 54.2,
+    "false_label_is_nearest_pct": 3.6,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|sqtl": {
+   "rows": 2767,
+   "genes": 1171,
+   "random": {
+    "movable": 2701,
+    "real_label_is_nearest_pct": 65.8,
+    "false_label_is_nearest_pct": 4.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 2701,
+    "real_label_is_nearest_pct": 65.8,
+    "false_label_is_nearest_pct": 13.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 2670,
+    "real_label_is_nearest_pct": 65.6,
+    "false_label_is_nearest_pct": 4.4,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|sqtl26": {
+   "rows": 3493,
+   "genes": 1391,
+   "random": {
+    "movable": 3383,
+    "real_label_is_nearest_pct": 66.4,
+    "false_label_is_nearest_pct": 4.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 3383,
+    "real_label_is_nearest_pct": 66.4,
+    "false_label_is_nearest_pct": 14.1,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 3360,
+    "real_label_is_nearest_pct": 66.4,
+    "false_label_is_nearest_pct": 5.1,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "FinnGen|sun": {
+   "rows": 323,
+   "genes": 84
+  },
+  "UKB|eother": {
+   "rows": 16794,
+   "genes": 3826
+  },
+  "UKB|eqtl": {
+   "rows": 18831,
+   "genes": 4060,
+   "random": {
+    "movable": 18183,
+    "real_label_is_nearest_pct": 67.8,
+    "false_label_is_nearest_pct": 4.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 18183,
+    "real_label_is_nearest_pct": 67.8,
+    "false_label_is_nearest_pct": 12.2,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 18103,
+    "real_label_is_nearest_pct": 67.7,
+    "false_label_is_nearest_pct": 5.0,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|eqtl26": {
+   "rows": 19382,
+   "genes": 4111,
+   "random": {
+    "movable": 18392,
+    "real_label_is_nearest_pct": 74.5,
+    "false_label_is_nearest_pct": 4.5,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 18392,
+    "real_label_is_nearest_pct": 74.5,
+    "false_label_is_nearest_pct": 11.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 18331,
+    "real_label_is_nearest_pct": 74.4,
+    "false_label_is_nearest_pct": 4.9,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|gtex": {
+   "rows": 16441,
+   "genes": 3676,
+   "random": {
+    "movable": 16067,
+    "real_label_is_nearest_pct": 66.6,
+    "false_label_is_nearest_pct": 4.4,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 16067,
+    "real_label_is_nearest_pct": 66.6,
+    "false_label_is_nearest_pct": 13.7,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 15965,
+    "real_label_is_nearest_pct": 66.4,
+    "false_label_is_nearest_pct": 4.2,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|pqtl": {
+   "rows": 4926,
+   "genes": 715,
+   "random": {
+    "movable": 4889,
+    "real_label_is_nearest_pct": 59.4,
+    "false_label_is_nearest_pct": 3.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 4889,
+    "real_label_is_nearest_pct": 59.4,
+    "false_label_is_nearest_pct": 11.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 3746,
+    "real_label_is_nearest_pct": 58.4,
+    "false_label_is_nearest_pct": 3.8,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|pqtl26": {
+   "rows": 4924,
+   "genes": 715,
+   "random": {
+    "movable": 4887,
+    "real_label_is_nearest_pct": 59.4,
+    "false_label_is_nearest_pct": 3.9,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 4887,
+    "real_label_is_nearest_pct": 59.4,
+    "false_label_is_nearest_pct": 11.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 3745,
+    "real_label_is_nearest_pct": 58.5,
+    "false_label_is_nearest_pct": 3.7,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|sqtl": {
+   "rows": 15071,
+   "genes": 3585,
+   "random": {
+    "movable": 14745,
+    "real_label_is_nearest_pct": 64.9,
+    "false_label_is_nearest_pct": 4.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 14745,
+    "real_label_is_nearest_pct": 64.9,
+    "false_label_is_nearest_pct": 14.8,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 14618,
+    "real_label_is_nearest_pct": 64.7,
+    "false_label_is_nearest_pct": 4.4,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|sqtl26": {
+   "rows": 18019,
+   "genes": 3882,
+   "random": {
+    "movable": 17484,
+    "real_label_is_nearest_pct": 70.4,
+    "false_label_is_nearest_pct": 4.0,
+    "label_gene_flagged_pct": 100.0
+   },
+   "distance": {
+    "movable": 17484,
+    "real_label_is_nearest_pct": 70.4,
+    "false_label_is_nearest_pct": 13.6,
+    "label_gene_flagged_pct": 100.0
+   },
+   "bystander": {
+    "movable": 17404,
+    "real_label_is_nearest_pct": 70.3,
+    "false_label_is_nearest_pct": 4.0,
+    "label_gene_flagged_pct": 100.0
+   }
+  },
+  "UKB|sun": {
+   "rows": 1541,
+   "genes": 222
+  }
+ },
+ "reference": {
+  "FinnGen|burden": {
+   "rows": 184,
+   "genes": 86,
+   "chance": 0.055
+  },
+  "FinnGen|crispri": {
+   "rows": 161,
+   "genes": 69,
+   "chance": 0.0
+  },
+  "FinnGen|mendelian": {
+   "rows": 62,
+   "genes": 51,
+   "chance": 0.089
+  },
+  "UKB|burden": {
+   "rows": 589,
+   "genes": 118,
+   "chance": 0.092
+  },
+  "UKB|crispri": {
+   "rows": 407,
+   "genes": 136,
+   "chance": 0.0
+  },
+  "UKB|mendelian": {
+   "rows": 16,
+   "genes": 14,
+   "chance": 0.132
+  },
+  "UKB|metabolite": {
+   "rows": 10,
+   "genes": 10,
+   "chance": 0.135
+  }
+ }
+}

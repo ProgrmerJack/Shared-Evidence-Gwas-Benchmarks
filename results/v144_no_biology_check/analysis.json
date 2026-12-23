@@ -1,0 +1,51 @@
+{
+ "F Aragam: consensus includes the single eQTL gene": {
+  "n": 58,
+  "blocks": 55,
+  "est": 0.8793103448275862,
+  "ci": [
+   0.7894736842105263,
+   0.9508196721311475
+  ],
+  "count": 51
+ },
+ "F Aragam: consensus without the eQTL vote includes the eQTL gene": {
+  "n": 51,
+  "blocks": 48,
+  "est": 0.803921568627451,
+  "ci": [
+   0.6875,
+   0.9074074074074074
+  ],
+  "count": 41
+ },
+ "F Chen: claim equals the single colocalised gene": {
+  "n": 51,
+  "blocks": 37,
+  "est": 1.0,
+  "ci": [
+   1.0,
+   1.0
+  ],
+  "count": 51
+ },
+ "F Schlosser: claim equals the single colocalised gene": {
+  "n": 257,
+  "blocks": 84,
+  "est": 0.7315175097276264,
+  "ci": [
+   0.6051656557338105,
+   0.8375
+  ],
+  "count": 188
+ },
+ "D counts": {
+  "A": 12,
+  "B": 12
+ },
+ "D route A: label coincidental share, min / mean / max": [
+  0.04,
+  0.5125,
+  0.63
+ ]
+}

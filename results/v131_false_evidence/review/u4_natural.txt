@@ -1,0 +1,27 @@
+
+eqtl_coloc: protein loci with a single call 178, names the WRONG gene 19% (+19.1 [+13.6, +25.1]); nearest body is the true gene 81%; wrong gene is the nearest body 21%, median distance rank 3
+   call is wrong (n 34): gain from this evidence judged by the label built from it +2.2 [-0.3, +5.9]; judged by the true gene -2.4 [-6.2, +0.3]
+   call is right (n 144): gain from this evidence judged by the label built from it +1.6 [+0.0, +3.8]; judged by the true gene +1.6 [+0.0, +3.8]
+   all (n 178): gain from this evidence judged by the label built from it +1.7 [+0.3, +3.5]; judged by the true gene +0.9 [-0.6, +2.7]
+   all 12 QTL features, call is wrong: on its label -4.1 [-14.1, +5.0]; on the true gene +12.1 [+2.4, +23.5]
+   label from the evidence minus true gene, all loci, paired: +0.9 [-0.1, +2.1]
+
+sqtl_coloc: protein loci with a single call 176, names the WRONG gene 24% (+24.4 [+18.2, +30.7]); nearest body is the true gene 80%; wrong gene is the nearest body 30%, median distance rank 1
+   call is wrong (n 43): gain from this evidence judged by the label built from it +4.0 [+0.6, +8.6]; judged by the true gene -3.4 [-8.1, -0.1]
+   call is right (n 133): gain from this evidence judged by the label built from it +1.4 [+0.2, +3.2]; judged by the true gene +1.4 [+0.2, +3.2]
+   all (n 176): gain from this evidence judged by the label built from it +2.0 [+0.7, +3.8]; judged by the true gene +0.2 [-1.3, +1.9]
+   all 12 QTL features, call is wrong: on its label +0.7 [-5.0, +5.8]; on the true gene +4.2 [-4.8, +13.5]
+   label from the evidence minus true gene, all loci, paired: +1.8 [+0.2, +4.1]
+
+pqtl_coloc: protein loci with a single call 191, names the WRONG gene 8% (+7.9 [+4.2, +12.0]); nearest body is the true gene 81%; wrong gene is the nearest body 20%, median distance rank 2
+   call is wrong (n 15): gain from this evidence judged by the label built from it +15.7 [+1.3, +34.3]; judged by the true gene -6.7 [-27.3, +14.3]
+   call is right (n 176): gain from this evidence judged by the label built from it +8.8 [+5.0, +13.2]; judged by the true gene +8.8 [+5.1, +12.9]
+   all (n 191): gain from this evidence judged by the label built from it +9.3 [+5.6, +13.4]; judged by the true gene +7.6 [+3.8, +11.8]
+   all 12 QTL features, call is wrong: on its label +15.7 [+1.3, +33.3]; on the true gene -3.7 [-25.3, +16.7]
+   label from the evidence minus true gene, all loci, paired: +1.8 [-0.8, +5.1]
+
+eqtl_gtex: protein loci with a single call 187, names the WRONG gene 18% (+17.6 [+12.3, +23.5]); nearest body is the true gene 81%; wrong gene is the nearest body 33%, median distance rank 1
+   call is wrong (n 33): gain from this evidence judged by the label built from it +12.1 [+3.0, +24.2]; judged by the true gene -3.0 [-9.1, +0.0]
+   call is right (n 154): gain from this evidence judged by the label built from it +2.6 [-1.3, +6.5]; judged by the true gene +2.6 [-1.3, +6.5]
+   all (n 187): gain from this evidence judged by the label built from it +4.3 [+0.5, +8.0]; judged by the true gene +1.6 [-1.6, +4.8]
+   label from the evidence minus true gene, all loci, paired: +2.7 [+0.5, +5.9]

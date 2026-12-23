@@ -1,0 +1,16 @@
+{
+ "outcome_files": 1662,
+ "outcome_tissue_runs (tissues with an instrumented candidate)": 60957,
+ "runs_without_output": 191,
+ "without_output_by_last_message": {
+  "ERROR: no data are included in the analysis.": 151,
+  "Error: no SNPs in common.": 39,
+  "Error: No SNP is retained for analysis.": 1
+ },
+ "rows (outcome, gene, tissue)": 250069,
+ "outcome_files_with_rows": 1661,
+ "distinct_genes_tested": 8094,
+ "rows_where_heidi_could_not_be_computed": 14766,
+ "share_where_heidi_could_not_be_computed": 0.059,
+ "runtime_s": 524
+}

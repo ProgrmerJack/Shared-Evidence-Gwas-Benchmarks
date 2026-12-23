@@ -1,0 +1,8 @@
+feature_set	n_loci	top1_precision
+distance_score	569	0.492
+distance_score+MAGMA_Z	569	0.169
+distance_score+PoPS_Score	569	0.297
+distance_score+XGB_score_mean	569	0.315
+distance_score+MAGMA_Z+PoPS_Score	569	0.120
+all_four_canonical	569	0.144
+all_four_canonical_quantile_normalized	569	0.144

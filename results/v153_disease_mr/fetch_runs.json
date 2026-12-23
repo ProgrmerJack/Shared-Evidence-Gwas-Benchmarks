@@ -1,0 +1,15 @@
+{
+ "studies_planned": 1938,
+ "studies_fetched": 1888,
+ "studies_failed": 0,
+ "failed": {},
+ "bytes_transferred": 22922747539,
+ "by_route": {
+  "tbi": 1854,
+  "full": 34
+ },
+ "full_md5_mismatch": [],
+ "full_md5_unpublished": [],
+ "rows_kept": 158311544,
+ "runtime_s_this_run": 17
+}

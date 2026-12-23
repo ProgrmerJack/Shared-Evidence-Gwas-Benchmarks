@@ -1,0 +1,256 @@
+{
+ "v149_nomination_rate_per_tested_assay": 0.1886,
+ "F77_half_width": 7.495148136130906,
+ "F77_encoding_genes": 286,
+ "F74_P1_half_width": 5.43,
+ "F74_encoding_genes": 286,
+ "expected_effect_one_pick": 10.0,
+ "scaling": "half-width x sqrt(F77 genes / expected judged labelled genes); judged genes from 2,000 draws of independent nomination per instrumented locus",
+ "primary": {
+  "instrumented_loci_in_plan": 316,
+  "v149 rate": {
+   "rate": 0.1886,
+   "expected_loci_with_a_nomination": 59.6,
+   "expected_judged_labelled_genes": 56.0,
+   "one_pick_half_width": 16.94,
+   "ratio_10_over_half_width": 0.59,
+   "P1_half_width": 12.27
+  },
+  "half": {
+   "rate": 0.0943,
+   "expected_loci_with_a_nomination": 29.8,
+   "expected_judged_labelled_genes": 28.9,
+   "one_pick_half_width": 23.58,
+   "ratio_10_over_half_width": 0.42,
+   "P1_half_width": 17.08
+  },
+  "quarter": {
+   "rate": 0.0471,
+   "expected_loci_with_a_nomination": 14.9,
+   "expected_judged_labelled_genes": 14.6,
+   "one_pick_half_width": 33.13,
+   "ratio_10_over_half_width": 0.3,
+   "P1_half_width": 23.99
+  }
+ },
+ "burden": {
+  "instrumented_loci_in_plan": 1629,
+  "v149 rate": {
+   "rate": 0.1886,
+   "expected_loci_with_a_nomination": 307.2,
+   "expected_judged_labelled_genes": 88.0,
+   "one_pick_half_width": 13.51,
+   "ratio_10_over_half_width": 0.74,
+   "P1_half_width": 9.78
+  },
+  "half": {
+   "rate": 0.0943,
+   "expected_loci_with_a_nomination": 153.6,
+   "expected_judged_labelled_genes": 56.3,
+   "one_pick_half_width": 16.89,
+   "ratio_10_over_half_width": 0.59,
+   "P1_half_width": 12.23
+  },
+  "quarter": {
+   "rate": 0.0471,
+   "expected_loci_with_a_nomination": 76.8,
+   "expected_judged_labelled_genes": 36.7,
+   "one_pick_half_width": 20.92,
+   "ratio_10_over_half_width": 0.48,
+   "P1_half_width": 15.15
+  }
+ },
+ "metabolite": {
+  "instrumented_loci_in_plan": 149,
+  "v149 rate": {
+   "rate": 0.1886,
+   "expected_loci_with_a_nomination": 28.1,
+   "expected_judged_labelled_genes": 26.5,
+   "one_pick_half_width": 24.61,
+   "ratio_10_over_half_width": 0.41,
+   "P1_half_width": 17.82
+  },
+  "half": {
+   "rate": 0.0943,
+   "expected_loci_with_a_nomination": 14.1,
+   "expected_judged_labelled_genes": 13.6,
+   "one_pick_half_width": 34.37,
+   "ratio_10_over_half_width": 0.29,
+   "P1_half_width": 24.88
+  },
+  "quarter": {
+   "rate": 0.0471,
+   "expected_loci_with_a_nomination": 7.0,
+   "expected_judged_labelled_genes": 7.0,
+   "one_pick_half_width": 48.05,
+   "ratio_10_over_half_width": 0.21,
+   "P1_half_width": 34.79
+  }
+ },
+ "mendelian": {
+  "instrumented_loci_in_plan": 178,
+  "v149 rate": {
+   "rate": 0.1886,
+   "expected_loci_with_a_nomination": 33.6,
+   "expected_judged_labelled_genes": 32.1,
+   "one_pick_half_width": 22.36,
+   "ratio_10_over_half_width": 0.45,
+   "P1_half_width": 16.19
+  },
+  "half": {
+   "rate": 0.0943,
+   "expected_loci_with_a_nomination": 16.8,
+   "expected_judged_labelled_genes": 16.3,
+   "one_pick_half_width": 31.41,
+   "ratio_10_over_half_width": 0.32,
+   "P1_half_width": 22.74
+  },
+  "quarter": {
+   "rate": 0.0471,
+   "expected_loci_with_a_nomination": 8.4,
+   "expected_judged_labelled_genes": 8.2,
+   "one_pick_half_width": 44.3,
+   "ratio_10_over_half_width": 0.23,
+   "P1_half_width": 32.07
+  }
+ },
+ "primary_all": {
+  "instrumented_loci_in_plan": 997,
+  "v149 rate": {
+   "rate": 0.1886,
+   "expected_loci_with_a_nomination": 188.0,
+   "expected_judged_labelled_genes": 165.6,
+   "one_pick_half_width": 9.85,
+   "ratio_10_over_half_width": 1.02,
+   "P1_half_width": 7.13
+  },
+  "half": {
+   "rate": 0.0943,
+   "expected_loci_with_a_nomination": 94.0,
+   "expected_judged_labelled_genes": 88.0,
+   "one_pick_half_width": 13.51,
+   "ratio_10_over_half_width": 0.74,
+   "P1_half_width": 9.78
+  },
+  "quarter": {
+   "rate": 0.0471,
+   "expected_loci_with_a_nomination": 47.0,
+   "expected_judged_labelled_genes": 45.5,
+   "one_pick_half_width": 18.8,
+   "ratio_10_over_half_width": 0.53,
+   "P1_half_width": 13.61
+  }
+ },
+ "burden_all": {
+  "instrumented_loci_in_plan": 4009,
+  "v149 rate": {
+   "rate": 0.1886,
+   "expected_loci_with_a_nomination": 756.1,
+   "expected_judged_labelled_genes": 343.0,
+   "one_pick_half_width": 6.84,
+   "ratio_10_over_half_width": 1.46,
+   "P1_half_width": 4.96
+  },
+  "half": {
+   "rate": 0.0943,
+   "expected_loci_with_a_nomination": 378.0,
+   "expected_judged_labelled_genes": 204.5,
+   "one_pick_half_width": 8.86,
+   "ratio_10_over_half_width": 1.13,
+   "P1_half_width": 6.42
+  },
+  "quarter": {
+   "rate": 0.0471,
+   "expected_loci_with_a_nomination": 189.0,
+   "expected_judged_labelled_genes": 118.5,
+   "one_pick_half_width": 11.64,
+   "ratio_10_over_half_width": 0.86,
+   "P1_half_width": 8.43
+  }
+ },
+ "decision": "stop: fewer than 30 labelled genes would be judged at the half rate",
+ "pilot": {
+  "pilot_loci": 80,
+  "pilot_loci_with_a_tested_candidate": 80,
+  "pilot_loci_with_a_nomination": 11,
+  "pilot_nominations": 26,
+  "rate": 0.1375,
+  "rate_95_interval_binomial": [
+   0.062,
+   0.213
+  ],
+  "primary": {
+   "pilot rate": {
+    "rate": 0.1375,
+    "expected_loci_with_a_nomination": 43.5,
+    "expected_judged_labelled_genes": 41.5,
+    "one_pick_half_width": 19.67,
+    "ratio_10_over_half_width": 0.51,
+    "P1_half_width": 14.24
+   },
+   "lower end of its interval": {
+    "rate": 0.062,
+    "expected_loci_with_a_nomination": 19.6,
+    "expected_judged_labelled_genes": 19.3,
+    "one_pick_half_width": 28.86,
+    "ratio_10_over_half_width": 0.35,
+    "P1_half_width": 20.9
+   }
+  },
+  "metabolite": {
+   "pilot rate": {
+    "rate": 0.1375,
+    "expected_loci_with_a_nomination": 20.5,
+    "expected_judged_labelled_genes": 19.7,
+    "one_pick_half_width": 28.53,
+    "ratio_10_over_half_width": 0.35,
+    "P1_half_width": 20.66
+   },
+   "lower end of its interval": {
+    "rate": 0.062,
+    "expected_loci_with_a_nomination": 9.2,
+    "expected_judged_labelled_genes": 9.1,
+    "one_pick_half_width": 42.03,
+    "ratio_10_over_half_width": 0.24,
+    "P1_half_width": 30.43
+   }
+  },
+  "mendelian": {
+   "pilot rate": {
+    "rate": 0.1375,
+    "expected_loci_with_a_nomination": 24.5,
+    "expected_judged_labelled_genes": 23.6,
+    "one_pick_half_width": 26.11,
+    "ratio_10_over_half_width": 0.38,
+    "P1_half_width": 18.9
+   },
+   "lower end of its interval": {
+    "rate": 0.062,
+    "expected_loci_with_a_nomination": 11.0,
+    "expected_judged_labelled_genes": 10.8,
+    "one_pick_half_width": 38.62,
+    "ratio_10_over_half_width": 0.26,
+    "P1_half_width": 27.96
+   }
+  },
+  "burden": {
+   "pilot rate": {
+    "rate": 0.1375,
+    "expected_loci_with_a_nomination": 224.0,
+    "expected_judged_labelled_genes": 71.6,
+    "one_pick_half_width": 14.98,
+    "ratio_10_over_half_width": 0.67,
+    "P1_half_width": 10.85
+   },
+   "lower end of its interval": {
+    "rate": 0.062,
+    "expected_loci_with_a_nomination": 101.0,
+    "expected_judged_labelled_genes": 43.2,
+    "one_pick_half_width": 19.28,
+    "ratio_10_over_half_width": 0.52,
+    "P1_half_width": 13.96
+   }
+  }
+ },
+ "decision_after_pilot": "run: ratio below 2 but at least 30 labelled genes would be judged; P1 with its interval answers the stated limit even if the one-pick contrast is undecided"
+}

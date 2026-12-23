@@ -1,0 +1,18 @@
+{
+ "distance": {
+  "n_constrTF_loci": 34,
+  "prec_constrTF": 0.529,
+  "n_other": 347,
+  "prec_other": 0.329,
+  "fisher_two_sided": 0.023387796067252532,
+  "n_constrTF_genes": 6
+ },
+ "L2G_raw": {
+  "n_constrTF_loci": 34,
+  "prec_constrTF": 0.618,
+  "n_other": 347,
+  "prec_other": 0.398,
+  "fisher_two_sided": 0.01716982381495604,
+  "n_constrTF_genes": 6
+ }
+}

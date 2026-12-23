@@ -1,0 +1,14 @@
+{
+  "status": "file_not_found",
+  "searched_patterns": [
+    "**/ot_curated*.tsv",
+    "**/gold_standard*.tsv",
+    "**/open_targets*gold*.tsv",
+    "**/rare_variant*.tsv"
+  ],
+  "searched_locations": [
+    "C:\\Users\\Jack0\\Flames-Analysis\\Data",
+    "C:\\Users\\Jack0\\Flames-Analysis\\results"
+  ],
+  "recommendation": "Investigate why only 8 unique gene symbols in OT curated set. This is anomalously low. Clarify in manuscript or re-run with corrected matching."
+}

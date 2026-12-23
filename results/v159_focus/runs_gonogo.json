@@ -1,0 +1,157 @@
+{
+ "mode": "gonogo",
+ "database": "blood",
+ "tissue": "blood",
+ "assays": 20,
+ "assays_with_output": 18,
+ "assays_with_a_gene_in_the_credible_set": 18,
+ "nonzero_exit": 0,
+ "seconds_per_assay_median": 2.4850000000000003,
+ "seconds_total_of_runs": 53.480000000000004,
+ "wall_seconds_this_call": 0,
+ "runs_without_output_by_last_message": {
+  "No overlapping weights at region R at data_cache/v159_focus/db/blood.db. Skipping": 2
+ },
+ "per_assay": {
+  "Sun_2018|AGRP.2813.11.2..1": {
+   "exit": 0,
+   "seconds": 2.89,
+   "output_rows": 35,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|AKR1C1.12618.50.3..1": {
+   "exit": 0,
+   "seconds": 3.2,
+   "output_rows": 17,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ALOX15B.12422.143.3..1": {
+   "exit": 0,
+   "seconds": 2.43,
+   "output_rows": 40,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "Sun_2018|APOA5.11318.20.3..1": {
+   "exit": 0,
+   "seconds": 2.35,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|APOF.12370.30.3..1": {
+   "exit": 0,
+   "seconds": 2.36,
+   "output_rows": 37,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|ARFIP1.13488.3.3..1": {
+   "exit": 0,
+   "seconds": 2.81,
+   "output_rows": 9,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ATP1B2.7218.87.3..1": {
+   "exit": 0,
+   "seconds": 3.11,
+   "output_rows": 40,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|B3GAT3.6897.38.3..1": {
+   "exit": 0,
+   "seconds": 2.17,
+   "output_rows": 25,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|B3GNT8.9297.12.3..1": {
+   "exit": 0,
+   "seconds": 2.09,
+   "output_rows": 33,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|BCAM.2816.50.2..1": {
+   "exit": 0,
+   "seconds": 2.3,
+   "output_rows": 28,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|BCAN.3461.58.1..1": {
+   "exit": 0,
+   "seconds": 2.83,
+   "output_rows": 24,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|C11orf68.8307.47.3..1": {
+   "exit": 0,
+   "seconds": 3.78,
+   "output_rows": 48,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "Sun_2018|CARS.14098.28.3..1": {
+   "exit": 0,
+   "seconds": 2.88,
+   "output_rows": 23,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CCBL2.12682.5.3..1": {
+   "exit": 0,
+   "seconds": 3.36,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|CCNH.9848.22.3..1": {
+   "exit": 0,
+   "seconds": 2.29,
+   "output_rows": 2,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|CD209.3029.52.2..1": {
+   "exit": 0,
+   "seconds": 3.3,
+   "output_rows": 40,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "Sun_2018|CDNF.4962.52.1..1": {
+   "exit": 0,
+   "seconds": 2.41,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CFHR5.3666.17.4..1": {
+   "exit": 0,
+   "seconds": 2.0,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No overlapping weights at region 1:196176201-1:197311514 at data_cache/v159_focus/db/blood.db. Skipping"
+  },
+  "Sun_2018|CFHR5.7885.17.3..1": {
+   "exit": 0,
+   "seconds": 2.38,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No overlapping weights at region 1:196176201-1:197311514 at data_cache/v159_focus/db/blood.db. Skipping"
+  },
+  "Sun_2018|CGA.LHB.2953.31.2..2": {
+   "exit": 0,
+   "seconds": 2.54,
+   "output_rows": 46,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "calls analysable (own, stored)": [
+  690,
+  690
+ ],
+ "rows": {
+  "max r^2: same signal": {
+   "own": 3.8050314465408803,
+   "own interval": [
+    2.2608890279156055,
+    5.535060961923487
+   ],
+   "stored": 3.8050314465408803,
+   "match": true
+  },
+  "max r^2: ambiguous": {
+   "own": 50.29874213836478,
+   "own interval": [
+    45.607143111605104,
+    54.76225285435811
+   ],
+   "stored": 50.29874213836478,
+   "match": true
+  },
+  "max r^2: distinct": {
+   "own": 45.89622641509434,
+   "own interval": [
+    41.21525696180419,
+    50.81767361917079
+   ],
+   "stored": 45.89622641509434,
+   "match": true
+  },
+  "nearest r^2: same signal": {
+   "own": 1.8553459119496853,
+   "own interval": [
+    0.7781849156267011,
+    3.10077519379845
+   ],
+   "stored": 1.8553459119496853,
+   "match": true
+  },
+  "nearest r^2: ambiguous": {
+   "own": 30.39622641509434,
+   "own interval": [
+    26.32538328633042,
+    34.65322624225281
+   ],
+   "stored": 30.39622641509434,
+   "match": true
+  },
+  "nearest r^2: distinct": {
+   "own": 67.74842767295598,
+   "own interval": [
+    63.31300743281875,
+    72.0917053370172
+   ],
+   "stored": 67.74842767295597,
+   "match": true
+  },
+  "max r^2 >= 0.5": {
+   "own": 14.729559748427672,
+   "own interval": [
+    11.54113547092477,
+    18.05258646245059
+   ],
+   "stored": 14.729559748427672,
+   "match": true
+  },
+  "control r^2 >= 0.8": {
+   "own": 74.43802183686577,
+   "own interval": [
+    70.2029994369266,
+    78.29938412896058
+   ],
+   "stored": 74.43802183686577,
+   "match": true
+  },
+  "GTEx liver set within 1 Mb": {
+   "own": 19.435215946843854,
+   "own interval": [
+    15.966121045574628,
+    22.953936499665442
+   ],
+   "stored": 19.435215946843854,
+   "match": true
+  }
+ },
+ "word (own, stored)": [
+  "mixed",
+  "mixed"
+ ],
+ "control calls (own, stored)": [
+  672,
+  672
+ ],
+ "verified": true
+}

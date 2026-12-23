@@ -1,0 +1,368 @@
+{
+ "job": "finngen__logistic_L2G",
+ "n_loci": 341,
+ "n_rows": 2157,
+ "n_components": 105,
+ "n_seeds": 50,
+ "seeds": [
+  0,
+  49
+ ],
+ "features": [
+  "distance_score",
+  "PoPS_Score",
+  "MAGMA_Z",
+  "l2g_2025_score"
+ ],
+ "model": [
+  "logistic"
+ ],
+ "leak_report_seed0": {
+  "LOLO": {
+   "test_locus_fold_pairs": 341,
+   "positive_gene_seen_as_positive_in_train": 289,
+   "positive_gene_seen_in_any_train_row": 289
+  },
+  "LOGO": {
+   "test_locus_fold_pairs": 341,
+   "positive_gene_seen_as_positive_in_train": 0,
+   "positive_gene_seen_in_any_train_row": 0
+  }
+ },
+ "reuse": {
+  "n_positive_genes": 147,
+  "pct_positive_genes_reused_ge2": 68.70748299319727,
+  "loci_per_positive_gene": 3.401360544217687,
+  "pct_loci_with_reused_positive": 88.56304985337243
+ },
+ "bootstrap": {
+  "top1_resamples": 2000,
+  "rank_metric_resamples": 1000,
+  "seed": 20261211,
+  "cluster": "gene component"
+ },
+ "top1": {
+  "LOLO": {
+   "seed_mean": 0.4232,
+   "ci95": [
+    0.336,
+    0.5147
+   ],
+   "per_seed": {
+    "mean": 0.4231671554252199,
+    "sd": 0.013237976798764104,
+    "min": 0.3870967741935484,
+    "max": 0.44574780058651026,
+    "n_seeds": 50
+   }
+  },
+  "LOGO": {
+   "seed_mean": 0.3833,
+   "ci95": [
+    0.3037,
+    0.4651
+   ],
+   "per_seed": {
+    "mean": 0.38328445747800594,
+    "sd": 0.023108027432797003,
+    "min": 0.3343108504398827,
+    "max": 0.4252199413489736,
+    "n_seeds": 50
+   }
+  },
+  "untrained_distance": {
+   "value": 0.3343,
+   "ci95": [
+    0.2615,
+    0.4174
+   ]
+  },
+  "untrained_L2G_raw": {
+   "value": 0.4399,
+   "ci95": [
+    0.3323,
+    0.55
+   ]
+  },
+  "untrained_cS2G_raw": {
+   "value": 0.3446,
+   "ci95": [
+    0.2988,
+    0.3927
+   ]
+  }
+ },
+ "differences": {
+  "LOLO_minus_LOGO": {
+   "est_pp": 3.99,
+   "ci95_pp": [
+    1.07,
+    7.79
+   ],
+   "per_seed_pp": {
+    "mean": 3.99,
+    "sd": 2.76,
+    "min": -2.93,
+    "max": 9.68,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.027533155829587486,
+    "min": 6.677873898297548e-08,
+    "max": 1.0,
+    "n_seeds_p_lt_0.05": 26,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    24.5,
+    10.5
+   ]
+  },
+  "LOLO_minus_untrained_distance": {
+   "est_pp": 8.89,
+   "ci95_pp": [
+    1.87,
+    15.78
+   ],
+   "per_seed_pp": {
+    "mean": 8.89,
+    "sd": 1.32,
+    "min": 5.28,
+    "max": 11.14,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.0005890889686802006,
+    "min": 3.2317126198897614e-05,
+    "max": 0.053544392168502264,
+    "n_seeds_p_lt_0.05": 49,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    56.0,
+    25.0
+   ]
+  },
+  "LOLO_minus_untrained_L2G_raw": {
+   "est_pp": -1.67,
+   "ci95_pp": [
+    -8.38,
+    5.08
+   ],
+   "per_seed_pp": {
+    "mean": -1.67,
+    "sd": 1.32,
+    "min": -5.28,
+    "max": 0.59,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.6279316603642232,
+    "min": 0.036343179957053884,
+    "max": 1.0,
+    "n_seeds_p_lt_0.05": 2,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    30.0,
+    35.0
+   ]
+  },
+  "LOLO_minus_untrained_cS2G_raw": {
+   "est_pp": 7.86,
+   "ci95_pp": [
+    1.83,
+    14.15
+   ],
+   "per_seed_pp": {
+    "mean": 7.86,
+    "sd": 1.32,
+    "min": 4.25,
+    "max": 10.12,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.017106214785449735,
+    "min": 0.002226488347320253,
+    "max": 0.20664710898494335,
+    "n_seeds_p_lt_0.05": 43,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    76.0,
+    49.0
+   ]
+  },
+  "LOGO_minus_untrained_distance": {
+   "est_pp": 4.9,
+   "ci95_pp": [
+    -0.93,
+    10.55
+   ],
+   "per_seed_pp": {
+    "mean": 4.9,
+    "sd": 2.31,
+    "min": 0.0,
+    "max": 9.09,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.06187912740069155,
+    "min": 0.0008775517800028651,
+    "max": 1.0,
+    "n_seeds_p_lt_0.05": 24,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    46.0,
+    29.0
+   ]
+  },
+  "LOGO_minus_untrained_L2G_raw": {
+   "est_pp": -5.66,
+   "ci95_pp": [
+    -13.77,
+    2.56
+   ],
+   "per_seed_pp": {
+    "mean": -5.66,
+    "sd": 2.31,
+    "min": -10.56,
+    "max": -1.47,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.04739297550405176,
+    "min": 8.715478657320524e-05,
+    "max": 0.6201447650813029,
+    "n_seeds_p_lt_0.05": 28,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    29.0,
+    49.0
+   ]
+  },
+  "LOGO_minus_untrained_cS2G_raw": {
+   "est_pp": 3.87,
+   "ci95_pp": [
+    -2.25,
+    10.18
+   ],
+   "per_seed_pp": {
+    "mean": 3.87,
+    "sd": 2.31,
+    "min": -1.03,
+    "max": 8.06,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.24100582222871295,
+    "min": 0.01967739449286599,
+    "max": 1.0,
+    "n_seeds_p_lt_0.05": 6,
+    "n_seeds": 50
+   },
+   "b10_b01_median": [
+    68.0,
+    54.0
+   ]
+  }
+ },
+ "rank_metrics": {
+  "n_loci_with_negative": 341,
+  "LOLO": {
+   "pooled_AUPRC": {
+    "seed_mean": 0.3547,
+    "ci95": [
+     0.2898,
+     0.4364
+    ],
+    "per_seed": {
+     "mean": 0.3546897589716733,
+     "sd": 0.006308000385920736,
+     "min": 0.3410668402446947,
+     "max": 0.3682874470606034,
+     "n_seeds": 50
+    }
+   },
+   "pooled_AUROC": {
+    "seed_mean": 0.6367,
+    "ci95": [
+     0.5856,
+     0.7
+    ]
+   },
+   "mean_per_locus_AUPRC": {
+    "seed_mean": 0.6057,
+    "ci95": [
+     0.5383,
+     0.6764
+    ]
+   }
+  },
+  "LOGO": {
+   "pooled_AUPRC": {
+    "seed_mean": 0.3178,
+    "ci95": [
+     0.262,
+     0.3917
+    ],
+    "per_seed": {
+     "mean": 0.31779919963347797,
+     "sd": 0.01432739986760972,
+     "min": 0.2839197895233639,
+     "max": 0.3515435682531587,
+     "n_seeds": 50
+    }
+   },
+   "pooled_AUROC": {
+    "seed_mean": 0.6068,
+    "ci95": [
+     0.5593,
+     0.6641
+    ]
+   },
+   "mean_per_locus_AUPRC": {
+    "seed_mean": 0.5817,
+    "ci95": [
+     0.5196,
+     0.6449
+    ]
+   }
+  },
+  "LOLO_minus_LOGO": {
+   "pooled_AUPRC_pp": {
+    "est_pp": 3.69,
+    "ci95_pp": [
+     1.73,
+     6.06
+    ],
+    "per_seed_sd_pp": 1.6
+   },
+   "pooled_AUROC_pp": {
+    "est_pp": 2.98,
+    "ci95_pp": [
+     1.62,
+     4.5
+    ]
+   },
+   "mean_per_locus_AUPRC_pp": {
+    "est_pp": 2.4,
+    "ci95_pp": [
+     0.7,
+     4.62
+    ]
+   },
+   "top1_pp": 3.99,
+   "AUPRC_minus_top1_inflation_pp": {
+    "est_pp": -0.3,
+    "ci95_pp": [
+     -2.79,
+     1.61
+    ]
+   }
+  }
+ },
+ "wall_seconds": 10.3
+}

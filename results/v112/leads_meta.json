@@ -1,0 +1,30 @@
+{
+ "susie_gwas_credible_sets": 650190,
+ "studies": 20816,
+ "credible_sets_by_universe": {
+  "other": 362363,
+  "UKB": 268937,
+  "FinnGen": 18890
+ },
+ "regression_UKB": {
+  "new": 73987,
+  "v102": 70669,
+  "v102_not_in_new": 0,
+  "new_not_in_v102": 3318
+ },
+ "regression_FinnGen": {
+  "new": 15730,
+  "v102": 14935,
+  "v102_not_in_new": 0,
+  "new_not_in_v102": 795
+ },
+ "rows_before_clumping": 674694,
+ "loci": 166021,
+ "efos": 6153,
+ "loci_by_lead_universe": {
+  "other": 108739,
+  "UKB": 45152,
+  "FinnGen": 12130
+ },
+ "unique_credible_sets": 162174
+}

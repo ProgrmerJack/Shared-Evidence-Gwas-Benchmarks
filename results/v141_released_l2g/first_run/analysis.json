@@ -1,0 +1,4179 @@
+{
+ "2612": {
+  "PRIMARY (26.12): A + B pooled": {
+   "groups": {
+    "D": {
+     "loci": 249,
+     "genes": 96,
+     "precision": {
+      "est": 51.56,
+      "ci95": [
+       41.44,
+       61.67
+      ]
+     },
+     "stated": {
+      "est": 67.54,
+      "ci95": [
+       65.09,
+       70.03
+      ]
+     },
+     "O = stated - precision": {
+      "est": 15.98,
+      "ci95": [
+       5.44,
+       26.2
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 87,
+       "precision": 27.6,
+       "stated": 55.0
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 54,
+       "precision": 25.9,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 44,
+       "precision": 47.7,
+       "stated": 73.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 23,
+       "precision": 52.2,
+       "stated": 84.4
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 41,
+       "precision": 7.3,
+       "stated": 92.6
+      }
+     ]
+    },
+    "DP": {
+     "loci": 99,
+     "genes": 86,
+     "precision": {
+      "est": 74.03,
+      "ci95": [
+       63.95,
+       83.33
+      ]
+     },
+     "stated": {
+      "est": 72.05,
+      "ci95": [
+       70.06,
+       74.12
+      ]
+     },
+     "O = stated - precision": {
+      "est": -1.98,
+      "ci95": [
+       -11.68,
+       8.53
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 11,
+       "precision": 72.7,
+       "stated": 56.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 26,
+       "precision": 69.2,
+       "stated": 64.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 40,
+       "precision": 75.0,
+       "stated": 74.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 17,
+       "precision": 47.1,
+       "stated": 83.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 5,
+       "precision": 100.0,
+       "stated": 95.0
+      }
+     ]
+    },
+    "I": {
+     "loci": 5578,
+     "genes": 1257,
+     "precision": {
+      "est": 76.1,
+      "ci95": [
+       74.05,
+       78.13
+      ]
+     },
+     "stated": {
+      "est": 74.57,
+      "ci95": [
+       73.9,
+       75.2
+      ]
+     },
+     "O = stated - precision": {
+      "est": -1.53,
+      "ci95": [
+       -3.51,
+       0.46
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 1033,
+       "precision": 56.8,
+       "stated": 55.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 1018,
+       "precision": 69.8,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 1143,
+       "precision": 77.3,
+       "stated": 75.4
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 1198,
+       "precision": 88.2,
+       "stated": 84.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 1186,
+       "precision": 95.1,
+       "stated": 95.0
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -24.54,
+    "ci95": [
+     -34.75,
+     -14.49
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 17.51,
+    "ci95": [
+     7.06,
+     28.01
+    ]
+   }
+  },
+  "A: protein + metabolite (known truth)": {
+   "groups": {
+    "D": {
+     "loci": 96,
+     "genes": 53,
+     "precision": {
+      "est": 55.35,
+      "ci95": [
+       42.14,
+       68.8
+      ]
+     },
+     "stated": {
+      "est": 67.53,
+      "ci95": [
+       64.23,
+       70.88
+      ]
+     },
+     "O = stated - precision": {
+      "est": 12.19,
+      "ci95": [
+       -1.3,
+       25.24
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 24,
+       "precision": 45.8,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 34,
+       "precision": 29.4,
+       "stated": 64.7
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 19,
+       "precision": 31.6,
+       "stated": 73.3
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 16,
+       "precision": 50.0,
+       "stated": 83.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 3,
+       "precision": 66.7,
+       "stated": 93.2
+      }
+     ]
+    },
+    "DP": {
+     "loci": 99,
+     "genes": 86,
+     "precision": {
+      "est": 74.03,
+      "ci95": [
+       64.76,
+       82.69
+      ]
+     },
+     "stated": {
+      "est": 72.05,
+      "ci95": [
+       70.04,
+       74.13
+      ]
+     },
+     "O = stated - precision": {
+      "est": -1.98,
+      "ci95": [
+       -11.14,
+       7.5
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 11,
+       "precision": 72.7,
+       "stated": 56.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 26,
+       "precision": 69.2,
+       "stated": 64.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 40,
+       "precision": 75.0,
+       "stated": 74.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 17,
+       "precision": 47.1,
+       "stated": 83.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 5,
+       "precision": 100.0,
+       "stated": 95.0
+      }
+     ]
+    },
+    "I": {
+     "loci": 3168,
+     "genes": 835,
+     "precision": {
+      "est": 76.87,
+      "ci95": [
+       74.29,
+       79.37
+      ]
+     },
+     "stated": {
+      "est": 75.0,
+      "ci95": [
+       74.17,
+       75.79
+      ]
+     },
+     "O = stated - precision": {
+      "est": -1.87,
+      "ci95": [
+       -4.35,
+       0.51
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 622,
+       "precision": 55.3,
+       "stated": 54.8
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 627,
+       "precision": 65.2,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 641,
+       "precision": 73.9,
+       "stated": 75.3
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 718,
+       "precision": 86.9,
+       "stated": 84.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 560,
+       "precision": 95.2,
+       "stated": 94.4
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -21.52,
+    "ci95": [
+     -34.71,
+     -7.98
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 14.06,
+    "ci95": [
+     0.05,
+     27.0
+    ]
+   }
+  },
+  "A: protein": {
+   "groups": {
+    "D": {
+     "loci": 24,
+     "genes": 23,
+     "precision": {
+      "est": 82.61,
+      "ci95": [
+       66.67,
+       96.43
+      ]
+     },
+     "stated": {
+      "est": 69.98,
+      "ci95": [
+       64.39,
+       75.91
+      ]
+     },
+     "O = stated - precision": {
+      "est": -12.63,
+      "ci95": [
+       -28.84,
+       4.93
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 6,
+       "precision": 83.3,
+       "stated": 54.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 7,
+       "precision": 85.7,
+       "stated": 64.7
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 4,
+       "precision": 100.0,
+       "stated": 74.2
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 5,
+       "precision": 80.0,
+       "stated": 86.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 2,
+       "precision": 50.0,
+       "stated": 94.7
+      }
+     ]
+    },
+    "DP": {
+     "loci": 99,
+     "genes": 86,
+     "precision": {
+      "est": 74.03,
+      "ci95": [
+       64.5,
+       82.72
+      ]
+     },
+     "stated": {
+      "est": 72.05,
+      "ci95": [
+       69.89,
+       74.06
+      ]
+     },
+     "O = stated - precision": {
+      "est": -1.98,
+      "ci95": [
+       -11.21,
+       7.88
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 11,
+       "precision": 72.7,
+       "stated": 56.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 26,
+       "precision": 69.2,
+       "stated": 64.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 40,
+       "precision": 75.0,
+       "stated": 74.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 17,
+       "precision": 47.1,
+       "stated": 83.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 5,
+       "precision": 100.0,
+       "stated": 95.0
+      }
+     ]
+    },
+    "I": {
+     "loci": 1418,
+     "genes": 680,
+     "precision": {
+      "est": 80.74,
+      "ci95": [
+       78.24,
+       83.37
+      ]
+     },
+     "stated": {
+      "est": 75.71,
+      "ci95": [
+       74.8,
+       76.59
+      ]
+     },
+     "O = stated - precision": {
+      "est": -5.03,
+      "ci95": [
+       -7.52,
+       -2.75
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 257,
+       "precision": 56.0,
+       "stated": 54.8
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 239,
+       "precision": 68.2,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 293,
+       "precision": 78.5,
+       "stated": 75.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 388,
+       "precision": 91.8,
+       "stated": 85.0
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 241,
+       "precision": 94.6,
+       "stated": 93.9
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": 1.87,
+    "ci95": [
+     -14.9,
+     16.85
+    ]
+   },
+   "word": "undecided",
+   "O(D) - O(I)": {
+    "est": -7.6,
+    "ci95": [
+     -23.81,
+     10.36
+    ]
+   }
+  },
+  "A: metabolite": {
+   "groups": {
+    "D": {
+     "loci": 82,
+     "genes": 33,
+     "precision": {
+      "est": 37.88,
+      "ci95": [
+       21.74,
+       54.06
+      ]
+     },
+     "stated": {
+      "est": 65.62,
+      "ci95": [
+       61.66,
+       69.6
+      ]
+     },
+     "O = stated - precision": {
+      "est": 27.74,
+      "ci95": [
+       10.6,
+       44.49
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 21,
+       "precision": 42.9,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 30,
+       "precision": 13.3,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 18,
+       "precision": 22.2,
+       "stated": 73.1
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 12,
+       "precision": 41.7,
+       "stated": 82.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 1,
+       "precision": 100.0,
+       "stated": 90.3
+      }
+     ]
+    },
+    "I": {
+     "loci": 1872,
+     "genes": 181,
+     "precision": {
+      "est": 64.29,
+      "ci95": [
+       58.41,
+       70.19
+      ]
+     },
+     "stated": {
+      "est": 72.71,
+      "ci95": [
+       71.1,
+       74.4
+      ]
+     },
+     "O = stated - precision": {
+      "est": 8.42,
+      "ci95": [
+       2.79,
+       14.31
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 385,
+       "precision": 55.8,
+       "stated": 54.9
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 414,
+       "precision": 64.7,
+       "stated": 65.0
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 376,
+       "precision": 72.1,
+       "stated": 75.0
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 353,
+       "precision": 82.4,
+       "stated": 84.6
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 344,
+       "precision": 95.1,
+       "stated": 94.8
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -26.41,
+    "ci95": [
+     -42.82,
+     -9.6
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 19.32,
+    "ci95": [
+     2.31,
+     36.09
+    ]
+   }
+  },
+  "B: truth with error (v129)": {
+   "groups": {
+    "D": {
+     "loci": 153,
+     "genes": 50,
+     "precision": {
+      "est": 50.0,
+      "ci95": [
+       36.2,
+       63.5
+      ]
+     },
+     "stated": {
+      "est": 67.77,
+      "ci95": [
+       64.29,
+       71.16
+      ]
+     },
+     "O = stated - precision": {
+      "est": 17.77,
+      "ci95": [
+       3.81,
+       31.77
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 63,
+       "precision": 20.6,
+       "stated": 55.3
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 20,
+       "precision": 20.0,
+       "stated": 65.1
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 25,
+       "precision": 60.0,
+       "stated": 73.7
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 7,
+       "precision": 57.1,
+       "stated": 85.5
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 38,
+       "precision": 2.6,
+       "stated": 92.5
+      }
+     ]
+    },
+    "I": {
+     "loci": 2410,
+     "genes": 556,
+     "precision": {
+      "est": 77.22,
+      "ci95": [
+       73.79,
+       80.74
+      ]
+     },
+     "stated": {
+      "est": 74.09,
+      "ci95": [
+       73.05,
+       75.11
+      ]
+     },
+     "O = stated - precision": {
+      "est": -3.13,
+      "ci95": [
+       -6.38,
+       0.25
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 411,
+       "precision": 59.1,
+       "stated": 55.5
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 391,
+       "precision": 77.2,
+       "stated": 64.8
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 502,
+       "precision": 81.7,
+       "stated": 75.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 480,
+       "precision": 90.2,
+       "stated": 84.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 626,
+       "precision": 95.0,
+       "stated": 95.5
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -27.22,
+    "ci95": [
+     -41.0,
+     -13.37
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 20.9,
+    "ci95": [
+     6.37,
+     34.69
+    ]
+   }
+  },
+  "A: protein, pQTL-driven picks against independent (pQTL partly the label)": {
+   "groups": {
+    "D": {
+     "loci": 24,
+     "genes": 23,
+     "precision": {
+      "est": 82.61,
+      "ci95": [
+       66.67,
+       96.43
+      ]
+     },
+     "stated": {
+      "est": 69.98,
+      "ci95": [
+       64.39,
+       75.91
+      ]
+     },
+     "O = stated - precision": {
+      "est": -12.63,
+      "ci95": [
+       -28.84,
+       4.93
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 6,
+       "precision": 83.3,
+       "stated": 54.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 7,
+       "precision": 85.7,
+       "stated": 64.7
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 4,
+       "precision": 100.0,
+       "stated": 74.2
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 5,
+       "precision": 80.0,
+       "stated": 86.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 2,
+       "precision": 50.0,
+       "stated": 94.7
+      }
+     ]
+    },
+    "DP": {
+     "loci": 99,
+     "genes": 86,
+     "precision": {
+      "est": 74.03,
+      "ci95": [
+       64.5,
+       82.72
+      ]
+     },
+     "stated": {
+      "est": 72.05,
+      "ci95": [
+       69.89,
+       74.06
+      ]
+     },
+     "O = stated - precision": {
+      "est": -1.98,
+      "ci95": [
+       -11.21,
+       7.88
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 11,
+       "precision": 72.7,
+       "stated": 56.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 26,
+       "precision": 69.2,
+       "stated": 64.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 40,
+       "precision": 75.0,
+       "stated": 74.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 17,
+       "precision": 47.1,
+       "stated": 83.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 5,
+       "precision": 100.0,
+       "stated": 95.0
+      }
+     ]
+    },
+    "I": {
+     "loci": 1418,
+     "genes": 680,
+     "precision": {
+      "est": 80.74,
+      "ci95": [
+       78.24,
+       83.37
+      ]
+     },
+     "stated": {
+      "est": 75.71,
+      "ci95": [
+       74.8,
+       76.59
+      ]
+     },
+     "O = stated - precision": {
+      "est": -5.03,
+      "ci95": [
+       -7.52,
+       -2.75
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 257,
+       "precision": 56.0,
+       "stated": 54.8
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 239,
+       "precision": 68.2,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 293,
+       "precision": 78.5,
+       "stated": 75.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 388,
+       "precision": 91.8,
+       "stated": 85.0
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 241,
+       "precision": 94.6,
+       "stated": 93.9
+      }
+     ]
+    }
+   },
+   "Delta precision DP - I": {
+    "est": -6.71,
+    "ci95": [
+     -16.39,
+     2.27
+    ]
+   },
+   "word": "undecided",
+   "O(DP) - O(I)": {
+    "est": 3.05,
+    "ci95": [
+     -6.28,
+     13.01
+    ]
+   }
+  },
+  "B by label type": {
+   "burden": {
+    "groups": {
+     "D": {
+      "loci": 100,
+      "genes": 19,
+      "precision": {
+       "est": 52.63,
+       "ci95": [
+        28.57,
+        76.2
+       ]
+      },
+      "stated": {
+       "est": 69.71,
+       "ci95": [
+        64.24,
+        75.23
+       ]
+      },
+      "O = stated - precision": {
+       "est": 17.08,
+       "ci95": [
+        -7.37,
+        43.55
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 44,
+        "precision": 9.1,
+        "stated": 56.0
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 6,
+        "precision": 33.3,
+        "stated": 66.0
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 12,
+        "precision": 91.7,
+        "stated": 73.0
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 1,
+        "precision": 0.0,
+        "stated": 89.1
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 37,
+        "precision": 0.0,
+        "stated": 92.5
+       }
+      ]
+     },
+     "I": {
+      "loci": 1557,
+      "genes": 278,
+      "precision": {
+       "est": 79.81,
+       "ci95": [
+        75.27,
+        84.2
+       ]
+      },
+      "stated": {
+       "est": 77.05,
+       "ci95": [
+        75.55,
+        78.54
+       ]
+      },
+      "O = stated - precision": {
+       "est": -2.76,
+       "ci95": [
+        -6.95,
+        1.57
+       ]
+      },
+      "calibration word": "calibrated within 10 points",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 197,
+        "precision": 56.9,
+        "stated": 55.5
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 176,
+        "precision": 79.5,
+        "stated": 64.9
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 306,
+        "precision": 81.4,
+        "stated": 75.8
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 337,
+        "precision": 90.8,
+        "stated": 85.1
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 541,
+        "precision": 96.5,
+        "stated": 95.6
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -27.18,
+     "ci95": [
+      -51.97,
+      -4.4
+     ]
+    },
+    "word": "QTL-dependent picks are less often right",
+    "O(D) - O(I)": {
+     "est": 19.84,
+     "ci95": [
+      -4.39,
+      45.91
+     ]
+    }
+   },
+   "crispri": {
+    "groups": {
+     "D": {
+      "loci": 32,
+      "genes": 15,
+      "precision": {
+       "est": 40.0,
+       "ci95": [
+        14.29,
+        66.67
+       ]
+      },
+      "stated": {
+       "est": 60.74,
+       "ci95": [
+        56.13,
+        66.24
+       ]
+      },
+      "O = stated - precision": {
+       "est": 20.74,
+       "ci95": [
+        -5.93,
+        45.84
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 14,
+        "precision": 35.7,
+        "stated": 54.0
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 9,
+        "precision": 22.2,
+        "stated": 65.1
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 7,
+        "precision": 0.0,
+        "stated": 74.2
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 2,
+        "precision": 50.0,
+        "stated": 83.4
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 0,
+        "precision": null,
+        "stated": null
+       }
+      ]
+     },
+     "I": {
+      "loci": 541,
+      "genes": 141,
+      "precision": {
+       "est": 74.14,
+       "ci95": [
+        67.39,
+        80.76
+       ]
+      },
+      "stated": {
+       "est": 67.77,
+       "ci95": [
+        66.19,
+        69.42
+       ]
+      },
+      "O = stated - precision": {
+       "est": -6.36,
+       "ci95": [
+        -12.95,
+        0.33
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 169,
+        "precision": 59.2,
+        "stated": 55.5
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 152,
+        "precision": 74.3,
+        "stated": 64.7
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 118,
+        "precision": 80.5,
+        "stated": 75.1
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 80,
+        "precision": 87.5,
+        "stated": 83.8
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 22,
+        "precision": 81.8,
+        "stated": 95.6
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -34.14,
+     "ci95": [
+      -59.38,
+      -8.68
+     ]
+    },
+    "word": "QTL-dependent picks are less often right",
+    "O(D) - O(I)": {
+     "est": 27.1,
+     "ci95": [
+      1.98,
+      52.03
+     ]
+    }
+   },
+   "mendelian": {
+    "groups": {
+     "D": {
+      "loci": 11,
+      "genes": 11,
+      "precision": {
+       "est": 54.55,
+       "ci95": [
+        20.0,
+        83.33
+       ]
+      },
+      "stated": {
+       "est": 72.76,
+       "ci95": [
+        64.05,
+        81.28
+       ]
+      },
+      "O = stated - precision": {
+       "est": 18.22,
+       "ci95": [
+        -7.96,
+        47.93
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 2,
+        "precision": 50.0,
+        "stated": 51.6
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 2,
+        "precision": 0.0,
+        "stated": 61.0
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 3,
+        "precision": 66.7,
+        "stated": 75.8
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 3,
+        "precision": 66.7,
+        "stated": 85.1
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 1,
+        "precision": 100.0,
+        "stated": 92.5
+       }
+      ]
+     },
+     "I": {
+      "loci": 190,
+      "genes": 139,
+      "precision": {
+       "est": 77.96,
+       "ci95": [
+        71.19,
+        84.79
+       ]
+      },
+      "stated": {
+       "est": 77.28,
+       "ci95": [
+        75.38,
+        79.4
+       ]
+      },
+      "O = stated - precision": {
+       "est": -0.68,
+       "ci95": [
+        -7.12,
+        5.73
+       ]
+      },
+      "calibration word": "calibrated within 10 points",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 25,
+        "precision": 64.0,
+        "stated": 55.4
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 37,
+        "precision": 73.0,
+        "stated": 65.1
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 50,
+        "precision": 78.0,
+        "stated": 75.0
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 40,
+        "precision": 85.0,
+        "stated": 84.2
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 38,
+        "precision": 86.8,
+        "stated": 94.7
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -23.41,
+     "ci95": [
+      -56.59,
+      6.25
+     ]
+    },
+    "word": "undecided",
+    "O(D) - O(I)": {
+     "est": 18.9,
+     "ci95": [
+      -8.44,
+      49.6
+     ]
+    }
+   },
+   "metabolite": {
+    "groups": {
+     "D": {
+      "loci": 10,
+      "genes": 9,
+      "precision": {
+       "est": 66.67,
+       "ci95": [
+        33.33,
+        100.0
+       ]
+      },
+      "stated": {
+       "est": 66.58,
+       "ci95": [
+        59.55,
+        74.23
+       ]
+      },
+      "O = stated - precision": {
+       "est": -0.08,
+       "ci95": [
+        -34.05,
+        36.36
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 3,
+        "precision": 100.0,
+        "stated": 54.4
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 3,
+        "precision": 0.0,
+        "stated": 66.0
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 3,
+        "precision": 66.7,
+        "stated": 72.9
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 1,
+        "precision": 100.0,
+        "stated": 87.0
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 0,
+        "precision": null,
+        "stated": null
+       }
+      ]
+     },
+     "I": {
+      "loci": 122,
+      "genes": 99,
+      "precision": {
+       "est": 88.38,
+       "ci95": [
+        81.82,
+        94.15
+       ]
+      },
+      "stated": {
+       "est": 75.47,
+       "ci95": [
+        72.71,
+        78.14
+       ]
+      },
+      "O = stated - precision": {
+       "est": -12.92,
+       "ci95": [
+        -18.66,
+        -6.55
+       ]
+      },
+      "calibration word": "underconfident",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 20,
+        "precision": 75.0,
+        "stated": 56.0
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 26,
+        "precision": 84.6,
+        "stated": 65.1
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 28,
+        "precision": 96.4,
+        "stated": 74.8
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 23,
+        "precision": 100.0,
+        "stated": 85.1
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 25,
+        "precision": 88.0,
+        "stated": 94.3
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -21.71,
+     "ci95": [
+      -57.12,
+      10.1
+     ]
+    },
+    "word": "undecided",
+    "O(D) - O(I)": {
+     "est": 12.84,
+     "ci95": [
+      -21.82,
+      49.75
+     ]
+    }
+   }
+  },
+  "B: coincidental share of labels, range over traits (min, mean, max)": [
+   0.0,
+   0.054,
+   0.25
+  ],
+  "PART 2": {
+   "A": {
+    "all loci": {
+     "loci": 5038,
+     "QTL-dependent picks": 457,
+     "QTL features make the pick wrong (breaks)": 91,
+     "genes": 51,
+     "QTL features fix the pick (fixes)": 155,
+     "genes ": 130,
+     "net fixes - breaks": 64,
+     "breaks per QTL-dependent pick, %": 19.9,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      35,
+      95,
+      173
+     ]
+    },
+    "not pQTL-driven": {
+     "loci": 4616,
+     "QTL-dependent picks": 172,
+     "QTL features make the pick wrong (breaks)": 40,
+     "genes": 27,
+     "QTL features fix the pick (fixes)": 50,
+     "genes ": 42,
+     "net fixes - breaks": 10,
+     "breaks per QTL-dependent pick, %": 23.3,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      8,
+      23,
+      37
+     ]
+    }
+   },
+   "B": {
+    "all loci": {
+     "loci": 3725,
+     "QTL-dependent picks": 398,
+     "QTL features make the pick wrong (breaks)": 93,
+     "genes": 38,
+     "QTL features fix the pick (fixes)": 85,
+     "genes ": 51,
+     "net fixes - breaks": -8,
+     "breaks per QTL-dependent pick, %": 23.4,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      47,
+      35,
+      147
+     ]
+    },
+    "not pQTL-driven": {
+     "loci": 3400,
+     "QTL-dependent picks": 146,
+     "QTL features make the pick wrong (breaks)": 20,
+     "genes": 16,
+     "QTL features fix the pick (fixes)": 43,
+     "genes ": 31,
+     "net fixes - breaks": 23,
+     "breaks per QTL-dependent pick, %": 13.7,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      2,
+      16,
+      23
+     ]
+    }
+   }
+  },
+  "in the released training rows (in-sample scores, not used above)": {
+   "groups": {
+    "D": {
+     "loci": 4,
+     "genes": 2,
+     "precision": {
+      "est": 50.0,
+      "ci95": [
+       0.0,
+       100.0
+      ]
+     },
+     "stated": {
+      "est": 78.72,
+      "ci95": [
+       73.45,
+       83.99
+      ]
+     },
+     "O = stated - precision": {
+      "est": 28.72,
+      "ci95": [
+       -16.01,
+       73.45
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 1,
+       "precision": 0.0,
+       "stated": 73.4
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 2,
+       "precision": 100.0,
+       "stated": 80.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 1,
+       "precision": 100.0,
+       "stated": 90.3
+      }
+     ]
+    },
+    "DP": {
+     "loci": 1,
+     "genes": 1,
+     "precision": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "stated": {
+      "est": 54.23,
+      "ci95": [
+       54.23,
+       54.23
+      ]
+     },
+     "O = stated - precision": {
+      "est": 54.23,
+      "ci95": [
+       54.23,
+       54.23
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 1,
+       "precision": 0.0,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      }
+     ]
+    },
+    "I": {
+     "loci": 241,
+     "genes": 7,
+     "precision": {
+      "est": 83.47,
+      "ci95": [
+       55.36,
+       99.54
+      ]
+     },
+     "stated": {
+      "est": 84.53,
+      "ci95": [
+       78.19,
+       89.96
+      ]
+     },
+     "O = stated - precision": {
+      "est": 1.06,
+      "ci95": [
+       -18.31,
+       31.5
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 10,
+       "precision": 80.0,
+       "stated": 55.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 15,
+       "precision": 93.3,
+       "stated": 65.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 14,
+       "precision": 100.0,
+       "stated": 76.4
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 42,
+       "precision": 97.6,
+       "stated": 85.5
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 160,
+       "precision": 99.4,
+       "stated": 96.2
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -33.47,
+    "ci95": [
+     -97.29,
+     29.49
+    ]
+   },
+   "word": "undecided",
+   "O(D) - O(I)": {
+    "est": 27.66,
+    "ci95": [
+     -34.97,
+     89.78
+    ]
+   }
+  }
+ },
+ "2512": {
+  "PRIMARY (26.12): A + B pooled": {
+   "groups": {
+    "D": {
+     "loci": 210,
+     "genes": 79,
+     "precision": {
+      "est": 50.32,
+      "ci95": [
+       39.13,
+       60.67
+      ]
+     },
+     "stated": {
+      "est": 72.13,
+      "ci95": [
+       68.91,
+       75.32
+      ]
+     },
+     "O = stated - precision": {
+      "est": 21.82,
+      "ci95": [
+       11.66,
+       32.67
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 62,
+       "precision": 29.0,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 40,
+       "precision": 32.5,
+       "stated": 64.1
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 27,
+       "precision": 33.3,
+       "stated": 74.2
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 59,
+       "precision": 11.9,
+       "stated": 86.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 22,
+       "precision": 81.8,
+       "stated": 92.4
+      }
+     ]
+    },
+    "DP": {
+     "loci": 102,
+     "genes": 79,
+     "precision": {
+      "est": 71.52,
+      "ci95": [
+       61.11,
+       80.95
+      ]
+     },
+     "stated": {
+      "est": 79.95,
+      "ci95": [
+       77.43,
+       82.52
+      ]
+     },
+     "O = stated - precision": {
+      "est": 8.43,
+      "ci95": [
+       -1.36,
+       19.25
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 7,
+       "precision": 57.1,
+       "stated": 55.6
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 13,
+       "precision": 84.6,
+       "stated": 66.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 30,
+       "precision": 53.3,
+       "stated": 74.8
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 29,
+       "precision": 75.9,
+       "stated": 85.4
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 23,
+       "precision": 69.6,
+       "stated": 93.8
+      }
+     ]
+    },
+    "I": {
+     "loci": 6378,
+     "genes": 1382,
+     "precision": {
+      "est": 71.55,
+      "ci95": [
+       69.4,
+       73.63
+      ]
+     },
+     "stated": {
+      "est": 80.59,
+      "ci95": [
+       80.0,
+       81.23
+      ]
+     },
+     "O = stated - precision": {
+      "est": 9.04,
+      "ci95": [
+       7.1,
+       11.11
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 563,
+       "precision": 45.8,
+       "stated": 55.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 704,
+       "precision": 51.0,
+       "stated": 65.5
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 1353,
+       "precision": 62.9,
+       "stated": 75.7
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 1981,
+       "precision": 75.6,
+       "stated": 84.6
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 1777,
+       "precision": 93.2,
+       "stated": 93.8
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -21.23,
+    "ci95": [
+     -32.2,
+     -10.59
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 12.78,
+    "ci95": [
+     2.45,
+     23.65
+    ]
+   }
+  },
+  "A: protein + metabolite (known truth)": {
+   "groups": {
+    "D": {
+     "loci": 92,
+     "genes": 48,
+     "precision": {
+      "est": 55.21,
+      "ci95": [
+       41.35,
+       69.57
+      ]
+     },
+     "stated": {
+      "est": 74.44,
+      "ci95": [
+       70.54,
+       78.34
+      ]
+     },
+     "O = stated - precision": {
+      "est": 19.23,
+      "ci95": [
+       5.79,
+       32.14
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 23,
+       "precision": 17.4,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 24,
+       "precision": 45.8,
+       "stated": 63.4
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 15,
+       "precision": 40.0,
+       "stated": 75.3
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 16,
+       "precision": 25.0,
+       "stated": 82.1
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 14,
+       "precision": 71.4,
+       "stated": 92.7
+      }
+     ]
+    },
+    "DP": {
+     "loci": 102,
+     "genes": 79,
+     "precision": {
+      "est": 71.52,
+      "ci95": [
+       61.81,
+       81.25
+      ]
+     },
+     "stated": {
+      "est": 79.95,
+      "ci95": [
+       77.39,
+       82.37
+      ]
+     },
+     "O = stated - precision": {
+      "est": 8.43,
+      "ci95": [
+       -1.61,
+       18.37
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 7,
+       "precision": 57.1,
+       "stated": 55.6
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 13,
+       "precision": 84.6,
+       "stated": 66.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 30,
+       "precision": 53.3,
+       "stated": 74.8
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 29,
+       "precision": 75.9,
+       "stated": 85.4
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 23,
+       "precision": 69.6,
+       "stated": 93.8
+      }
+     ]
+    },
+    "I": {
+     "loci": 3715,
+     "genes": 884,
+     "precision": {
+      "est": 73.98,
+      "ci95": [
+       71.47,
+       76.32
+      ]
+     },
+     "stated": {
+      "est": 82.38,
+      "ci95": [
+       81.7,
+       83.12
+      ]
+     },
+     "O = stated - precision": {
+      "est": 8.4,
+      "ci95": [
+       6.14,
+       10.76
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 310,
+       "precision": 40.3,
+       "stated": 55.3
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 386,
+       "precision": 42.5,
+       "stated": 65.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 772,
+       "precision": 63.5,
+       "stated": 75.6
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 1128,
+       "precision": 71.4,
+       "stated": 84.7
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 1119,
+       "precision": 93.2,
+       "stated": 93.7
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -18.77,
+    "ci95": [
+     -32.24,
+     -4.57
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 10.83,
+    "ci95": [
+     -2.68,
+     23.84
+    ]
+   }
+  },
+  "A: protein": {
+   "groups": {
+    "D": {
+     "loci": 20,
+     "genes": 20,
+     "precision": {
+      "est": 75.0,
+      "ci95": [
+       54.55,
+       93.33
+      ]
+     },
+     "stated": {
+      "est": 77.34,
+      "ci95": [
+       70.4,
+       84.06
+      ]
+     },
+     "O = stated - precision": {
+      "est": 2.34,
+      "ci95": [
+       -13.09,
+       19.47
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 4,
+       "precision": 25.0,
+       "stated": 55.0
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 3,
+       "precision": 66.7,
+       "stated": 65.0
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 3,
+       "precision": 100.0,
+       "stated": 73.1
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 2,
+       "precision": 50.0,
+       "stated": 83.7
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 8,
+       "precision": 100.0,
+       "stated": 93.1
+      }
+     ]
+    },
+    "DP": {
+     "loci": 102,
+     "genes": 79,
+     "precision": {
+      "est": 71.52,
+      "ci95": [
+       61.63,
+       81.16
+      ]
+     },
+     "stated": {
+      "est": 79.95,
+      "ci95": [
+       77.44,
+       82.4
+      ]
+     },
+     "O = stated - precision": {
+      "est": 8.43,
+      "ci95": [
+       -1.52,
+       18.54
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 7,
+       "precision": 57.1,
+       "stated": 55.6
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 13,
+       "precision": 84.6,
+       "stated": 66.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 30,
+       "precision": 53.3,
+       "stated": 74.8
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 29,
+       "precision": 75.9,
+       "stated": 85.4
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 23,
+       "precision": 69.6,
+       "stated": 93.8
+      }
+     ]
+    },
+    "I": {
+     "loci": 1650,
+     "genes": 716,
+     "precision": {
+      "est": 77.04,
+      "ci95": [
+       74.25,
+       79.56
+      ]
+     },
+     "stated": {
+      "est": 83.77,
+      "ci95": [
+       82.98,
+       84.47
+      ]
+     },
+     "O = stated - precision": {
+      "est": 6.72,
+      "ci95": [
+       4.3,
+       9.28
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 121,
+       "precision": 45.5,
+       "stated": 55.5
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 139,
+       "precision": 44.6,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 273,
+       "precision": 55.7,
+       "stated": 75.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 445,
+       "precision": 71.5,
+       "stated": 84.6
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 672,
+       "precision": 94.6,
+       "stated": 94.1
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -2.04,
+    "ci95": [
+     -22.2,
+     16.1
+    ]
+   },
+   "word": "undecided",
+   "O(D) - O(I)": {
+    "est": -4.38,
+    "ci95": [
+     -19.93,
+     13.0
+    ]
+   }
+  },
+  "A: metabolite": {
+   "groups": {
+    "D": {
+     "loci": 83,
+     "genes": 31,
+     "precision": {
+      "est": 44.09,
+      "ci95": [
+       26.26,
+       61.73
+      ]
+     },
+     "stated": {
+      "est": 72.16,
+      "ci95": [
+       67.94,
+       76.57
+      ]
+     },
+     "O = stated - precision": {
+      "est": 28.08,
+      "ci95": [
+       10.86,
+       45.66
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 20,
+       "precision": 20.0,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 24,
+       "precision": 41.7,
+       "stated": 63.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 15,
+       "precision": 33.3,
+       "stated": 75.6
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 16,
+       "precision": 31.2,
+       "stated": 82.0
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 8,
+       "precision": 50.0,
+       "stated": 91.9
+      }
+     ]
+    },
+    "I": {
+     "loci": 2216,
+     "genes": 199,
+     "precision": {
+      "est": 64.22,
+      "ci95": [
+       58.26,
+       69.71
+      ]
+     },
+     "stated": {
+      "est": 76.87,
+      "ci95": [
+       75.32,
+       78.4
+      ]
+     },
+     "O = stated - precision": {
+      "est": 12.65,
+      "ci95": [
+       7.21,
+       18.44
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 206,
+       "precision": 39.3,
+       "stated": 55.3
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 264,
+       "precision": 42.8,
+       "stated": 65.5
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 528,
+       "precision": 68.8,
+       "stated": 75.7
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 731,
+       "precision": 72.4,
+       "stated": 84.8
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 487,
+       "precision": 91.4,
+       "stated": 93.1
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -20.13,
+    "ci95": [
+     -37.95,
+     -1.93
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 15.43,
+    "ci95": [
+     -2.06,
+     33.58
+    ]
+   }
+  },
+  "B: truth with error (v129)": {
+   "groups": {
+    "D": {
+     "loci": 118,
+     "genes": 39,
+     "precision": {
+      "est": 48.72,
+      "ci95": [
+       32.5,
+       63.89
+      ]
+     },
+     "stated": {
+      "est": 69.87,
+      "ci95": [
+       65.1,
+       74.51
+      ]
+     },
+     "O = stated - precision": {
+      "est": 21.15,
+      "ci95": [
+       6.65,
+       36.52
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 39,
+       "precision": 35.9,
+       "stated": 54.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 16,
+       "precision": 12.5,
+       "stated": 65.1
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 12,
+       "precision": 25.0,
+       "stated": 72.8
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 43,
+       "precision": 7.0,
+       "stated": 88.5
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 8,
+       "precision": 100.0,
+       "stated": 91.8
+      }
+     ]
+    },
+    "I": {
+     "loci": 2663,
+     "genes": 655,
+     "precision": {
+      "est": 70.67,
+      "ci95": [
+       67.33,
+       73.91
+      ]
+     },
+     "stated": {
+      "est": 78.31,
+      "ci95": [
+       77.42,
+       79.22
+      ]
+     },
+     "O = stated - precision": {
+      "est": 7.64,
+      "ci95": [
+       4.52,
+       10.81
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 253,
+       "precision": 52.6,
+       "stated": 54.8
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 318,
+       "precision": 61.3,
+       "stated": 65.7
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 581,
+       "precision": 62.1,
+       "stated": 75.9
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 853,
+       "precision": 81.1,
+       "stated": 84.5
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 658,
+       "precision": 93.3,
+       "stated": 94.0
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -21.95,
+    "ci95": [
+     -37.99,
+     -6.33
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 13.51,
+    "ci95": [
+     -1.36,
+     28.98
+    ]
+   }
+  },
+  "A: protein, pQTL-driven picks against independent (pQTL partly the label)": {
+   "groups": {
+    "D": {
+     "loci": 20,
+     "genes": 20,
+     "precision": {
+      "est": 75.0,
+      "ci95": [
+       54.55,
+       93.33
+      ]
+     },
+     "stated": {
+      "est": 77.34,
+      "ci95": [
+       70.4,
+       84.06
+      ]
+     },
+     "O = stated - precision": {
+      "est": 2.34,
+      "ci95": [
+       -13.09,
+       19.47
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 4,
+       "precision": 25.0,
+       "stated": 55.0
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 3,
+       "precision": 66.7,
+       "stated": 65.0
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 3,
+       "precision": 100.0,
+       "stated": 73.1
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 2,
+       "precision": 50.0,
+       "stated": 83.7
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 8,
+       "precision": 100.0,
+       "stated": 93.1
+      }
+     ]
+    },
+    "DP": {
+     "loci": 102,
+     "genes": 79,
+     "precision": {
+      "est": 71.52,
+      "ci95": [
+       61.63,
+       81.16
+      ]
+     },
+     "stated": {
+      "est": 79.95,
+      "ci95": [
+       77.44,
+       82.4
+      ]
+     },
+     "O = stated - precision": {
+      "est": 8.43,
+      "ci95": [
+       -1.52,
+       18.54
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 7,
+       "precision": 57.1,
+       "stated": 55.6
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 13,
+       "precision": 84.6,
+       "stated": 66.3
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 30,
+       "precision": 53.3,
+       "stated": 74.8
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 29,
+       "precision": 75.9,
+       "stated": 85.4
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 23,
+       "precision": 69.6,
+       "stated": 93.8
+      }
+     ]
+    },
+    "I": {
+     "loci": 1650,
+     "genes": 716,
+     "precision": {
+      "est": 77.04,
+      "ci95": [
+       74.25,
+       79.56
+      ]
+     },
+     "stated": {
+      "est": 83.77,
+      "ci95": [
+       82.98,
+       84.47
+      ]
+     },
+     "O = stated - precision": {
+      "est": 6.72,
+      "ci95": [
+       4.3,
+       9.28
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 121,
+       "precision": 45.5,
+       "stated": 55.5
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 139,
+       "precision": 44.6,
+       "stated": 64.9
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 273,
+       "precision": 55.7,
+       "stated": 75.5
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 445,
+       "precision": 71.5,
+       "stated": 84.6
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 672,
+       "precision": 94.6,
+       "stated": 94.1
+      }
+     ]
+    }
+   },
+   "Delta precision DP - I": {
+    "est": -5.52,
+    "ci95": [
+     -15.87,
+     4.29
+    ]
+   },
+   "word": "undecided",
+   "O(DP) - O(I)": {
+    "est": 1.71,
+    "ci95": [
+     -8.4,
+     11.95
+    ]
+   }
+  },
+  "B by label type": {
+   "burden": {
+    "groups": {
+     "D": {
+      "loci": 45,
+      "genes": 12,
+      "precision": {
+       "est": 58.33,
+       "ci95": [
+        27.26,
+        87.5
+       ]
+      },
+      "stated": {
+       "est": 76.59,
+       "ci95": [
+        67.06,
+        85.5
+       ]
+      },
+      "O = stated - precision": {
+       "est": 18.26,
+       "ci95": [
+        -12.33,
+        50.44
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 8,
+        "precision": 87.5,
+        "stated": 52.9
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 0,
+        "precision": null,
+        "stated": null
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 3,
+        "precision": 33.3,
+        "stated": 71.6
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 30,
+        "precision": 0.0,
+        "stated": 89.6
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 4,
+        "precision": 100.0,
+        "stated": 91.3
+       }
+      ]
+     },
+     "I": {
+      "loci": 1548,
+      "genes": 294,
+      "precision": {
+       "est": 73.73,
+       "ci95": [
+        68.99,
+        78.18
+       ]
+      },
+      "stated": {
+       "est": 81.84,
+       "ci95": [
+        80.53,
+        83.04
+       ]
+      },
+      "O = stated - precision": {
+       "est": 8.11,
+       "ci95": [
+        3.48,
+        12.73
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 73,
+        "precision": 45.2,
+        "stated": 54.8
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 132,
+        "precision": 72.7,
+        "stated": 66.1
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 233,
+        "precision": 50.6,
+        "stated": 76.5
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 561,
+        "precision": 80.6,
+        "stated": 84.3
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 549,
+        "precision": 94.4,
+        "stated": 94.0
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -15.4,
+     "ci95": [
+      -45.86,
+      13.15
+     ]
+    },
+    "word": "undecided",
+    "O(D) - O(I)": {
+     "est": 10.15,
+     "ci95": [
+      -19.84,
+      42.3
+     ]
+    }
+   },
+   "crispri": {
+    "groups": {
+     "D": {
+      "loci": 54,
+      "genes": 15,
+      "precision": {
+       "est": 33.33,
+       "ci95": [
+        10.0,
+        60.0
+       ]
+      },
+      "stated": {
+       "est": 61.51,
+       "ci95": [
+        56.98,
+        67.24
+       ]
+      },
+      "O = stated - precision": {
+       "est": 28.17,
+       "ci95": [
+        -0.81,
+        53.98
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 28,
+        "precision": 21.4,
+        "stated": 54.3
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 12,
+        "precision": 8.3,
+        "stated": 65.6
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 6,
+        "precision": 0.0,
+        "stated": 72.5
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 8,
+        "precision": 0.0,
+        "stated": 86.7
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 0,
+        "precision": null,
+        "stated": null
+       }
+      ]
+     },
+     "I": {
+      "loci": 732,
+      "genes": 182,
+      "precision": {
+       "est": 65.23,
+       "ci95": [
+        58.63,
+        72.1
+       ]
+      },
+      "stated": {
+       "est": 73.1,
+       "ci95": [
+        71.64,
+        74.59
+       ]
+      },
+      "O = stated - precision": {
+       "est": 7.86,
+       "ci95": [
+        1.25,
+        14.4
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 133,
+        "precision": 54.1,
+        "stated": 54.7
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 143,
+        "precision": 49.7,
+        "stated": 65.6
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 264,
+        "precision": 70.1,
+        "stated": 75.6
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 175,
+        "precision": 82.3,
+        "stated": 84.6
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 17,
+        "precision": 82.4,
+        "stated": 92.7
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -31.9,
+     "ci95": [
+      -55.46,
+      -5.72
+     ]
+    },
+    "word": "QTL-dependent picks are less often right",
+    "O(D) - O(I)": {
+     "est": 20.31,
+     "ci95": [
+      -7.52,
+      46.02
+     ]
+    }
+   },
+   "mendelian": {
+    "groups": {
+     "D": {
+      "loci": 8,
+      "genes": 8,
+      "precision": {
+       "est": 37.5,
+       "ci95": [
+        0.0,
+        75.0
+       ]
+      },
+      "stated": {
+       "est": 77.28,
+       "ci95": [
+        64.49,
+        89.75
+       ]
+      },
+      "O = stated - precision": {
+       "est": 39.78,
+       "ci95": [
+        7.81,
+        68.29
+       ]
+      },
+      "calibration word": "overconfident",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 2,
+        "precision": 0.0,
+        "stated": 54.5
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 1,
+        "precision": 0.0,
+        "stated": 62.6
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 0,
+        "precision": null,
+        "stated": null
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 3,
+        "precision": 33.3,
+        "stated": 86.5
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 2,
+        "precision": 100.0,
+        "stated": 93.6
+       }
+      ]
+     },
+     "I": {
+      "loci": 232,
+      "genes": 172,
+      "precision": {
+       "est": 72.13,
+       "ci95": [
+        65.25,
+        78.78
+       ]
+      },
+      "stated": {
+       "est": 79.04,
+       "ci95": [
+        77.18,
+        80.96
+       ]
+      },
+      "O = stated - precision": {
+       "est": 6.91,
+       "ci95": [
+        0.51,
+        13.51
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 30,
+        "precision": 56.7,
+        "stated": 54.5
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 26,
+        "precision": 65.4,
+        "stated": 65.1
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 55,
+        "precision": 60.0,
+        "stated": 75.3
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 69,
+        "precision": 78.3,
+        "stated": 85.7
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 52,
+        "precision": 84.6,
+        "stated": 93.9
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -34.63,
+     "ci95": [
+      -71.63,
+      5.69
+     ]
+    },
+    "word": "undecided",
+    "O(D) - O(I)": {
+     "est": 32.87,
+     "ci95": [
+      0.29,
+      62.72
+     ]
+    }
+   },
+   "metabolite": {
+    "groups": {
+     "D": {
+      "loci": 11,
+      "genes": 10,
+      "precision": {
+       "est": 80.0,
+       "ci95": [
+        50.0,
+        100.0
+       ]
+      },
+      "stated": {
+       "est": 75.36,
+       "ci95": [
+        67.93,
+        82.72
+       ]
+      },
+      "O = stated - precision": {
+       "est": -4.64,
+       "ci95": [
+        -24.05,
+        22.58
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 1,
+        "precision": 100.0,
+        "stated": 57.5
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 3,
+        "precision": 33.3,
+        "stated": 64.0
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 3,
+        "precision": 66.7,
+        "stated": 74.5
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 2,
+        "precision": 100.0,
+        "stated": 82.6
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 2,
+        "precision": 100.0,
+        "stated": 91.2
+       }
+      ]
+     },
+     "I": {
+      "loci": 151,
+      "genes": 116,
+      "precision": {
+       "est": 84.48,
+       "ci95": [
+        78.2,
+        90.46
+       ]
+      },
+      "stated": {
+       "est": 79.6,
+       "ci95": [
+        77.31,
+        81.96
+       ]
+      },
+      "O = stated - precision": {
+       "est": -4.88,
+       "ci95": [
+        -10.62,
+        1.18
+       ]
+      },
+      "calibration word": "undecided",
+      "reliability": [
+       {
+        "bin": "0.5-0.6",
+        "loci": 17,
+        "precision": 64.7,
+        "stated": 56.0
+       },
+       {
+        "bin": "0.6-0.7",
+        "loci": 17,
+        "precision": 64.7,
+        "stated": 64.6
+       },
+       {
+        "bin": "0.7-0.8",
+        "loci": 29,
+        "precision": 86.2,
+        "stated": 74.7
+       },
+       {
+        "bin": "0.8-0.9",
+        "loci": 48,
+        "precision": 87.5,
+        "stated": 85.4
+       },
+       {
+        "bin": "0.9-1.0",
+        "loci": 40,
+        "precision": 95.0,
+        "stated": 93.7
+       }
+      ]
+     }
+    },
+    "Delta precision D - I": {
+     "est": -4.48,
+     "ci95": [
+      -34.63,
+      17.8
+     ]
+    },
+    "word": "undecided",
+    "O(D) - O(I)": {
+     "est": 0.24,
+     "ci95": [
+      -19.92,
+      27.02
+     ]
+    }
+   }
+  },
+  "B: coincidental share of labels, range over traits (min, mean, max)": [
+   0.0,
+   0.054,
+   0.25
+  ],
+  "PART 2": {
+   "A": {
+    "all loci": {
+     "loci": 5007,
+     "QTL-dependent picks": 402,
+     "QTL features make the pick wrong (breaks)": 69,
+     "genes": 41,
+     "QTL features fix the pick (fixes)": 163,
+     "genes ": 117,
+     "net fixes - breaks": 94,
+     "breaks per QTL-dependent pick, %": 17.2,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      29,
+      91,
+      162
+     ]
+    },
+    "not pQTL-driven": {
+     "loci": 4700,
+     "QTL-dependent picks": 164,
+     "QTL features make the pick wrong (breaks)": 15,
+     "genes": 14,
+     "QTL features fix the pick (fixes)": 59,
+     "genes ": 44,
+     "net fixes - breaks": 44,
+     "breaks per QTL-dependent pick, %": 9.1,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      1,
+      20,
+      31
+     ]
+    }
+   },
+   "B": {
+    "all loci": {
+     "loci": 3750,
+     "QTL-dependent picks": 337,
+     "QTL features make the pick wrong (breaks)": 76,
+     "genes": 25,
+     "QTL features fix the pick (fixes)": 103,
+     "genes ": 42,
+     "net fixes - breaks": 27,
+     "breaks per QTL-dependent pick, %": 22.6,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      6,
+      23,
+      71
+     ]
+    },
+    "not pQTL-driven": {
+     "loci": 3498,
+     "QTL-dependent picks": 167,
+     "QTL features make the pick wrong (breaks)": 20,
+     "genes": 13,
+     "QTL features fix the pick (fixes)": 52,
+     "genes ": 25,
+     "net fixes - breaks": 32,
+     "breaks per QTL-dependent pick, %": 12.0,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      2,
+      9,
+      37
+     ]
+    }
+   }
+  },
+  "in the released training rows (in-sample scores, not used above)": {
+   "groups": {
+    "D": {
+     "loci": 5,
+     "genes": 1,
+     "precision": {
+      "est": 100.0,
+      "ci95": [
+       100.0,
+       100.0
+      ]
+     },
+     "stated": {
+      "est": 61.93,
+      "ci95": [
+       61.93,
+       61.93
+      ]
+     },
+     "O = stated - precision": {
+      "est": -38.07,
+      "ci95": [
+       -38.07,
+       -38.07
+      ]
+     },
+     "calibration word": "underconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 1,
+       "precision": 100.0,
+       "stated": 59.9
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 4,
+       "precision": 100.0,
+       "stated": 62.4
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      }
+     ]
+    },
+    "I": {
+     "loci": 189,
+     "genes": 6,
+     "precision": {
+      "est": 77.74,
+      "ci95": [
+       45.93,
+       96.63
+      ]
+     },
+     "stated": {
+      "est": 84.77,
+      "ci95": [
+       81.12,
+       89.01
+      ]
+     },
+     "O = stated - precision": {
+      "est": 7.03,
+      "ci95": [
+       -14.09,
+       42.96
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 19,
+       "precision": 100.0,
+       "stated": 54.4
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 5,
+       "precision": 80.0,
+       "stated": 67.8
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 24,
+       "precision": 83.3,
+       "stated": 76.3
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 60,
+       "precision": 100.0,
+       "stated": 84.3
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 81,
+       "precision": 97.5,
+       "stated": 93.1
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": 22.26,
+    "ci95": [
+     3.37,
+     53.32
+    ]
+   },
+   "word": "QTL-dependent picks are more often right",
+   "O(D) - O(I)": {
+    "est": -45.1,
+    "ci95": [
+     -79.15,
+     -23.33
+    ]
+   }
+  }
+ },
+ "2209": {
+  "PRIMARY (26.12): A + B pooled": {
+   "groups": {
+    "D": {
+     "loci": 1,
+     "genes": 1,
+     "precision": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "stated": {
+      "est": 54.3,
+      "ci95": [
+       54.3,
+       54.3
+      ]
+     },
+     "O = stated - precision": {
+      "est": 54.3,
+      "ci95": [
+       54.3,
+       54.3
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 1,
+       "precision": 0.0,
+       "stated": 54.3
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      }
+     ]
+    },
+    "I": {
+     "loci": 734,
+     "genes": 166,
+     "precision": {
+      "est": 72.72,
+      "ci95": [
+       66.85,
+       78.34
+      ]
+     },
+     "stated": {
+      "est": 69.51,
+      "ci95": [
+       67.86,
+       71.26
+      ]
+     },
+     "O = stated - precision": {
+      "est": -3.21,
+      "ci95": [
+       -8.69,
+       2.42
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 149,
+       "precision": 50.3,
+       "stated": 54.7
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 196,
+       "precision": 63.8,
+       "stated": 65.4
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 175,
+       "precision": 78.3,
+       "stated": 75.1
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 203,
+       "precision": 85.2,
+       "stated": 84.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 11,
+       "precision": 81.8,
+       "stated": 93.4
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -72.72,
+    "ci95": [
+     -78.3,
+     -67.13
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 57.51,
+    "ci95": [
+     52.12,
+     62.88
+    ]
+   }
+  },
+  "A: protein + metabolite (known truth)": {
+   "groups": {
+    "D": {
+     "loci": 1,
+     "genes": 1,
+     "precision": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "stated": {
+      "est": 54.3,
+      "ci95": [
+       54.3,
+       54.3
+      ]
+     },
+     "O = stated - precision": {
+      "est": 54.3,
+      "ci95": [
+       54.3,
+       54.3
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 1,
+       "precision": 0.0,
+       "stated": 54.3
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      }
+     ]
+    },
+    "I": {
+     "loci": 734,
+     "genes": 166,
+     "precision": {
+      "est": 72.72,
+      "ci95": [
+       66.85,
+       78.34
+      ]
+     },
+     "stated": {
+      "est": 69.51,
+      "ci95": [
+       67.86,
+       71.26
+      ]
+     },
+     "O = stated - precision": {
+      "est": -3.21,
+      "ci95": [
+       -8.69,
+       2.42
+      ]
+     },
+     "calibration word": "calibrated within 10 points",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 149,
+       "precision": 50.3,
+       "stated": 54.7
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 196,
+       "precision": 63.8,
+       "stated": 65.4
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 175,
+       "precision": 78.3,
+       "stated": 75.1
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 203,
+       "precision": 85.2,
+       "stated": 84.9
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 11,
+       "precision": 81.8,
+       "stated": 93.4
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -72.72,
+    "ci95": [
+     -78.3,
+     -67.13
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 57.51,
+    "ci95": [
+     52.12,
+     62.88
+    ]
+   }
+  },
+  "A: protein": {
+   "groups": {
+    "I": {
+     "loci": 328,
+     "genes": 131,
+     "precision": {
+      "est": 77.2,
+      "ci95": [
+       71.16,
+       83.24
+      ]
+     },
+     "stated": {
+      "est": 69.13,
+      "ci95": [
+       67.27,
+       71.13
+      ]
+     },
+     "O = stated - precision": {
+      "est": -8.06,
+      "ci95": [
+       -13.91,
+       -2.09
+      ]
+     },
+     "calibration word": "undecided",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 86,
+       "precision": 53.5,
+       "stated": 55.1
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 84,
+       "precision": 78.6,
+       "stated": 64.5
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 87,
+       "precision": 74.7,
+       "stated": 74.8
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 61,
+       "precision": 83.6,
+       "stated": 84.6
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 10,
+       "precision": 90.0,
+       "stated": 93.3
+      }
+     ]
+    }
+   },
+   "note": "group D or I empty"
+  },
+  "A: metabolite": {
+   "groups": {
+    "D": {
+     "loci": 1,
+     "genes": 1,
+     "precision": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "stated": {
+      "est": 54.3,
+      "ci95": [
+       54.3,
+       54.3
+      ]
+     },
+     "O = stated - precision": {
+      "est": 54.3,
+      "ci95": [
+       54.3,
+       54.3
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 1,
+       "precision": 0.0,
+       "stated": 54.3
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 0,
+       "precision": null,
+       "stated": null
+      }
+     ]
+    },
+    "I": {
+     "loci": 406,
+     "genes": 36,
+     "precision": {
+      "est": 57.19,
+      "ci95": [
+       42.55,
+       71.36
+      ]
+     },
+     "stated": {
+      "est": 71.37,
+      "ci95": [
+       68.44,
+       74.25
+      ]
+     },
+     "O = stated - precision": {
+      "est": 14.18,
+      "ci95": [
+       0.88,
+       28.12
+      ]
+     },
+     "calibration word": "overconfident",
+     "reliability": [
+      {
+       "bin": "0.5-0.6",
+       "loci": 63,
+       "precision": 46.0,
+       "stated": 54.2
+      },
+      {
+       "bin": "0.6-0.7",
+       "loci": 112,
+       "precision": 52.7,
+       "stated": 66.1
+      },
+      {
+       "bin": "0.7-0.8",
+       "loci": 88,
+       "precision": 81.8,
+       "stated": 75.4
+      },
+      {
+       "bin": "0.8-0.9",
+       "loci": 142,
+       "precision": 85.9,
+       "stated": 85.0
+      },
+      {
+       "bin": "0.9-1.0",
+       "loci": 1,
+       "precision": 0.0,
+       "stated": 93.7
+      }
+     ]
+    }
+   },
+   "Delta precision D - I": {
+    "est": -57.19,
+    "ci95": [
+     -71.65,
+     -43.06
+    ]
+   },
+   "word": "QTL-dependent picks are less often right",
+   "O(D) - O(I)": {
+    "est": 40.12,
+    "ci95": [
+     26.2,
+     53.72
+    ]
+   }
+  },
+  "PART 2": {
+   "A": {
+    "all loci": {
+     "loci": 1124,
+     "QTL-dependent picks": 73,
+     "QTL features make the pick wrong (breaks)": 7,
+     "genes": 5,
+     "QTL features fix the pick (fixes)": 27,
+     "genes ": 20,
+     "net fixes - breaks": 20,
+     "breaks per QTL-dependent pick, %": 9.6,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      0,
+      0,
+      1
+     ]
+    },
+    "not pQTL-driven": {
+     "loci": 1124,
+     "QTL-dependent picks": 73,
+     "QTL features make the pick wrong (breaks)": 7,
+     "genes": 5,
+     "QTL features fix the pick (fixes)": 27,
+     "genes ": 20,
+     "net fixes - breaks": 20,
+     "breaks per QTL-dependent pick, %": 9.6,
+     "at released >= 0.5: breaks / fixes / dependent": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  }
+ },
+ "consequence": {
+  "note": "ARITHMETIC, not a measurement: counts of supported pairs times measured error rates; intervals from the precision intervals only.",
+  "minikel_2209": {
+   "pairs resting only on QTL-dependent picks": 2,
+   "bound whatever the precision": [
+    0,
+    2
+   ],
+   "precision used": "PRIMARY (26.12): A + B pooled, L2G 2612 (22.09 precision not measurable: 1 dependent locus; 26.12 value transferred, an assumption)",
+   "expected wrong (n x (1 - precision D))": [
+    1,
+    1,
+    1
+   ],
+   "excess wrong over independent picks (n x (precision I - precision D))": 0
+  },
+  "ot_2612": {
+   "pairs resting only on QTL-dependent picks": 10287,
+   "bound whatever the precision": [
+    0,
+    10287
+   ],
+   "precision used": "PRIMARY (26.12): A + B pooled, L2G 2612",
+   "expected wrong (n x (1 - precision D))": [
+    4983,
+    3943,
+    6024
+   ],
+   "excess wrong over independent picks (n x (precision I - precision D))": 2524
+  }
+ }
+}

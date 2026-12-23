@@ -1,0 +1,370 @@
+{
+ "rows": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "wrong calls (own, stored)": [
+    578,
+    578
+   ],
+   "a": {
+    "calls (own, stored)": [
+     30,
+     30
+    ],
+    "share (own, stored)": [
+     4.694835680751174,
+     4.694835680751174
+    ],
+    "(i) (own, stored)": [
+     77.77777777777777,
+     77.77777777777777
+    ],
+    "(ii) (own, stored)": [
+     42.5,
+     42.5
+    ],
+    "match": true
+   },
+   "b": {
+    "calls (own, stored)": [
+     36,
+     36
+    ],
+    "share (own, stored)": [
+     6.103286384976526,
+     6.103286384976526
+    ],
+    "(i) (own, stored)": [
+     85.71428571428571,
+     85.71428571428571
+    ],
+    "(ii) (own, stored)": [
+     65.15151515151516,
+     65.15151515151516
+    ],
+    "match": true
+   },
+   "c": {
+    "calls (own, stored)": [
+     421,
+     421
+    ],
+    "share (own, stored)": [
+     74.37402190923318,
+     74.37402190923318
+    ],
+    "(i) (own, stored)": [
+     81.8734793187348,
+     81.8734793187348
+    ],
+    "(ii) (own, stored)": [
+     42.24875621890548,
+     42.24875621890547
+    ],
+    "match": true
+   },
+   "d": {
+    "calls (own, stored)": [
+     0,
+     0
+    ],
+    "share (own, stored)": [
+     0.0,
+     0.0
+    ],
+    "match": true
+   },
+   "e": {
+    "calls (own, stored)": [
+     91,
+     91
+    ],
+    "share (own, stored)": [
+     14.827856025039122,
+     14.827856025039122
+    ],
+    "(i) (own, stored)": [
+     5.0,
+     5.0
+    ],
+    "(ii) (own, stored)": [
+     59.375,
+     59.375
+    ],
+    "match": true
+   },
+   "class c minus class e": {
+    "difference (own, stored)": [
+     76.8734793187348,
+     76.8734793187348
+    ],
+    "interval (own)": [
+     65.80692110177404,
+     85.86225637181408
+    ],
+    "word (own, stored)": [
+     "repeat rates differ between the classes",
+     "repeat rates differ between the classes"
+    ],
+    "match": true
+   },
+   "class c minus classes a and b": {
+    "difference (own, stored)": [
+     -1.459854014598534,
+     -1.459854014598534
+    ],
+    "interval (own)": [
+     -14.292272617705965,
+     13.621982924046703
+    ],
+    "word (own, stored)": [
+     "no difference of 20 points or more between the classes",
+     "no difference of 20 points or more between the classes"
+    ],
+    "match": true
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "wrong calls (own, stored)": [
+    626,
+    626
+   ],
+   "a": {
+    "calls (own, stored)": [
+     38,
+     38
+    ],
+    "share (own, stored)": [
+     4.810126582278481,
+     4.810126582278481
+    ],
+    "(ii) (own, stored)": [
+     21.228070175438596,
+     21.228070175438596
+    ],
+    "match": true
+   },
+   "b": {
+    "calls (own, stored)": [
+     34,
+     34
+    ],
+    "share (own, stored)": [
+     5.864978902953586,
+     5.864978902953586
+    ],
+    "(i) (own, stored)": [
+     73.33333333333333,
+     73.33333333333333
+    ],
+    "(ii) (own, stored)": [
+     43.10344827586207,
+     43.10344827586207
+    ],
+    "match": true
+   },
+   "c": {
+    "calls (own, stored)": [
+     418,
+     418
+    ],
+    "share (own, stored)": [
+     68.62869198312237,
+     68.62869198312237
+    ],
+    "(i) (own, stored)": [
+     78.63247863247864,
+     78.63247863247864
+    ],
+    "(ii) (own, stored)": [
+     40.08561643835616,
+     40.08561643835616
+    ],
+    "match": true
+   },
+   "d": {
+    "calls (own, stored)": [
+     0,
+     0
+    ],
+    "share (own, stored)": [
+     0.0,
+     0.0
+    ],
+    "match": true
+   },
+   "e": {
+    "calls (own, stored)": [
+     136,
+     136
+    ],
+    "share (own, stored)": [
+     20.696202531645568,
+     20.696202531645568
+    ],
+    "(i) (own, stored)": [
+     3.225806451612903,
+     3.225806451612903
+    ],
+    "(ii) (own, stored)": [
+     57.22789115646258,
+     57.22789115646259
+    ],
+    "match": true
+   },
+   "class c minus class e": {
+    "difference (own, stored)": [
+     75.40667218086574,
+     75.40667218086574
+    ],
+    "interval (own)": [
+     65.21956458892119,
+     84.34354413702239
+    ],
+    "word (own, stored)": [
+     "repeat rates differ between the classes",
+     "repeat rates differ between the classes"
+    ],
+    "match": true
+   },
+   "class c minus classes a and b": {
+    "difference (own, stored)": [
+     13.299145299145309,
+     13.299145299145295
+    ],
+    "interval (own)": [
+     -7.801784297801621,
+     34.335859563123456
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   }
+  },
+  "pooled": {
+   "wrong calls (own, stored)": [
+    1204,
+    1204
+   ],
+   "a": {
+    "calls (own, stored)": [
+     68,
+     68
+    ],
+    "share (own, stored)": [
+     4.750304506699147,
+     4.750304506699147
+    ],
+    "(i) (own, stored)": [
+     64.91228070175438,
+     64.91228070175438
+    ],
+    "(ii) (own, stored)": [
+     32.13675213675214,
+     32.136752136752136
+    ],
+    "match": true
+   },
+   "b": {
+    "calls (own, stored)": [
+     70,
+     70
+    ],
+    "share (own, stored)": [
+     5.988631749898497,
+     5.988631749898497
+    ],
+    "(i) (own, stored)": [
+     80.55555555555556,
+     80.55555555555556
+    ],
+    "(ii) (own, stored)": [
+     54.83870967741935,
+     54.83870967741935
+    ],
+    "match": true
+   },
+   "c": {
+    "calls (own, stored)": [
+     839,
+     839
+    ],
+    "share (own, stored)": [
+     71.60982541615915,
+     71.60982541615915
+    ],
+    "(i) (own, stored)": [
+     80.3805774278215,
+     80.3805774278215
+    ],
+    "(ii) (own, stored)": [
+     41.24136097820308,
+     41.24136097820308
+    ],
+    "match": true
+   },
+   "d": {
+    "calls (own, stored)": [
+     0,
+     0
+    ],
+    "share (own, stored)": [
+     0.0,
+     0.0
+    ],
+    "match": true
+   },
+   "e": {
+    "calls (own, stored)": [
+     227,
+     227
+    ],
+    "share (own, stored)": [
+     17.6512383272432,
+     17.6512383272432
+    ],
+    "(i) (own, stored)": [
+     4.098360655737705,
+     4.098360655737705
+    ],
+    "(ii) (own, stored)": [
+     58.19288389513109,
+     58.19288389513109
+    ],
+    "match": true
+   },
+   "class c minus class e": {
+    "difference (own, stored)": [
+     76.2822167720838,
+     76.2822167720838
+    ],
+    "interval (own)": [
+     69.18084176376423,
+     82.67805699479428
+    ],
+    "word (own, stored)": [
+     "repeat rates differ between the classes",
+     "repeat rates differ between the classes"
+    ],
+    "match": true
+   },
+   "class c minus classes a and b": {
+    "difference (own, stored)": [
+     5.229062276306365,
+     5.229062276306365
+    ],
+    "interval (own)": [
+     -7.519345133695336,
+     18.560647685647687
+    ],
+    "word (own, stored)": [
+     "no difference of 20 points or more between the classes",
+     "no difference of 20 points or more between the classes"
+    ],
+    "match": true
+   }
+  }
+ },
+ "verified": true
+}

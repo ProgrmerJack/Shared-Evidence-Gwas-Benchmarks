@@ -1,0 +1,170 @@
+{
+ "profile": [
+  {
+   "type": "BURDEN",
+   "genes": 797,
+   "rows": 3322,
+   "nearest": 0.567,
+   "inside": 0.474,
+   "coding": 0.344,
+   "link_QTL": 0.298
+  },
+  {
+   "type": "CODING_IND",
+   "genes": 806,
+   "rows": 2161,
+   "nearest": 0.491,
+   "inside": 0.382,
+   "coding": 0.277,
+   "link_QTL": 0.32
+  },
+  {
+   "type": "CODING_OWN",
+   "genes": 743,
+   "rows": 3607,
+   "nearest": 1.0,
+   "inside": 1.0,
+   "coding": 1.0,
+   "link_QTL": 0.322
+  },
+  {
+   "type": "CRISPRI",
+   "genes": 205,
+   "rows": 855,
+   "nearest": 0.615,
+   "inside": 0.366,
+   "coding": 0.176,
+   "link_QTL": 0.524
+  },
+  {
+   "type": "EQTL",
+   "genes": 4060,
+   "rows": 18498,
+   "nearest": 0.675,
+   "inside": 0.479,
+   "coding": 0.117,
+   "link_QTL": 1.0
+  },
+  {
+   "type": "METAB",
+   "genes": 121,
+   "rows": 180,
+   "nearest": 0.736,
+   "inside": 0.636,
+   "coding": 0.289,
+   "link_QTL": 0.571
+  },
+  {
+   "type": "PLACEBO",
+   "genes": 7994,
+   "rows": 17847,
+   "nearest": 0.71,
+   "inside": 0.532,
+   "coding": 0.139,
+   "link_QTL": 0.17
+  },
+  {
+   "type": "PQTL",
+   "genes": 715,
+   "rows": 4842,
+   "nearest": 0.608,
+   "inside": 0.445,
+   "coding": 0.33,
+   "link_QTL": 1.0
+  },
+  {
+   "type": "PROTEIN",
+   "genes": 560,
+   "rows": 569,
+   "nearest": 0.705,
+   "inside": 0.527,
+   "coding": 0.234,
+   "link_QTL": 0.779
+  },
+  {
+   "type": "SQTL",
+   "genes": 3585,
+   "rows": 14847,
+   "nearest": 0.659,
+   "inside": 0.518,
+   "coding": 0.158,
+   "link_QTL": 1.0
+  }
+ ],
+ "counts": {
+  "BURDEN": {
+   "genes": 797,
+   "rows": 3322,
+   "clusters": 526,
+   "effective": 319.0401808136615,
+   "m": 250,
+   "differs_SHARED": 35.137697264709374,
+   "differs_MATCHED": 33.983347416466785,
+   "differs_KIN": 10.077435135163668,
+   "differs_PLACEBO": 18.111727279758696,
+   "differs_PUBLISHED": 8.617866654145345
+  },
+  "CRISPRI": {
+   "genes": 205,
+   "rows": 855,
+   "clusters": 181,
+   "effective": 163.5214007782101,
+   "m": 250,
+   "differs_SHARED": 36.46902970206305,
+   "differs_MATCHED": 40.544210646069246,
+   "differs_KIN": 13.486108264095348,
+   "differs_PLACEBO": 22.238838218678367,
+   "differs_PUBLISHED": 13.294063049787677
+  },
+  "METAB": {
+   "genes": 121,
+   "rows": 180,
+   "clusters": 110,
+   "effective": 99.59863945578232,
+   "m": 250,
+   "differs_SHARED": 31.44214876033058,
+   "differs_MATCHED": 36.833333333333336,
+   "differs_KIN": 6.936639118457301,
+   "differs_PLACEBO": 13.437327823691458,
+   "differs_PUBLISHED": 8.557851239669422
+  },
+  "CODING_IND": {
+   "genes": 806,
+   "rows": 2161,
+   "clusters": 507,
+   "effective": 298.2718089990817,
+   "m": 250,
+   "differs_SHARED": 33.58797503601377,
+   "differs_MATCHED": 33.63173235214127,
+   "differs_KIN": 10.7477893976091,
+   "differs_PLACEBO": 19.315970332643523,
+   "differs_PUBLISHED": 9.10299545079618
+  },
+  "PROTEIN": {
+   "genes": 560,
+   "rows": 569,
+   "clusters": 445,
+   "effective": 357.9908675799087,
+   "m": 250,
+   "differs_SHARED": 22.77678571428571,
+   "differs_MATCHED": 25.316964285714285,
+   "differs_KIN": 7.973214285714285,
+   "differs_PLACEBO": 14.107142857142858,
+   "differs_PUBLISHED": 8.482142857142858
+  },
+  "PRIMARY": {
+   "genes": 1123,
+   "clusters": 668,
+   "effective": 372.1242254352316,
+   "differs_SHARED": 34.98254301771709,
+   "half_width_worst": 6.009492367702916
+  },
+  "ALL_LITTLE": {
+   "genes": 1929,
+   "clusters": 844,
+   "effective": 383.5729306257087,
+   "differs_SHARED": 34.399846390836395,
+   "half_width_worst": 5.869624889428874
+  }
+ }
+}

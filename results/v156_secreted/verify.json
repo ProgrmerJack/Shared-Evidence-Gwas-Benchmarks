@@ -1,0 +1,326 @@
+{
+ "rows": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "error rate, %": {
+    "rows (own, stored)": [
+     [
+      611,
+      955
+     ],
+     [
+      611,
+      955
+     ]
+    ],
+    "secreted (own, stored)": [
+     47.01368523949169,
+     47.01368523949169
+    ],
+    "not secreted (own, stored)": [
+     32.51154033041788,
+     32.51154033041788
+    ],
+    "difference interval (own, stored)": [
+     [
+      -20.63998663659861,
+      -8.470350608502967
+     ],
+     [
+      -20.185606083569425,
+      -8.90950819386627
+     ]
+    ],
+    "word (own, stored)": [
+     "the strata differ",
+     "the strata differ"
+    ],
+    "match": true
+   },
+   "repeat rate where GTEx is wrong and the others name one gene, %": {
+    "rows (own, stored)": [
+     [
+      98,
+      130
+     ],
+     [
+      98,
+      130
+     ]
+    ],
+    "secreted (own, stored)": [
+     74.88584474885845,
+     74.88584474885845
+    ],
+    "not secreted (own, stored)": [
+     69.29429429429429,
+     69.29429429429429
+    ],
+    "difference interval (own, stored)": [
+     [
+      -18.611160318295283,
+      7.051273012014609
+     ],
+     [
+      -18.58475652722148,
+      7.522478070175424
+     ]
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   },
+   "cS2G overstatement, points": {
+    "rows (own, stored)": [
+     [
+      611,
+      955
+     ],
+     [
+      611,
+      955
+     ]
+    ],
+    "secreted (own, stored)": [
+     6.055718475073314,
+     6.055718475073314
+    ],
+    "not secreted (own, stored)": [
+     1.5164399092970522,
+     1.5164399092970522
+    ],
+    "difference interval (own, stored)": [
+     [
+      -8.253556315069133,
+      -0.8745398164842049
+     ],
+     [
+      -8.229972365818966,
+      -0.9205718397846092
+     ]
+    ],
+    "word (own, stored)": [
+     "the strata differ",
+     "the strata differ"
+    ],
+    "match": true
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "error rate, %": {
+    "rows (own, stored)": [
+     [
+      963,
+      1256
+     ],
+     [
+      963,
+      1256
+     ]
+    ],
+    "secreted (own, stored)": [
+     39.36871440688235,
+     39.36871440688234
+    ],
+    "not secreted (own, stored)": [
+     28.885576377058488,
+     28.885576377058495
+    ],
+    "difference interval (own, stored)": [
+     [
+      -16.624003088464207,
+      -4.1148283773598155
+     ],
+     [
+      -16.72504920094969,
+      -4.123068928312748
+     ]
+    ],
+    "word (own, stored)": [
+     "the strata differ",
+     "the strata differ"
+    ],
+    "match": true
+   },
+   "repeat rate where GTEx is wrong and the others name one gene, %": {
+    "rows (own, stored)": [
+     [
+      97,
+      122
+     ],
+     [
+      97,
+      122
+     ]
+    ],
+    "secreted (own, stored)": [
+     64.35185185185185,
+     64.35185185185185
+    ],
+    "not secreted (own, stored)": [
+     62.04710144927536,
+     62.04710144927536
+    ],
+    "difference interval (own, stored)": [
+     [
+      -16.672812052219413,
+      11.664860516256772
+     ],
+     [
+      -15.313311176900028,
+      10.908523485198298
+     ]
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   },
+   "cS2G overstatement, points": {
+    "rows (own, stored)": [
+     [
+      963,
+      1256
+     ],
+     [
+      963,
+      1256
+     ]
+    ],
+    "secreted (own, stored)": [
+     5.604628619895796,
+     5.604628619895796
+    ],
+    "not secreted (own, stored)": [
+     2.0461858792352827,
+     2.0461858792352827
+    ],
+    "difference interval (own, stored)": [
+     [
+      -7.58526576001304,
+      0.366312316096455
+     ],
+     [
+      -7.596908712566295,
+      0.25910594208793575
+     ]
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   }
+  },
+  "pooled": {
+   "error rate, %": {
+    "rows (own, stored)": [
+     [
+      1574,
+      2211
+     ],
+     [
+      1574,
+      2211
+     ]
+    ],
+    "secreted (own, stored)": [
+     42.920397041650446,
+     42.920397041650446
+    ],
+    "not secreted (own, stored)": [
+     30.70010131712259,
+     30.70010131712259
+    ],
+    "difference interval (own, stored)": [
+     [
+      -16.98854483582524,
+      -7.22784083463772
+     ],
+     [
+      -17.0701238445402,
+      -7.293534525217537
+     ]
+    ],
+    "word (own, stored)": [
+     "the strata differ",
+     "the strata differ"
+    ],
+    "match": true
+   },
+   "repeat rate where GTEx is wrong and the others name one gene, %": {
+    "rows (own, stored)": [
+     [
+      195,
+      252
+     ],
+     [
+      195,
+      252
+     ]
+    ],
+    "secreted (own, stored)": [
+     69.65517241379311,
+     69.65517241379311
+    ],
+    "not secreted (own, stored)": [
+     66.00985221674877,
+     66.00985221674877
+    ],
+    "difference interval (own, stored)": [
+     [
+      -13.751109031743571,
+      6.721819036942375
+     ],
+     [
+      -13.892809564928285,
+      6.5203075063918154
+     ]
+    ],
+    "word (own, stored)": [
+     "undecided",
+     "undecided"
+    ],
+    "match": true
+   },
+   "cS2G overstatement, points": {
+    "rows (own, stored)": [
+     [
+      1574,
+      2211
+     ],
+     [
+      1574,
+      2211
+     ]
+    ],
+    "secreted (own, stored)": [
+     5.814194887764369,
+     5.81419488776437
+    ],
+    "not secreted (own, stored)": [
+     1.7810874704491726,
+     1.7810874704491726
+    ],
+    "difference interval (own, stored)": [
+     [
+      -6.697640068180784,
+      -1.3100956226411506
+     ],
+     [
+      -6.700108060488781,
+      -1.388130226139203
+     ]
+    ],
+    "word (own, stored)": [
+     "the strata differ",
+     "the strata differ"
+    ],
+    "match": true
+   }
+  }
+ },
+ "verified": true
+}

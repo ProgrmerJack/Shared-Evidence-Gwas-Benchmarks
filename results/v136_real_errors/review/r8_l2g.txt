@@ -1,0 +1,17 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected .venv, got results/v136_real_errors/review/../../../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected .venv, got results/v136_real_errors/review/../../../.venv
+training rows 100423 without chromosome 0 features 27
+L2G eQTL all new                    wrong  677 A +3.0 [1.8, 4.4] B -1.9 [-2.9, -1.0] | single 1878 reported +2.4 [1.7, 3.2] true +0.5 [-0.2, 1.1] | all 8368 true +0.5 [0.1, 0.9]
+L2G eQTL strongest                  wrong  121 A +5.1 [2.0, 8.8] B -3.8 [-6.9, -1.3] | single 520 reported +2.6 [1.4, 4.0] true +0.5 [-0.5, 1.7] | all 1694 true +0.3 [-0.2, 0.9]
+L2G eQTL nearest right              wrong  232 A +3.1 [1.5, 5.1] B -3.0 [-4.9, -1.4] | single 1244 reported +1.5 [0.9, 2.1] true +0.0 [-0.6, 0.6] | all 4813 true -0.1 [-0.6, 0.3]
+L2G eQTL nearest WRONG              wrong  445 A +2.7 [1.4, 4.3] B -1.1 [-2.0, -0.4] | single 634 reported +4.1 [2.7, 5.7] true +1.3 [0.1, 2.5] | all 3555 true +1.1 [0.5, 1.7]
+L2G eQTL nearest wrong, strongest   wrong   62 A +4.5 [0.7, 9.3] B -1.9 [-4.6, 0.0] | single 108 reported +7.6 [3.3, 12.7] true +3.9 [0.5, 7.9] | all 478 true +2.1 [0.7, 3.5]
+L2G eQTL UKB-PPP                    wrong  605 A +3.1 [1.7, 4.5] B -1.8 [-2.9, -0.9] | single 1568 reported +2.4 [1.7, 3.2] true +0.4 [-0.3, 1.0] | all 7457 true +0.3 [-0.1, 0.7]
+L2G eQTL Sun 2018                   wrong   72 A +2.4 [0.3, 5.7] B -2.4 [-6.0, 0.3] | single 310 reported +1.7 [0.4, 3.3] true +0.3 [-1.1, 2.0] | all 911 true +1.0 [0.2, 2.0]
+L2G sQTL all new                    wrong  632 A +5.8 [4.1, 7.7] B -2.6 [-3.9, -1.4] | single 1535 reported +3.5 [2.5, 4.5] true +0.1 [-0.7, 0.8] | all 8368 true -0.1 [-0.4, 0.3]
+L2G sQTL strongest                  wrong  144 A +6.0 [2.6, 10.0] B -2.5 [-4.9, -0.6] | single 452 reported +3.0 [1.5, 4.6] true +0.3 [-0.8, 1.4] | all 1694 true -0.3 [-0.9, 0.2]
+L2G sQTL nearest right              wrong  218 A +5.7 [2.8, 9.0] B -4.7 [-7.7, -2.0] | single 997 reported +1.9 [1.0, 2.9] true -0.5 [-1.4, 0.4] | all 4813 true -0.3 [-0.7, 0.1]
+L2G sQTL nearest WRONG              wrong  414 A +6.1 [3.8, 8.7] B -1.9 [-3.3, -0.7] | single 538 reported +7.1 [5.1, 9.4] true +1.0 [-0.7, 2.7] | all 3555 true +0.1 [-0.6, 0.7]
+L2G sQTL nearest wrong, strongest   wrong   82 A +6.8 [2.3, 12.8] B -1.5 [-3.5, 0.0] | single 114 reported +8.2 [3.5, 13.4] true +2.3 [-0.7, 5.5] | all 478 true -0.4 [-1.7, 1.0]
+L2G sQTL UKB-PPP                    wrong  560 A +5.9 [4.1, 7.8] B -2.5 [-3.8, -1.3] | single 1279 reported +3.6 [2.6, 4.9] true +0.2 [-0.6, 1.1] | all 7457 true +0.0 [-0.3, 0.4]
+L2G sQTL Sun 2018                   wrong   72 A +3.8 [-1.6, 9.3] B -2.4 [-7.6, 2.6] | single 256 reported +2.0 [0.7, 3.5] true -0.5 [-2.1, 0.9] | all 911 true -0.4 [-1.3, 0.5]

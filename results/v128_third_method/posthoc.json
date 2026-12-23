@@ -1,0 +1,249 @@
+{
+ "authors_training_loci_heldout": {
+  "loci": 1181,
+  "FLAMES_XGB_top1_pct": 26.658199266158622,
+  "nearest_gene_top1_pct": 25.54130881819281
+ },
+ "inputs": {
+  "VEP_max": {
+   "authors_pct_nonzero": 13.916306999437042,
+   "ours_pct_nonzero": 7.042593710808677,
+   "authors_median_nonzero": 0.006165215,
+   "ours_median_nonzero": 0.015509485122563199
+  },
+  "CADD_sum": {
+   "authors_pct_nonzero": 10.835053480953274,
+   "ours_pct_nonzero": 4.5250592224441455,
+   "authors_median_nonzero": 0.3022024349,
+   "ours_median_nonzero": 1.7777347335873543
+  },
+  "CLPP_GTEX_tissue_weighted_eQTL_sum": {
+   "authors_pct_nonzero": 19.18183524113342,
+   "ours_pct_nonzero": 13.62720052022853,
+   "authors_median_nonzero": 0.0007288967503153,
+   "ours_median_nonzero": 0.008554037459243017
+  },
+  "RoadmapEpi_sum": {
+   "authors_pct_nonzero": 9.311315443798087,
+   "ours_pct_nonzero": 6.067165219006921,
+   "authors_median_nonzero": 0.16475092325,
+   "ours_median_nonzero": 0.5431723512001356
+  },
+  "HACER_PRO-seq_GRO-seq_sum": {
+   "authors_pct_nonzero": 7.401013323325202,
+   "ours_pct_nonzero": 3.6202331738585163,
+   "authors_median_nonzero": 0.10386132,
+   "ours_median_nonzero": 0.35160294349582477
+  },
+  "Promoter_sum": {
+   "authors_pct_nonzero": 3.8206042409457686,
+   "ours_pct_nonzero": 2.731199777044916,
+   "authors_median_nonzero": 0.02711005,
+   "ours_median_nonzero": 0.10276470927586882
+  },
+  "F5_ep_sum": {
+   "authors_pct_nonzero": 0.7956464627509852,
+   "ours_pct_nonzero": 0.9243346184216638,
+   "authors_median_nonzero": 0.02353045551143585,
+   "ours_median_nonzero": 0.05234130017753661
+  },
+  "Jung_HiC_sum": {
+   "authors_pct_nonzero": 30.290861324826423,
+   "ours_pct_nonzero": 20.23874773561243,
+   "authors_median_nonzero": 0.61033904695409,
+   "ours_median_nonzero": 0.9939633735616916
+  },
+  "GeneHancer_sum": {
+   "authors_pct_nonzero": 21.66635391255395,
+   "ours_pct_nonzero": 17.857773236100144,
+   "authors_median_nonzero": 0.0074880724189206,
+   "ours_median_nonzero": 0.014796189982638324
+  },
+  "EpiMap_sum": {
+   "authors_pct_nonzero": 23.069994370425974,
+   "ours_pct_nonzero": 18.941892331274097,
+   "authors_median_nonzero": 0.0337474611243,
+   "ours_median_nonzero": 0.06789380518299648
+  },
+  "mean_CLPP_eQTL_eQTLCatalog_max": {
+   "authors_pct_nonzero": 5.790955151060237,
+   "ours_pct_nonzero": 5.160481211389289,
+   "authors_median_nonzero": 0.0012370333567768,
+   "ours_median_nonzero": 0.0037883065594117534
+  },
+  "ABC_CRISPR_sum": {
+   "authors_pct_nonzero": 4.991555638956653,
+   "ours_pct_nonzero": 4.355984950531841,
+   "authors_median_nonzero": 0.00102669427499995,
+   "ours_median_nonzero": 0.002844259575978908
+  },
+  "ABC_EP_sum": {
+   "authors_pct_nonzero": 22.55582660911991,
+   "ours_pct_nonzero": 20.376236703980677,
+   "authors_median_nonzero": 0.00371993592648995,
+   "ours_median_nonzero": 0.00763531209349253
+  },
+  "max_CLPP_rQTL_eQTLCatalog_max": {
+   "authors_pct_nonzero": 9.348845937324075,
+   "ours_pct_nonzero": 7.826652422314089,
+   "authors_median_nonzero": 0.0032623433457838,
+   "ours_median_nonzero": 0.007957327695021705
+  },
+  "Javierre_HiC_sum": {
+   "authors_pct_nonzero": 25.408144117095137,
+   "ours_pct_nonzero": 17.109944725718798,
+   "authors_median_nonzero": 8.606644465040866,
+   "ours_median_nonzero": 20.82512218614068
+  },
+  "HACER_CAGE_max": {
+   "authors_pct_nonzero": 2.195533871270407,
+   "ours_pct_nonzero": 2.059547586975707,
+   "authors_median_nonzero": 0.0118436882666062,
+   "ours_median_nonzero": 0.03253653145261133
+  },
+  "CLPP_eQTLgen_sum": {
+   "authors_pct_nonzero": 3.584162131732032,
+   "ours_pct_nonzero": 3.1288030098936317,
+   "authors_median_nonzero": 0.0025703811946799,
+   "ours_median_nonzero": 0.011019921930015397
+  },
+  "cicero_sum": {
+   "authors_pct_nonzero": 3.0099455807843873,
+   "ours_pct_nonzero": 2.0725533001997305,
+   "authors_median_nonzero": 0.0124864608142314,
+   "ours_median_nonzero": 0.03534325591248509
+  },
+  "MAGMA_Z": {
+   "authors_pct_nonzero": 50.823794332895474,
+   "ours_pct_nonzero": 93.76097357053277,
+   "authors_median_nonzero": 2.2097499999999997,
+   "ours_median_nonzero": 2.3687
+  },
+  "weighted_distance": {
+   "authors_pct_nonzero": 96.265715894164,
+   "ours_pct_nonzero": 96.09549909424497,
+   "authors_median_nonzero": 313639.70483498275,
+   "ours_median_nonzero": 342346.013913136
+  }
+ },
+ "shap": {
+  "authors": {
+   "mean_abs_by_family": {
+    "EQTL_GTEX": 0.10933684620417816,
+    "EQTL_CATALOGUE": 0.0025369306079210167,
+    "RQTL_CATALOGUE": 0.016073513859106228,
+    "EQTLGEN": 0.001357241398092408,
+    "CODING": 0.021535571676750697,
+    "REGULATORY": 0.32940754962601043,
+    "MAGMA": 0.22258676902871097,
+    "DISTANCE": 0.2737960204798054
+   },
+   "GTEx evidence = top of its locus": {
+    "genes": 1177,
+    "mean_push_of_family": 0.6035791805414396,
+    "pct_pushed_up": 100.0
+   },
+   "GTEx evidence > 0.05": {
+    "genes": 337,
+    "mean_push_of_family": 0.35993259741153666,
+    "pct_pushed_up": 98.51632047477746
+   },
+   "coding: VEP_max >= 0.3": {
+    "genes": 63,
+    "mean_push_of_family": 0.6146812306510078,
+    "pct_pushed_up": 100.0
+   }
+  },
+  "ours": {
+   "mean_abs_by_family": {
+    "EQTL_GTEX": 0.10377536315308475,
+    "EQTL_CATALOGUE": 0.0029154438951614963,
+    "RQTL_CATALOGUE": 0.013766972064769569,
+    "EQTLGEN": 0.0019090795144138838,
+    "CODING": 0.020305460202356268,
+    "REGULATORY": 0.3373811898502884,
+    "MAGMA": 0.1927221061643757,
+    "DISTANCE": 0.28921334190204645
+   },
+   "GTEx evidence = top of its locus": {
+    "genes": 4597,
+    "mean_push_of_family": 0.4973549704933091,
+    "pct_pushed_up": 99.67370023928649
+   },
+   "GTEx evidence > 0.05": {
+    "genes": 3459,
+    "mean_push_of_family": 0.3379438384808977,
+    "pct_pushed_up": 96.12604799074877
+   },
+   "coding: VEP_max >= 0.3": {
+    "genes": 492,
+    "mean_push_of_family": 0.5829870968042472,
+    "pct_pushed_up": 100.0
+   }
+  }
+ },
+ "loss_labelled gene has FLAMES GTEx evidence": {
+  "rows": 1796,
+  "est": 1.5033407572383073,
+  "ci95": [
+   0.0,
+   3.003012875780459
+  ]
+ },
+ "loss_labelled gene has none": {
+  "rows": 420,
+  "est": -4.285714285714286,
+  "ci95": [
+   -6.572849797195874,
+   -2.205747519056522
+  ]
+ },
+ "same_rows": {
+  "rows": {
+   "eqtl_gtex": 2096,
+   "coding_ind": 395,
+   "coding_own": 392,
+   "burden": 282,
+   "crispri": 31
+  },
+  "cS2G": {
+   "loss_on_gtex_labels": {
+    "est": 7.538167938931298,
+    "ci95": [
+     5.689376571064464,
+     9.370789013374498
+    ]
+   },
+   "excess": {
+    "est": 7.09356463302504,
+    "ci95": [
+     5.081276956448485,
+     9.134833717452475
+    ]
+   }
+  },
+  "FLAMES": {
+   "loss_on_gtex_labels": {
+    "est": 0.5248091603053435,
+    "ci95": [
+     -0.8131648545401117,
+     1.88408295852074
+    ]
+   },
+   "excess": {
+    "est": 1.3945519124490757,
+    "ci95": [
+     -0.6541422977206023,
+     3.733403524854521
+    ]
+   }
+  },
+  "excess_cS2G_minus_FLAMES": {
+   "est": 5.699012720575965,
+   "ci95": [
+    2.6707252566441992,
+    8.501557257430647
+   ]
+  }
+ }
+}

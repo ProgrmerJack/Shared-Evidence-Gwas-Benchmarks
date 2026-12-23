@@ -1,0 +1,72 @@
+{
+ "top-1 accuracy": {
+  "all": {
+   "loci": 518,
+   "genes": 115,
+   "blocks": 101,
+   "earlier estimate": 3.13,
+   "earlier half-width": 2.44,
+   "earlier genes": 319,
+   "expected half-width": 4.07,
+   "earlier estimate / expected half-width": 0.77,
+   "half of it / expected half-width": 0.38
+  },
+  "labelled gene did not carry F63": {
+   "loci": 83,
+   "genes": 53,
+   "blocks": 51,
+   "earlier estimate": 3.13,
+   "earlier half-width": 2.44,
+   "earlier genes": 319,
+   "expected half-width": 6.0,
+   "earlier estimate / expected half-width": 0.52,
+   "half of it / expected half-width": 0.26
+  },
+  "without a pQTL call": {
+   "loci": 365,
+   "genes": 87,
+   "blocks": 80,
+   "earlier estimate": 1.8,
+   "earlier half-width": 2.17,
+   "earlier genes": 274,
+   "expected half-width": 3.85,
+   "earlier estimate / expected half-width": 0.47,
+   "half of it / expected half-width": 0.23
+  }
+ },
+ "reciprocal rank x 100": {
+  "all": {
+   "loci": 518,
+   "genes": 115,
+   "blocks": 101,
+   "earlier estimate": 4.44,
+   "earlier half-width": 1.85,
+   "earlier genes": 319,
+   "expected half-width": 3.08,
+   "earlier estimate / expected half-width": 1.44,
+   "half of it / expected half-width": 0.72
+  },
+  "labelled gene did not carry F63": {
+   "loci": 83,
+   "genes": 53,
+   "blocks": 51,
+   "earlier estimate": 4.44,
+   "earlier half-width": 1.85,
+   "earlier genes": 319,
+   "expected half-width": 4.53,
+   "earlier estimate / expected half-width": 0.98,
+   "half of it / expected half-width": 0.49
+  },
+  "without a pQTL call": {
+   "loci": 365,
+   "genes": 87,
+   "blocks": 80,
+   "earlier estimate": 3.98,
+   "earlier half-width": 1.57,
+   "earlier genes": 274,
+   "expected half-width": 2.79,
+   "earlier estimate / expected half-width": 1.43,
+   "half of it / expected half-width": 0.71
+  }
+ }
+}

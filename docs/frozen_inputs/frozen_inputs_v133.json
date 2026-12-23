@@ -1,0 +1,12 @@
+{
+ "registration": "analysis notes, Amendment 40, stage 1",
+ "sha256": {
+  "results/v133_flames_mechanism/stage1_picks_tiebroken.npz": "a3bc583a8ad56a218bbc44e24d0db16203bd12c046bf70bd392ed1d2d7b0981a",
+  "results/v133_flames_mechanism/stage1_counts.json": "499be512f4be2f5a43001342f220539c82f1cb171ad672c49ade33aa777f0d49",
+  "results/v133_flames_mechanism/ties.json": "8bed6de34e16deaa468485675aa67ebceb7c2c6dc7fb03a32c59556597e36270",
+  "results/v131_false_evidence/master.parquet": "c1187d5d5e23402086ff1b249073093c9b46c9b3902401c05ea749727456516c",
+  "results/v131_false_evidence/labels.parquet": "c0cf16356919a735d449303d9cb3ff39b364b45dab12bcb7597f17491f2dea24",
+  "results/v128_third_method/genes.parquet": "0554bebe326e2ec70ae920e8769511815d3181666fab84dfb9445cdf2cc933f0",
+  "results/v122_second_method/links.parquet": "ee81fe93221d7125df1a9063048084b8a9448c5c7f880115840b0e1744343a58"
+ }
+}

@@ -1,0 +1,129 @@
+list	number	key	identifier	title_of_record
+main.tex	1	mountjoy2021	10.1038/s41588-021-00945-5	An open approach to systematically prioritize causal variants and genes at all published human GWAS trait-associated loci.
+main.tex	2	gazal2022	10.1038/s41588-022-01087-y	Combining SNP-to-gene linking strategies to identify disease genes and assess disease omnigenicity.
+main.tex	3	weeks2023	10.1038/s41588-023-01443-6	Leveraging polygenic enrichments of gene features to predict genes underlying complex traits and diseases.
+main.tex	4	schipper2025	10.1038/s41588-025-02084-7	Prioritizing effector genes at trait-associated loci using multimodal evidence.
+main.tex	5	caldera2026	10.1371/journal.pgen.1012079	Simplifying causal gene identification in GWAS loci.
+main.tex	6	minikel2024	10.1038/s41586-024-07316-0	Refining the impact of genetic evidence on clinical success.
+main.tex	7	kohleickpietzner2026	10.64898/2026.11.25.26368975	Human genetic support improves the odds of drug success but poorly predicts it
+main.tex	8	grimm2015	10.1002/humu.22768	The evaluation of tools used to predict the impact of missense variants is hindered by two types of circularity.
+main.tex	9	wang2024	10.1038/s42003-024-06482-1	Imperfect gold standard gene sets yield inaccurate evaluation of causal gene identification methods.
+main.tex	10	kohleick2026	10.64898/2026.11.17.766419	Domain-informed effector gene assignment exposes training-data dependence of drug target prioritisation from GWAS
+main.tex	11	costanzo2025	10.1038/s41588-025-02210-5	Realizing the promise of genome-wide association studies for effector gene prediction.
+main.tex	12	fu2024	10.1016/j.ebiom.2024.105285	Exploring antidiabetic drug targets as potential disease-modifying agents in osteoarthritis.
+main.tex	13	zhang2025	10.1097/MD.0000000000045643	Identifying potential drug targets for cerebral amyloid angiopathy: A Mendelian randomization study based on the druggable genes.
+main.tex	14	nishiyama2026	10.1038/s41467-026-69364-6	eQTL in diseased colon tissue identifies potential target genes associated with IBD.
+main.tex	15	rosen2026	10.1016/j.ajhg.2026.02.009	Higher eQTL power reveals signals that boost GWAS colocalization.
+main.tex	16	tambets2024	10.1016/j.xhgg.2024.100348	Extensive co-regulation of neighboring genes complicates the use of eQTLs in target gene prioritization.
+main.tex	17	stacey2019	10.1093/nar/gky837	ProGeM: a framework for the prioritization of candidate causal genes at molecular quantitative trait loci.
+main.tex	18	wainberg2019	10.1038/s41588-019-0385-z	Opportunities and challenges for transcriptome-wide association studies.
+main.tex	19	gerlach2026	10.1038/s41588-026-02796-4	High false sign rates in transcriptome-wide association studies.
+main.tex	20	zdrazil2024	10.1093/nar/gkad1004	The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods.
+main.tex	21	gtex2020	10.1126/science.aaz1776	The GTEx Consortium atlas of genetic regulatory effects across human tissues.
+main.tex	22	sun2023	10.1038/s41586-023-06592-6	Plasma proteomic associations with genetics and health in the UK Biobank.
+main.tex	23	sun2018	10.1038/s41586-018-0175-2	Genomic atlas of the human plasma proteome.
+main.tex	24	zhang2022	10.1038/s41588-022-01051-w	Plasma proteome analyses in individuals of European and African ancestry identify cis-pQTLs and models for proteome-wide association studies.
+main.tex	25	krueger2026	10.64898/2026.06.29.26356716	Multi-ancestry modeling improves fine-mapping resolution, protein prediction, and discovery for proteome-wide association studies
+main.tex	26	koprulu2023	10.1038/s42255-023-00753-7	Proteogenomic links to human metabolic diseases.
+main.tex	27	kerimov2021	10.1038/s41588-021-00924-w	A compendium of uniformly processed human gene expression and splicing quantitative trait loci.
+main.tex	28	reales2026	10.1371/journal.pgen.1012141	Design and interpretation of eQTL-GWAS colocalisation studies: Lessons from a large-scale evaluation.
+main.tex	29	mostafavi2023	10.1038/s41588-023-01529-1	Systematic differences in discovery of genetic effects on gene expression and complex traits.
+main.tex	30	connally2022	10.7554/eLife.74970	The missing link between genetic association and regulatory function.
+main.tex	31	yazar2022	10.1126/science.abf3041	Single-cell eQTL mapping identifies cell type-specific genetic control of autoimmune disease.
+main.tex	32	uhlen2019	10.1126/scisignal.aaz0274	The human secretome.
+main.tex	33	kurki2023	10.1038/s41586-022-05473-8	FinnGen provides genetic insights from a well-phenotyped isolated population.
+main.tex	34	zuber2022	10.1016/j.ajhg.2022.04.001	Combining evidence from Mendelian randomization and colocalization: Review and comparison of approaches.
+main.tex	35	storm2021	10.1038/s41467-021-26280-1	Finding genetically-supported drug targets for Parkinson's disease using Mendelian randomization of the druggable genome.
+main.tex	36	vosa2021	10.1038/s41588-021-00913-z	Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression.
+main.tex	37	zhu2016	10.1038/ng.3538	Integration of summary data from GWAS and eQTL studies predicts complex trait gene targets.
+main.tex	38	wu2018	10.1038/s41467-018-03371-0	Integrative analysis of omics summary data reveals putative mechanisms underlying complex traits.
+main.tex	39	finan2017	10.1126/scitranslmed.aag1166	The druggable genome and support for target identification and validation in drug development.
+main.tex	40	mancuso2019	10.1038/s41588-019-0367-1	Probabilistic fine-mapping of transcriptome-wide association studies.
+main.tex	41	otmodel	web page	-
+main.tex	42	endobd2026	10.1186/s13048-026-01970-w	Deciphering the shared genetic architecture between female reproductive disorders and psychiatric disorders.
+main.tex	43	liu2022	10.1007/s00125-022-05746-x	A genome-wide cross-trait analysis identifies shared loci and causal relationships of type 2 diabetes and glycaemic traits with polycystic ovary syndrome.
+main.tex	44	xu2022	10.3389/fgene.2022.905716	Identifying novel genetic loci associated with polycystic ovary syndrome based on its shared genetic architecture with type 2 diabetes.
+main.tex	45	reprod2026	10.1038/s42003-026-10426-2	Cross trait analysis reveals shared genetic architecture of eight common female reproductive disorders.
+main.tex	46	omega2022	10.3390/ijms232214380	Mendelian Randomization Indicates a Causal Role for Omega-3 Fatty Acids in Inflammatory Bowel Disease.
+main.tex	47	ruth2016	10.1093/humrep/dev318	Genetic evidence that lower circulating FSH levels lengthen menstrual cycle, increase age at menopause and impact female reproductive health.
+main.tex	48	zangertishler2024	10.1126/sciadv.adi8411	Risk scores, label bias, and everything but the kitchen sink.
+main.tex	49	otissue4787	web page	-
+main.tex	50	pegasus	web page	-
+main.tex	51	otrelease	web page	-
+main.tex	52	giambartolomei2014	10.1371/journal.pgen.1004383	Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.
+main.tex	53	wallace2021	10.1371/journal.pgen.1009440	A more accurate method for colocalisation analysis allowing for multiple causal variants.
+main.tex	54	backman2021	10.1038/s41586-021-04103-z	Exome sequencing and analysis of 454,787 UK Biobank participants.
+main.tex	55	karczewski2022	10.1016/j.xgen.2022.100168	Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.
+main.tex	56	gasperini2019	10.1016/j.cell.2018.11.029	A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens.
+main.tex	57	gschwind2026	10.1038/s41586-026-10781-4	An encyclopedia of human enhancer-gene regulatory interactions.
+main.tex	58	clingen	web page	-
+main.tex	59	dgidb2024	10.1093/nar/gkad1040	DGIdb 5.0: rebuilding the drug-gene interaction database for precision medicine and drug discovery platforms.
+main.tex	60	cerezo2025	10.1093/nar/gkae1070	The NHGRI-EBI GWAS Catalog: standards for reusability, sustainability and diversity.
+main.tex	61	deposit	web page	-
+supplementary.tex	1	hipsci2017	10.1038/nature22403	Common genetic variation drives molecular heterogeneity in human iPSCs.
+supplementary.tex	2	alasoo2018	10.1038/s41588-018-0046-7	Shared genetic effects on chromatin and gene expression indicate a role for enhancer priming in immune response.
+supplementary.tex	3	schwartzentruber2018	10.1038/s41588-017-0005-8	Molecular and functional variation in iPSC-derived sensory neurons.
+supplementary.tex	4	kasela2017	10.1371/journal.pgen.1006643	Pathogenic implications for autoimmune mechanisms derived by comparative eQTL analysis of CD4+ versus CD8+ T cells.
+supplementary.tex	5	lepik2017	10.1371/journal.pcbi.1005766	C-reactive protein upregulates the whole blood expression of CD59 - an integrative analysis.
+supplementary.tex	6	fairfax2012	10.1038/ng.2205	Genetics of gene expression in primary immune cells identifies cell type-specific master regulators and roles of HLA alleles.
+supplementary.tex	7	fairfax2014	10.1126/science.1246949	Innate immune activity conditions the effect of regulatory variants upon monocyte gene expression.
+supplementary.tex	8	naranbhai2015	10.1038/ncomms8545	Genomic modulators of gene expression in human neutrophils.
+supplementary.tex	9	gilchrist2022	10.1038/s41467-022-31626-4	Natural Killer cells demonstrate distinct eQTL and transcriptome-wide disease associations, highlighting their role in autoimmunity.
+supplementary.tex	10	blueprint2016	10.1016/j.cell.2016.10.026	Genetic Drivers of Epigenetic and Transcriptional Variation in Human Immune Cells.
+supplementary.tex	11	bossini2022	10.1016/j.xgen.2022.100117	Immune disease variants modulate gene expression in regulatory CD4&lt;sup&gt;+&lt;/sup&gt; T cells.
+supplementary.tex	12	brainseq2018	10.1038/s41593-018-0197-y	Developmental and genetic regulation of the human cortex transcriptome illuminate schizophrenia pathogenesis.
+supplementary.tex	13	commonmind2019	10.1038/s41597-019-0183-6	CommonMind Consortium provides transcriptomic and epigenomic data for Schizophrenia and Bipolar Disorder.
+supplementary.tex	14	aygun2021	10.1016/j.ajhg.2021.07.011	Brain-trait-associated variants impact cell-type-specific gene regulation during neurogenesis.
+supplementary.tex	15	walker2019	10.1016/j.cell.2019.09.021	Genetic Control of Expression and Splicing in Developing Human Brain Informs Disease Mechanisms.
+supplementary.tex	16	tambets2024	10.1016/j.xhgg.2024.100348	Extensive co-regulation of neighboring genes complicates the use of eQTLs in target gene prioritization.
+supplementary.tex	17	uhlen2019	10.1126/scisignal.aaz0274	The human secretome.
+supplementary.tex	18	verma2024	10.1126/science.adj1182	Diversity and scale: Genetic architecture of 2068 traits in the VA Million Veteran Program.
+supplementary.tex	19	schipper2025	10.1038/s41588-025-02084-7	Prioritizing effector genes at trait-associated loci using multimodal evidence.
+supplementary.tex	20	caldera2026	10.1371/journal.pgen.1012079	Simplifying causal gene identification in GWAS loci.
+supplementary.tex	21	zhang2025	10.1097/MD.0000000000045643	Identifying potential drug targets for cerebral amyloid angiopathy: A Mendelian randomization study based on the druggable genes.
+supplementary.tex	22	storm2021	10.1038/s41467-021-26280-1	Finding genetically-supported drug targets for Parkinson's disease using Mendelian randomization of the druggable genome.
+supplementary.tex	23	mancuso2019	10.1038/s41588-019-0367-1	Probabilistic fine-mapping of transcriptome-wide association studies.
+supplementary.tex	24	chen2023	PMC7614162	Genomic atlas of the plasma metabolome prioritizes metabolites implicated in human diseases.
+supplementary.tex	25	schlosser2023	PMC10260405	Genetic studies of paired metabolomes reveal enzymatic and transport processes at the interface of plasma and urine.
+supplementary.tex	26	wangmet2024	PMC12090064	Genetic architecture of cerebrospinal fluid and brain metabolite levels and the genetic colocalization of metabolites with human traits.
+supplementary.tex	27	karjalainen2024	PMC10990933	Genome-wide characterization of circulating metabolic biomarkers.
+supplementary.tex	28	aragam2022	10.1038/s41588-022-01233-6	Discovery and systematic characterization of risk variants and genes for coronary artery disease in over a million participants.
+supplementary.tex	29	mountjoy2021	10.1038/s41588-021-00945-5	An open approach to systematically prioritize causal variants and genes at all published human GWAS trait-associated loci.
+supplementary.tex	30	ot2026	10.64898/2026.04.28.721048	The Human Pleiotropic Map of GWAS Associations and Therapeutic Implications
+supplementary.tex	31	minikel2024	10.1038/s41586-024-07316-0	Refining the impact of genetic evidence on clinical success.
+supplementary.tex	32	kohleickpietzner2026	10.64898/2026.11.25.26368975	Human genetic support improves the odds of drug success but poorly predicts it
+supplementary.tex	33	ji2026	10.1038/s44386-026-00091-0	Benchmarking genome-wide association study causal gene prioritization for drug discovery.
+supplementary.tex	34	clingen	web page	-
+supplementary.tex	35	zdrazil2024	10.1093/nar/gkad1004	The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods.
+supplementary.tex	36	pashos2017	10.1016/j.stem.2017.03.017	Large, Diverse Population Cohorts of hiPSCs and Derived Hepatocyte-like Cells Reveal Functional Genetic Variation at Blood Lipid-Associated Loci.
+supplementary.tex	37	ruth2016	10.1093/humrep/dev318	Genetic evidence that lower circulating FSH levels lengthen menstrual cycle, increase age at menopause and impact female reproductive health.
+supplementary.tex	38	brfshb2023	10.31744/einstein_journal/2023ao0483	Implication of FSHB rs10835638 variant in endometriosis in Brazilian women.
+supplementary.tex	39	xu2022	10.3389/fgene.2022.905716	Identifying novel genetic loci associated with polycystic ovary syndrome based on its shared genetic architecture with type 2 diabetes.
+supplementary.tex	40	dorans2025	10.1038/s41588-025-02220-3	Linking regulatory variants to target genes by integrating single-cell multiome methods and genomic distance.
+supplementary.tex	41	pullin2025	PMC12140431	Variant-specific priors clarify colocalisation analysis.
+supplementary.tex	42	gerlach2026	10.1038/s41588-026-02796-4	High false sign rates in transcriptome-wide association studies.
+supplementary.tex	43	kurki2023	10.1038/s41586-022-05473-8	FinnGen provides genetic insights from a well-phenotyped isolated population.
+supplementary.tex	44	backman2021	10.1038/s41586-021-04103-z	Exome sequencing and analysis of 454,787 UK Biobank participants.
+supplementary.tex	45	karczewski2022	10.1016/j.xgen.2022.100168	Systematic single-variant and gene-based association testing of thousands of phenotypes in 394,841 UK Biobank exomes.
+supplementary.tex	46	exmet2025	10.1038/s41588-024-01965-7	Coupling metabolomics and exome sequencing reveals graded effects of rare damaging heterozygous variants on gene function and human traits.
+supplementary.tex	47	bomba2022	10.1016/j.ajhg.2022.04.009	Whole-exome sequencing identifies rare genetic variants associated with human plasma metabolites.
+supplementary.tex	48	gasperini2019	10.1016/j.cell.2018.11.029	A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens.
+supplementary.tex	49	gschwind2026	10.1038/s41586-026-10781-4	An encyclopedia of human enhancer-gene regulatory interactions.
+supplementary.tex	50	law2026	web page	-
+supplementary.tex	51	wangbreast2025	10.1186/s13059-025-03474-0	Enhancer regulatory networks globally connect non-coding breast cancer loci to cancer genes.
+supplementary.tex	52	ho2025	10.1038/s41588-025-02301-3	Genetic and epigenetic screens in primary human T cells link candidate causal autoimmune variants to T cell networks.
+supplementary.tex	53	astro2025	10.1038/s41593-025-02154-3	CRISPRi screening in cultured human astrocytes uncovers distal enhancers controlling genes dysregulated in Alzheimer's disease.
+supplementary.tex	54	conery2025	10.1186/s13059-025-03802-4	GWAS-informed data integration and non-coding CRISPRi screen illuminate genetic etiology of bone mineral density.
+supplementary.tex	55	igvf	web page	-
+supplementary.tex	56	rhea2022	10.1093/nar/gkab1016	Rhea, the reaction knowledgebase in 2022.
+supplementary.tex	57	uniprot2025	10.1093/nar/gkae1010	UniProt: the Universal Protein Knowledgebase in 2025.
+supplementary.tex	58	robinson2020	10.1126/scisignal.aaz1482	An atlas of human metabolism.
+supplementary.tex	59	otrelease	web page	-
+supplementary.tex	60	hpo2024	10.1093/nar/gkad1005	The Human Phenotype Ontology in 2024: phenotypes around the world.
+supplementary.tex	61	gazal2022	10.1038/s41588-022-01087-y	Combining SNP-to-gene linking strategies to identify disease genes and assess disease omnigenicity.
+supplementary.tex	62	kerimov2021	10.1038/s41588-021-00924-w	A compendium of uniformly processed human gene expression and splicing quantitative trait loci.
+supplementary.tex	63	giambartolomei2014	10.1371/journal.pgen.1004383	Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.
+supplementary.tex	64	finan2017	10.1126/scitranslmed.aag1166	The druggable genome and support for target identification and validation in drug development.
+supplementary.tex	65	dgidb2024	10.1093/nar/gkad1040	DGIdb 5.0: rebuilding the drug-gene interaction database for precision medicine and drug discovery platforms.
+supplementary.tex	66	otgenetics	web page	-
+supplementary.tex	67	weeks2023	10.1038/s41588-023-01443-6	Leveraging polygenic enrichments of gene features to predict genes underlying complex traits and diseases.

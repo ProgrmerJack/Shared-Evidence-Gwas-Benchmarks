@@ -1,0 +1,15 @@
+method	stratum	top1	n_loci	source
+Distance	all	0.327	294	individual
+FLAMES_XGB	all	0.286	294	individual
+PoPS	all	0.289	294	individual
+MAGMA	all	0.276	294	individual
+RankAgg	all	0.29	255	ensemble
+Conditional	all	0.329	255	ensemble
+LOSO_LogReg	all	0.327	294	ensemble
+LOSO_XGBoost	all	0.67	294	ensemble
+Random	all	0.296	255	reference
+Distance	trivial	1.0	96	individual
+LOSO_XGBoost	trivial	0.75	96	ensemble
+Distance	non_trivial	0.0	198	individual
+PoPS	non_trivial	0.298	198	ensemble
+LOSO_XGBoost	non_trivial	0.631	198	ensemble

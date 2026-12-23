@@ -1,0 +1,197 @@
+{
+ "columns_crc": [
+  "Enhancer",
+  "Gene ID",
+  "Gene name",
+  "P-value",
+  "FDR",
+  "log2 Fold-Change",
+  "Mean gene expression",
+  "n cells per gene",
+  "Mean cells per gRNA",
+  "n gRNA",
+  "n_nonzero_trt",
+  "n_nonzero_cntrl",
+  "Distance to TSS",
+  "Same TAD",
+  "Nearest gene",
+  "Transcription Factors",
+  "ABC Score",
+  "Micro-C",
+  "Intronic",
+  "chromHMM",
+  "Essential gene",
+  "Fitness score: CRC",
+  "Fitness score: pancancer"
+ ],
+ "columns_alda": [
+  "target",
+  "ensembl_ID",
+  "gene_symbol",
+  "pair_tgt",
+  "class",
+  "expected_gene",
+  "pval_fisher",
+  "FDR",
+  "logFC_summary",
+  "tier",
+  "n_gRNAs",
+  "n_down",
+  "n_up",
+  "direction",
+  "gRNAs",
+  "p_values",
+  "logFCs"
+ ],
+ "hits_without_gene_id": {
+  "BREAST": [
+   "AC007009.1",
+   "AC017002.1",
+   "AF042090.2",
+   "AL136419.6",
+   "CITF22-92A6.1",
+   "CMB9-22P13.1",
+   "CTD-3222D19.4",
+   "KB-1732A1.1",
+   "LA16c-431H6.7",
+   "RP1-278C19.3",
+   "RP1-34B20.4",
+   "RP11-12M9.3",
+   "RP11-138A9.1",
+   "RP11-139K1.2",
+   "RP11-139K1.2",
+   "RP11-15A1.3",
+   "RP11-254F7.2",
+   "RP11-257O5.2",
+   "RP11-271C24.3",
+   "RP11-315I20.1",
+   "RP11-326C3.12",
+   "RP11-326C3.12",
+   "RP11-365P13.4",
+   "RP11-379B8.1",
+   "RP11-382A18.1",
+   "RP11-386J22.3",
+   "RP11-397E7.3",
+   "RP11-423H2.1",
+   "RP11-426L16.8",
+   "RP11-44N21.1",
+   "RP11-454H13.5",
+   "RP11-793H13.11",
+   "RP11-796E2.4",
+   "RP11-865A20.1",
+   "RP13-870H17.3",
+   "RP5-967N21.11",
+   "RP6-109B7.5",
+   "XXbac-BPG170G13.33",
+   "XXbac-BPG24O18.1"
+  ]
+ },
+ "rows_without_region": 23,
+ "per_dataset": {
+  "ASTRO_NHA": {
+   "elements_tested": 957,
+   "links": 133,
+   "links_protein_coding": 124,
+   "links_distal_protein_coding": 120,
+   "genes": 90
+  },
+  "BMD_hFOB": {
+   "elements_tested": 91,
+   "links": 22,
+   "links_protein_coding": 22,
+   "links_distal_protein_coding": 19,
+   "genes": 22
+  },
+  "BREAST": {
+   "elements_tested": 3506,
+   "links": 301,
+   "links_protein_coding": 248,
+   "links_distal_protein_coding": 149,
+   "genes": 220
+  },
+  "CAD_SMC_9p21": {
+   "elements_tested": 13,
+   "links": 4,
+   "links_protein_coding": 4,
+   "links_distal_protein_coding": 4,
+   "genes": 4
+  },
+  "CAD_SMC_TAP": {
+   "elements_tested": 323,
+   "links": 50,
+   "links_protein_coding": 48,
+   "links_distal_protein_coding": 48,
+   "genes": 39
+  },
+  "CRC_HCT116_TAP": {
+   "elements_tested": 30,
+   "links": 9,
+   "links_protein_coding": 9,
+   "links_distal_protein_coding": 9,
+   "genes": 6
+  },
+  "CRC_HT29": {
+   "elements_tested": 231,
+   "links": 238,
+   "links_protein_coding": 224,
+   "links_distal_protein_coding": 224,
+   "genes": 211
+  },
+  "EC_TAP": {
+   "elements_tested": 13,
+   "links": 74,
+   "links_protein_coding": 74,
+   "links_distal_protein_coding": 74,
+   "genes": 19
+  },
+  "HFF1_stiffness": {
+   "elements_tested": 94,
+   "links": 43,
+   "links_protein_coding": 42,
+   "links_distal_protein_coding": 25,
+   "genes": 36
+  },
+  "K562_essential_DHS": {
+   "elements_tested": 354,
+   "links": 64,
+   "links_protein_coding": 64,
+   "links_distal_protein_coding": 60,
+   "genes": 58
+  },
+  "K562_random_TAP": {
+   "elements_tested": 920,
+   "links": 58,
+   "links_protein_coding": 58,
+   "links_distal_protein_coding": 46,
+   "genes": 45
+  },
+  "MHC": {
+   "elements_tested": 581,
+   "links": 668,
+   "links_protein_coding": 650,
+   "links_distal_protein_coding": 478,
+   "genes": 76
+  },
+  "TCELL_crisprQTL": {
+   "elements_tested": 45,
+   "links": 57,
+   "links_protein_coding": 53,
+   "links_distal_protein_coding": 53,
+   "genes": 49
+  },
+  "TCELL_emVar": {
+   "elements_tested": 51,
+   "links": 13,
+   "links_protein_coding": 13,
+   "links_distal_protein_coding": 9,
+   "genes": 12
+  },
+  "WTC11_random_TAP": {
+   "elements_tested": 986,
+   "links": 114,
+   "links_protein_coding": 114,
+   "links_distal_protein_coding": 106,
+   "genes": 51
+  }
+ }
+}

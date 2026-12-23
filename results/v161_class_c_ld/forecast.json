@@ -1,0 +1,10 @@
+{
+ "written": "2026-12-19, after v161_01_counts.py (variants and reference matching; no r^2) and before v161_02_analysis.py was written or run",
+ "reference choice": "1000 Genomes Phase 3 European (489 people) for UKB-PPP, Sun 2018, EPIC, ARIC_EA and MESA_ALL (multi-ethnic; European used); the 55 ARIC_AA class c calls are left out (no African reference on disk)",
+ "matching": "690 of 784 calls analysable (protein lead and at least one encoding-gene eQTL lead in the reference); 94 calls without a match are counted and left out of the shares; control analysable at 672 calls",
+ "decidability": "predicted half-width of a share among 690 calls about 4.5 points; the word is decidable unless a share lies within about 4.5 points of 50%",
+ "words": {"same signal share >= 50%": "class c is mostly one signal split by fine-mapping; the mechanism claim does not stand", "distinct share >= 50%": "class c is mostly distinct signals", "otherwise": "mixed"},
+ "statistics": "primary: max r^2 between protein lead and any matched encoding-gene eQTL lead; secondary: r^2 with the nearest matched one; classes same >= 0.8, ambiguous 0.1-0.8, distinct < 0.1; sensitivity: same signal at >= 0.5; positive control: max r^2 of the protein lead with the called gene's colocalising GTEx leads",
+ "caution fixed now": "the primary takes a maximum over many leads (median about 26 sets per call within 1 Mb, many datasets), so it leans toward 'same signal' by chance; the nearest-lead r^2 and the control are read beside it",
+ "forecast": "mixed; the max over many leads gives a sizable 'same signal' share; the control mostly r^2 >= 0.8"
+}

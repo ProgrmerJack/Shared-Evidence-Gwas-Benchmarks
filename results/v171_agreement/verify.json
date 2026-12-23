@@ -1,0 +1,283 @@
+{
+ "signals": 3789,
+ "called gene equal": 1.0,
+ "encoding gene equal": 1.0,
+ "support equal": 1.0,
+ "dissent equal": 1.0,
+ "nearest gene equal": 1.0,
+ "largest difference in an estimate": 0.0,
+ "largest difference in an interval end": 0.309,
+ "rows": {
+  "all | 0 | W call misses the encoding gene": {
+   "here": [
+    48.34,
+    44.49,
+    51.88
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.145
+  },
+  "all | 0 | N nearest gene misses it": {
+   "here": [
+    36.85,
+    33.55,
+    40.15
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.064
+  },
+  "all | 0 | W - N": {
+   "here": [
+    11.49,
+    7.8,
+    15.16
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.073
+  },
+  "all | 1 | W call misses the encoding gene": {
+   "here": [
+    34.09,
+    29.52,
+    38.72
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.127
+  },
+  "all | 1 | N nearest gene misses it": {
+   "here": [
+    32.69,
+    28.13,
+    37.42
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.099
+  },
+  "all | 1 | W - N": {
+   "here": [
+    1.39,
+    -3.19,
+    5.8
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.208
+  },
+  "all | 2-3 | W call misses the encoding gene": {
+   "here": [
+    28.92,
+    24.44,
+    33.37
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.068
+  },
+  "all | 2-3 | N nearest gene misses it": {
+   "here": [
+    28.85,
+    24.66,
+    33.28
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.156
+  },
+  "all | 2-3 | W - N": {
+   "here": [
+    0.07,
+    -4.14,
+    4.1
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.064
+  },
+  "all | 4-7 | W call misses the encoding gene": {
+   "here": [
+    23.94,
+    19.75,
+    27.84
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.227
+  },
+  "all | 4-7 | N nearest gene misses it": {
+   "here": [
+    29.37,
+    24.93,
+    33.92
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.078
+  },
+  "all | 4-7 | W - N": {
+   "here": [
+    -5.43,
+    -9.06,
+    -1.95
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.058
+  },
+  "all | 8 or more | W call misses the encoding gene": {
+   "here": [
+    16.02,
+    11.71,
+    20.68
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.045
+  },
+  "all | 8 or more | N nearest gene misses it": {
+   "here": [
+    23.36,
+    18.32,
+    28.69
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.08
+  },
+  "all | 8 or more | W - N": {
+   "here": [
+    -7.34,
+    -11.44,
+    -3.58
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.133
+  },
+  "no other cohort names another gene | 0 | W call misses the encoding gene": {
+   "here": [
+    43.74,
+    39.7,
+    47.65
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.071
+  },
+  "no other cohort names another gene | 0 | N nearest gene misses it": {
+   "here": [
+    34.48,
+    30.97,
+    38.22
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.139
+  },
+  "no other cohort names another gene | 0 | W - N": {
+   "here": [
+    9.25,
+    5.36,
+    13.07
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.073
+  },
+  "no other cohort names another gene | 1 | W call misses the encoding gene": {
+   "here": [
+    28.22,
+    23.27,
+    33.46
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.259
+  },
+  "no other cohort names another gene | 1 | N nearest gene misses it": {
+   "here": [
+    31.92,
+    26.77,
+    37.4
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.214
+  },
+  "no other cohort names another gene | 1 | W - N": {
+   "here": [
+    -3.7,
+    -8.59,
+    1.24
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.196
+  },
+  "no other cohort names another gene | 2-3 | W call misses the encoding gene": {
+   "here": [
+    23.6,
+    18.84,
+    28.61
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.123
+  },
+  "no other cohort names another gene | 2-3 | N nearest gene misses it": {
+   "here": [
+    24.44,
+    19.72,
+    29.53
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.13
+  },
+  "no other cohort names another gene | 2-3 | W - N": {
+   "here": [
+    -0.84,
+    -5.65,
+    3.59
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.121
+  },
+  "no other cohort names another gene | 4-7 | W call misses the encoding gene": {
+   "here": [
+    15.52,
+    11.55,
+    19.8
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.133
+  },
+  "no other cohort names another gene | 4-7 | N nearest gene misses it": {
+   "here": [
+    20.32,
+    15.68,
+    25.13
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.086
+  },
+  "no other cohort names another gene | 4-7 | W - N": {
+   "here": [
+    -4.8,
+    -8.42,
+    -1.42
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.108
+  },
+  "no other cohort names another gene | 8 or more | W call misses the encoding gene": {
+   "here": [
+    14.65,
+    9.18,
+    20.83
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.191
+  },
+  "no other cohort names another gene | 8 or more | N nearest gene misses it": {
+   "here": [
+    23.32,
+    17.18,
+    30.0
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.212
+  },
+  "no other cohort names another gene | 8 or more | W - N": {
+   "here": [
+    -8.67,
+    -13.54,
+    -4.48
+   ],
+   "difference in the estimate": 0.0,
+   "largest difference in an interval end": 0.309
+  }
+ },
+ "VERIFIED": true
+}

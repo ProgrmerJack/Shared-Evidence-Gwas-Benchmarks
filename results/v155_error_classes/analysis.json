@@ -1,0 +1,467 @@
+{
+ "first protein set (UKB-PPP, Sun 2018)": {
+  "wrong calls": 578,
+  "all classes: (i) same wrong gene where the others name one gene": {
+   "est": 71.5126811594203,
+   "ci95": [
+    65.23785351704133,
+    77.86331569664902
+   ]
+  },
+  "all classes: (ii) the others name the called gene": {
+   "est": 46.1150234741784,
+   "ci95": [
+    41.58391989718921,
+    50.73923118913489
+   ]
+  },
+  "classes": {
+   "a": {
+    "label": "no eQTL credible set of the encoding gene near the signal",
+    "calls": 30,
+    "others name one gene": 16,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 77.77777777777777,
+     "ci95": [
+      42.857142857142854,
+      100.00000000000001
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 42.5,
+     "ci95": [
+      19.444444444444443,
+      66.66666666666667
+     ]
+    },
+    "others silent, %": {
+     "est": 47.5,
+     "ci95": [
+      23.07692307692308,
+      71.42857142857143
+     ]
+    }
+   },
+   "b": {
+    "label": "encoding gene has an overlapping eQTL credible set but loses (h4 < 0.8)",
+    "calls": 36,
+    "others name one gene": 22,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 85.71428571428571,
+     "ci95": [
+      65.00000000000003,
+      100.00000000000001
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 65.15151515151516,
+     "ci95": [
+      46.66666666666668,
+      82.89553915275992
+     ]
+    },
+    "others silent, %": {
+     "est": 25.757575757575758,
+     "ci95": [
+      10.606060606060606,
+      42.30769230769231
+     ]
+    }
+   },
+   "c": {
+    "label": "encoding gene has an eQTL credible set near the signal that shares no variant with the pQTL set",
+    "calls": 421,
+    "others name one gene": 156,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 81.8734793187348,
+     "ci95": [
+      75.7456565597211,
+      87.63469057823896
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 42.24875621890547,
+     "ci95": [
+      37.17727420468859,
+      47.51778326578858
+     ]
+    },
+    "others silent, %": {
+     "est": 48.82587064676617,
+     "ci95": [
+      43.31114805028889,
+      54.087444181875284
+     ]
+    }
+   },
+   "e": {
+    "label": "encoding gene colocalises (h4 >= 0.8) outside GTEx only",
+    "calls": 91,
+    "others name one gene": 34,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 5.0,
+     "ci95": [
+      0.0,
+      13.793103448275861
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 59.375,
+     "ci95": [
+      48.611111111111114,
+      69.59459459459461
+     ]
+    },
+    "others silent, %": {
+     "est": 1.25,
+     "ci95": [
+      0.0,
+      3.75
+     ]
+    }
+   },
+   "d": {
+    "label": "unclassifiable",
+    "calls": 0,
+    "others name one gene": 0
+   }
+  },
+  "class c minus class e": {
+   "rows": [
+    156,
+    34
+   ],
+   "difference of (i), points": {
+    "est": 76.8734793187348,
+    "ci95": [
+     66.37248260461453,
+     85.45058883768557
+    ]
+   },
+   "word": "repeat rates differ between the classes"
+  },
+  "class c minus classes a and b": {
+   "rows": [
+    156,
+    38
+   ],
+   "difference of (i), points": {
+    "est": -1.459854014598534,
+    "ci95": [
+     -16.547051958818123,
+     16.20723009031196
+    ]
+   },
+   "word": "no difference of 20 points or more between the classes"
+  }
+ },
+ "replication (ARIC, MESA, EPIC)": {
+  "wrong calls": 626,
+  "all classes: (i) same wrong gene where the others name one gene": {
+   "est": 63.05894308943089,
+   "ci95": [
+    55.53891454895086,
+    70.352087481334
+   ]
+  },
+  "all classes: (ii) the others name the called gene": {
+   "est": 42.202531645569614,
+   "ci95": [
+    37.419991970395195,
+    47.17824127373977
+   ]
+  },
+  "classes": {
+   "a": {
+    "label": "no eQTL credible set of the encoding gene near the signal",
+    "calls": 38,
+    "others name one gene": 14,
+    "(ii) the others name the called gene, %": {
+     "est": 21.228070175438596,
+     "ci95": [
+      3.03030303030303,
+      42.42424242424243
+     ]
+    },
+    "others silent, %": {
+     "est": 62.00501253132832,
+     "ci95": [
+      40.868659420289866,
+      85.09002976190474
+     ]
+    }
+   },
+   "b": {
+    "label": "encoding gene has an overlapping eQTL credible set but loses (h4 < 0.8)",
+    "calls": 34,
+    "others name one gene": 17,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 73.33333333333333,
+     "ci95": [
+      50.0,
+      93.75
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 43.10344827586207,
+     "ci95": [
+      25.862068965517242,
+      60.94184027777773
+     ]
+    },
+    "others silent, %": {
+     "est": 43.10344827586207,
+     "ci95": [
+      25.000000000000004,
+      61.36525974025973
+     ]
+    }
+   },
+   "c": {
+    "label": "encoding gene has an eQTL credible set near the signal that shares no variant with the pQTL set",
+    "calls": 418,
+    "others name one gene": 149,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 78.63247863247864,
+     "ci95": [
+      70.52621759622939,
+      86.40008771929828
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 40.08561643835616,
+     "ci95": [
+      34.59400709491523,
+      45.682824080024
+     ]
+    },
+    "others silent, %": {
+     "est": 50.7134703196347,
+     "ci95": [
+      45.15083783175889,
+      56.374790072242526
+     ]
+    }
+   },
+   "e": {
+    "label": "encoding gene colocalises (h4 >= 0.8) outside GTEx only",
+    "calls": 136,
+    "others name one gene": 39,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 3.225806451612903,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 57.22789115646259,
+     "ci95": [
+      47.74126289205457,
+      66.51099735563177
+     ]
+    },
+    "others silent, %": {
+     "est": 2.0408163265306123,
+     "ci95": [
+      0.0,
+      4.9504950495049505
+     ]
+    }
+   },
+   "d": {
+    "label": "unclassifiable",
+    "calls": 0,
+    "others name one gene": 0
+   }
+  },
+  "class c minus class e": {
+   "rows": [
+    149,
+    39
+   ],
+   "difference of (i), points": {
+    "est": 75.40667218086574,
+    "ci95": [
+     64.36073461642722,
+     84.71129581729859
+    ]
+   },
+   "word": "repeat rates differ between the classes"
+  },
+  "class c minus classes a and b": {
+   "rows": [
+    149,
+    31
+   ],
+   "difference of (i), points": {
+    "est": 13.299145299145295,
+    "ci95": [
+     -7.504248310169343,
+     34.81386737186961
+    ]
+   },
+   "word": "undecided"
+  }
+ },
+ "pooled": {
+  "wrong calls": 1204,
+  "all classes: (i) same wrong gene where the others name one gene": {
+   "est": 67.52873563218391,
+   "ci95": [
+    62.16302698967096,
+    72.79569892473117
+   ]
+  },
+  "all classes: (ii) the others name the called gene": {
+   "est": 44.23264311814861,
+   "ci95": [
+    40.64913379854369,
+    48.08074458734269
+   ]
+  },
+  "classes": {
+   "a": {
+    "label": "no eQTL credible set of the encoding gene near the signal",
+    "calls": 68,
+    "others name one gene": 30,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 64.91228070175438,
+     "ci95": [
+      39.583333333333336,
+      90.00490196078427
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 32.136752136752136,
+     "ci95": [
+      16.666666666666668,
+      49.751864035087685
+     ]
+    },
+    "others silent, %": {
+     "est": 54.56654456654456,
+     "ci95": [
+      35.5365208413989,
+      72.58928571428571
+     ]
+    }
+   },
+   "b": {
+    "label": "encoding gene has an overlapping eQTL credible set but loses (h4 < 0.8)",
+    "calls": 70,
+    "others name one gene": 39,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 80.55555555555556,
+     "ci95": [
+      66.66666666666667,
+      93.10540752351098
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 54.83870967741935,
+     "ci95": [
+      41.37743628185907,
+      68.4623287671233
+     ]
+    },
+    "others silent, %": {
+     "est": 33.87096774193548,
+     "ci95": [
+      20.833333333333332,
+      47.41379310344828
+     ]
+    }
+   },
+   "c": {
+    "label": "encoding gene has an eQTL credible set near the signal that shares no variant with the pQTL set",
+    "calls": 839,
+    "others name one gene": 305,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 80.3805774278215,
+     "ci95": [
+      75.39654295882053,
+      85.0263030337591
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 41.24136097820308,
+     "ci95": [
+      37.37344243946275,
+      45.41404925997062
+     ]
+    },
+    "others silent, %": {
+     "est": 49.70494417862839,
+     "ci95": [
+      45.20974911703813,
+      53.830549395407104
+     ]
+    }
+   },
+   "e": {
+    "label": "encoding gene colocalises (h4 >= 0.8) outside GTEx only",
+    "calls": 227,
+    "others name one gene": 73,
+    "(i) same wrong gene where the others name one gene, %": {
+     "est": 4.098360655737705,
+     "ci95": [
+      0.0,
+      9.615384615384615
+     ]
+    },
+    "(ii) the others name the called gene, %": {
+     "est": 58.19288389513109,
+     "ci95": [
+      49.94551573388736,
+      66.31100263795192
+     ]
+    },
+    "others silent, %": {
+     "est": 1.6853932584269662,
+     "ci95": [
+      0.0,
+      3.7974683544303796
+     ]
+    }
+   },
+   "d": {
+    "label": "unclassifiable",
+    "calls": 0,
+    "others name one gene": 0
+   }
+  },
+  "class c minus class e": {
+   "rows": [
+    305,
+    73
+   ],
+   "difference of (i), points": {
+    "est": 76.2822167720838,
+    "ci95": [
+     68.86200265052258,
+     82.66421153607158
+    ]
+   },
+   "word": "repeat rates differ between the classes"
+  },
+  "class c minus classes a and b": {
+   "rows": [
+    305,
+    69
+   ],
+   "difference of (i), points": {
+    "est": 5.229062276306365,
+    "ci95": [
+     -7.247397133369566,
+     18.331024492559884
+    ]
+   },
+   "word": "no difference of 20 points or more between the classes"
+  }
+ },
+ "decision": {
+  "class c minus class e": "repeat rates differ between the classes",
+  "class c minus classes a and b": "no difference of 20 points or more between the classes"
+ }
+}

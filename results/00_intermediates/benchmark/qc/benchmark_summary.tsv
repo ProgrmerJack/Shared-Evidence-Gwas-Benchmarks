@@ -1,0 +1,2 @@
+evaluable_loci	total_gene_pairs	positive_pairs	negative_pairs	unique_genes	genes_per_locus_median	genes_per_locus_mean	positives_per_locus_median	cv_strategy	loci_coding	loci_regulatory	loci_trait_3001308	loci_trait_3007461	loci_trait_3010813	loci_trait_3026361
+381	9758	576	1818	2996	23.0	25.611548556430446	1.0	leave_locus_out	31	350	17	146	117	101

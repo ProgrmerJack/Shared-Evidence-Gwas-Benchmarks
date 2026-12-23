@@ -1,0 +1,43 @@
+{
+  "benchmark": "FinnGen blood (v61 pipeline + cS2G)",
+  "results": {
+    "cS2G_untrained_invariant": {
+      "top1": 0.3412,
+      "n": 381,
+      "wilson95": [
+        0.2954,
+        0.3902
+      ]
+    },
+    "cS2G_integrated": {
+      "LOLO": {
+        "top1": 0.5144,
+        "n": 381,
+        "wilson95": [
+          0.4644,
+          0.5642
+        ]
+      },
+      "LOCO": {
+        "top1": 0.3123,
+        "n": 381,
+        "wilson95": [
+          0.2679,
+          0.3605
+        ]
+      },
+      "LOGO": {
+        "top1": 0.3333,
+        "n": 381,
+        "wilson95": [
+          0.2879,
+          0.3821
+        ]
+      },
+      "deltas_pp": {
+        "LOLO_minus_LOGO": 18.11,
+        "LOCO_minus_LOGO": -2.1
+      }
+    }
+  }
+}

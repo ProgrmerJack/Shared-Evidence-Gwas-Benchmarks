@@ -1,0 +1,446 @@
+{
+ "status": "VERIFIED",
+ "differences": [],
+ "recomputed": {
+  "PRIMARY: new loci, GTEx 49 tissues, clean labels (a)": {
+   "loci": 171,
+   "genes": 55,
+   "pick wrong": 61.76323676323678,
+   "nearest wrong": 50.91441891441891,
+   "difference": 10.84881784881785,
+   "ci95": [
+    -2.79695300634325,
+    24.86402879274261
+   ],
+   "differ": 100,
+   "protocol right": 32,
+   "nearest right": 31,
+   "both wrong": 37,
+   "word": "not distinguishable"
+  },
+  "PRIMARY: new loci, GTEx 49 tissues, clean labels (b)": {
+   "loci": 125,
+   "genes": 45,
+   "pick wrong": 53.26617826617826,
+   "nearest wrong": 47.20227920227919,
+   "difference": 6.063899063899061,
+   "ci95": [
+    -9.216331540799624,
+    21.695923000610488
+   ],
+   "differ": 73,
+   "protocol right": 32,
+   "nearest right": 24,
+   "both wrong": 17,
+   "word": "not distinguishable"
+  },
+  "KEY SECONDARY: loci whose gene was not judged in F88 (a)": {
+   "loci": 28,
+   "genes": 22,
+   "pick wrong": 63.63636363636363,
+   "nearest wrong": 61.36363636363637,
+   "difference": 2.2727272727272747,
+   "ci95": [
+    -15.909090909090908,
+    21.428571428571427
+   ],
+   "differ": 17,
+   "protocol right": 4,
+   "nearest right": 4,
+   "both wrong": 9,
+   "word": "not distinguishable"
+  },
+  "KEY SECONDARY: loci whose gene was not judged in F88 (b)": {
+   "loci": 23,
+   "genes": 18,
+   "pick wrong": 55.555555555555564,
+   "nearest wrong": 52.7777777777778,
+   "difference": 2.777777777777778,
+   "ci95": [
+    -19.236111111111107,
+    26.666666666666668
+   ],
+   "differ": 13,
+   "protocol right": 4,
+   "nearest right": 4,
+   "both wrong": 5,
+   "word": "not distinguishable"
+  },
+  "KEY SECONDARY: loci whose gene had no label in v153": {
+   "labelled loci": 8,
+   "labelled genes": 7,
+   "loci with a tested candidate": 8,
+   "loci whose labelled gene was tested": 3,
+   "nominations": 0
+  },
+  "metabolite and Mendelian labels (a)": {
+   "loci": 14,
+   "genes": 14,
+   "pick wrong": 42.857142857142854,
+   "nearest wrong": 28.571428571428573,
+   "difference": 14.285714285714286,
+   "ci95": [
+    -13.333333333333334,
+    42.857142857142854
+   ],
+   "differ": 7,
+   "protocol right": 1,
+   "nearest right": 3,
+   "both wrong": 3,
+   "word": "not distinguishable"
+  },
+  "metabolite and Mendelian labels (b)": {
+   "loci": 14,
+   "genes": 14,
+   "pick wrong": 42.857142857142854,
+   "nearest wrong": 28.571428571428573,
+   "difference": 14.285714285714286,
+   "ci95": [
+    -13.333333333333334,
+    42.857142857142854
+   ],
+   "differ": 7,
+   "protocol right": 1,
+   "nearest right": 3,
+   "both wrong": 3,
+   "word": "not distinguishable"
+  },
+  "burden labels (a)": {
+   "loci": 160,
+   "genes": 44,
+   "pick wrong": 65.84040959040959,
+   "nearest wrong": 56.82484182484182,
+   "difference": 9.015567765567766,
+   "ci95": [
+    -5.577149022001962,
+    24.340146849338023
+   ],
+   "differ": 94,
+   "protocol right": 31,
+   "nearest right": 28,
+   "both wrong": 35,
+   "word": "not distinguishable"
+  },
+  "burden labels (b)": {
+   "loci": 114,
+   "genes": 34,
+   "pick wrong": 55.793471234647704,
+   "nearest wrong": 53.650075414781284,
+   "difference": 2.143395819866409,
+   "ci95": [
+    -14.635869132995566,
+    19.321920910630574
+   ],
+   "differ": 67,
+   "protocol right": 31,
+   "nearest right": 21,
+   "both wrong": 15,
+   "word": "not distinguishable"
+  },
+  "coincidental share <= 0.10 (a)": {
+   "loci": 86,
+   "genes": 28,
+   "pick wrong": 51.309523809523796,
+   "nearest wrong": 42.857142857142854,
+   "difference": 8.45238095238095,
+   "ci95": [
+    -14.063564757799671,
+    31.00064102564097
+   ],
+   "differ": 48,
+   "protocol right": 13,
+   "nearest right": 18,
+   "both wrong": 17,
+   "word": "not distinguishable"
+  },
+  "coincidental share <= 0.10 (b)": {
+   "loci": 59,
+   "genes": 23,
+   "pick wrong": 40.72463768115941,
+   "nearest wrong": 39.13043478260869,
+   "difference": 1.5942028985507246,
+   "ci95": [
+    -23.38974089635854,
+    26.666666666666668
+   ],
+   "differ": 33,
+   "protocol right": 13,
+   "nearest right": 15,
+   "both wrong": 5,
+   "word": "not distinguishable"
+  },
+  "eQTLGen as exposure (v153's protocol) (a)": {
+   "loci": 57,
+   "genes": 26,
+   "pick wrong": 67.30769230769229,
+   "nearest wrong": 61.05769230769231,
+   "difference": 6.249999999999999,
+   "ci95": [
+    -18.181818181818183,
+    31.0348303670745
+   ],
+   "differ": 46,
+   "protocol right": 9,
+   "nearest right": 21,
+   "both wrong": 16,
+   "word": "not distinguishable"
+  },
+  "eQTLGen as exposure (v153's protocol) (b)": {
+   "loci": 37,
+   "genes": 16,
+   "pick wrong": 46.875000000000014,
+   "nearest wrong": 62.50000000000001,
+   "difference": -15.625000000000002,
+   "ci95": [
+    -50.0,
+    20.83333333333333
+   ],
+   "differ": 33,
+   "protocol right": 9,
+   "nearest right": 16,
+   "both wrong": 8,
+   "word": "not distinguishable"
+  },
+  "union of eQTLGen and GTEx nominations (a)": {
+   "loci": 185,
+   "genes": 63,
+   "pick wrong": 60.93253968253969,
+   "nearest wrong": 52.31525088667945,
+   "difference": 8.617288795860224,
+   "ci95": [
+    -4.451442206055137,
+    21.879296709378522
+   ],
+   "differ": 117,
+   "protocol right": 35,
+   "nearest right": 40,
+   "both wrong": 42,
+   "word": "not distinguishable"
+  },
+  "union of eQTLGen and GTEx nominations (b)": {
+   "loci": 141,
+   "genes": 56,
+   "pick wrong": 56.049107142857146,
+   "nearest wrong": 50.31936813186813,
+   "difference": 5.72973901098901,
+   "ci95": [
+    -8.295869419439898,
+    19.89786089609202
+   ],
+   "differ": 93,
+   "protocol right": 35,
+   "nearest right": 34,
+   "both wrong": 24,
+   "word": "not distinguishable"
+  },
+  "DESCRIPTIVE: F88's loci and the new loci together, each gene counted once (a)": {
+   "loci": 1033,
+   "genes": 199,
+   "pick wrong": 50.732766531984105,
+   "nearest wrong": 40.88716682656279,
+   "difference": 9.845599705421314,
+   "ci95": [
+    1.8685056475785151,
+    17.708070844871305
+   ],
+   "differ": 486,
+   "protocol right": 127,
+   "nearest right": 202,
+   "both wrong": 157,
+   "word": "more"
+  },
+  "DESCRIPTIVE: F88's loci and the new loci together, each gene counted once (b)": {
+   "loci": 784,
+   "genes": 180,
+   "pick wrong": 45.532336332582425,
+   "nearest wrong": 37.16352762776383,
+   "difference": 8.368808704818607,
+   "ci95": [
+    -0.18786504534445098,
+    16.77066186440499
+   ],
+   "differ": 359,
+   "protocol right": 127,
+   "nearest right": 178,
+   "both wrong": 54,
+   "word": "not distinguishable"
+  },
+  "without publication 42162431 (a)": {
+   "loci": 67,
+   "genes": 48,
+   "pick wrong": 63.80208333333332,
+   "nearest wrong": 53.12499999999999,
+   "difference": 10.677083333333334,
+   "ci95": [
+    -4.5921723952738995,
+    26.420454545454547
+   ],
+   "differ": 35,
+   "protocol right": 7,
+   "nearest right": 14,
+   "both wrong": 14,
+   "word": "not distinguishable"
+  },
+  "without publication 42162431 (b)": {
+   "loci": 54,
+   "genes": 39,
+   "pick wrong": 55.44871794871795,
+   "nearest wrong": 49.999999999999986,
+   "difference": 5.448717948717949,
+   "ci95": [
+    -11.764705882352942,
+    22.973245422842172
+   ],
+   "differ": 26,
+   "protocol right": 7,
+   "nearest right": 10,
+   "both wrong": 9,
+   "word": "not distinguishable"
+  },
+  "without publication 41896352 (a)": {
+   "loci": 163,
+   "genes": 51,
+   "pick wrong": 61.70545141133376,
+   "nearest wrong": 50.97680097680099,
+   "difference": 10.728650434532787,
+   "ci95": [
+    -4.016683103221564,
+    25.773182329822934
+   ],
+   "differ": 95,
+   "protocol right": 32,
+   "nearest right": 29,
+   "both wrong": 34,
+   "word": "not distinguishable"
+  },
+  "without publication 41896352 (b)": {
+   "loci": 122,
+   "genes": 43,
+   "pick wrong": 54.58088423204701,
+   "nearest wrong": 47.07215265354799,
+   "difference": 7.508731578499018,
+   "ci95": [
+    -8.954538781324493,
+    24.51236263736257
+   ],
+   "differ": 72,
+   "protocol right": 32,
+   "nearest right": 24,
+   "both wrong": 16,
+   "word": "not distinguishable"
+  },
+  "without publication 41606330 (a)": {
+   "loci": 161,
+   "genes": 53,
+   "pick wrong": 62.06199460916441,
+   "nearest wrong": 49.36371804296333,
+   "difference": 12.698276566201095,
+   "ci95": [
+    -0.8239004708741539,
+    26.74482774170272
+   ],
+   "differ": 98,
+   "protocol right": 31,
+   "nearest right": 30,
+   "both wrong": 37,
+   "word": "not distinguishable"
+  },
+  "without publication 41606330 (b)": {
+   "loci": 115,
+   "genes": 43,
+   "pick wrong": 53.23920265780731,
+   "nearest wrong": 45.11829256015301,
+   "difference": 8.120910097654285,
+   "ci95": [
+    -7.149936820867361,
+    23.873784752691
+   ],
+   "differ": 71,
+   "protocol right": 31,
+   "nearest right": 23,
+   "both wrong": 17,
+   "word": "not distinguishable"
+  },
+  "without publication 34662886 (a)": {
+   "loci": 171,
+   "genes": 55,
+   "pick wrong": 61.76323676323678,
+   "nearest wrong": 50.91441891441891,
+   "difference": 10.84881784881785,
+   "ci95": [
+    -2.79695300634325,
+    24.86402879274261
+   ],
+   "differ": 100,
+   "protocol right": 32,
+   "nearest right": 31,
+   "both wrong": 37,
+   "word": "not distinguishable"
+  },
+  "without publication 34662886 (b)": {
+   "loci": 125,
+   "genes": 45,
+   "pick wrong": 53.26617826617826,
+   "nearest wrong": 47.20227920227919,
+   "difference": 6.063899063899061,
+   "ci95": [
+    -9.216331540799624,
+    21.695923000610488
+   ],
+   "differ": 73,
+   "protocol right": 32,
+   "nearest right": 24,
+   "both wrong": 17,
+   "word": "not distinguishable"
+  },
+  "without publication 40139892 (a)": {
+   "loci": 151,
+   "genes": 51,
+   "pick wrong": 58.976644270761916,
+   "nearest wrong": 51.449661449661455,
+   "difference": 7.526982821100467,
+   "ci95": [
+    -7.203764802449013,
+    22.66025200289906
+   ],
+   "differ": 90,
+   "protocol right": 28,
+   "nearest right": 27,
+   "both wrong": 35,
+   "word": "not distinguishable"
+  },
+  "without publication 40139892 (b)": {
+   "loci": 108,
+   "genes": 42,
+   "pick wrong": 50.18592518592519,
+   "nearest wrong": 48.767105909963064,
+   "difference": 1.4188192759621343,
+   "ci95": [
+    -14.564907314907312,
+    17.91581225791749
+   ],
+   "differ": 63,
+   "protocol right": 28,
+   "nearest right": 20,
+   "both wrong": 15,
+   "word": "not distinguishable"
+  }
+ },
+ "reading of (a)": "undecided",
+ "smr_statistic_check (best genes, new loci)": {
+  "rows": 171,
+  "printed as 0": 0,
+  "max abs difference in log10 p_SMR": 4.65183940114855e-05,
+  "off by more than 0.01": 0
+ },
+ "exposure_check": {
+  "best genes checked against the original BESD": 171,
+  "differing": 0
+ },
+ "raw_outcome_check": {
+  "best genes checked": 171,
+  "differing": 0,
+  "top SNP not found once": 0
+ },
+ "tolerances": "estimates 0.05 points, interval ends 1.0 point, counts and words equal; own seed, 20,000 draws"
+}

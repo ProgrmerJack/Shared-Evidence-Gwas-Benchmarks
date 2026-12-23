@@ -1,0 +1,19 @@
+axis_id	description	P_as_reported	sidedness	P_two_sided	BH_adj_P_one_sided	Holm_adj_P_one_sided	BH_adj_P_two_sided	Holm_adj_P_two_sided	surv_BH_0.05_one	surv_BH_0.05_two	surv_Holm_0.05_two	retained_as_primary_biology	source
+constraint_loeuf	LOEUF<0.6 enrichment (Fisher vs genome)	1.5e-05	one_sided	3e-05	0.000135	0.000255	0.00027	0.00051	True	True	True	True	results/v47_analyses/constraint.json
+rare_variant_pLI	pLI>0.9 enrichment (Fisher vs genome)	0.00068	one_sided	0.00136	0.0017485714285714288	0.00816	0.0034971428571428575	0.01632	True	True	True	True	results/v47_analyses/constraint.json
+clinvar_pathogenic	ClinVar P/LP variant enrichment (Fisher vs genome)	0.00031	one_sided	0.00062	0.0009299999999999999	0.00403	0.0018599999999999999	0.00806	True	True	True	True	results/v47_analyses/clinvar.json
+drug_targets_distance	Phase I+ drug-target enrichment, distance-matched	0.00014	one_sided	0.00028	0.0006299999999999999	0.0021	0.0012599999999999998	0.0042	True	True	True	True	results/v47_analyses/drug_targets.json
+drug_targets_matched	Phase I+ drug-target enrichment, LOEUF+family-matched	6.6e-05	one_sided	0.000132	0.00039600000000000003	0.001056	0.0007920000000000001	0.002112	True	True	True	True	results/v51b_matched/v51b_drug_matched.json
+trans_eqtl_class	Class-level trans-eQTL enrichment (Mann-Whitney)	0.00021	one_sided	0.00042	0.000756	0.00294	0.001512	0.00588	True	True	True	True	results/v48_analyses/trans_eqtl.json
+lambert_tf	Lambert-2018 sequence-specific TF enrichment	1.4e-05	one_sided	2.8e-05	0.000135	0.000252	0.00027	0.000504	True	True	True	True	results/v34_analyses/lambert.json
+gtex_egene_whole_blood	GTEx v8 whole-blood eGene enrichment (LOEUF-matched)	0.01	one_sided	0.02	0.0225	0.11	0.045	0.22	True	True	False	False	results/v53_corrections/v53_egene.json
+gtex_egene_breadth	GTEx eGene breadth (# tissues) vs matched controls	0.04	two_sided	0.04	0.072	0.36	0.072	0.36	False	False	False	False	results/v28_analyses/egene_breadth.json
+go_enrichment	Gene Ontology biological process enrichment (gProfiler)	0.08	two_sided	0.08	0.1309090909090909	0.64	0.1309090909090909	0.64	False	False	False	False	results/v34_analyses/go.json
+pchic_binary	PCHiC enhancer-promoter contact binary (Fisher)	0.42	two_sided	0.42	0.504	1.0	0.504	1.0	False	False	False	False	results/v52_strengthen/v52_pchic_count.json
+pchic_count	PCHiC contact count (Mann-Whitney)	0.18	two_sided	0.18	0.26999999999999996	1.0	0.26999999999999996	1.0	False	False	False	False	results/v52_strengthen/v52_pchic_count.json
+pchic_breadth	PCHiC tissue breadth (Mann-Whitney)	0.23	two_sided	0.23	0.3184615384615385	1.0	0.3184615384615385	1.0	False	False	False	False	results/v52_strengthen/v52_pchic_count.json
+abc_binary	ABC enhancer-gene contact binary (Fisher)	0.54	two_sided	0.54	0.571764705882353	1.0	0.571764705882353	1.0	False	False	False	False	results/v52_strengthen/v52_abc_count.json
+abc_count	ABC contact count (Mann-Whitney)	0.29	two_sided	0.29	0.37285714285714283	1.0	0.37285714285714283	1.0	False	False	False	False	results/v52_strengthen/v52_abc_count.json
+sting_concordance	STING-seq CRISPRi concordance (binomial)	0.51	two_sided	0.51	0.571764705882353	1.0	0.571764705882353	1.0	False	False	False	False	results/v47_analyses/sting.json
+ot_curated_overall	Open Targets curated benchmark per-locus (McNemar)	0.036	two_sided	0.036	0.072	0.36	0.072	0.36	False	False	False	False	results/v51b_matched/v51b_ot_gold.json
+replogle_k562	Replogle K562 essentiality (Mann-Whitney)	0.98	two_sided	0.98	0.98	1.0	0.98	1.0	False	False	False	False	results/v51_analyses/v51_replogle.json

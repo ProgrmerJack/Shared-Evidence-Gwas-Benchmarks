@@ -1,0 +1,98 @@
+{
+ "before_dedup": {
+  "EQTL": 18498,
+  "GTEX": 16191,
+  "SQTL": 14847,
+  "EQTL_OTHER": 6153,
+  "PQTL": 4842,
+  "CODING_OWN": 3671,
+  "BURDEN": 3339,
+  "CODING_IND": 2191,
+  "CRISPRI": 890,
+  "PROTEIN": 569,
+  "METAB": 180
+ },
+ "dropped_conflicting": {
+  "BURDEN": 2
+ },
+ "called_gene_not_candidate": {},
+ "gate_published_score_max_diff": 0.0004999999999999449,
+ "rows": {
+  "BURDEN": {
+   "rows": 3322,
+   "genes": 797,
+   "nearest": 0.575,
+   "coding": 0.308
+  },
+  "CODING_IND": {
+   "rows": 2161,
+   "genes": 806,
+   "nearest": 0.519,
+   "coding": 0.293
+  },
+  "CODING_OWN": {
+   "rows": 3607,
+   "genes": 743,
+   "nearest": 1.0,
+   "coding": 1.0
+  },
+  "CRISPRI": {
+   "rows": 855,
+   "genes": 205,
+   "nearest": 0.648,
+   "coding": 0.171
+  },
+  "EQTL": {
+   "rows": 18498,
+   "genes": 4060,
+   "nearest": 0.699,
+   "coding": 0.138
+  },
+  "EQTL_OTHER": {
+   "rows": 6153,
+   "genes": 1950,
+   "nearest": 0.62,
+   "coding": 0.11
+  },
+  "GTEX": {
+   "rows": 16191,
+   "genes": 3676,
+   "nearest": 0.688,
+   "coding": 0.158
+  },
+  "METAB": {
+   "rows": 180,
+   "genes": 121,
+   "nearest": 0.728,
+   "coding": 0.272
+  },
+  "PQTL": {
+   "rows": 4842,
+   "genes": 715,
+   "nearest": 0.606,
+   "coding": 0.423
+  },
+  "PROTEIN": {
+   "rows": 569,
+   "genes": 560,
+   "nearest": 0.694,
+   "coding": 0.23
+  },
+  "SQTL": {
+   "rows": 14847,
+   "genes": 3585,
+   "nearest": 0.67,
+   "coding": 0.168
+  }
+ },
+ "gate_stored_pick": {
+  "v102": {
+   "compared": 33242,
+   "identical": 33242
+  },
+  "v112_labelled": {
+   "compared": 5365,
+   "identical": 5365
+  }
+ }
+}

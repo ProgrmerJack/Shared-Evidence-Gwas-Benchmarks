@@ -1,0 +1,354 @@
+{
+ "pairs_in_clinic": 13022,
+ "coverage": [
+  0.1,
+  0.2,
+  0.3,
+  0.4,
+  0.5,
+  0.6,
+  0.7,
+  0.8,
+  0.9
+ ],
+ "sets": {
+  "all placed loci": {
+   "loci": 238595,
+   "supported_pairs": {
+    "share|0.1|body_sym": 59,
+    "share|0.1|l2g": 59,
+    "share|0.2|body_sym": 150,
+    "share|0.2|l2g": 150,
+    "share|0.3|body_sym": 238,
+    "share|0.3|l2g": 241,
+    "share|0.4|body_sym": 315,
+    "share|0.4|l2g": 320,
+    "share|0.5|body_sym": 376,
+    "share|0.5|l2g": 380,
+    "share|0.6|body_sym": 416,
+    "share|0.6|l2g": 416,
+    "share|0.7|body_sym": 475,
+    "share|0.7|l2g": 482,
+    "share|0.8|body_sym": 504,
+    "share|0.8|l2g": 520,
+    "share|0.9|body_sym": 533,
+    "share|0.9|l2g": 556,
+    "geo|0.1|body_sym": 50,
+    "geo|0.1|l2g": 50,
+    "geo|0.2|body_sym": 103,
+    "geo|0.2|l2g": 106,
+    "geo|0.3|body_sym": 173,
+    "geo|0.3|l2g": 184,
+    "geo|0.4|body_sym": 239,
+    "geo|0.4|l2g": 252,
+    "geo|0.5|body_sym": 290,
+    "geo|0.5|l2g": 307,
+    "geo|0.6|body_sym": 350,
+    "geo|0.6|l2g": 371,
+    "geo|0.7|body_sym": 389,
+    "geo|0.7|l2g": 415,
+    "geo|0.8|body_sym": 452,
+    "geo|0.8|l2g": 482,
+    "geo|0.9|body_sym": 509,
+    "geo|0.9|l2g": 534,
+    "fewgenes|0.1|body_sym": 52,
+    "fewgenes|0.2|body_sym": 102,
+    "fewgenes|0.3|body_sym": 150,
+    "fewgenes|0.4|body_sym": 190,
+    "fewgenes|0.5|body_sym": 249,
+    "fewgenes|0.6|body_sym": 327,
+    "fewgenes|0.7|body_sym": 373,
+    "fewgenes|0.8|body_sym": 431,
+    "fewgenes|0.9|body_sym": 498,
+    "all|1.0|body_sym": 560,
+    "all|1.0|l2g": 581
+   },
+   "spearman_share_geo": 0.68,
+   "bad_replicates": 0,
+   "est": {
+    "gain_L2G": {
+     "est": 0.0538,
+     "ci95": [
+      -0.0937,
+      0.1617
+     ]
+    },
+    "gain_geo": {
+     "est": 0.0729,
+     "ci95": [
+      -0.1214,
+      0.2275
+     ]
+    },
+    "gain_fewgenes": {
+     "est": -0.0068,
+     "ci95": [
+      -0.2474,
+      0.166
+     ]
+    },
+    "D": {
+     "est": -0.0191,
+     "ci95": [
+      -0.1287,
+      0.11
+     ]
+    },
+    "which_at_L2G_loci": {
+     "est": -0.0018,
+     "ci95": [
+      -0.0242,
+      0.0211
+     ]
+    },
+    "which_at_geo_loci": {
+     "est": -0.0316,
+     "ci95": [
+      -0.0723,
+      0.0053
+     ]
+    },
+    "which_everywhere": {
+     "est": 0.001,
+     "ci95": [
+      -0.0542,
+      0.068
+     ]
+    },
+    "Dmirror": {
+     "est": 0.0107,
+     "ci95": [
+      -0.1006,
+      0.1389
+     ]
+    },
+    "log_rs_body_everywhere": {
+     "est": 0.7912,
+     "ci95": [
+      0.5663,
+      0.9925
+     ]
+    }
+   },
+   "word": "no test: L2G's confidence itself shows no gain here",
+   "rs": {
+    "share|0.1|body_sym": 1.75,
+    "share|0.1|l2g": 1.75,
+    "share|0.2|body_sym": 2.261,
+    "share|0.2|l2g": 2.261,
+    "share|0.3|body_sym": 2.556,
+    "share|0.3|l2g": 2.562,
+    "share|0.4|body_sym": 2.601,
+    "share|0.4|l2g": 2.559,
+    "share|0.5|body_sym": 2.472,
+    "share|0.5|l2g": 2.47,
+    "share|0.6|body_sym": 2.412,
+    "share|0.6|l2g": 2.412,
+    "share|0.7|body_sym": 2.41,
+    "share|0.7|l2g": 2.394,
+    "share|0.8|body_sym": 2.325,
+    "share|0.8|l2g": 2.345,
+    "share|0.9|body_sym": 2.286,
+    "share|0.9|l2g": 2.276,
+    "geo|0.1|body_sym": 2.066,
+    "geo|0.1|l2g": 2.066,
+    "geo|0.2|body_sym": 2.355,
+    "geo|0.2|l2g": 2.288,
+    "geo|0.3|body_sym": 2.476,
+    "geo|0.3|l2g": 2.375,
+    "geo|0.4|body_sym": 2.353,
+    "geo|0.4|l2g": 2.229,
+    "geo|0.5|body_sym": 2.473,
+    "geo|0.5|l2g": 2.333,
+    "geo|0.6|body_sym": 2.497,
+    "geo|0.6|l2g": 2.352,
+    "geo|0.7|body_sym": 2.461,
+    "geo|0.7|l2g": 2.395,
+    "geo|0.8|body_sym": 2.385,
+    "geo|0.8|l2g": 2.353,
+    "geo|0.9|body_sym": 2.32,
+    "geo|0.9|l2g": 2.318,
+    "fewgenes|0.1|body_sym": 1.819,
+    "fewgenes|0.2|body_sym": 1.947,
+    "fewgenes|0.3|body_sym": 1.965,
+    "fewgenes|0.4|body_sym": 2.062,
+    "fewgenes|0.5|body_sym": 2.183,
+    "fewgenes|0.6|body_sym": 2.474,
+    "fewgenes|0.7|body_sym": 2.57,
+    "fewgenes|0.8|body_sym": 2.483,
+    "fewgenes|0.9|body_sym": 2.354,
+    "all|1.0|body_sym": 2.206,
+    "all|1.0|l2g": 2.208
+   }
+  },
+  "sens: loci outside the 25.12-matched set": {
+   "loci": 173349,
+   "supported_pairs": {
+    "share|0.1|body_sym": 50,
+    "share|0.1|l2g": 50,
+    "share|0.2|body_sym": 130,
+    "share|0.2|l2g": 130,
+    "share|0.3|body_sym": 216,
+    "share|0.3|l2g": 219,
+    "share|0.4|body_sym": 280,
+    "share|0.4|l2g": 285,
+    "share|0.5|body_sym": 330,
+    "share|0.5|l2g": 334,
+    "share|0.6|body_sym": 362,
+    "share|0.6|l2g": 363,
+    "share|0.7|body_sym": 419,
+    "share|0.7|l2g": 428,
+    "share|0.8|body_sym": 445,
+    "share|0.8|l2g": 460,
+    "share|0.9|body_sym": 471,
+    "share|0.9|l2g": 492,
+    "geo|0.1|body_sym": 45,
+    "geo|0.1|l2g": 45,
+    "geo|0.2|body_sym": 91,
+    "geo|0.2|l2g": 92,
+    "geo|0.3|body_sym": 154,
+    "geo|0.3|l2g": 165,
+    "geo|0.4|body_sym": 215,
+    "geo|0.4|l2g": 227,
+    "geo|0.5|body_sym": 256,
+    "geo|0.5|l2g": 273,
+    "geo|0.6|body_sym": 304,
+    "geo|0.6|l2g": 323,
+    "geo|0.7|body_sym": 340,
+    "geo|0.7|l2g": 363,
+    "geo|0.8|body_sym": 390,
+    "geo|0.8|l2g": 418,
+    "geo|0.9|body_sym": 446,
+    "geo|0.9|l2g": 470,
+    "fewgenes|0.1|body_sym": 48,
+    "fewgenes|0.2|body_sym": 92,
+    "fewgenes|0.3|body_sym": 129,
+    "fewgenes|0.4|body_sym": 165,
+    "fewgenes|0.5|body_sym": 224,
+    "fewgenes|0.6|body_sym": 287,
+    "fewgenes|0.7|body_sym": 330,
+    "fewgenes|0.8|body_sym": 386,
+    "fewgenes|0.9|body_sym": 436,
+    "all|1.0|body_sym": 492,
+    "all|1.0|l2g": 513
+   },
+   "spearman_share_geo": 0.676,
+   "bad_replicates": 5,
+   "est": {
+    "gain_L2G": {
+     "est": 0.0742,
+     "ci95": [
+      -0.0939,
+      0.1899
+     ]
+    },
+    "gain_geo": {
+     "est": 0.092,
+     "ci95": [
+      -0.1255,
+      0.26
+     ]
+    },
+    "gain_fewgenes": {
+     "est": 0.0068,
+     "ci95": [
+      -0.2516,
+      0.1959
+     ]
+    },
+    "D": {
+     "est": -0.0179,
+     "ci95": [
+      -0.1468,
+      0.1256
+     ]
+    },
+    "which_at_L2G_loci": {
+     "est": 0.0061,
+     "ci95": [
+      -0.0259,
+      0.0408
+     ]
+    },
+    "which_at_geo_loci": {
+     "est": -0.0257,
+     "ci95": [
+      -0.0756,
+      0.021
+     ]
+    },
+    "which_everywhere": {
+     "est": 0.0023,
+     "ci95": [
+      -0.0691,
+      0.0838
+     ]
+    },
+    "Dmirror": {
+     "est": 0.0139,
+     "ci95": [
+      -0.1147,
+      0.1552
+     ]
+    },
+    "log_rs_body_everywhere": {
+     "est": 0.7446,
+     "ci95": [
+      0.4911,
+      0.9557
+     ]
+    }
+   },
+   "word": "no test: L2G's confidence itself shows no gain here",
+   "rs": {
+    "share|0.1|body_sym": 1.719,
+    "share|0.1|l2g": 1.719,
+    "share|0.2|body_sym": 2.066,
+    "share|0.2|l2g": 2.066,
+    "share|0.3|body_sym": 2.565,
+    "share|0.3|l2g": 2.571,
+    "share|0.4|body_sym": 2.63,
+    "share|0.4|l2g": 2.616,
+    "share|0.5|body_sym": 2.48,
+    "share|0.5|l2g": 2.506,
+    "share|0.6|body_sym": 2.359,
+    "share|0.6|l2g": 2.353,
+    "share|0.7|body_sym": 2.348,
+    "share|0.7|l2g": 2.41,
+    "share|0.8|body_sym": 2.228,
+    "share|0.8|l2g": 2.279,
+    "share|0.9|body_sym": 2.162,
+    "share|0.9|l2g": 2.165,
+    "geo|0.1|body_sym": 2.104,
+    "geo|0.1|l2g": 2.104,
+    "geo|0.2|body_sym": 2.378,
+    "geo|0.2|l2g": 2.352,
+    "geo|0.3|body_sym": 2.26,
+    "geo|0.3|l2g": 2.216,
+    "geo|0.4|body_sym": 2.28,
+    "geo|0.4|l2g": 2.198,
+    "geo|0.5|body_sym": 2.445,
+    "geo|0.5|l2g": 2.29,
+    "geo|0.6|body_sym": 2.449,
+    "geo|0.6|l2g": 2.33,
+    "geo|0.7|body_sym": 2.405,
+    "geo|0.7|l2g": 2.327,
+    "geo|0.8|body_sym": 2.258,
+    "geo|0.8|l2g": 2.239,
+    "geo|0.9|body_sym": 2.223,
+    "geo|0.9|l2g": 2.208,
+    "fewgenes|0.1|body_sym": 1.972,
+    "fewgenes|0.2|body_sym": 1.78,
+    "fewgenes|0.3|body_sym": 1.809,
+    "fewgenes|0.4|body_sym": 1.945,
+    "fewgenes|0.5|body_sym": 2.187,
+    "fewgenes|0.6|body_sym": 2.434,
+    "fewgenes|0.7|body_sym": 2.48,
+    "fewgenes|0.8|body_sym": 2.332,
+    "fewgenes|0.9|body_sym": 2.276,
+    "all|1.0|body_sym": 2.106,
+    "all|1.0|l2g": 2.11
+   }
+  }
+ }
+}

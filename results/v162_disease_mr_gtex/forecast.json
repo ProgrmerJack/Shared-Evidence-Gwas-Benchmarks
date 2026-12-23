@@ -1,0 +1,71 @@
+{
+ "written": "before any pick was compared with a label; the test is run whatever this forecast says",
+ "m_gtex_all_tissues": 227941,
+ "P_SMR threshold": 2.1935500853290985e-07,
+ "loci run": 4574,
+ "loci dropped from the pooled set (clean labels disagree)": 2,
+ "loci with a tested candidate, any label": 4392,
+ "loci with a nomination, any label": 1903,
+ "same, eQTLGen protocol": 663,
+ "HEIDI in GTEx lite, disease loci": {
+  "rows": 568439,
+  "share of rows without HEIDI": 0.0614,
+  "rows with P_SMR below the threshold": 43872,
+  "of these, share without HEIDI": 0.0225,
+  "of these, share with P_HEIDI < 0.01": 0.681,
+  "of these, share nominated": 0.2965,
+  "median SNPs used by HEIDI": 14.0
+ },
+ "HEIDI in eQTLGen (v153), same loci": {
+  "rows": 47986,
+  "share of rows without HEIDI": 0.0066,
+  "rows with P_SMR below the threshold": 6958,
+  "of these, share without HEIDI": 0.0023,
+  "of these, share with P_HEIDI < 0.01": 0.8515,
+  "of these, share nominated": 0.1462,
+  "median SNPs used by HEIDI": 20.0
+ },
+ "pooled clean labels": {
+  "labelled loci run": 1859,
+  "labelled genes": 404,
+  "loci with a tested candidate": 1817,
+  "loci whose labelled gene was tested": 1428,
+  "(a) loci with a nomination": 862,
+  "(a) labelled genes": 177,
+  "(a) clusters": 133,
+  "(b) loci": 659,
+  "(b) labelled genes": 162,
+  "(b) clusters": 126
+ },
+ "forecast, half-widths of pick minus nearest gene (points)": {
+  "(a) all loci with a nomination": {
+   "v153 half-width": 22.06,
+   "v153 labelled genes": 35,
+   "labelled genes here": 177,
+   "expected half-width": 9.81,
+   "ratio for a 10-point effect": 1.02,
+   "ratio for a 20-point effect": 2.04
+  },
+  "(b) loci whose labelled gene was tested": {
+   "v153 half-width": 23.58,
+   "v153 labelled genes": 24,
+   "labelled genes here": 162,
+   "expected half-width": 9.08,
+   "ratio for a 10-point effect": 1.1,
+   "ratio for a 20-point effect": 2.2
+  }
+ },
+ "protein assays (v149)": {
+  "assays with a tested candidate": 1661,
+  "assays with a nomination": 847,
+  "HEIDI": {
+   "rows": 250069,
+   "share of rows without HEIDI": 0.059,
+   "rows with P_SMR below the threshold": 20451,
+   "of these, share without HEIDI": 0.0154,
+   "of these, share with P_HEIDI < 0.01": 0.6002,
+   "of these, share nominated": 0.3844,
+   "median SNPs used by HEIDI": 14.0
+  }
+ }
+}

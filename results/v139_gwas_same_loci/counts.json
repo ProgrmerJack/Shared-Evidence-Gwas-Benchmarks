@@ -1,0 +1,310 @@
+{
+ "selection": {
+  "panel": 7759,
+  "strict rule": 3795,
+  "protein level studies dropped": 0,
+  "sets naming two genes over traits dropped": 5,
+  "credible sets": 3624
+ },
+ "loci": 3624,
+ "genes": 822,
+ "blocks": 478,
+ "by_type": {
+  "burden": 1943,
+  "crispri": 1198,
+  "mendelian": 294,
+  "metabolite": 189
+ },
+ "sources": {
+  "gtex": {
+   "any call": 1564,
+   "single call": 914,
+   "genes": 258,
+   "blocks": 205,
+   "largest block": 119,
+   "label differs": 442,
+   "label differs, genes": 127,
+   "label differs, share (rows, gene once)": [
+    0.484,
+    0.473
+   ],
+   "mean coincidental share, gene once": 0.06,
+   "by type": {
+    "metabolite": {
+     "loci": 58,
+     "genes": 47,
+     "blocks": 46,
+     "label differs": 12
+    },
+    "mendelian": {
+     "loci": 73,
+     "genes": 54,
+     "blocks": 52,
+     "label differs": 36
+    },
+    "crispri": {
+     "loci": 264,
+     "genes": 87,
+     "blocks": 78,
+     "label differs": 96
+    },
+    "burden": {
+     "loci": 519,
+     "genes": 94,
+     "blocks": 84,
+     "label differs": 298
+    }
+   },
+   "not used in F2 or F46": 781,
+   "genes of those": 222,
+   "used_F2": 0,
+   "used_F46": 133,
+   "used_F59": 716,
+   "pick changes when the evidence is added (gene once)": {
+    "L2G no_E": 0.0385,
+    "cS2G, silent filled with the nearest": 0.0885,
+    "cS2G, silent without": 0.0622
+   }
+  },
+  "eother": {
+   "any call": 1592,
+   "single call": 812,
+   "genes": 271,
+   "blocks": 211,
+   "largest block": 82,
+   "label differs": 389,
+   "label differs, genes": 129,
+   "label differs, share (rows, gene once)": [
+    0.479,
+    0.459
+   ],
+   "mean coincidental share, gene once": 0.056,
+   "by type": {
+    "metabolite": {
+     "loci": 62,
+     "genes": 52,
+     "blocks": 48,
+     "label differs": 21
+    },
+    "mendelian": {
+     "loci": 84,
+     "genes": 61,
+     "blocks": 56,
+     "label differs": 37
+    },
+    "crispri": {
+     "loci": 312,
+     "genes": 95,
+     "blocks": 88,
+     "label differs": 104
+    },
+    "burden": {
+     "loci": 354,
+     "genes": 87,
+     "blocks": 80,
+     "label differs": 227
+    }
+   },
+   "not used in F2 or F46": 666,
+   "genes of those": 232,
+   "used_F2": 0,
+   "used_F46": 146,
+   "used_F59": 617,
+   "pick changes when the evidence is added (gene once)": {
+    "L2G no_E": 0.046
+   }
+  },
+  "eqtl": {
+   "any call": 1893,
+   "single call": 876,
+   "genes": 304,
+   "blocks": 231,
+   "largest block": 70,
+   "label differs": 417,
+   "label differs, genes": 151,
+   "label differs, share (rows, gene once)": [
+    0.476,
+    0.475
+   ],
+   "mean coincidental share, gene once": 0.061,
+   "by type": {
+    "metabolite": {
+     "loci": 63,
+     "genes": 52,
+     "blocks": 50,
+     "label differs": 17
+    },
+    "mendelian": {
+     "loci": 97,
+     "genes": 74,
+     "blocks": 68,
+     "label differs": 42
+    },
+    "crispri": {
+     "loci": 300,
+     "genes": 101,
+     "blocks": 90,
+     "label differs": 94
+    },
+    "burden": {
+     "loci": 416,
+     "genes": 104,
+     "blocks": 91,
+     "label differs": 264
+    }
+   },
+   "not used in F2 or F46": 722,
+   "genes of those": 262,
+   "used_F2": 0,
+   "used_F46": 154,
+   "used_F59": 765,
+   "pick changes when the evidence is added (gene once)": {
+    "L2G no_E": 0.0353
+   }
+  },
+  "sqtl": {
+   "any call": 1283,
+   "single call": 740,
+   "genes": 246,
+   "blocks": 183,
+   "largest block": 139,
+   "label differs": 347,
+   "label differs, genes": 121,
+   "label differs, share (rows, gene once)": [
+    0.469,
+    0.476
+   ],
+   "mean coincidental share, gene once": 0.058,
+   "by type": {
+    "metabolite": {
+     "loci": 61,
+     "genes": 51,
+     "blocks": 45,
+     "label differs": 17
+    },
+    "mendelian": {
+     "loci": 56,
+     "genes": 47,
+     "blocks": 44,
+     "label differs": 24
+    },
+    "crispri": {
+     "loci": 251,
+     "genes": 75,
+     "blocks": 70,
+     "label differs": 80
+    },
+    "burden": {
+     "loci": 372,
+     "genes": 94,
+     "blocks": 80,
+     "label differs": 226
+    }
+   },
+   "not used in F2 or F46": 582,
+   "genes of those": 199,
+   "used_F2": 2,
+   "used_F46": 156,
+   "used_F59": 657,
+   "pick changes when the evidence is added (gene once)": {
+    "L2G no_S": 0.0414
+   }
+  },
+  "pqtl": {
+   "any call": 484,
+   "single call": 474,
+   "genes": 105,
+   "blocks": 86,
+   "largest block": 114,
+   "label differs": 132,
+   "label differs, genes": 40,
+   "label differs, share (rows, gene once)": [
+    0.278,
+    0.372
+   ],
+   "mean coincidental share, gene once": 0.064,
+   "by type": {
+    "metabolite": {
+     "loci": 35,
+     "genes": 26,
+     "blocks": 23,
+     "label differs": 7
+    },
+    "mendelian": {
+     "loci": 26,
+     "genes": 20,
+     "blocks": 20,
+     "label differs": 6
+    },
+    "crispri": {
+     "loci": 43,
+     "genes": 22,
+     "blocks": 20,
+     "label differs": 29
+    },
+    "burden": {
+     "loci": 370,
+     "genes": 48,
+     "blocks": 40,
+     "label differs": 90
+    }
+   },
+   "not used in F2 or F46": 414,
+   "genes of those": 81,
+   "used_F2": 14,
+   "used_F46": 46,
+   "used_F59": 403,
+   "pick changes when the evidence is added (gene once)": {
+    "L2G no_P": 0.1927
+   }
+  },
+  "any": {
+   "any call": 2284,
+   "single call": 1172,
+   "genes": 319,
+   "blocks": 244,
+   "largest block": 114,
+   "label differs": 461,
+   "label differs, genes": 138,
+   "label differs, share (rows, gene once)": [
+    0.393,
+    0.403
+   ],
+   "mean coincidental share, gene once": 0.062,
+   "by type": {
+    "metabolite": {
+     "loci": 68,
+     "genes": 54,
+     "blocks": 54,
+     "label differs": 14
+    },
+    "mendelian": {
+     "loci": 88,
+     "genes": 65,
+     "blocks": 59,
+     "label differs": 30
+    },
+    "crispri": {
+     "loci": 304,
+     "genes": 106,
+     "blocks": 95,
+     "label differs": 93
+    },
+    "burden": {
+     "loci": 712,
+     "genes": 128,
+     "blocks": 110,
+     "label differs": 324
+    }
+   },
+   "not used in F2 or F46": 988,
+   "genes of those": 269,
+   "used_F2": 8,
+   "used_F46": 176,
+   "used_F59": 1022,
+   "pick changes when the evidence is added (gene once)": {
+    "L2G no_Q": 0.0657
+   }
+  }
+ }
+}

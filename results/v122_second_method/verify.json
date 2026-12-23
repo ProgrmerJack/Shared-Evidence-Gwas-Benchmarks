@@ -1,0 +1,222 @@
+{
+ "links": 580153,
+ "UKB": {
+  "n_match": true,
+  "cells_max_abs_diff_pp": 0.0,
+  "contrasts_max_abs_diff_pp": 0.0,
+  "vs_body_max_abs_diff_pp": 1.6209256159527285e-14,
+  "ci_max_abs_diff_pp": 0.5633921639458848,
+  "ci_max_diff_in_half_widths": 0.1316781671531052,
+  "word_own_bootstrap": [
+   "holds",
+   {
+    "EQTL_GTEX": "also changes the gene named",
+    "EXON": "also changes the gene named"
+   }
+  ],
+  "word_from_main_intervals": [
+   "holds",
+   {
+    "EQTL_GTEX": "also changes the gene named",
+    "EXON": "also changes the gene named"
+   }
+  ],
+  "word_match": true,
+  "contrasts": {
+   "total": {
+    "S": {
+     "est": 32.00252445730165,
+     "ci95": [
+      26.43861247629862,
+      37.46174170628488
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 7.615650233096912,
+     "ci95": [
+      6.069519704493104,
+      9.338818780952453
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 7.826195822157045,
+     "ci95": [
+      5.898284333280899,
+      10.005446340429428
+     ]
+    },
+    "excess_EXON": {
+     "est": 55.97817397253796,
+     "ci95": [
+      44.68899425080168,
+      66.85739774289262
+     ]
+    },
+    "dd_EXON": {
+     "est": 57.07911157343553,
+     "ci95": [
+      45.905169121753865,
+      68.07145578805653
+     ]
+    }
+   },
+   "naming": {
+    "S": {
+     "est": 12.778752771476181,
+     "ci95": [
+      8.131586541568769,
+      19.038839199404848
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 5.132945427942204,
+     "ci95": [
+      3.920428530308654,
+      6.630732975849065
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 5.403764835283295,
+     "ci95": [
+      3.8725736276057803,
+      7.352844667351223
+     ]
+    },
+    "excess_EXON": {
+     "est": 20.17642128395593,
+     "ci95": [
+      10.819435636270923,
+      32.79710922948415
+     ]
+    },
+    "dd_EXON": {
+     "est": 20.099611109755497,
+     "ci95": [
+      10.71623520333853,
+      32.60598454590051
+     ]
+    }
+   }
+  },
+  "all_match": true
+ },
+ "control_own_draws": {
+  "EQTL_GTEX": {
+   "links": 108318,
+   "links_match": true,
+   "mean": 1.5537045366919504,
+   "max": 1.934198689114519,
+   "main_mean": 1.5556997169370912,
+   "main_max": 1.9920318725099695
+  },
+  "EXON": {
+   "links": 3546,
+   "links_match": true,
+   "mean": 0.41593631317557256,
+   "max": 0.686532281624308,
+   "main_mean": 0.4007768905879056,
+   "main_max": 0.686532281624308
+  }
+ },
+ "FinnGen": {
+  "n_match": true,
+  "cells_max_abs_diff_pp": 0.0,
+  "contrasts_max_abs_diff_pp": 0.0,
+  "vs_body_max_abs_diff_pp": 6.217248937900877e-15,
+  "ci_max_abs_diff_pp": 0.5513519969153844,
+  "ci_max_diff_in_half_widths": 0.0692803173102798,
+  "word_own_bootstrap": [
+   "holds",
+   {
+    "EQTL_GTEX": "also changes the gene named",
+    "EXON": "also changes the gene named"
+   }
+  ],
+  "word_from_main_intervals": [
+   "holds",
+   {
+    "EQTL_GTEX": "also changes the gene named",
+    "EXON": "also changes the gene named"
+   }
+  ],
+  "word_match": true,
+  "contrasts": {
+   "total": {
+    "S": {
+     "est": 30.601736649540015,
+     "ci95": [
+      24.36023750404076,
+      37.37137971216967
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 9.428464354809712,
+     "ci95": [
+      6.6988999896216255,
+      12.349888691425067
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 7.300845380905634,
+     "ci95": [
+      2.744714291023964,
+      12.181306458074461
+     ]
+    },
+    "excess_EXON": {
+     "est": 52.56594252382081,
+     "ci95": [
+      39.907675655875025,
+      66.17726797292826
+     ]
+    },
+    "dd_EXON": {
+     "est": 52.899884317844304,
+     "ci95": [
+      40.02230384430824,
+      66.94145371808655
+     ]
+    }
+   },
+   "naming": {
+    "S": {
+     "est": 15.833764238660391,
+     "ci95": [
+      10.404757595921652,
+      21.648098784954975
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 5.707510700783967,
+     "ci95": [
+      3.458910663498255,
+      8.158552149985319
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 2.906375544420482,
+     "ci95": [
+      -1.1118985839338693,
+      6.839859362733935
+     ]
+    },
+    "excess_EXON": {
+     "est": 25.174618084310545,
+     "ci95": [
+      14.3307466756429,
+      36.88592782072847
+     ]
+    },
+    "dd_EXON": {
+     "est": 24.642786420009383,
+     "ci95": [
+      13.757636610352371,
+      36.64584357363932
+     ]
+    }
+   }
+  },
+  "all_match": true
+ },
+ "all_match": true
+}

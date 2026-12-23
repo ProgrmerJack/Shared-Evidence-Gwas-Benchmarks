@@ -1,0 +1,10 @@
+{
+ "nominations": 399,
+ "assays": 311,
+ "pick wrong (unweighted %)": 51.45,
+ "nearest wrong (unweighted %)": 33.12,
+ "assays where the picks differ": 174,
+ "protocol right, nearest wrong": 36,
+ "nearest right, protocol wrong": 93,
+ "both wrong": 45
+}

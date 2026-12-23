@@ -1,0 +1,25 @@
+{
+ "blood": {
+  "models": 15279,
+  "genes": 10311,
+  "models_by_panel": {
+   "gtexv8_eur|whole_blood": 8125,
+   "ntr|blood": 2454,
+   "yfs|blood": 4700
+  }
+ },
+ "blood_liver": {
+  "models": 19007,
+  "genes": 11631,
+  "models_by_panel": {
+   "gtexv8_eur|liver": 3728,
+   "gtexv8_eur|whole_blood": 8125,
+   "ntr|blood": 2454,
+   "yfs|blood": 4700
+  }
+ },
+ "GTEx whole_blood: models whose stored gene id is not the GENCODE id of the weight file": 12,
+ "GTEx whole_blood: weight-file genes not stored": 13,
+ "GTEx liver: models whose stored gene id is not the GENCODE id of the weight file": 10,
+ "GTEx liver: weight-file genes not stored": 11
+}

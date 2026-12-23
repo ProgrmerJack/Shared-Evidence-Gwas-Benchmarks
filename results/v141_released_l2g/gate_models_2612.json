@@ -1,0 +1,42 @@
+{
+ "release": "2612",
+ "xgboost": "3.4.1",
+ "features": 31,
+ "removed": {
+  "noQ": [
+   "pQtlColocClppMaximum",
+   "pQtlColocClppMaximumNeighbourhood",
+   "pQtlColocH4Maximum",
+   "pQtlColocH4MaximumNeighbourhood",
+   "eQtlColocClppMaximum",
+   "eQtlColocClppMaximumNeighbourhood",
+   "eQtlColocH4Maximum",
+   "eQtlColocH4MaximumNeighbourhood",
+   "sQtlColocClppMaximum",
+   "sQtlColocClppMaximumNeighbourhood",
+   "sQtlColocH4Maximum",
+   "sQtlColocH4MaximumNeighbourhood",
+   "transPQtlColocH4Maximum",
+   "transPQtlColocH4MaximumNeighbourhood"
+  ],
+  "noP": [
+   "pQtlColocClppMaximum",
+   "pQtlColocClppMaximumNeighbourhood",
+   "pQtlColocH4Maximum",
+   "pQtlColocH4MaximumNeighbourhood",
+   "transPQtlColocH4Maximum",
+   "transPQtlColocH4MaximumNeighbourhood"
+  ]
+ },
+ "training rows": 177013,
+ "refit FULL minus released booster on training rows, max |diff|": 0.0,
+ "credible sets with released predictions": 1490078,
+ "credible sets scored": 1490078,
+ "max |refit FULL - released score|, released genes": 0.0,
+ "released top = refit FULL top, %": 99.9956,
+ "ties at the top (any model)": 1539,
+ "released top >= 0.5": 859922,
+ "noQ top differs from released top, % of all": 9.18,
+ "noQ top differs, % at released >= 0.5": 4.44,
+ "noP top differs, % at released >= 0.5": 3.87
+}

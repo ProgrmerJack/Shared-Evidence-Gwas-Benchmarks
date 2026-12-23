@@ -1,0 +1,823 @@
+{
+ "gate_old_values_reproduced": false,
+ "results": {
+  "F10 UKB": {
+   "old": {
+    "rate": {
+     "est": 53.37,
+     "ci95": [
+      49.43,
+      57.12
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 4926,
+      "est": 55.4,
+      "ci95": [
+       47.8,
+       62.9
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 2279,
+      "est": 51.2,
+      "ci95": [
+       44.4,
+       57.3
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 3671,
+      "est": 69.7,
+      "ci95": [
+       59.9,
+       77.4
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 1173,
+      "est": 47.5,
+      "ci95": [
+       41.6,
+       53.2
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 153,
+      "est": 68.5,
+      "ci95": [
+       37.6,
+       83.2
+      ],
+      "eligible": true
+     },
+     "clingen": {
+      "labels": 79,
+      "est": 43.6,
+      "ci95": [
+       30.4,
+       56.1
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 116,
+      "est": 57.3,
+      "ci95": [
+       44.7,
+       87.0
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.001507768644613472,
+    "max_deviation": 16.3,
+    "odds_ratio_to_one_third": 2.29,
+    "word": "sources disagree"
+   },
+   "filter_central": {
+    "rate": {
+     "est": 55.58,
+     "ci95": [
+      51.17,
+      59.7
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 4926,
+      "est": 55.4,
+      "ci95": [
+       47.8,
+       62.9
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 2081,
+      "est": 52.6,
+      "ci95": [
+       45.0,
+       59.2
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 3671,
+      "est": 69.7,
+      "ci95": [
+       59.9,
+       77.4
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 751,
+      "est": 47.2,
+      "ci95": [
+       40.8,
+       54.2
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 153,
+      "est": 68.5,
+      "ci95": [
+       37.6,
+       83.2
+      ],
+      "eligible": true
+     },
+     "clingen": {
+      "labels": 20,
+      "est": 78.8,
+      "ci95": [
+       23.1,
+       92.2
+      ],
+      "eligible": false
+     },
+     "chembl": {
+      "labels": 54,
+      "est": 65.3,
+      "ci95": [
+       44.4,
+       82.9
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.0028039344591502483,
+    "max_deviation": 14.1,
+    "odds_ratio_to_one_third": 2.5,
+    "word": "sources disagree"
+   },
+   "filter_strict": {
+    "rate": {
+     "est": 60.09,
+     "ci95": [
+      53.47,
+      64.86
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 4926,
+      "est": 55.4,
+      "ci95": [
+       47.8,
+       62.9
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 603,
+      "est": 69.7,
+      "ci95": [
+       49.6,
+       80.6
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 3671,
+      "est": 69.7,
+      "ci95": [
+       59.9,
+       77.4
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 87,
+      "est": 40.9,
+      "ci95": [
+       26.3,
+       53.9
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 153,
+      "est": 68.5,
+      "ci95": [
+       37.6,
+       83.2
+      ],
+      "eligible": true
+     },
+     "clingen": {
+      "labels": 28,
+      "est": 81.5,
+      "ci95": [
+       48.6,
+       92.4
+      ],
+      "eligible": false
+     },
+     "chembl": {
+      "labels": 46,
+      "est": 66.5,
+      "ci95": [
+       45.2,
+       84.9
+      ],
+      "eligible": false
+     }
+    },
+    "Q_p": 0.004314962276319426,
+    "max_deviation": 19.2,
+    "odds_ratio_to_one_third": 3.01,
+    "word": "sources disagree"
+   },
+   "corrected_central": {
+    "rate": {
+     "est": 57.86,
+     "ci95": [
+      53.44,
+      61.92
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 4926,
+      "est": 55.4,
+      "ci95": [
+       47.8,
+       62.9
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 2279,
+      "est": 54.0,
+      "ci95": [
+       46.9,
+       60.4
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 3671,
+      "est": 69.7,
+      "ci95": [
+       59.9,
+       77.4
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 1173,
+      "est": 54.2,
+      "ci95": [
+       47.6,
+       60.7
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 153,
+      "est": 68.5,
+      "ci95": [
+       37.6,
+       83.2
+      ],
+      "eligible": true
+     },
+     "clingen": {
+      "labels": 79,
+      "est": 67.4,
+      "ci95": [
+       43.6,
+       95.0
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 116,
+      "est": 75.7,
+      "ci95": [
+       58.2,
+       130.1
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.07642655826778486,
+    "max_deviation": 17.8,
+    "odds_ratio_to_one_third": 2.75,
+    "word": "sources disagree"
+   },
+   "corrected_upper": {
+    "rate": {
+     "est": 69.62,
+     "ci95": [
+      64.31,
+      74.44
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 4926,
+      "est": 55.4,
+      "ci95": [
+       47.8,
+       62.9
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 2279,
+      "est": 96.2,
+      "ci95": [
+       85.1,
+       107.6
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 3671,
+      "est": 69.7,
+      "ci95": [
+       59.9,
+       77.4
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 1173,
+      "est": 74.1,
+      "ci95": [
+       64.0,
+       83.2
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 153,
+      "est": 68.5,
+      "ci95": [
+       37.6,
+       83.2
+      ],
+      "eligible": true
+     },
+     "clingen": {
+      "labels": 79,
+      "est": 68.1,
+      "ci95": [
+       44.4,
+       98.4
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 116,
+      "est": 80.3,
+      "ci95": [
+       60.5,
+       187.2
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 1.371022662082472e-05,
+    "max_deviation": 26.5,
+    "odds_ratio_to_one_third": 4.58,
+    "word": "sources disagree"
+   }
+  },
+  "F10 FinnGen": {
+   "old": {
+    "rate": {
+     "est": 48.29,
+     "ci95": [
+      43.78,
+      52.79
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 696,
+      "est": 57.1,
+      "ci95": [
+       50.4,
+       63.2
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 130,
+      "est": 43.5,
+      "ci95": [
+       28.4,
+       64.5
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 600,
+      "est": 66.9,
+      "ci95": [
+       51.4,
+       83.1
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 56,
+      "est": 64.9,
+      "ci95": [
+       43.3,
+       81.1
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 30,
+      "est": 16.6,
+      "ci95": [
+       6.8,
+       39.2
+      ],
+      "eligible": false
+     },
+     "clingen": {
+      "labels": 164,
+      "est": 26.7,
+      "ci95": [
+       18.2,
+       34.7
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 226,
+      "est": 45.2,
+      "ci95": [
+       35.3,
+       55.9
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 1.2126979616039726e-07,
+    "max_deviation": 21.6,
+    "odds_ratio_to_one_third": 1.87,
+    "word": "sources disagree"
+   },
+   "filter_central": {
+    "rate": {
+     "est": 54.33,
+     "ci95": [
+      49.42,
+      59.96
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 696,
+      "est": 57.1,
+      "ci95": [
+       50.4,
+       63.2
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 130,
+      "est": 43.5,
+      "ci95": [
+       28.4,
+       64.5
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 600,
+      "est": 66.9,
+      "ci95": [
+       51.4,
+       83.1
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 47,
+      "est": 61.3,
+      "ci95": [
+       36.6,
+       81.2
+      ],
+      "eligible": false
+     },
+     "crispri": {
+      "labels": 30,
+      "est": 16.6,
+      "ci95": [
+       6.8,
+       39.2
+      ],
+      "eligible": false
+     },
+     "clingen": {
+      "labels": 70,
+      "est": 30.8,
+      "ci95": [
+       12.5,
+       53.0
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 131,
+      "est": 49.6,
+      "ci95": [
+       38.6,
+       64.0
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.038062420423609244,
+    "max_deviation": 23.5,
+    "odds_ratio_to_one_third": 2.38,
+    "word": "sources disagree"
+   },
+   "filter_strict": {
+    "rate": {
+     "est": 56.61,
+     "ci95": [
+      51.07,
+      62.07
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 696,
+      "est": 57.1,
+      "ci95": [
+       50.4,
+       63.2
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 78,
+      "est": 45.9,
+      "ci95": [
+       24.4,
+       78.8
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 600,
+      "est": 66.9,
+      "ci95": [
+       51.4,
+       83.1
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 48,
+      "est": 61.1,
+      "ci95": [
+       36.7,
+       81.8
+      ],
+      "eligible": false
+     },
+     "crispri": {
+      "labels": 30,
+      "est": 16.6,
+      "ci95": [
+       6.8,
+       39.2
+      ],
+      "eligible": false
+     },
+     "clingen": {
+      "labels": 58,
+      "est": 53.5,
+      "ci95": [
+       24.6,
+       77.6
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 120,
+      "est": 51.5,
+      "ci95": [
+       39.9,
+       64.0
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.5459315286823103,
+    "max_deviation": 10.7,
+    "odds_ratio_to_one_third": 2.61,
+    "word": "sources disagree"
+   },
+   "corrected_central": {
+    "rate": {
+     "est": 55.53,
+     "ci95": [
+      50.71,
+      61.19
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 696,
+      "est": 57.1,
+      "ci95": [
+       50.4,
+       63.2
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 130,
+      "est": 44.5,
+      "ci95": [
+       28.7,
+       66.8
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 600,
+      "est": 66.9,
+      "ci95": [
+       51.4,
+       83.1
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 56,
+      "est": 72.4,
+      "ci95": [
+       48.0,
+       94.2
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 30,
+      "est": 16.6,
+      "ci95": [
+       6.8,
+       39.2
+      ],
+      "eligible": false
+     },
+     "clingen": {
+      "labels": 164,
+      "est": 36.1,
+      "ci95": [
+       20.0,
+       51.9
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 226,
+      "est": 54.3,
+      "ci95": [
+       42.1,
+       69.7
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.05345615357296014,
+    "max_deviation": 19.4,
+    "odds_ratio_to_one_third": 2.5,
+    "word": "sources disagree"
+   },
+   "corrected_upper": {
+    "rate": {
+     "est": 56.41,
+     "ci95": [
+      51.6,
+      62.42
+     ]
+    },
+    "sources": {
+     "pqtl_coloc": {
+      "labels": 696,
+      "est": 57.1,
+      "ci95": [
+       50.4,
+       63.2
+      ],
+      "eligible": true
+     },
+     "coding_ind": {
+      "labels": 130,
+      "est": 51.1,
+      "ci95": [
+       31.4,
+       81.8
+      ],
+      "eligible": true
+     },
+     "coding_own": {
+      "labels": 600,
+      "est": 66.9,
+      "ci95": [
+       51.4,
+       83.1
+      ],
+      "eligible": true
+     },
+     "burden": {
+      "labels": 56,
+      "est": 73.6,
+      "ci95": [
+       48.9,
+       96.3
+      ],
+      "eligible": true
+     },
+     "crispri": {
+      "labels": 30,
+      "est": 16.6,
+      "ci95": [
+       6.8,
+       39.2
+      ],
+      "eligible": false
+     },
+     "clingen": {
+      "labels": 164,
+      "est": 36.3,
+      "ci95": [
+       20.6,
+       51.4
+      ],
+      "eligible": true
+     },
+     "chembl": {
+      "labels": 226,
+      "est": 56.9,
+      "ci95": [
+       44.4,
+       72.9
+      ],
+      "eligible": true
+     }
+    },
+    "Q_p": 0.07441607965585811,
+    "max_deviation": 20.1,
+    "odds_ratio_to_one_third": 2.59,
+    "word": "sources disagree"
+   }
+  }
+ },
+ "verdicts": {
+  "F10 UKB": {
+   "decision": "stands",
+   "words": {
+    "old": "sources disagree",
+    "filter_central": "sources disagree",
+    "filter_strict": "sources disagree",
+    "corrected_central": "sources disagree",
+    "corrected_upper": "sources disagree"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "helped",
+   "at_the_upper_limit": "helped",
+   "shift_central": 4.49,
+   "shift_upper": 16.25,
+   "quantity": "rate"
+  },
+  "F10 FinnGen": {
+   "decision": "stands",
+   "words": {
+    "old": "sources disagree",
+    "filter_central": "sources disagree",
+    "filter_strict": "sources disagree",
+    "corrected_central": "sources disagree",
+    "corrected_upper": "sources disagree"
+   },
+   "claim_supported_by": "a smaller value",
+   "effect_of_coincidental_labels_on_the_claim": "helped",
+   "at_the_upper_limit": "helped",
+   "shift_central": 7.24,
+   "shift_upper": 8.12,
+   "quantity": "rate"
+  }
+ }
+}

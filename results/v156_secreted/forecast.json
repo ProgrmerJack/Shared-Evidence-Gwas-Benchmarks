@@ -1,0 +1,13 @@
+{
+ "written": "2026-12-19, after v156_01_counts.py (label-free counts by stratum) and before v156_02_analysis.py was written or run",
+ "go/no-go": "463 blocks (1,175 gene-set pairs, 2,211 signals) among not-secreted single-call signals, pooled; rule at least 150: GO",
+ "decidability": "Overstatement in the not-secreted stratum (pooled): expected 3.3, predicted half-width 1.49, ratio 2.21. Difference between strata (pooled): effect worth a sentence 3.3, predicted half-width 2.34, ratio 1.41 (below 2; run, risk stated). Error-rate difference of 10 points: half-width 4.1, ratio 2.42.",
+ "named sentence": "Results, 'Benchmarks built from the calls overstate...': the overstatement sentence (ktOver, rpOver) and the error-rate sentence of the first subsection (ktErrAllP) would gain 'and among proteins that are not secreted' (or a limit if it does not hold). Discussion limit on plasma proteins.",
+ "words": {
+  "overstatement per stratum": {"interval above 0": "the overstatement holds in this stratum", "otherwise": "the overstatement is not shown in this stratum"},
+  "difference of the overstatement (not secreted minus secreted)": {"interval excludes 0": "the strata differ", "interval within -3.3 to +3.3": "no difference of 3.3 points or more between the strata", "otherwise": "undecided"},
+  "difference of error rate or repeat rate": {"interval excludes 0": "the strata differ", "interval within -10 to +10": "no difference of 10 points or more between the strata", "otherwise": "undecided"}
+ },
+ "GWAS-locus gene mix": "secreted share among the 1,931 labelled genes of the v129 panel found in HPA: 0.137; reweighted estimate = 0.137 x secreted + 0.863 x not secreted, in every replicate",
+ "forecast": "error rate similar or higher in the not-secreted stratum; overstatement holds in the not-secreted stratum; difference between strata undecided"
+}

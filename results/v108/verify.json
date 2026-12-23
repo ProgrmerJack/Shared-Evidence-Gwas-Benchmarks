@@ -1,0 +1,46 @@
+{
+ "P0b_UKB_L2G_D": {
+  "indep": 9.84,
+  "n_indep": 310,
+  "pipeline": 9.84,
+  "n_pipeline": 310
+ },
+ "P1a": {
+  "intragenic_noncoding": {
+   "n": 1720,
+   "gap_indep": 1.82,
+   "gap_pipeline": 1.82,
+   "n_pipeline": 1720
+  },
+  "intergenic": {
+   "n": 1038,
+   "gap_indep": 2.5,
+   "gap_pipeline": 2.5,
+   "n_pipeline": 1038
+  },
+  "coding_in_cs": {
+   "n": 3388,
+   "gap_indep": 20.44,
+   "gap_pipeline": 20.44,
+   "n_pipeline": 3388
+  }
+ },
+ "P1b_UKB": {
+  "n_indep": 174,
+  "n_pipeline": 174,
+  "top1_indep": {
+   "TSS": 0.1954,
+   "body": 0.1034,
+   "L2G": 0.1552,
+   "cS2G": 0.1552
+  },
+  "top1_pipeline": {
+   "TSS": 0.1954,
+   "body": 0.1034,
+   "L2G": 0.1552,
+   "cS2G": 0.1552
+  }
+ },
+ "failures": [],
+ "all_pass": true
+}

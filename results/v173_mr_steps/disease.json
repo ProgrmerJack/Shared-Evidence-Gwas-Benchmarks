@@ -1,0 +1,251 @@
+{
+ "base (F88)": {
+  "loci": 862,
+  "genes": 177,
+  "W pick": {
+   "est": 48.97625964084483,
+   "ci95": [
+    41.402790659810876,
+    56.354943634195386
+   ]
+  },
+  "W nearest": {
+   "est": 37.271551414205916,
+   "ci95": [
+    30.23833027288042,
+    43.89120622917656
+   ]
+  },
+  "difference": {
+   "est": 11.704708226638914,
+   "ci95": [
+    2.7820071179457355,
+    20.291831103440863
+   ]
+  },
+  "word": "wrong more often than the nearest gene",
+  "picks differ": {
+   "loci": 386,
+   "nearest right": 171,
+   "protocol right": 95
+  }
+ },
+ "coloc": {
+  "loci": 375,
+  "genes": 116,
+  "W pick": {
+   "est": 41.44396551724138,
+   "ci95": [
+    33.003679863418235,
+    50.17728335281348
+   ]
+  },
+  "W nearest": {
+   "est": 39.691091954022994,
+   "ci95": [
+    31.36322925516851,
+    48.006365740740726
+   ]
+  },
+  "difference": {
+   "est": 1.7528735632183867,
+   "ci95": [
+    -6.969696969696962,
+    10.833521021021014
+   ]
+  },
+  "word": "not distinguishable from the nearest gene",
+  "picks differ": {
+   "loci": 72,
+   "nearest right": 21,
+   "protocol right": 26
+  }
+ },
+ "base, labelled gene tested": {
+  "loci": 659,
+  "genes": 162,
+  "W pick": {
+   "est": 44.25183923721935,
+   "ci95": [
+    36.28379881658892,
+    51.871640236115965
+   ]
+  },
+  "W nearest": {
+   "est": 34.23799010020255,
+   "ci95": [
+    27.349611896228076,
+    40.86925206409421
+   ]
+  },
+  "difference": {
+   "est": 10.013849137016798,
+   "ci95": [
+    0.39000754542839416,
+    19.075035649226585
+   ]
+  },
+  "word": "wrong more often than the nearest gene",
+  "picks differ": {
+   "loci": 286,
+   "nearest right": 154,
+   "protocol right": 95
+  }
+ },
+ "coloc, labelled gene tested": {
+  "loci": 271,
+  "genes": 105,
+  "W pick": {
+   "est": 35.30952380952382,
+   "ci95": [
+    26.9473522433132,
+    44.28580827067669
+   ]
+  },
+  "W nearest": {
+   "est": 36.23015873015873,
+   "ci95": [
+    27.86678509324219,
+    44.688763477088955
+   ]
+  },
+  "difference": {
+   "est": -0.9206349206349103,
+   "ci95": [
+    -9.729752479752479,
+    8.23332312300047
+   ]
+  },
+  "word": "not distinguishable from the nearest gene",
+  "picks differ": {
+   "loci": 61,
+   "nearest right": 16,
+   "protocol right": 26
+  }
+ },
+ "base at the loci the step drops": {
+  "loci": 487,
+  "genes": 83,
+  "W pick": {
+   "est": 59.44878414757933,
+   "ci95": [
+    48.27470133176656,
+    69.47843252710088
+   ]
+  },
+  "W nearest": {
+   "est": 37.32489409184713,
+   "ci95": [
+    26.960200165890722,
+    47.744088096610106
+   ]
+  },
+  "difference": {
+   "est": 22.123890055732204,
+   "ci95": [
+    6.181712781561348,
+    36.66734615226181
+   ]
+  },
+  "word": "wrong more often than the nearest gene",
+  "picks differ": {
+   "loci": 302,
+   "nearest right": 150,
+   "protocol right": 58
+  }
+ },
+ "base at the loci the step keeps": {
+  "loci": 375,
+  "genes": 116,
+  "W pick": {
+   "est": 39.827586206896555,
+   "ci95": [
+    31.25,
+    48.77074170331867
+   ]
+  },
+  "W nearest": {
+   "est": 39.691091954022994,
+   "ci95": [
+    31.36322925516851,
+    48.006365740740726
+   ]
+  },
+  "difference": {
+   "est": 0.1364942528735611,
+   "ci95": [
+    -8.987132352941183,
+    9.668918356177413
+   ]
+  },
+  "word": "not distinguishable from the nearest gene",
+  "picks differ": {
+   "loci": 84,
+   "nearest right": 21,
+   "protocol right": 37
+  }
+ },
+ "base, metabolite and Mendelian labels": {
+  "loci": 126,
+  "genes": 103,
+  "W pick": {
+   "est": 42.23300970873787,
+   "ci95": [
+    32.69215210355987,
+    51.79235687300202
+   ]
+  },
+  "W nearest": {
+   "est": 31.229773462783175,
+   "ci95": [
+    22.979377104377104,
+    39.53916827852998
+   ]
+  },
+  "difference": {
+   "est": 11.003236245954692,
+   "ci95": [
+    -0.8333333333333289,
+    22.166745283018866
+   ]
+  },
+  "word": "not distinguishable from the nearest gene",
+  "picks differ": {
+   "loci": 61,
+   "nearest right": 32,
+   "protocol right": 18
+  }
+ },
+ "coloc, metabolite and Mendelian labels": {
+  "loci": 81,
+  "genes": 70,
+  "W pick": {
+   "est": 35.714285714285715,
+   "ci95": [
+    24.285714285714285,
+    47.26058530510585
+   ]
+  },
+  "W nearest": {
+   "est": 37.142857142857146,
+   "ci95": [
+    26.864319705818733,
+    47.58160522273424
+   ]
+  },
+  "difference": {
+   "est": -1.4285714285714306,
+   "ci95": [
+    -12.903225806451616,
+    9.859154929577464
+   ]
+  },
+  "word": "not distinguishable from the nearest gene",
+  "picks differ": {
+   "loci": 32,
+   "nearest right": 11,
+   "protocol right": 12
+  }
+ },
+ "gate: base equals F88": true
+}

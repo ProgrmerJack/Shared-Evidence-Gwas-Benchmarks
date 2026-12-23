@@ -1,0 +1,56 @@
+{
+ "truth loci (v129 strict metabolite, credible sets x trait)": 138,
+ "of them from the four papers": 102,
+ "by paper": {
+  "Chen 2023": 47,
+  "Schlosser 2023": 34,
+  "Wang 2024": 19,
+  "38116116": 6,
+  "35213538": 6,
+  "34594039": 4,
+  "24816252": 4,
+  "39414775": 3,
+  "35120996": 3,
+  "Karjalainen 2024": 2,
+  "36764567": 2,
+  "39278973": 2,
+  "32042192": 1,
+  "39746953": 1,
+  "34255042": 1,
+  "27005778": 1,
+  "26068415": 1,
+  "40789849": 1
+ },
+ "associations read per paper": {
+  "Chen 2023": 1702,
+  "Schlosser 2023": 1299,
+  "Karjalainen 2024": 276,
+  "Wang 2024": 205
+ },
+ "matched claims": 71,
+ "matched truth loci": 71,
+ "matched per paper": {
+  "Chen 2023": 30,
+  "Schlosser 2023": 25,
+  "Wang 2024": 16
+ },
+ "claims naming a gene, per paper": {
+  "Schlosser 2023": 25,
+  "Wang 2024": 16,
+  "Chen 2023": 10
+ },
+ "Chen: associations with a QTL-only list (expression relevant genes)": 24,
+ "Schlosser: named gene carries E (eQTL colocalisation)": 16,
+ "Schlosser: named gene carries m (missense)": 7,
+ "Schlosser: named gene carries neither": 5,
+ "Wang: rationale": {
+  "rationale: None": 9,
+  "rationale: ALPL functions similarly to PHOSPHO1, a cis-acting gene": 2,
+  "rationale: shows only trace activity toward L-His": 1,
+  "rationale: transporter": 1,
+  "rationale: Indicates CCBL2 encodes the same enzyme as glutamine transsaminase L": 1,
+  "rationale: sodium-dicarboxylate cotransporter that accepts a range of substrates with 4-6 carbon atoms": 1,
+  "rationale: Spermidine augment activity beneficial effects for sucrose-induced obesity": 1
+ },
+ "Karjalainen: basis": {}
+}

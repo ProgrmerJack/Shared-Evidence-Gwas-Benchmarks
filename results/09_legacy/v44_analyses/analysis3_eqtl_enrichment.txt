@@ -1,0 +1,36 @@
+ANALYSIS 3: Whole Blood eQTL Enrichment Test
+=============================================
+GTEx whole blood significant eGenes: 9584
+
+Gene groups:
+  Rescued (label=positive, dist>100kb, FLAMES>distance): N=102
+    eGenes: 71/102 = 69.6%
+    Median LOEUF: 0.775 (N=102)
+  
+  Non-rescued positives (label=positive, dist<=100kb): N=86
+    eGenes: 62/86 = 72.1%
+    Median LOEUF: 0.764 (N=86)
+
+Fisher exact test (rescued vs non-rescued for eGene enrichment):
+  Contingency: [[71, 31], [62, 24]]
+  OR=0.89, P=7.0275e-01 (one-sided, rescued > non-rescued)
+
+Haploinsufficiency (LOEUF<0.35) enrichment for whole blood eGenes:
+  Haploinsufficient genes: 2968, eGenes: 1778 (59.9%)
+  Non-haplo genes: 16187, eGenes: 6763 (41.8%)
+  OR=2.08, P=2.6480e-74
+
+LOEUF: whole blood eGenes vs non-eGenes:
+  eGenes mean LOEUF: 0.801, median: 0.744 (N=8541)
+  Non-eGenes mean LOEUF: 1.073, median: 1.068 (N=10614)
+  Mann-Whitney U=32206996, P=5.8537e-261 (eGenes more constrained, one-sided)
+
+Canonical 25 eGene membership:
+  18/25 = 72.0%
+  Genes: BAX, CBFB, CD33, CD9, CHD4, DNASE2, E2F1, EED, ELAVL1, EZH1, FCGR2A, FTH1, GFI1B, KLF1, LYL1, MBD3, UBTF, ZFP36L2
+  NOT eGenes: CDK6, FADS1, FTL, GATA2, ID1, JUNB, PRDX2
+
+Manuscript text: 71/102 (70%) rescued genes are whole blood
+eQTL genes vs 62/86 (72%) non-rescued positives
+(OR=0.9, Fisher P=7.03e-01). Whole blood eQTL genes are significantly more
+constrained (median LOEUF 0.74 vs 1.07, P=5.85e-261).

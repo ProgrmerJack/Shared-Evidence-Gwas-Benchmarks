@@ -1,0 +1,42 @@
+{
+ "draws": 10,
+ "genes": 990,
+ "accuracy": {
+  "L": 54.624688556880095,
+  "S": 53.814697189851024
+ },
+ "LITTLE - SHARED": {
+  "est": 0.8099913670290575,
+  "ci95_tuning_fixed": [
+   0.08681112595052738,
+   1.5611586023336619
+  ],
+  "BURDEN": 0.4546677884194445,
+  "CRISPRI": 1.9998721632493561,
+  "METAB": 0.8712121212121213
+ },
+ "median_weights": {
+  "LITTLE": {
+   "Exon": 1.0,
+   "Promoter": 0.4,
+   "GTeX_Finemapped": 0.2,
+   "eQTLGen_Finemapped": 0.2,
+   "EpiMap": 0.4,
+   "ABC": 0.3,
+   "Cicero": 0.2
+  },
+  "SHARED": {
+   "Exon": 1.0,
+   "Promoter": 0.4,
+   "GTeX_Finemapped": 0.8,
+   "eQTLGen_Finemapped": 0.2,
+   "EpiMap": 0.1,
+   "ABC": 0.1,
+   "Cicero": 0.0
+  }
+ },
+ "share_gtex_above_exon": {
+  "LITTLE": 0.003076923076923077,
+  "SHARED": 0.4107692307692308
+ }
+}

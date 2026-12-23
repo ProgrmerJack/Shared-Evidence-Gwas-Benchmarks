@@ -1,0 +1,180 @@
+{
+ "m_d": 2502,
+ "m_d equal": true,
+ "nominated pairs": 420,
+ "pairs equal": true,
+ "largest difference in PP.H4": 5.834221994405198e-13,
+ "rows": {
+  "base (F77)": {
+   "assays": [
+    311,
+    311
+   ],
+   "W pick": [
+    51.57,
+    45.88,
+    57.21
+   ],
+   "W nearest": [
+    32.17,
+    26.87,
+    37.78
+   ],
+   "difference": [
+    19.41,
+    12.18,
+    26.42
+   ]
+  },
+  "coloc": {
+   "assays": [
+    169,
+    169
+   ],
+   "W pick": [
+    33.76,
+    26.52,
+    41.2
+   ],
+   "W nearest": [
+    35.03,
+    28.05,
+    42.07
+   ],
+   "difference": [
+    -1.27,
+    -9.12,
+    6.29
+   ]
+  },
+  "druggable": {
+   "assays": [
+    161,
+    161
+   ],
+   "W pick": [
+    39.93,
+    32.24,
+    48.04
+   ],
+   "W nearest": [
+    29.86,
+    22.78,
+    37.12
+   ],
+   "difference": [
+    10.07,
+    0.39,
+    19.6
+   ]
+  },
+  "druggable and coloc": {
+   "assays": [
+    79,
+    79
+   ],
+   "W pick": [
+    20.83,
+    12.5,
+    30.49
+   ],
+   "W nearest": [
+    27.78,
+    18.52,
+    36.88
+   ],
+   "difference": [
+    -6.94,
+    -16.67,
+    3.23
+   ]
+  },
+  "replicated": {
+   "assays": [
+    257,
+    257
+   ],
+   "W pick": [
+    50.21,
+    43.65,
+    56.65
+   ],
+   "W nearest": [
+    33.82,
+    28.02,
+    39.96
+   ],
+   "difference": [
+    16.39,
+    8.19,
+    24.49
+   ]
+  },
+  "replicated, not colocalising": {
+   "assays": [
+    135,
+    135
+   ],
+   "W pick": [
+    72.27,
+    64.22,
+    79.63
+   ],
+   "W nearest": [
+    35.94,
+    28.38,
+    43.92
+   ],
+   "difference": [
+    36.33,
+    25.52,
+    46.13
+   ]
+  },
+  "coloc and replicated": {
+   "assays": [
+    136,
+    136
+   ],
+   "W pick": [
+    31.5,
+    23.85,
+    39.55
+   ],
+   "W nearest": [
+    36.22,
+    28.29,
+    44.58
+   ],
+   "difference": [
+    -4.72,
+    -13.51,
+    4.24
+   ]
+  },
+  "all steps": {
+   "assays": [
+    62,
+    62
+   ],
+   "W pick": [
+    23.64,
+    13.33,
+    35.9
+   ],
+   "W nearest": [
+    30.91,
+    19.44,
+    43.0
+   ],
+   "difference": [
+    -7.27,
+    -19.23,
+    6.0
+   ]
+  }
+ },
+ "largest difference in an estimate": 0.0,
+ "largest difference in an interval end": 0.62,
+ "VERIFIED": true
+}

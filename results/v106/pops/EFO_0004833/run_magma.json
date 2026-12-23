@@ -1,0 +1,43 @@
+{
+ "efo": "EFO_0004833",
+ "study": "GCST90002398",
+ "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90002001-GCST90003000/GCST90002398/harmonised/32888494-GCST90002398-EFO_0004833.h.tsv.gz",
+ "start_utc": "2026-12-12T16:04:39Z",
+ "stream": {
+  "sha256_compressed": "16560607c8b662e32b895b2b6ff0dc346a7d4614aae17885d3545f80a0b54bd1",
+  "bytes": 1492158858,
+  "rows_in": 40881287,
+  "rows_kept": 40322135,
+  "header": [
+   "hm_variant_id",
+   "hm_rsid",
+   "hm_chrom",
+   "hm_pos",
+   "hm_other_allele",
+   "hm_effect_allele",
+   "hm_beta",
+   "hm_odds_ratio",
+   "hm_ci_lower",
+   "hm_ci_upper",
+   "hm_effect_allele_frequency",
+   "hm_code",
+   "variant_id",
+   "chromosome",
+   "base_pair_location",
+   "other_allele",
+   "effect_allele",
+   "beta",
+   "p_value",
+   "standard_error",
+   "effect_allele_frequency",
+   "odds_ratio",
+   "ci_lower",
+   "ci_upper"
+  ]
+ },
+ "stream_attempts": 2,
+ "snps_matched_1000G": 9874248,
+ "magma_genes": 18119,
+ "status": "magma_ok",
+ "end_utc": "2026-12-12T17:16:42Z"
+}

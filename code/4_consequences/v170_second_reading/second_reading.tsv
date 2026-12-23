@@ -1,0 +1,119 @@
+pair	paper	title	first reading	second reading (blind)	gene chosen in advance
+PFKM/COL2A1	PMC8459317	Deciphering osteoarthritis genetics across 826,690 individuals from 9 populations.	both		no
+PFKM/COL2A1	PMC2908705	Genome-wide meta-analysis for serum calcium identifies significantly associated SNPs near the calcium-sensing receptor (CASR) gene.	other		yes
+GRK6/F12	PMC13326363	Association between air pollution exposure and increased chronic kidney disease risk: the modifying effects of genetic susceptibility, transcriptomic, and proteomic signatures.	encoding		yes
+GRK6/F12	PMC11872534	Genetic mapping of serum metabolome to chronic diseases among Han Chinese.	encoding		no
+GRK6/F12	PMC8640022	Mapping the serum proteome to neurological diseases using whole genome sequencing.	encoding		no
+GRK6/F12	PMC12936488	Platform-dependent effects of genetic variants on plasma APOL1.	encoding		no
+MOV10L1/TYMP	PMC12932927	Integrating natural and engineered genetic variations to decode regulatory influence on blood traits.	encoding	encoding	no
+SRPRB/TF	PMC13392482	African-specific genetic loci determine iron status and risk of severe malaria and bacteremia in African children.	encoding	encoding	no
+SRPRB/TF	PMC8948205	Genetic regulation of post-translational modification of two distinct proteins.	encoding		yes
+B9D2/TGFB1	PMC10449685	Integrating eQTL and GWAS data characterises established and identifies novel migraine risk loci.	both	called	no
+B9D2/TGFB1	PMC7252574	CRISPRi-mediated functional analysis of lung disease-associated loci at non-coding regions.	encoding	both	no
+B9D2/TGFB1	PMC8789809	Coding and regulatory variants are associated with serum protein levels and disease.	encoding	both	no
+B9D2/TGFB1	PMC12877115	Mixed-model and transcriptome-wide association analyses identify transcription factors and genes associated with colorectal cancer susceptibility.	other		no
+B9D2/TGFB1	PMC13331977	Genetic variants associated with clinical characteristics and atopies in eosinophilic esophagitis.	encoding		yes
+DOCK7/ANGPTL3	PMC11288879	Shared genetic correlations between kidney diseases and sepsis.	called	called	no
+DOCK7/ANGPTL3	PMC4773290	Post-GWAS methodologies for localisation of functional non-coding variants: ANGPTL3.	encoding	encoding	no
+DOCK7/ANGPTL3	PMC13438822	A polymorphism in the DOCK7 gene (rs1167998) is associated with salt restriction behavior in hypertensive patients.	called		no
+DOCK7/ANGPTL3	PMC13271776	Integrative genetic and liver transcriptomic analyses identify TRIB1AL as a target for steatotic liver disease.	encoding	encoding	yes
+TTC21B/GALNT3	PMC12622632	Low bone mineral density as a causal risk factor for cervical and thoracolumbar intervertebral disc degeneration: A Mendelian randomization analysis.	encoding		no
+TTC21B/GALNT3	PMC10717893	Osteoporosis and osteoarthritis: a bi-directional Mendelian randomization study.	encoding		no
+TTC21B/GALNT3	PMC10729283	Rare and Common Variants in GALNT3 May Affect Bone Mass Independently of Phosphate Metabolism.	encoding		yes
+TTC21B/GALNT3	PMC5017755	GenToS: Use of Orthologous Gene Information to Prioritize Signals from Human GWAS.	encoding	encoding	no
+TTC21B/GALNT3	PMC4099216	Single nucleotide polymorphisms with cis-regulatory effects on long non-coding transcripts in human primary monocytes.	other	other	no
+STRADB/CASP8	PMC7866769	Genetic and functional interaction network analysis reveals global enrichment of regulatory T cell genes influencing basal cell carcinoma susceptibility.	both	called	no
+TMEM50B/IFNGR2	PMC11783861	Multi-ancestry genome-wide meta-analysis with 472,819 individuals identifies 32 novel risk loci for psoriasis.	other		no
+TMEM50B/IFNGR2	PMC11147890	Falls, fracture and frailty risk in multiple sclerosis: a Mendelian Randomization study to identify shared genetics.	encoding		no
+TMEM50B/IFNGR2	PMC7519728	Summary-data-based Mendelian randomization prioritizes potential druggable targets for multiple sclerosis.	encoding		no
+TMEM50B/IFNGR2	PMC10335315	Association Between HTRA1, GAS6 and IFNGR2 Gene Polymorphisms and Stroke Susceptibility in the Chinese Han Population.	encoding		yes
+TMEM50B/IFNGR2	PMC6957475	The interaction of Multiple Sclerosis risk loci with Epstein-Barr virus phenotypes implicates the virus in pathogenesis.	encoding		no
+TMEM50B/IFNGR2	PMC9275392	A Genetic Variant in CD274 Is Associated With Prognosis in Metastatic Colorectal Cancer Patients Treated With Bevacizumab-Based Chemotherapy.	encoding		yes
+TMEM50B/IFNGR2	PMC7366925	Host immune genetic variations influence the risk of developing acute myeloid leukaemia: results from the NuCLEAR consortium.	encoding		yes
+TSPOAP1/MPO	PMC13816961	Ancestry-specific and multi-ancestry genome-wide association studies of restless legs syndrome.	called		no
+TSPOAP1/MPO	PMC9981660	Circulatory proteins relate cardiovascular disease to cognitive performance: A mendelian randomisation study.	encoding		yes
+TSPOAP1/MPO	PMC11403484	Polymorphisms in myeloperoxidase and tissue inhibitor of metalloproteinase-1 genes and their association with preeclampsia in the Chinese Han population.	encoding		yes
+TSPOAP1/MPO	PMC10133348	Association between the AKT1 single nucleotide polymorphism (rs2498786, rs2494752 and rs5811155) and microscopic polyangiitis risk in a Chinese population.	encoding		yes
+TSPOAP1/MPO	PMC4045190	Association of myeloperoxidase with total and cardiovascular mortality in individuals undergoing coronary angiography--the LURIC study.	encoding		yes
+RNPEP/LMOD1	PMC12846996	Multivariate genetic architecture of poor sleep quality.	encoding		no
+RNPEP/LMOD1	PMC9316745	RNA modification-related variants in genomic loci associated with body mass index.	other	other	no
+ARL14EP/FSHB	PMC12910984	Deciphering the shared genetic architecture between female reproductive disorders and psychiatric disorders.	called	called	no
+ARL14EP/FSHB	PMC13208232	Polymorphism of the FSHB Gene Is Associated with Endometrial Hyperplasia.	both	encoding	yes
+ARL14EP/FSHB	PMC12385710	Regulatory Effects of Endometriosis-Associated Genetic Variants: A Multi-Tissue eQTL Analysis.	other		no
+ARL14EP/FSHB	PMC13302068	BMI-Dependent Correlations of Sex Hormone Genes with Simple Endometrial Hyperplasia	both		yes
+ARL14EP/FSHB	PMC13634253	Plasma Proteome-Wide Mendelian Randomization with Multi-Layer Triangulation Identifies Druggable Targets for Uterine Leiomyoma.	encoding		yes
+ARL14EP/FSHB	PMC13246116	The effects of plasma protein levels on the risk of endometriosis: A Mendelian randomization study.	encoding	encoding	yes
+ARL14EP/FSHB	PMC13608154	BMI-Dependent Associations of the Estradiol-Linked Polymorphism rs117585797 of the Anoctamin-2 Gene with Pre-Eclampsia.	encoding	encoding	yes
+NRGN/ESAM	PMC13619633	Mapping genetic regulation of gene expression to cellular contexts identifies long non-coding RNAs associated with brain disorders.	other		no
+NRGN/ESAM	PMC7550587	Large eQTL meta-analysis reveals differing patterns between cerebral cortical and cerebellar brain regions.	other		no
+NRGN/ESAM	PMC6438700	Developmental and genetic regulation of the human cortex transcriptome illuminate schizophrenia pathogenesis.	called		no
+NRGN/ESAM	PMC5804029	Non-coding RNA dysregulation in the amygdala region of schizophrenia patients contributes to the pathogenesis of the disease.	other		no
+NRGN/ESAM	PMC7797043	Predicting regulatory variants using a dense epigenomic mapped CNN model elucidated the molecular basis of trait-tissue associations.	called		no
+RBBP5/CNTN2	PMC7697406	Exploring the Role of Contactins across Psychological, Psychiatric and Cardiometabolic Traits within UK Biobank.	encoding		yes
+ODF2L/COL24A1	PMC12889177	Large-Scaled Proteomics Analysis for Glaucoma: Integrated Genetics, Multi-Omics, UK Biobank and Therapeutic Analysis.	encoding	encoding	yes
+GSPT1/TNFRSF17	PMC4661791	Large-scale genomic analyses link reproductive aging to hypothalamic signaling, breast cancer susceptibility and BRCA1-mediated DNA repair.	called	called	no
+GSPT1/TNFRSF17	PMC3288642	Meta-analyses identify 13 loci associated with age at menopause and highlight DNA repair and immune pathways.	both	both	no
+GSPT1/TNFRSF17	PMC3953017	Genomic view of bipolar disorder revealed by whole genome sequencing in a genetic isolate.	called	called	no
+PRR12/IRF3	PMC12888748	B cell pathways implicate shared genetic architecture between schizophrenia and immune-mediated diseases.	both	encoding	no
+PRR12/IRF3	PMC10183592	Identification of multiple novel susceptibility genes associated with autoimmune thyroid disease.	encoding		no
+PRR12/IRF3	PMC9283523	Natural Killer cells demonstrate distinct eQTL and transcriptome-wide disease associations, highlighting their role in autoimmunity.	encoding		no
+PRR12/IRF3	PMC7925885	Integrative Analysis of Omics Data Reveals Regulatory Network of CDK10 in Vitiligo Risk.	encoding	encoding	no
+PRR12/IRF3	PMC10315832	Identification of potential drug targets for varicose veins: a Mendelian randomization analysis.	encoding		yes
+ADH7/ADH1C	PMC13547935	Integrative cross-tissue transcriptome-wide association and metabolomic analysis reveals novel genetic risk loci for aortic aneurysm.	encoding_b		no
+ADH7/ADH1C	PMC13019979	Unravelling genetic susceptibility and causal factors in liver health using MRI quantification of inflammation, fat and iron in the liver.	encoding_b	encoding_b	no
+ADH7/ADH1C	PMC13869239	Integrative Multi-Omics Identifies an Acute Fasting-ADH1B Axis Linked to Human Longevity Resilience.	encoding_b		yes
+ADH7/ADH1C	PMC13646353	Proteomic Pathways Linking Type 2 Diabetes Genetic Clusters to Cardiovascular Diseases: A Network Mendelian Randomisation Study.	encoding_b		yes
+ADH7/ADH1C	PMC13445208	Multi-ancestry genome-wide association meta-analysis of hepatocellular carcinoma identifies 15 risk loci including MAP3K9, DHRS1, MTTP, and 8q24.21.	encoding_b		no
+ADH7/ADH1C	PMC12627942	Genetic variants associated with gout identified through a genome-wide study in the UK biobank (N = 150 542).	encoding_b		no
+ADH7/ADH1C	PMC13146168	Proteomic Profiling of Plasma to Uncover Novel Intervention Targets and Prognostic Biomarkers for Chronic Liver Diseases.	encoding_b	encoding_b	yes
+ADH7/ADH1C	PMC13628697	Refining Genetic Instruments for Dietary Intake Mendelian Randomization Using Phenome-Wide Association Studies.	encoding_b	encoding_b	yes
+EIF4A1/TNFSF13	PMC12233555	Mendelian randomization identifies proteins involved in neurodegenerative diseases.	encoding	encoding	yes
+EIF4A1/TNFSF13	PMC13452702	Shared genetic link and causal inference between blood lipids, lipid-lowering drugs and amyotrophic lateral sclerosis.	encoding		no
+EIF4A1/TNFSF13	PMC7618579	Leveraging pleiotropy identifies common-variant associations with selective IgA deficiency.	encoding	encoding	no
+EIF4A1/TNFSF13	PMC10667215	Evidence for involvement of the alcohol consumption WDPCP gene in lipid metabolism, and liver cirrhosis.	encoding		no
+EIF4A1/TNFSF13	PMC9651905	Genetic regulation of serum IgA levels and susceptibility to common immune, infectious, kidney, and cardio-metabolic traits.	encoding		no
+EIF4A1/TNFSF13	PMC7601931	Association of Common Variants of TNFSF13 and TNFRSF13B Genes with CLL Risk and Clinical Picture, as Well as Expression of Their Products-APRIL and TACI Molecules.	encoding		yes
+MTX1/THBS3	PMC6341104	Genome-wide association study of body fat distribution identifies adiposity loci and sex-specific genetic effects.	encoding	encoding	no
+ICAM5/ICAM1	PMC12357608	TYK2 rs34536443 (P1104A) Variant Suppresses ICAM1-Mediated Inflammation: Insights From Mendelian Randomization and Functional Analyses.	encoding		yes
+ICAM5/ICAM1	PMC12145347	Identification of therapeutic targets in lung adenocarcinoma using Mendelian randomization and multi-omics.	called		yes
+ICAM5/ICAM1	PMC12135537	Causal association between plasma proteins and lung adenocarcinoma: a two-sample mendelian randomization study.	called	called	yes
+ICAM5/ICAM1	PMC11572760	Potential Drug Targets for Diabetic Retinopathy Identified Through Mendelian Randomization Analysis.	both		yes
+ICAM5/ICAM1	PMC11741580	Exploring potential drug targets for SLE through Mendelian randomization and network pharmacology.	encoding		yes
+ICAM5/ICAM1	PMC11835111	Potential drug targets for systemic lupus erythematosus identified through Mendelian randomization analysis.	encoding		yes
+ICAM5/ICAM1	PMC12269108	Synergistic effects of NF-κB1 and inflammatory pathway polymorphisms on hypertension and dyslipidemia susceptibility in type 2 diabetes.	encoding	encoding	yes
+ICAM5/ICAM1	PMC12744576	Association of cell adhesion molecules levels &amp; single nucleotide polymorphisms with vaso-occlusive crisis in sickle cell disease: A cross sectional study.	encoding		yes
+MARCHF2/ANGPTL4	PMC11182694	Drug-target Mendelian randomization analysis supports lowering plasma ANGPTL3, ANGPTL4, and APOC3 levels as strategies for reducing cardiovascular disease risk.	encoding		yes
+TP53/TNFSF13	PMC8142426	Heritable genetic variants in key cancer genes link cancer risk with anthropometric traits.	called	called	no
+CFHR1/CFHR4	PMC12860336	The CFH-CFHR5 Locus in Wet Age-Related Macular Degeneration, Polypoidal Choroidal Vasculopathy, and Central Serous Chorioretinopathy.	other	other	no
+CFHR1/CFHR4	PMC13157670	Patient induced pluripotent stem cells identify specificities of a reticular pseudodrusen phenotype in age-related macular degeneration.	other	other	no
+CFHR1/CFHR4	PMC10794688	Genome-wide association identifies novel ROP risk loci in a multiethnic cohort.	other		yes
+CFHR1/CFHR4	PMC5342610	Influence of CFH gene on symptom severity of schizophrenia.	other		yes
+DRC5/NFKBIE	PMC3441678	Functional variants in NFKBIE and RTKN2 involved in activation of the NF-κB pathway are associated with rheumatoid arthritis in Japanese.	encoding		no
+DRC5/NFKBIE	PMC11416997	The association of common autoimmune diseases with autoimmune thyroiditis: a two-sample Mendelian randomization study.	encoding		no
+TNFSF12/TNFSF13	PMC11836263	Genetic insights into the shared molecular mechanisms of Crohn's disease and breast cancer: a Mendelian randomization and deep learning approach.	other		no
+TNFSF12/TNFSF13	PMC11048332	Obesity-Dependent Association of the rs10454142 PPP1R21 with Breast Cancer.	other		yes
+TNFSF12/TNFSF13	PMC13170008	Genetic variants associated with type 2 diabetes mellitus: a meta-analysis of Egyptian and Levant populations.	other		yes
+TNFSF12/TNFSF13	PMC7521544	Annotation of susceptibility SNPs associated with atrial fibrillation.	encoding		no
+TNFSF12/TNFSF13	PMC5789875	Integrative genomic analysis of methylphenidate response in attention-deficit/hyperactivity disorder.	other		no
+TNFSF12/TNFSF13	PMC4654400	Mendelian randomization studies of biomarkers and type 2 diabetes.	other		yes
+TNFSF12/TNFSF13	PMC6024225	Genetic predictors of testosterone and their associations with cardiovascular disease and risk factors: A Mendelian randomization investigation.	other		yes
+POPDC2/CD80	PMC10867627	The susceptibility of single nucleotide polymorphisms located within co-stimulatory pathways to systemic lupus erythematosus.	encoding	encoding	yes
+DUSP23/APCS	PMC11251762	Genetic evidence for serum amyloid P component as a drug target in neurodegenerative disorders.	encoding	encoding	yes
+SLC19A1/COL18A1	PMC9234438	COL18A1 genotypic associations with endostatin levels and clinical features in pulmonary arterial hypertension: a quantitative trait association study.	encoding		yes
+DSG2/TTR	PMC10876955	Genetic influences on circulating retinol and its relationship to human health.	encoding	encoding	no
+SCO2/TYMP	PMC3805522	Evaluating predictive pharmacogenetic signatures of adverse events in colorectal cancer patients treated with fluoropyrimidines.	encoding		yes
+ANKRD28/BTD	PMC4210471	VAS: a convenient web portal for efficient integration of genomic features with millions of genetic variants.	encoding	encoding	yes
+SLC35E4/TCN2	PMC11951703	Identification of druggable targets in acute kidney injury by proteome- and transcriptome-wide Mendelian randomization and bioinformatics analysis.	encoding	encoding	yes
+LZIC/NMNAT1	PMC12459491	Inhibition of lactylation by LRP1 expression increases the risk of intervertebral disc degeneration: A multi-omics summary-based Mendelian randomization analysis.	encoding		no
+HAVCR1/HAVCR2	PMC12681122	Genetic insights into drug targets for alzheimer's disease: integrative multi-omics analysis.	encoding		yes
+F10/F7	PMC4251949	Increased coagulation activity and genetic polymorphisms in the F5, F10 and EPCR genes are associated with breast cancer: a case-control study.	called		yes
+ITGA2/MOCS2	PMC9437448	Sex-specific association between inflammation and endothelial function relevant gene and vulnerable carotid plaque.	called		yes
+ITSN1/IFNGR2	PMC8522631	Assessing the impact of alcohol consumption on the genetic contribution to mean corpuscular volume.	other		no
+TMEM87B/MERTK	PMC10952302	Cluster Headache Genomewide Association Study and Meta-Analysis Identifies Eight Loci and Implicates Smoking as Causal Risk Factor.	both		no
+GSTT2B/CHCHD10	PMC13351343	Precision medicine for atherosclerotic cardiovascular disease: Integrative genomics maps risk loci and AI-predicted functional consequences.	other		no
+MKS1/MPO	PMC11403484	Polymorphisms in myeloperoxidase and tissue inhibitor of metalloproteinase-1 genes and their association with preeclampsia in the Chinese Han population.	encoding		yes
+SUPT4H1/MPO	PMC10310681	Ischemic Stroke and Cerebral Microbleeds: A Two-Sample Bidirectional Mendelian Randomization Study.	other	other	no
+IGSF9B/JAM3	PMC12952675	DRIVE-KG: Enhancing variant-phenotype association discovery in understudied complex diseases using heterogeneous knowledge graphs.	called	called	no
+PHLDB1/HMBS	PMC7335045	Mapping effector genes at lupus GWAS loci using promoter Capture-C in follicular helper T cells.	other		no
+FCGR3B/FCGR3A	PMC13277697	The impact of sex on the immune system explored at the single-cell level.	encoding		no
+SNX14/NT5E	PMC13101850	Estimating in silico causal effects of DNA methylation on gene expression through genetic anchors in airway epithelium in asthma.	other		no

@@ -1,0 +1,117 @@
+{
+  "p_threshold": 5e-08,
+  "window_bp_grch38": 50000,
+  "window_bp_grch37_with_buffer": 100000,
+  "n_cohorts": 13,
+  "n_trait_classes": 5,
+  "cohorts": [
+    {
+      "id": "CARDIoGRAM_CAD_2022",
+      "class": "CAD",
+      "build": 38
+    },
+    {
+      "id": "IBD_DeLange_CD",
+      "class": "IBD",
+      "build": 38
+    },
+    {
+      "id": "IBD_DeLange_UC",
+      "class": "IBD",
+      "build": 38
+    },
+    {
+      "id": "IBD_DeLange_IBD",
+      "class": "IBD",
+      "build": 38
+    },
+    {
+      "id": "GLGC_LDL_2021",
+      "class": "Lipids",
+      "build": 37
+    },
+    {
+      "id": "GLGC_HDL_2021",
+      "class": "Lipids",
+      "build": 37
+    },
+    {
+      "id": "GLGC_TG_2021",
+      "class": "Lipids",
+      "build": 37
+    },
+    {
+      "id": "GLGC_TC_2021",
+      "class": "Lipids",
+      "build": 37
+    },
+    {
+      "id": "DIAMANTE_T2D_EUR",
+      "class": "T2D",
+      "build": 37
+    },
+    {
+      "id": "DIAMANTE_T2D_EAS",
+      "class": "T2D",
+      "build": 37
+    },
+    {
+      "id": "DIAMANTE_T2D_SAS",
+      "class": "T2D",
+      "build": 37
+    },
+    {
+      "id": "DIAMANTE_T2D_TA",
+      "class": "T2D",
+      "build": 37
+    },
+    {
+      "id": "ICBP_SBP_2018",
+      "class": "BP",
+      "build": 37
+    }
+  ],
+  "cohort_gws_counts": {
+    "CARDIoGRAM_CAD_2022": 17871,
+    "IBD_DeLange_CD": 12979,
+    "IBD_DeLange_UC": 11014,
+    "IBD_DeLange_IBD": 7392,
+    "GLGC_LDL_2021": 103216,
+    "GLGC_HDL_2021": 121927,
+    "GLGC_TG_2021": 118965,
+    "GLGC_TC_2021": 133768,
+    "DIAMANTE_T2D_EUR": 17456,
+    "DIAMANTE_T2D_EAS": 8453,
+    "DIAMANTE_T2D_SAS": 349,
+    "DIAMANTE_T2D_TA": 24191,
+    "ICBP_SBP_2018": 74355
+  },
+  "rescued_n": 25,
+  "matched_pool_n": 9242,
+  "rescued_median_n_cohorts_hit": 2.0,
+  "rescued_mean_n_cohorts_hit": 2.12,
+  "pool_median_n_cohorts_hit": 0.0,
+  "pool_mean_n_cohorts_hit": 1.342566544038087,
+  "rescued_median_n_trait_classes_hit": 1.0,
+  "rescued_mean_n_trait_classes_hit": 1.2,
+  "pool_median_n_trait_classes_hit": 0.0,
+  "pool_mean_n_trait_classes_hit": 0.7236528889850682,
+  "mannwhitney_cohorts": {
+    "U": 137008.0,
+    "P": 0.0843721026707107
+  },
+  "mannwhitney_trait_classes": {
+    "U": 137799.0,
+    "P": 0.06823623646872214
+  },
+  "bootstrap_loeuf_matched_5000": {
+    "P_rescued_cohorts_greater_or_equal": 0.0052,
+    "P_rescued_trait_classes_greater_or_equal": 0.404,
+    "boot_median_cohorts_p50": 0.5,
+    "boot_median_classes_p50": 0.5
+  },
+  "rescued_at_least_one_cohort_hit_rate": 0.6,
+  "rescued_at_least_two_cohort_hit_rate": 0.52,
+  "pool_at_least_one_cohort_hit_rate": 0.49945899156026835,
+  "pool_at_least_two_cohort_hit_rate": 0.34602899805236964
+}

@@ -1,0 +1,17 @@
+rsid	cre_id	target_gene	log2FC	fdr	trait	in_benchmark	benchmark_label	is_rescued	FLAMES_composite	distance_score	distance_to_cs_center	LOEUF	is_haploinsufficient
+rs12140898	CRE_rs12140898	MAPKAPK2	-0.35	5e-08	MCV	False	not_in_benchmark	False				0.134	True
+rs7416513	CRE_rs7416513	CD52	-0.48	3e-13	Monocyte_count	True	unlabeled	False	0.0690727343686219	0.1013665855722669	143802.5	1.698	False
+rs7416513	CRE_rs7416513	ZNF593	-0.32	2.1e-05	Monocyte_count	True	negative	False	0.1941634466435132	0.0622673492175376	291825.5	1.693	False
+rs6674304	CRE_rs12087680	ATP1A1	-0.35	5e-08	Neutrophil_count	False	not_in_benchmark	False				0.121	True
+rs1065853	CRE_rs1065853	APOE	-0.55	3e-16	HLS_Ret_pct	False	not_in_benchmark	False				1.034	False
+rs1065853	CRE_rs1065853	APOC1	-0.42	8.8e-10	HLS_Ret_pct	False	not_in_benchmark	False				1.468	False
+rs524137	CRE_rs524137	GFI1B	-0.75	2.5e-23	Monocyte_pct	True	positive	True	0.3441344827838265	0.9567865762556028	43505.0	0.865	False
+rs73660574	CRE_rs73660574	GFI1B	-0.52	8e-13	RBC_traits	True	positive	True	0.3441344827838265	0.9567865762556028	43505.0	0.865	False
+rs79755767	CRE_rs79755767	NFE2	-0.45	3.8e-10	Hematocrit	True	positive	False		0.2754268745360059	18858.0	0.515	False
+rs35979828	CRE_rs35979828	NFE2	-0.38	7e-07	Eosinophil_count	True	positive	False		0.2754268745360059	18858.0	0.515	False
+rs12784232	CRE_rs12784232	HHEX	-0.42	1.4e-08	Lymphocyte_pct	False	not_in_benchmark	False				0.58	False
+rs6592965	CRE_rs6592965	IKZF1	-0.58	5.3e-14	MCH	False	not_in_benchmark	False				0.156	True
+rs2526377	CRE_rs2526377	MIR142HG	-1.8	5.5e-14	Platelet_count	False	not_in_benchmark	False					False
+rs1326279	CRE_rs1326279	PTPRC	-0.52	4.5e-12	Blood_traits	False	not_in_benchmark	False				0.207	True
+rs106585	CRE_rs106585	LTBR	-0.38	7.8e-05	WBC_count	True	unlabeled	False		1.0	6335.0	0.491	False
+rs11865131	CRE_rs11865131	RUNX1	-0.48	1.1e-10	RBC_traits	False	not_in_benchmark	False				0.438	False

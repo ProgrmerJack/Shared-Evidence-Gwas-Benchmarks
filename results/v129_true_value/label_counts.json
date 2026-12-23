@@ -1,0 +1,173 @@
+{
+ "credible_sets": 1353752,
+ "loci_with_a_map": 232105,
+ "of_which_susie": 108435,
+ "synonymous_masks_dropped": [
+  "ADD-SKATO_D.0.001",
+  "ADD-SKAT_D.0.001",
+  "ADD_D.0.0001",
+  "ADD_D.0.001",
+  "ADD_D.0.01",
+  "ADD_D.singleton",
+  "META.D.0.001",
+  "META.D.0.01",
+  "META.D.singleton",
+  "syn",
+  "synonymous"
+ ],
+ "kept_masks_that_mention_synonymous": [
+  "flexnonsynmtr",
+  "rec"
+ ],
+ "mendelian_rows": {
+  "evidence_orphanet": 6773,
+  "evidence_clingen": 2718,
+  "evidence_gene2phenotype": 3898,
+  "evidence_genomics_england": 38258
+ },
+ "hpo_terms_absent": [],
+ "hpo_symbols_unmatched": 4,
+ "exome_symbols_unmatched": [
+  "RP4-742C19.13",
+  "RP5-1021I20.4"
+ ],
+ "types": {
+  "burden": {
+   "loci_tested": 191486,
+   "single_candidate": 5141,
+   "own_product_dropped": 8,
+   "rows": 5133,
+   "genes": 1196,
+   "rows_susie": 3960,
+   "genes_susie": 1051,
+   "label_rate_susie": 0.0429,
+   "traits": 718,
+   "label_rate": 0.0268,
+   "chance_rate_other_trait": 0.0095,
+   "chance_rate_random_genes": 0.0133,
+   "median_genes_per_trait": 10.0
+  },
+  "rhea": {
+   "loci_tested": 9402,
+   "single_candidate": 297,
+   "own_product_dropped": 0,
+   "rows": 297,
+   "genes": 201,
+   "rows_susie": 183,
+   "genes_susie": 134,
+   "label_rate_susie": 0.0394,
+   "traits": 139,
+   "label_rate": 0.0316,
+   "chance_rate_other_trait": 0.0094,
+   "chance_rate_random_genes": 0.0103,
+   "median_genes_per_trait": 17.0
+  },
+  "gem": {
+   "loci_tested": 9288,
+   "single_candidate": 248,
+   "own_product_dropped": 3,
+   "rows": 245,
+   "genes": 170,
+   "rows_susie": 149,
+   "genes_susie": 114,
+   "label_rate_susie": 0.0302,
+   "traits": 116,
+   "label_rate": 0.0264,
+   "chance_rate_other_trait": 0.008,
+   "chance_rate_random_genes": 0.0097,
+   "median_genes_per_trait": 10.0
+  },
+  "metabolite": {
+   "loci_tested": 12220,
+   "single_candidate": 342,
+   "own_product_dropped": 3,
+   "rows": 339,
+   "genes": 237,
+   "rows_susie": 213,
+   "genes_susie": 156,
+   "label_rate_susie": 0.033,
+   "traits": 150,
+   "label_rate": 0.0277,
+   "chance_rate_other_trait": 0.0097,
+   "chance_rate_random_genes": 0.0117,
+   "median_genes_per_trait": 18.0
+  },
+  "mendelian": {
+   "loci_tested": 51746,
+   "single_candidate": 1053,
+   "own_product_dropped": 8,
+   "rows": 1045,
+   "genes": 565,
+   "rows_susie": 730,
+   "genes_susie": 405,
+   "label_rate_susie": 0.0288,
+   "traits": 266,
+   "label_rate": 0.0202,
+   "chance_rate_other_trait": 0.01,
+   "chance_rate_random_genes": 0.0123,
+   "median_genes_per_trait": 24.0
+  }
+ },
+ "agreement": {
+  "burden vs rhea": {
+   "loci": 32,
+   "genes": 24,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  },
+  "burden vs gem": {
+   "loci": 24,
+   "genes": 18,
+   "agree": 0.958,
+   "agree_each_gene_once": 0.944
+  },
+  "burden vs metabolite": {
+   "loci": 29,
+   "genes": 22,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  },
+  "burden vs mendelian": {
+   "loci": 148,
+   "genes": 89,
+   "agree": 0.926,
+   "agree_each_gene_once": 0.895
+  },
+  "rhea vs gem": {
+   "loci": 144,
+   "genes": 106,
+   "agree": 0.993,
+   "agree_each_gene_once": 0.991
+  },
+  "rhea vs metabolite": {
+   "loci": 255,
+   "genes": 184,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  },
+  "rhea vs mendelian": {
+   "loci": 30,
+   "genes": 22,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  },
+  "gem vs metabolite": {
+   "loci": 201,
+   "genes": 152,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  },
+  "gem vs mendelian": {
+   "loci": 28,
+   "genes": 21,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  },
+  "metabolite vs mendelian": {
+   "loci": 19,
+   "genes": 15,
+   "agree": 1.0,
+   "agree_each_gene_once": 1.0
+  }
+ }
+}

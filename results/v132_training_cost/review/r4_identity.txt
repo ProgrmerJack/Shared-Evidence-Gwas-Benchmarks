@@ -1,0 +1,4 @@
+highest H4 of any type                               bystander true evidence, all 87.8% | same loci: true 86.8%  false 86.6%  (moved label is nearest 5%)
+highest H4 of any type                               random    true evidence, all 87.8% | same loci: true 87.5%  false 87.3%  (moved label is nearest 5%)
+number of QTL types with H4>=.8, then highest H4     bystander true evidence, all 93.0% | same loci: true 92.5%  false 92.5%  (moved label is nearest 6%)
+number of QTL types with H4>=.8, then highest H4     random    true evidence, all 93.0% | same loci: true 92.9%  false 92.8%  (moved label is nearest 5%)

@@ -1,0 +1,14 @@
+[
+ "True by construction: where the evidence is wrong, following it is wrong, so the sign of the first gain is expected. Found here: how often the sources are wrong, how far each published method follows, that labels built from the calls count it as success, and what the evidence is worth by the true gene.",
+ "Primary set: the cost by the true gene is not shown for cS2G (interval ends at +0.2). It is shown with all new genes and with the strongest signals, and in three L2G cells, but those are secondary.",
+ "A difference between what the benchmark reports and the gain by the true gene at the same loci is shown in every published-method cell with all new signals.",
+ "The value of the evidence by the true gene is small everywhere: no material gain at all loci. That is the value next to distance and the other evidence the method already uses, at cis-pQTL signals, which lie nearer to their gene than GWAS signals. It is not the value of eQTL evidence on its own or at GWAS loci.",
+ "Within sets chosen for clean truth the overall value is a little higher (L2G, eQTL: helps, less than 2 points at loci with a call). That set leaves out some wrong calls, which flatters the evidence.",
+ "The degraded FLAMES gains from GTEx evidence (about +4 by the true gene) but stays below the nearest gene; without MAGMA it is not the published method and supports no statement.",
+ "The adverse word for shared errors could hardly be reached. The second figure decides the text: the other cohorts repeat a wrong GTEx call in far more than half of the cases, so labels from another source are not a safeguard.",
+ "Wrong-call rates: quote the strongest signal per gene. Later UKB-PPP signals are wrong more often, partly because the signal itself may be misplaced (reference LD).",
+ "At the same loci the nearest gene is wrong about as often as a single eQTL call; that eQTL colocalisation often names the wrong gene at pQTL loci was shown before (Tambets 2024, precision 45%).",
+ "Sun 2018 alone (53 genes with a wrong GTEx call) does not show the reward for cS2G.",
+ "One cell of the rebuilt feature table was minus infinity (log of 0; missing, then 0, in the release). Found by the separate check. Fixed and refitted: all 100 sets of L2G picks and both analyses are identical to the first run.",
+ "Separate recomputation covers cS2G and the two main L2G cells (5 of 20 seeds), three sets each, the value at all loci and the shared errors. Not covered: L2G with GTEx-only features, FLAMES, the strongest-signal clean set, sensitivity rows, error-rate and tissue tables."
+]

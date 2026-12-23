@@ -1,0 +1,113 @@
+{
+  "alpha_trace": [
+    {
+      "fold": 0,
+      "alpha": 1.0,
+      "train_prec": 0.7458745874587459
+    },
+    {
+      "fold": 1,
+      "alpha": 1.0,
+      "train_prec": 0.7605177993527508
+    },
+    {
+      "fold": 2,
+      "alpha": 1.0,
+      "train_prec": 0.7297297297297297
+    },
+    {
+      "fold": 3,
+      "alpha": 1.0,
+      "train_prec": 0.7570977917981072
+    },
+    {
+      "fold": 4,
+      "alpha": 1.0,
+      "train_prec": 0.7725752508361204
+    }
+  ],
+  "n_common": 381,
+  "precision": {
+    "overall": {
+      "primary": {
+        "n": 381,
+        "wins": 182,
+        "prec": 0.4777,
+        "ci_lo": 0.428,
+        "ci_hi": 0.5278
+      },
+      "augmented_linear": {
+        "n": 381,
+        "wins": 182,
+        "prec": 0.4777,
+        "ci_lo": 0.428,
+        "ci_hi": 0.5278
+      }
+    },
+    "regulatory": {
+      "primary": {
+        "n": 350,
+        "wins": 169,
+        "prec": 0.4829,
+        "ci_lo": 0.431,
+        "ci_hi": 0.5351
+      },
+      "augmented_linear": {
+        "n": 350,
+        "wins": 169,
+        "prec": 0.4829,
+        "ci_lo": 0.431,
+        "ci_hi": 0.5351
+      }
+    },
+    "coding": {
+      "primary": {
+        "n": 31,
+        "wins": 13,
+        "prec": 0.4194,
+        "ci_lo": 0.2642,
+        "ci_hi": 0.5923
+      },
+      "augmented_linear": {
+        "n": 31,
+        "wins": 13,
+        "prec": 0.4194,
+        "ci_lo": 0.2642,
+        "ci_hi": 0.5923
+      }
+    }
+  },
+  "paired_McNemar_aug_vs_primary": {
+    "overall": {
+      "n": 381,
+      "a_wins": 182,
+      "b_wins": 182,
+      "b01": 0,
+      "b10": 0,
+      "p": 1.0
+    },
+    "regulatory": {
+      "n": 350,
+      "a_wins": 169,
+      "b_wins": 169,
+      "b01": 0,
+      "b10": 0,
+      "p": 1.0
+    },
+    "coding": {
+      "n": 31,
+      "a_wins": 13,
+      "b_wins": 13,
+      "b01": 0,
+      "b10": 0,
+      "p": 1.0
+    }
+  },
+  "eqtl_only_rescue": {
+    "n_loci": 0,
+    "n_unique_genes": 0,
+    "n_regulatory": 0,
+    "n_coding": 0,
+    "genes": []
+  }
+}

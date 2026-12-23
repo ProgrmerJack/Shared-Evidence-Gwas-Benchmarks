@@ -1,0 +1,397 @@
+{
+ "l2g_contaminated_genes": 3227,
+ "n_boot": 2000,
+ "UKB": {
+  "l2g_top": {
+   "pqtl_coloc": {
+    "n": 2958,
+    "n_clusters": 510,
+    "rater_acc": 0.6947,
+    "nearest_acc": 0.4513,
+    "diff_pp": 24.34,
+    "ci95_pp": [
+     17.95,
+     31.58
+    ]
+   },
+   "coding_ind": {
+    "n": 1118,
+    "n_clusters": 429,
+    "rater_acc": 0.398,
+    "nearest_acc": 0.3157,
+    "diff_pp": 8.23,
+    "ci95_pp": [
+     5.02,
+     11.92
+    ]
+   },
+   "coding_own": {
+    "n": 1859,
+    "n_clusters": 521,
+    "rater_acc": 0.9968,
+    "nearest_acc": 0.6197,
+    "diff_pp": 37.71,
+    "ci95_pp": [
+     27.65,
+     49.05
+    ]
+   },
+   "burden": {
+    "n": 626,
+    "n_clusters": 294,
+    "rater_acc": 0.4984,
+    "nearest_acc": 0.4129,
+    "diff_pp": 8.55,
+    "ci95_pp": [
+     4.3,
+     13.17
+    ]
+   },
+   "crispri": {
+    "n": 118,
+    "n_clusters": 31,
+    "rater_acc": 0.5678,
+    "nearest_acc": 0.5593,
+    "diff_pp": 0.85,
+    "ci95_pp": [
+     -14.13,
+     14.29
+    ]
+   },
+   "clingen": {
+    "excluded": "source feeds L2G effector gene list"
+   },
+   "chembl": {
+    "excluded": "source feeds L2G effector gene list"
+   },
+   "POOLED": {
+    "n": 6679,
+    "n_clusters": 1150,
+    "rater_acc": 0.7085,
+    "nearest_acc": 0.4738,
+    "diff_pp": 23.47,
+    "ci95_pp": [
+     19.09,
+     28.18
+    ],
+    "decision": "rater better"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 3702,
+    "n_clusters": 762,
+    "rater_acc": 0.6575,
+    "nearest_acc": 0.4483,
+    "diff_pp": 20.92,
+    "ci95_pp": [
+     16.02,
+     26.6
+    ],
+    "decision": "rater better",
+    "note": "POST-HOC (not registered): pooled excluding coding_own and coding_ind label sources, because L2G uses coding-variant (VEP) features that also define those labels"
+   }
+  },
+  "cs2g_top": {
+   "pqtl_coloc": {
+    "n": 4673,
+    "n_clusters": 638,
+    "rater_acc": 0.6268,
+    "nearest_acc": 0.5427,
+    "diff_pp": 8.41,
+    "ci95_pp": [
+     -0.21,
+     16.44
+    ]
+   },
+   "coding_ind": {
+    "n": 1910,
+    "n_clusters": 533,
+    "rater_acc": 0.4825,
+    "nearest_acc": 0.477,
+    "diff_pp": 0.55,
+    "ci95_pp": [
+     -5.12,
+     5.92
+    ]
+   },
+   "coding_own": {
+    "n": 3423,
+    "n_clusters": 656,
+    "rater_acc": 0.9649,
+    "nearest_acc": 0.7228,
+    "diff_pp": 24.22,
+    "ci95_pp": [
+     17.01,
+     33.2
+    ]
+   },
+   "burden": {
+    "n": 925,
+    "n_clusters": 412,
+    "rater_acc": 0.5227,
+    "nearest_acc": 0.4189,
+    "diff_pp": 10.38,
+    "ci95_pp": [
+     6.22,
+     14.81
+    ]
+   },
+   "crispri": {
+    "n": 148,
+    "n_clusters": 41,
+    "rater_acc": 0.6284,
+    "nearest_acc": 0.6149,
+    "diff_pp": 1.35,
+    "ci95_pp": [
+     -12.03,
+     13.64
+    ]
+   },
+   "clingen": {
+    "n": 66,
+    "n_clusters": 58,
+    "rater_acc": 0.4394,
+    "nearest_acc": 0.3636,
+    "diff_pp": 7.58,
+    "ci95_pp": [
+     -2.86,
+     18.19
+    ]
+   },
+   "chembl": {
+    "n": 106,
+    "n_clusters": 53,
+    "rater_acc": 0.4858,
+    "nearest_acc": 0.5,
+    "diff_pp": -1.42,
+    "ci95_pp": [
+     -11.43,
+     9.41
+    ]
+   },
+   "POOLED": {
+    "n": 11251,
+    "n_clusters": 1371,
+    "rater_acc": 0.6942,
+    "nearest_acc": 0.5756,
+    "diff_pp": 11.86,
+    "ci95_pp": [
+     6.55,
+     16.97
+    ],
+    "decision": "rater better"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 5918,
+    "n_clusters": 996,
+    "rater_acc": 0.6059,
+    "nearest_acc": 0.5224,
+    "diff_pp": 8.36,
+    "ci95_pp": [
+     1.51,
+     14.8
+    ],
+    "decision": "rater better",
+    "note": "POST-HOC (not registered): pooled excluding coding_own and coding_ind label sources, because L2G uses coding-variant (VEP) features that also define those labels"
+   }
+  }
+ },
+ "FinnGen": {
+  "l2g_top": {
+   "pqtl_coloc": {
+    "n": 408,
+    "n_clusters": 180,
+    "rater_acc": 0.7451,
+    "nearest_acc": 0.4485,
+    "diff_pp": 29.66,
+    "ci95_pp": [
+     22.33,
+     37.29
+    ]
+   },
+   "coding_ind": {
+    "n": 44,
+    "n_clusters": 35,
+    "rater_acc": 0.5682,
+    "nearest_acc": 0.2727,
+    "diff_pp": 29.55,
+    "ci95_pp": [
+     13.51,
+     46.81
+    ]
+   },
+   "coding_own": {
+    "n": 273,
+    "n_clusters": 128,
+    "rater_acc": 1.0,
+    "nearest_acc": 0.674,
+    "diff_pp": 32.6,
+    "ci95_pp": [
+     23.08,
+     44.21
+    ]
+   },
+   "burden": {
+    "n": 8,
+    "note": "n < 10: no per-source estimate; pairs included in POOLED"
+   },
+   "crispri": {
+    "n": 18,
+    "n_clusters": 11,
+    "rater_acc": 0.4444,
+    "nearest_acc": 0.4444,
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "clingen": {
+    "excluded": "source feeds L2G effector gene list"
+   },
+   "chembl": {
+    "excluded": "source feeds L2G effector gene list"
+   },
+   "POOLED": {
+    "n": 751,
+    "n_clusters": 317,
+    "rater_acc": 0.8176,
+    "nearest_acc": 0.5193,
+    "diff_pp": 29.83,
+    "ci95_pp": [
+     24.25,
+     36.23
+    ],
+    "decision": "rater better"
+   },
+   "POOLED_sens_drop_small": {
+    "n": 743,
+    "n_clusters": 314,
+    "rater_acc": 0.821,
+    "nearest_acc": 0.5209,
+    "diff_pp": 30.01,
+    "ci95_pp": [
+     23.78,
+     36.68
+    ],
+    "note": "SENSITIVITY (pre-Amendment-7 behaviour): pooled without sources with n < 10 (burden)"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 434,
+    "n_clusters": 194,
+    "rater_acc": 0.7281,
+    "nearest_acc": 0.447,
+    "diff_pp": 28.11,
+    "ci95_pp": [
+     21.34,
+     35.14
+    ],
+    "decision": "rater better",
+    "note": "POST-HOC (not registered): pooled excluding coding_own and coding_ind label sources, because L2G uses coding-variant (VEP) features that also define those labels"
+   }
+  },
+  "cs2g_top": {
+   "pqtl_coloc": {
+    "n": 648,
+    "n_clusters": 232,
+    "rater_acc": 0.6281,
+    "nearest_acc": 0.5262,
+    "diff_pp": 10.19,
+    "ci95_pp": [
+     2.13,
+     18.75
+    ]
+   },
+   "coding_ind": {
+    "n": 97,
+    "n_clusters": 59,
+    "rater_acc": 0.5567,
+    "nearest_acc": 0.433,
+    "diff_pp": 12.37,
+    "ci95_pp": [
+     -0.91,
+     26.37
+    ]
+   },
+   "coding_own": {
+    "n": 399,
+    "n_clusters": 138,
+    "rater_acc": 0.9649,
+    "nearest_acc": 0.7118,
+    "diff_pp": 25.31,
+    "ci95_pp": [
+     13.23,
+     39.3
+    ]
+   },
+   "burden": {
+    "n": 43,
+    "n_clusters": 29,
+    "rater_acc": 0.5814,
+    "nearest_acc": 0.5814,
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     -12.82,
+     13.04
+    ]
+   },
+   "crispri": {
+    "n": 29,
+    "n_clusters": 16,
+    "rater_acc": 0.5172,
+    "nearest_acc": 0.4138,
+    "diff_pp": 10.34,
+    "ci95_pp": [
+     -10.34,
+     32.26
+    ]
+   },
+   "clingen": {
+    "n": 121,
+    "n_clusters": 93,
+    "rater_acc": 0.438,
+    "nearest_acc": 0.2975,
+    "diff_pp": 14.05,
+    "ci95_pp": [
+     5.61,
+     22.66
+    ]
+   },
+   "chembl": {
+    "n": 192,
+    "n_clusters": 76,
+    "rater_acc": 0.4948,
+    "nearest_acc": 0.4531,
+    "diff_pp": 4.17,
+    "ci95_pp": [
+     -5.32,
+     14.29
+    ]
+   },
+   "POOLED": {
+    "n": 1529,
+    "n_clusters": 498,
+    "rater_acc": 0.6763,
+    "nearest_acc": 0.5409,
+    "diff_pp": 13.54,
+    "ci95_pp": [
+     7.59,
+     20.25
+    ],
+    "decision": "rater better"
+   },
+   "POOLED_POSTHOC_excl_coding": {
+    "n": 1033,
+    "n_clusters": 385,
+    "rater_acc": 0.576,
+    "nearest_acc": 0.485,
+    "diff_pp": 9.1,
+    "ci95_pp": [
+     3.41,
+     15.49
+    ],
+    "decision": "rater better",
+    "note": "POST-HOC (not registered): pooled excluding coding_own and coding_ind label sources, because L2G uses coding-variant (VEP) features that also define those labels"
+   }
+  }
+ }
+}

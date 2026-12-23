@@ -1,0 +1,5 @@
+# Labels of v134 (Amendment 41), frozen 2026-12-13T14:00:12Z before any pick was compared with them. Separate list. Columns: type, studyLocusId, trait, gene; validated.parquet: gene, studyLocusId.
+7ef2be0ee9d65ee0c0e2f64fcf34c077888a3536935cd76072e1e5702ad9fe83  results/v134_downstream/disease_labels.parquet
+e2647d425c41ae8f148eb79fb886521094a028ccc38fefee8d7f873c8b55e4d6  results/v134_downstream/validated.parquet
+2c1f8a1df9870c48ae68474bc68f33e24231077ba1e336ef09c90177be3b0317  results/v129_true_value/panel.parquet
+944beddd6c116ccfcc4995edf2b39a96c863d6568ea06032d3f28b5bbcf6274b  results/v127_selection_cost/rows.parquet

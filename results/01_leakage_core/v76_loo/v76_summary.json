@@ -1,0 +1,32 @@
+{
+  "full_n_pos_loci": 381,
+  "overlap_n_loci": 131,
+  "overlap_n_unique_pos_genes": 56,
+  "loo_n_pos_loci": 250,
+  "full_paired_mcnemar": {
+    "n": 381,
+    "a_prec": 0.4776902887139108,
+    "b_prec": 0.3464566929133858,
+    "a_wins": 182,
+    "b_wins": 132,
+    "b01": 49,
+    "b10": 99,
+    "p": 4.829140790433135e-05,
+    "delta_pp": 13.123359580052496
+  },
+  "loo_paired_mcnemar": {
+    "n": 250,
+    "a_prec": 0.324,
+    "b_prec": 0.276,
+    "a_wins": 81,
+    "b_wins": 69,
+    "b01": 35,
+    "b10": 47,
+    "p": 0.22424452830608183,
+    "delta_pp": 4.799999999999999
+  },
+  "full_advantage_pp": 13.123359580052496,
+  "loo_advantage_pp": 4.799999999999999,
+  "l2g_corpus_residual_upper_bound_pp": 8.323359580052497,
+  "interpretation": "If loo_advantage_pp is within a few pp of full_advantage_pp, the L2G-2025 corpus-overlap residual is bounded by their difference."
+}

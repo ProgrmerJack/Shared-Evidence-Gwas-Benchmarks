@@ -1,0 +1,210 @@
+{
+ "tests": {
+  "single_row_tie": true,
+  "no_fm_gene_gives_empty": true,
+  "missing_feature_column_raises": "ArrowInvalid",
+  "labels_not_01_raises": "ValueError",
+  "training_feature_missing_raises": "KeyError",
+  "valid_training_accepted": true,
+  "pipeline_correctness_fractional": true
+ },
+ "fold_rows_match": true,
+ "strict_rows_match": true,
+ "UKB": {
+  "n_rows": 6146,
+  "n_by_source": {
+   "pqtl_coloc": 2881,
+   "coding_own": 1711,
+   "coding_ind": 932,
+   "burden": 505,
+   "crispri": 117
+  },
+  "G0": {
+   "pairs": 10630,
+   "missing": 0,
+   "max_abs_diff": 0.0
+  },
+  "G1": 0.999618320610687,
+  "estimates": {
+   "POOLED": {
+    "L2G-body": 11.81,
+    "FULL-body": 11.81,
+    "NOPQTL-body": 4.41,
+    "FULL-NOPQTL": 7.4,
+    "NOQTLCOLOC-body": 3.37,
+    "n": 6146
+   },
+   "INDEP": {
+    "L2G-body": 1.55,
+    "FULL-body": 1.55,
+    "NOPQTL-body": 1.03,
+    "FULL-NOPQTL": 0.51,
+    "NOQTLCOLOC-body": 0.71,
+    "n": 1554
+   },
+   "pqtl_coloc": {
+    "L2G-body": 21.15,
+    "FULL-body": 21.15,
+    "NOPQTL-body": 5.43,
+    "FULL-NOPQTL": 15.72,
+    "NOQTLCOLOC-body": 3.4,
+    "n": 2881
+   },
+   "coding_ind": {
+    "L2G-body": 2.24,
+    "FULL-body": 2.24,
+    "NOPQTL-body": 1.48,
+    "FULL-NOPQTL": 0.75,
+    "NOQTLCOLOC-body": 1.0,
+    "n": 932
+   },
+   "coding_own": {
+    "L2G-body": 5.4,
+    "FULL-body": 5.4,
+    "NOPQTL-body": 5.75,
+    "FULL-NOPQTL": -0.35,
+    "NOQTLCOLOC-body": 5.75,
+    "n": 1711
+   },
+   "burden": {
+    "L2G-body": 2.03,
+    "FULL-body": 2.03,
+    "NOPQTL-body": 1.44,
+    "FULL-NOPQTL": 0.59,
+    "NOQTLCOLOC-body": 1.14,
+    "n": 505
+   },
+   "crispri": {
+    "L2G-body": -5.98,
+    "FULL-body": -5.98,
+    "NOPQTL-body": -4.27,
+    "FULL-NOPQTL": -1.71,
+    "NOQTLCOLOC-body": -3.42,
+    "n": 117
+   }
+  },
+  "picks_identical": {
+   "FULL": true,
+   "strict_FULL": true,
+   "NOPQTL": true,
+   "strict_NOPQTL": true,
+   "NOQTLCOLOC": true
+  },
+  "groups_not_compared": [],
+  "Dp_ci": [
+   11.14,
+   20.86
+  ],
+  "Di_ci": [
+   -0.2,
+   1.29
+  ],
+  "frac": 0.743,
+  "verdict": "shared evidence confirmed",
+  "verdict_match": true,
+  "ci_max_abs_diff": 0.17184371229019746,
+  "G1_match": true,
+  "mismatches": [],
+  "all_match": true
+ },
+ "FinnGen": {
+  "n_rows": 604,
+  "n_by_source": {
+   "pqtl_coloc": 368,
+   "coding_own": 177,
+   "coding_ind": 34,
+   "crispri": 17,
+   "burden": 8
+  },
+  "G0": {
+   "pairs": 1213,
+   "missing": 0,
+   "max_abs_diff": 0.0
+  },
+  "G1": 1.0,
+  "estimates": {
+   "POOLED": {
+    "L2G-body": 16.23,
+    "FULL-body": 16.23,
+    "NOPQTL-body": 4.14,
+    "FULL-NOPQTL": 12.09,
+    "NOQTLCOLOC-body": 3.97,
+    "n": 604
+   },
+   "INDEP": {
+    "L2G-body": 9.32,
+    "FULL-body": 9.32,
+    "NOPQTL-body": 9.32,
+    "FULL-NOPQTL": 0.0,
+    "NOQTLCOLOC-body": 11.02,
+    "n": 59
+   },
+   "pqtl_coloc": {
+    "L2G-body": 23.37,
+    "FULL-body": 23.37,
+    "NOPQTL-body": 3.53,
+    "FULL-NOPQTL": 19.84,
+    "NOQTLCOLOC-body": 2.99,
+    "n": 368
+   },
+   "coding_ind": {
+    "L2G-body": 14.71,
+    "FULL-body": 14.71,
+    "NOPQTL-body": 14.71,
+    "FULL-NOPQTL": 0.0,
+    "NOQTLCOLOC-body": 14.71,
+    "n": 34
+   },
+   "coding_own": {
+    "L2G-body": 3.67,
+    "FULL-body": 3.67,
+    "NOPQTL-body": 3.67,
+    "FULL-NOPQTL": 0.0,
+    "NOQTLCOLOC-body": 3.67,
+    "n": 177
+   },
+   "burden": {
+    "L2G-body": 12.5,
+    "FULL-body": 12.5,
+    "NOPQTL-body": 12.5,
+    "FULL-NOPQTL": 0.0,
+    "NOQTLCOLOC-body": 12.5,
+    "n": 8
+   },
+   "crispri": {
+    "L2G-body": -2.94,
+    "FULL-body": -2.94,
+    "NOPQTL-body": -2.94,
+    "FULL-NOPQTL": 0.0,
+    "NOQTLCOLOC-body": 2.94,
+    "n": 17
+   }
+  },
+  "picks_identical": {
+   "FULL": true,
+   "strict_FULL": true,
+   "NOPQTL": true,
+   "strict_NOPQTL": true,
+   "NOQTLCOLOC": true
+  },
+  "groups_not_compared": [
+   "burden"
+  ],
+  "Dp_ci": [
+   13.19,
+   26.67
+  ],
+  "Di_ci": [
+   0.0,
+   0.0
+  ],
+  "frac": 0.849,
+  "verdict": "shared evidence confirmed",
+  "verdict_match": true,
+  "ci_max_abs_diff": 0.13717791411042768,
+  "G1_match": true,
+  "mismatches": [],
+  "all_match": true
+ },
+ "tests_all_pass": true
+}

@@ -1,0 +1,212 @@
+{
+ "strict_clean": {
+  "without_transaminase": {
+   "rows_removed": 19,
+   "words": {
+    "L2G": "overstatement",
+    "cS2G": "overstatement",
+    "cS2G_both_answer": "overstatement",
+    "joint": "overstatement in both methods"
+   },
+   "L2G": {
+    "est": 7.622198952604814,
+    "ci95": [
+     4.030153358018462,
+     11.392735427689404
+    ]
+   },
+   "cS2G": {
+    "est": 9.310760503282467,
+    "ci95": [
+     7.1071602878659155,
+     11.532476682026019
+    ]
+   }
+  },
+  "cS2G_reference": {
+   "counts": {
+    "burden": {
+     "answered": 39,
+     "pick_changed": 2,
+     "gained": 0.0,
+     "lost": 0.0
+    },
+    "crispri": {
+     "answered": 27,
+     "pick_changed": 1,
+     "gained": 0.0,
+     "lost": 0.0
+    },
+    "metabolite": {
+     "answered": 53,
+     "pick_changed": 3,
+     "gained": 1.0,
+     "lost": 0.0
+    }
+   },
+   "overstatement_dirichlet_reference_ci95": [
+    5.84731688689376,
+    12.74494228304033
+   ],
+   "reference_ci95": [
+    -2.412941179210759,
+    3.251223304330225
+   ]
+  },
+  "labels_share_a_gene": {
+   "loci": 41,
+   "clusters": 34,
+   "gain_QTL_built": {
+    "est": 5.2439024390243905,
+    "ci95": [
+     0.0,
+     13.157894736842104
+    ]
+   },
+   "gain_other": {
+    "est": 6.341463414634147,
+    "ci95": [
+     -0.34883720930232565,
+     15.272659854976897
+    ]
+   },
+   "difference": {
+    "est": -1.097560975609756,
+    "ci95": [
+     -6.153846153846154,
+     2.1951219512195124
+    ]
+   }
+  },
+  "labels_disagree": {
+   "loci": 22,
+   "clusters": 19,
+   "gain_QTL_built": {
+    "est": 5.0,
+    "ci95": [
+     0.0,
+     13.636363636363642
+    ]
+   },
+   "gain_other": {
+    "est": 3.1818181818181817,
+    "ci95": [
+     0.0,
+     10.714285714285714
+    ]
+   },
+   "difference": {
+    "est": 1.8181818181818181,
+    "ci95": [
+     -8.91304347826087,
+     13.043478260869565
+    ]
+   }
+  }
+ },
+ "wide_clean": {
+  "without_transaminase": {
+   "rows_removed": 128,
+   "words": {
+    "L2G": "overstatement",
+    "cS2G": "overstatement",
+    "cS2G_both_answer": "overstatement",
+    "joint": "overstatement in both methods"
+   },
+   "L2G": {
+    "est": 7.175020709109511,
+    "ci95": [
+     4.97920383094569,
+     9.384044620695953
+    ]
+   },
+   "cS2G": {
+    "est": 6.813533112006345,
+    "ci95": [
+     3.910475658903817,
+     9.650824129650754
+    ]
+   }
+  },
+  "cS2G_reference": {
+   "counts": {
+    "burden": {
+     "answered": 257,
+     "pick_changed": 34,
+     "gained": 7.0,
+     "lost": 3.0
+    },
+    "crispri": {
+     "answered": 197,
+     "pick_changed": 26,
+     "gained": 6.0,
+     "lost": 10.0
+    },
+    "metabolite": {
+     "answered": 109,
+     "pick_changed": 14,
+     "gained": 9.0,
+     "lost": 2.0
+    }
+   },
+   "overstatement_dirichlet_reference_ci95": [
+    4.078395893678986,
+    9.430847558565407
+   ],
+   "reference_ci95": [
+    -0.485928669993566,
+    3.9102574904945206
+   ]
+  },
+  "labels_share_a_gene": {
+   "loci": 160,
+   "clusters": 96,
+   "gain_QTL_built": {
+    "est": 3.34375,
+    "ci95": [
+     1.0694474153297684,
+     6.281361607142856
+    ]
+   },
+   "gain_other": {
+    "est": 3.6249999999999996,
+    "ci95": [
+     0.9358249679457111,
+     7.253347097097093
+    ]
+   },
+   "difference": {
+    "est": -0.28125,
+    "ci95": [
+     -1.481711525189786,
+     0.5517347154643536
+    ]
+   }
+  },
+  "labels_disagree": {
+   "loci": 146,
+   "clusters": 85,
+   "gain_QTL_built": {
+    "est": 10.993150684931507,
+    "ci95": [
+     5.755091872447988,
+     16.968827024647887
+    ]
+   },
+   "gain_other": {
+    "est": -1.678082191780822,
+    "ci95": [
+     -5.968041630340017,
+     1.8220261000501876
+    ]
+   },
+   "difference": {
+    "est": 12.67123287671233,
+    "ci95": [
+     5.170895989974937,
+     21.51724337748344
+    ]
+   }
+  }
+ }
+}

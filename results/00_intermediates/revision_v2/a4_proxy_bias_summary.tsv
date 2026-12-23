@@ -1,0 +1,2 @@
+n_multi_locus_genes	median_cv	mean_cv	mean_max_minus_mean_bias	median_max_minus_mean_bias	true_proxy_top1	noise_simulated_top1	estimated_noise_degradation	n_loci_simulated
+6518	0.25305444153002277	0.3043639504368399	0.024285878934779872	0.0092360106341186	0.30980392156862746	0.3265843137254902	-0.016780392156862722	255

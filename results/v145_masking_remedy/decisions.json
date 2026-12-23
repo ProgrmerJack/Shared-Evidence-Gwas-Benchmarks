@@ -1,0 +1,8 @@
+{
+ "primary_k3_xgb_main": "undecided",
+ "all_families_k3_xgb_main": "undecided",
+ "truth_k3_xgb": "undecided",
+ "truth_all_families_k3_xgb": "success",
+ "logit_main_k3": "undecided",
+ "logit_truth_k3": "failure (not interpretable)"
+}

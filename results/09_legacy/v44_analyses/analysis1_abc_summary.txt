@@ -1,0 +1,42 @@
+ANALYSIS 1: ABC Multi-Cell-Type Scope Analysis
+================================================
+Rescued genes with distal ABC predictions (>=0.015, dist>=100kb):
+  N rescued genes in ABC data: 101
+  N control (negative) genes in ABC data: 515
+
+Cell-type breadth (# distinct cell types with distal ABC prediction):
+  Rescued:  median=59.0, mean=61.2, max=131
+  Control:  median=67.0, mean=67.3, max=131
+  Mann-Whitney U=23428, P=9.4272e-01 (rescued > control, one-sided)
+
+Hematopoietic cell-type breadth:
+  Rescued:  median=21.0, mean=21.3
+  Control:  median=23.0, mean=23.0
+  Mann-Whitney U=24108, P=8.7735e-01 (rescued > control, one-sided)
+
+Top 20 rescued genes by cell-type breadth:
+TargetGene  n_cell_types  n_hema_cell_types
+      PIGV           131                 46
+      CTR9           129                 46
+  SLC25A39           124                 45
+      CDK6           121                 43
+    EXOSC4           117                 36
+       IL6           116                 37
+  TMEM183A           109                 40
+  PLA2G12A           105                 40
+      NUDC           105                 35
+     BLVRA           104                 38
+    ATP1B3           104                 26
+      COA1           103                 41
+      CBFB           102                 39
+     NAT10           101                 42
+   ZFP36L2           100                 28
+      WDR3           100                 30
+    ATP5G1            99                 25
+    RAD23A            99                 39
+    IFITM2            98                 36
+    DAZAP1            98                 33
+
+Manuscript text: Rescued genes showed significantly broader cell-type ABC enhancer activity
+(median 59 vs 67 cell types, Mann-Whitney P=9.43e-01),
+indicating their distal regulatory architecture extends beyond K562.

@@ -1,0 +1,3159 @@
+{
+ "rates": {
+  "all studies": {
+   "signals": 3789,
+   "wrong": 1204,
+   "wrong, %": {
+    "est": 35.46634771124567,
+    "ci95": [
+     33.042645660371036,
+     37.91245382405321
+    ]
+   },
+   "nearest gene wrong, %": {
+    "est": 31.72829496220391,
+    "ci95": [
+     29.30994659941504,
+     34.0786762276146
+    ]
+   },
+   "difference": {
+    "est": 3.7380527490417563,
+    "ci95": [
+     1.423735241885141,
+     6.027345694369816
+    ]
+   },
+   "wrong, others name one gene": 447,
+   "of these, the same wrong gene": 305,
+   "wrong call repeated where the others name one gene, %": {
+    "est": 67.52873563218391,
+    "ci95": [
+     62.23930027173913,
+     72.85735171261487
+    ]
+   },
+   "right call repeated where the others name one gene, %": {
+    "est": 94.53581165946756,
+    "ci95": [
+     92.52798234868568,
+     96.4197605540492
+    ]
+   },
+   "wrong calls that at least one other cohort supports": 547,
+   "the same, %": {
+    "est": 44.2326431181486,
+    "ci95": [
+     40.71101251352688,
+     47.78928241891982
+    ]
+   },
+   "right calls that at least one other cohort supports, %": {
+    "est": 68.15001644521938,
+    "ci95": [
+     65.38321076986435,
+     70.89603807329463
+    ]
+   },
+   "wrong, no supporting cohort, %": {
+    "est": 48.34393177560879,
+    "ci95": [
+     44.5969792330849,
+     52.0238161409783
+    ]
+   },
+   "wrong, one supporting cohort, %": {
+    "est": 34.08771929824562,
+    "ci95": [
+     29.64548319327731,
+     38.70957733675167
+    ]
+   },
+   "change from none to one supporting cohort": {
+    "est": -14.25621247736317,
+    "ci95": [
+     -19.40638123561001,
+     -9.02529883186308
+    ]
+   }
+  },
+  "first two studies": {
+   "signals": 1568,
+   "wrong": 578,
+   "wrong, %": {
+    "est": 37.9015616999488,
+    "ci95": [
+     34.86856651101783,
+     40.88177330615695
+    ]
+   },
+   "nearest gene wrong, %": {
+    "est": 35.22772657450077,
+    "ci95": [
+     32.211447836969306,
+     38.25675683914525
+    ]
+   },
+   "difference": {
+    "est": 2.6738351254480293,
+    "ci95": [
+     0.03667223973629669,
+     5.284304501006931
+    ]
+   },
+   "wrong, others name one gene": 228,
+   "of these, the same wrong gene": 162,
+   "wrong call repeated where the others name one gene, %": {
+    "est": 71.51268115942028,
+    "ci95": [
+     64.62947382478632,
+     78.02674513236286
+    ]
+   },
+   "right call repeated where the others name one gene, %": {
+    "est": 94.32668329177058,
+    "ci95": [
+     91.7479333606286,
+     96.66677405498285
+    ]
+   },
+   "wrong calls that at least one other cohort supports": 270,
+   "the same, %": {
+    "est": 46.1150234741784,
+    "ci95": [
+     41.306645922871624,
+     50.86977787584584
+    ]
+   },
+   "right calls that at least one other cohort supports, %": {
+    "est": 67.89392931085479,
+    "ci95": [
+     64.48998436229888,
+     71.3819356457024
+    ]
+   },
+   "wrong, no supporting cohort, %": {
+    "est": 49.59770114942528,
+    "ci95": [
+     45.029929079893314,
+     54.07990201753057
+    ]
+   },
+   "wrong, one supporting cohort, %": {
+    "est": 36.3499245852187,
+    "ci95": [
+     29.84315718157182,
+     42.5
+    ]
+   },
+   "change from none to one supporting cohort": {
+    "est": -13.247776564206582,
+    "ci95": [
+     -20.4645486277265,
+     -6.125857966521456
+    ]
+   }
+  },
+  "further studies": {
+   "signals": 2221,
+   "wrong": 626,
+   "wrong, %": {
+    "est": 33.157735061404786,
+    "ci95": [
+     30.45479610169181,
+     35.950128631535364
+    ]
+   },
+   "nearest gene wrong, %": {
+    "est": 28.410790987243587,
+    "ci95": [
+     25.64775845393024,
+     31.194207506866555
+    ]
+   },
+   "difference": {
+    "est": 4.746944074161199,
+    "ci95": [
+     1.6484959570565183,
+     7.800293494121016
+    ]
+   },
+   "wrong, others name one gene": 219,
+   "of these, the same wrong gene": 143,
+   "wrong call repeated where the others name one gene, %": {
+    "est": 63.05894308943089,
+    "ci95": [
+     55.52601029938029,
+     70.41389394788456
+    ]
+   },
+   "right call repeated where the others name one gene, %": {
+    "est": 94.72815219948248,
+    "ci95": [
+     92.47293439360409,
+     96.75809968141958
+    ]
+   },
+   "wrong calls that at least one other cohort supports": 277,
+   "the same, %": {
+    "est": 42.202531645569614,
+    "ci95": [
+     37.36546477094836,
+     47.12057012206365
+    ]
+   },
+   "right calls that at least one other cohort supports, %": {
+    "est": 68.38197159927118,
+    "ci95": [
+     65.22770425557822,
+     71.41059145927954
+    ]
+   },
+   "wrong, no supporting cohort, %": {
+    "est": 47.18506924682223,
+    "ci95": [
+     42.64943845202196,
+     51.57745703350665
+    ]
+   },
+   "wrong, one supporting cohort, %": {
+    "est": 32.11942257217848,
+    "ci95": [
+     26.883926218708822,
+     37.77382400648824
+    ]
+   },
+   "change from none to one supporting cohort": {
+    "est": -15.065646674643752,
+    "ci95": [
+     -21.62724846934394,
+     -8.557133352899077
+    ]
+   }
+  },
+  "first two studies, strongest signal of each protein": {
+   "signals": 458,
+   "wrong, %": {
+    "est": 25.54585152838428,
+    "ci95": [
+     21.324974506350244,
+     29.848129223440782
+    ]
+   },
+   "nearest gene wrong, %": {
+    "est": 23.580786026200872,
+    "ci95": [
+     19.813464837049743,
+     27.529502461777664
+    ]
+   },
+   "difference": {
+    "est": 1.965065502183407,
+    "ci95": [
+     -2.320320509361685,
+     6.263837854010633
+    ]
+   }
+  },
+  "first two studies, signals of genes seen in the exploratory analysis (left out)": {
+   "signals": 3298,
+   "genes": 427
+  }
+ },
+ "silence": {
+  "nearest gene answers at silent loci": {
+   "all studies": {
+    "signals": 3789,
+    "reported": {
+     "est": 4.436761273495968,
+     "ci95": [
+      3.199362085309761,
+      5.645707475586641
+     ]
+    },
+    "by the encoding gene": {
+     "est": 1.1084531492694758,
+     "ci95": [
+      -0.02165475780532594,
+      2.2273556316344982
+     ]
+    },
+    "overstatement": {
+     "est": 3.328308124226492,
+     "ci95": [
+      2.1744238185831297,
+      4.447989052922906
+     ]
+    }
+   },
+   "first two studies": {
+    "signals": 1568,
+    "reported": {
+     "est": 4.043906810035842,
+     "ci95": [
+      2.5177864965476053,
+      5.576979598893496
+     ]
+    },
+    "by the encoding gene": {
+     "est": 0.8646953405017921,
+     "ci95": [
+      -0.5914073550212163,
+      2.2980704720959513
+     ]
+    },
+    "overstatement": {
+     "est": 3.1792114695340494,
+     "ci95": [
+      1.7150229035768199,
+      4.700409662549022
+     ]
+    }
+   },
+   "further studies": {
+    "signals": 2221,
+    "reported": {
+     "est": 4.809192110415352,
+     "ci95": [
+      3.0345544127871724,
+      6.591724292050093
+     ]
+    },
+    "by the encoding gene": {
+     "est": 1.3395385337281362,
+     "ci95": [
+      -0.08941320286250742,
+      2.728857061951208
+     ]
+    },
+    "overstatement": {
+     "est": 3.4696535766872154,
+     "ci95": [
+      1.7439997525545703,
+      5.250470441134662
+     ]
+    }
+   },
+   "labels of other cohorts": {
+    "signals": 1842,
+    "reported": {
+     "est": 3.7178342490842486,
+     "ci95": [
+      2.1681743404385987,
+      5.317187751093322
+     ]
+    },
+    "by the encoding gene": {
+     "est": 0.936584249084249,
+     "ci95": [
+      -0.5396016985507021,
+      2.38369442601726
+     ]
+    },
+    "overstatement": {
+     "est": 2.7812499999999996,
+     "ci95": [
+      1.387464838518759,
+      4.262967736326129
+     ]
+    }
+   }
+  },
+  "silent loci earn no credit": {
+   "all studies": {
+    "signals": 3789,
+    "reported": {
+     "est": 9.992915828865593,
+     "ci95": [
+      8.683441322093524,
+      11.395535641121514
+     ]
+    },
+    "by the encoding gene": {
+     "est": 6.494248962851788,
+     "ci95": [
+      5.240184512243335,
+      7.824163638481301
+     ]
+    },
+    "overstatement": {
+     "est": 3.4986668660138047,
+     "ci95": [
+      2.474227088970738,
+      4.511462932042776
+     ]
+    }
+   },
+   "first two studies": {
+    "signals": 1568,
+    "reported": {
+     "est": 8.376344086021504,
+     "ci95": [
+      6.704434994626095,
+      10.145953792252003
+     ]
+    },
+    "by the encoding gene": {
+     "est": 5.026881720430108,
+     "ci95": [
+      3.396522435897436,
+      6.799768226649293
+     ]
+    },
+    "overstatement": {
+     "est": 3.349462365591396,
+     "ci95": [
+      2.027857465552292,
+      4.715738383654203
+     ]
+    }
+   },
+   "further studies": {
+    "signals": 2221,
+    "reported": {
+     "est": 11.525445615659685,
+     "ci95": [
+      9.696421898075915,
+      13.385350129247758
+     ]
+    },
+    "by the encoding gene": {
+     "est": 7.885331058113932,
+     "ci95": [
+      6.189440505076653,
+      9.660047308281523
+     ]
+    },
+    "overstatement": {
+     "est": 3.6401145575457523,
+     "ci95": [
+      1.9719107671531269,
+      5.273346861226097
+     ]
+    }
+   },
+   "labels of other cohorts": {
+    "signals": 1842,
+    "reported": {
+     "est": 9.070774463631606,
+     "ci95": [
+      7.20150493710499,
+      10.986951908578051
+     ]
+    },
+    "by the encoding gene": {
+     "est": 6.1407149398220815,
+     "ci95": [
+      4.466666399126523,
+      7.84441818388244
+     ]
+    },
+    "overstatement": {
+     "est": 2.9300595238095246,
+     "ci95": [
+      1.632025132825978,
+      4.330274003009339
+     ]
+    }
+   }
+  },
+  "cS2G answers, % of signals, with and without GTEx evidence": [
+   88.12351543942994,
+   78.30562153602534
+  ]
+ },
+ "wrong": {
+  "L2G, eQTL features": {
+   "all studies": {
+    "signals with a single call": 2901,
+    "wrong calls": 929,
+    "genes": 562,
+    "gain recorded by the label from the call": {
+     "est": 3.1262475049900194,
+     "ci95": [
+      2.0939415063389553,
+      4.311743362994181
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.0165918163672654,
+     "ci95": [
+      -3.043821112677208,
+      -1.151167867940828
+     ]
+    },
+    "difference": {
+     "est": 5.142839321357284,
+     "ci95": [
+      3.346107261475637,
+      7.2292248730043545
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 36.98478043912176,
+     "ci95": [
+      32.95522580696404,
+      41.170212059854634
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 33.85853293413174,
+     "ci95": [
+      29.999625748502986,
+      37.73103958933987
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 41.59493512974051,
+     "ci95": [
+      37.598053951292734,
+      45.74959927358624
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 43.61152694610779,
+     "ci95": [
+      39.48091511238641,
+      47.75123874673306
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.5118241199951614,
+     "ci95": [
+      0.9546201746273408,
+      2.177696071178692
+     ]
+    }
+   },
+   "all studies, strict truth": {
+    "signals with a single call": 2337,
+    "wrong calls": 662,
+    "genes": 442,
+    "gain recorded by the label from the call": {
+     "est": 2.8043912175648704,
+     "ci95": [
+      1.731595839462323,
+      4.046784355965107
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -1.7090818363273452,
+     "ci95": [
+      -2.770978687347512,
+      -0.8287721525288742
+     ]
+    },
+    "difference": {
+     "est": 4.513473053892215,
+     "ci95": [
+      2.70873329099377,
+      6.618326453459843
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 38.166999334664,
+     "ci95": [
+      33.85364209063907,
+      42.58327490546943
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 35.36260811709913,
+     "ci95": [
+      31.10888214179438,
+      39.67459554343087
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 34.58499667332003,
+     "ci95": [
+      30.350778018278017,
+      38.8268428496061
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 36.29407850964737,
+     "ci95": [
+      31.99840633620862,
+      40.60568662561782
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.6864553768527277,
+     "ci95": [
+      1.044744901389573,
+      2.4361805835972197
+     ]
+    }
+   },
+   "first two studies": {
+    "signals with a single call": 1878,
+    "wrong calls": 677,
+    "genes": 462,
+    "gain recorded by the label from the call": {
+     "est": 3.398268398268398,
+     "ci95": [
+      2.1547123015873013,
+      4.766817331996407
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -1.977813852813853,
+     "ci95": [
+      -3.1120715083767787,
+      -1.0098161587719374
+     ]
+    },
+    "difference": {
+     "est": 5.376082251082251,
+     "ci95": [
+      3.3474820483749057,
+      7.681598165691075
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 39.50036075036075,
+     "ci95": [
+      35.097955659536545,
+      44.074519331723444
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 36.10209235209235,
+     "ci95": [
+      31.739978815625115,
+      40.510720786021196
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 36.19678932178932,
+     "ci95": [
+      31.89775818952946,
+      40.68330881376931
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 38.17460317460317,
+     "ci95": [
+      33.76641279437332,
+      42.69739879857522
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.7017241379310344,
+     "ci95": [
+      1.0247729845333975,
+      2.4704726356801507
+     ]
+    }
+   },
+   "first two studies, strict truth": {
+    "signals with a single call": 1558,
+    "wrong calls": 505,
+    "genes": 366,
+    "gain recorded by the label from the call": {
+     "est": 2.8529143897996354,
+     "ci95": [
+      1.6259823545409362,
+      4.271229848069524
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -1.5107012750455373,
+     "ci95": [
+      -2.67000637863068,
+      -0.5699172835898436
+     ]
+    },
+    "difference": {
+     "est": 4.363615664845173,
+     "ci95": [
+      2.4242010266600427,
+      6.665478810139284
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 39.93852459016394,
+     "ci95": [
+      35.067623721624976,
+      45.00053490990991
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 37.08561020036429,
+     "ci95": [
+      32.32122949244146,
+      41.973591764418366
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 30.14685792349727,
+     "ci95": [
+      25.70426933672227,
+      34.947210419994626
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 31.657559198542803,
+     "ci95": [
+      26.955330268288815,
+      36.64826840528355
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.9170460293373797,
+     "ci95": [
+      1.1513975275493016,
+      2.781173942654649
+     ]
+    }
+   },
+   "further studies": {
+    "signals with a single call": 1023,
+    "wrong calls": 252,
+    "genes": 206,
+    "gain recorded by the label from the call": {
+     "est": 2.5161812297734625,
+     "ci95": [
+      0.9227803738317759,
+      4.547519709043471
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.103559870550162,
+     "ci95": [
+      -4.045270122777007,
+      -0.532382246376812
+     ]
+    },
+    "difference": {
+     "est": 4.619741100323624,
+     "ci95": [
+      1.5198066627321207,
+      8.52418046928916
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 31.34304207119741,
+     "ci95": [
+      25.019246532324168,
+      37.90465654137529
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 28.826860841423947,
+     "ci95": [
+      22.688955180934975,
+      35.09389630149813
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 53.70145631067961,
+     "ci95": [
+      47.392187411777996,
+      60.01273043928699
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 55.80501618122977,
+     "ci95": [
+      49.48005429430364,
+      62.05584859623775
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.2098997493734336,
+     "ci95": [
+      0.5094703702098144,
+      2.028494708327182
+     ]
+    }
+   },
+   "further studies, strict truth": {
+    "signals with a single call": 779,
+    "wrong calls": 157,
+    "genes": 135,
+    "gain recorded by the label from the call": {
+     "est": 2.6728395061728394,
+     "ci95": [
+      0.6210975809087936,
+      5.225276412776412
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.2469135802469133,
+     "ci95": [
+      -4.748262807077173,
+      -0.21893843224373277
+     ]
+    },
+    "difference": {
+     "est": 4.919753086419753,
+     "ci95": [
+      0.9263975966562173,
+      10.027799353756286
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 33.364197530864196,
+     "ci95": [
+      26.249702380952378,
+      40.94860627177701
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 30.691358024691358,
+     "ci95": [
+      23.626657552083334,
+      38.25819510770168
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 46.617283950617285,
+     "ci95": [
+      39.263953310955145,
+      53.89334854272777
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 48.864197530864196,
+     "ci95": [
+      41.65108748778104,
+      56.21708347607628
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.30464824120603,
+     "ci95": [
+      0.528555533008658,
+      2.226870463428252
+     ]
+    }
+   }
+  },
+  "L2G, sQTL features": {
+   "all studies": {
+    "signals with a single call": 2429,
+    "wrong calls": 892,
+    "genes": 542,
+    "gain recorded by the label from the call": {
+     "est": 5.365110759493671,
+     "ci95": [
+      3.899890505554903,
+      6.870637908777968
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.6985759493670884,
+     "ci95": [
+      -3.860269524617996,
+      -1.620520155647069
+     ]
+    },
+    "difference": {
+     "est": 8.063686708860759,
+     "ci95": [
+      5.7473636955835135,
+      10.400765879657726
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 43.54456751054852,
+     "ci95": [
+      39.48833832700802,
+      47.709067476213676
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 38.17945675105485,
+     "ci95": [
+      34.138216733097615,
+      42.2351124747357
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 34.2693829113924,
+     "ci95": [
+      30.77539900029329,
+      37.92855170791577
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 36.967958860759495,
+     "ci95": [
+      33.3764043340879,
+      40.68821222569172
+     ]
+    },
+    "gain at right calls": {
+     "est": 2.0288943512627724,
+     "ci95": [
+      1.2797013196241447,
+      2.8669375056154536
+     ]
+    }
+   },
+   "all studies, strict truth": {
+    "signals with a single call": 1858,
+    "wrong calls": 626,
+    "genes": 422,
+    "gain recorded by the label from the call": {
+     "est": 6.2695974576271185,
+     "ci95": [
+      4.65091524718021,
+      8.116360817248204
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -3.138241525423729,
+     "ci95": [
+      -4.617909276052194,
+      -1.778012895536933
+     ]
+    },
+    "difference": {
+     "est": 9.407838983050848,
+     "ci95": [
+      6.737162004823234,
+      12.264966155462409
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 42.46221751412429,
+     "ci95": [
+      37.7858398720425,
+      47.124632111492936
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 36.19262005649717,
+     "ci95": [
+      31.65696427284845,
+      40.77827582864898
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 31.539548022598872,
+     "ci95": [
+      27.648914942661914,
+      35.70846246046161
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 34.677789548022595,
+     "ci95": [
+      30.66935347261434,
+      38.97069388100066
+     ]
+    },
+    "gain at right calls": {
+     "est": 2.1756944444444444,
+     "ci95": [
+      1.3365374159746939,
+      3.0953262614147308
+     ]
+    }
+   },
+   "first two studies": {
+    "signals with a single call": 1535,
+    "wrong calls": 632,
+    "genes": 440,
+    "gain recorded by the label from the call": {
+     "est": 6.339772727272727,
+     "ci95": [
+      4.54224301375475,
+      8.319151250441921
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.5664772727272727,
+     "ci95": [
+      -3.83684799761611,
+      -1.3925803927359293
+     ]
+    },
+    "difference": {
+     "est": 8.90625,
+     "ci95": [
+      6.212315952180758,
+      11.723180846563702
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 46.0685606060606,
+     "ci95": [
+      41.55456461003897,
+      50.53866207618937
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 39.72878787878788,
+     "ci95": [
+      35.17919926246318,
+      44.26450656376373
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 29.349242424242426,
+     "ci95": [
+      25.778097712604406,
+      33.23956873517255
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 31.915719696969695,
+     "ci95": [
+      28.193915816326534,
+      35.94776492280733
+     ]
+    },
+    "gain at right calls": {
+     "est": 2.0765951595159513,
+     "ci95": [
+      1.172350243147657,
+      3.102025979662698
+     ]
+    }
+   },
+   "first two studies, strict truth": {
+    "signals with a single call": 1203,
+    "wrong calls": 462,
+    "genes": 343,
+    "gain recorded by the label from the call": {
+     "est": 7.228134110787172,
+     "ci95": [
+      5.203850145626847,
+      9.437631705291567
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -3.1013119533527695,
+     "ci95": [
+      -4.667622739683685,
+      -1.6500321502057618
+     ]
+    },
+    "difference": {
+     "est": 10.329446064139942,
+     "ci95": [
+      7.264074902520541,
+      13.583104257123281
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 44.81195335276969,
+     "ci95": [
+      39.462288341314185,
+      50.07807840693256
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 37.58381924198251,
+     "ci95": [
+      32.49524278021067,
+      42.70393683201766
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 27.23032069970845,
+     "ci95": [
+      23.023693319487716,
+      31.6039312039312
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 30.331632653061224,
+     "ci95": [
+      25.999898373983736,
+      34.91549809504933
+     ]
+    },
+    "gain at right calls": {
+     "est": 2.04488416988417,
+     "ci95": [
+      1.1462091273688517,
+      3.054555203458875
+     ]
+    }
+   },
+   "further studies": {
+    "signals with a single call": 894,
+    "wrong calls": 260,
+    "genes": 192,
+    "gain recorded by the label from the call": {
+     "est": 3.131510416666666,
+     "ci95": [
+      1.1983758426115276,
+      5.186774412735383
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -3.0013020833333326,
+     "ci95": [
+      -5.313027509743157,
+      -0.9339470559935446
+     ]
+    },
+    "difference": {
+     "est": 6.132812499999998,
+     "ci95": [
+      2.3794452294739328,
+      10.271135240408768
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 37.760416666666664,
+     "ci95": [
+      31.33237405163474,
+      44.150237095771146
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 34.62890625,
+     "ci95": [
+      28.2348000718612,
+      41.03986204735977
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 45.544704861111114,
+     "ci95": [
+      39.475139361300066,
+      51.8636449524043
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 48.546006944444436,
+     "ci95": [
+      42.23753700724993,
+      54.959231433789355
+     ]
+    },
+    "gain at right calls": {
+     "est": 1.9532223884318125,
+     "ci95": [
+      0.6838155884995508,
+      3.4623227813852817
+     ]
+    }
+   },
+   "further studies, strict truth": {
+    "signals with a single call": 655,
+    "wrong calls": 164,
+    "genes": 129,
+    "gain recorded by the label from the call": {
+     "est": 3.7209302325581395,
+     "ci95": [
+      1.5970267660044153,
+      6.391645706072579
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -3.2364341085271318,
+     "ci95": [
+      -6.220085106382978,
+      -0.8214615668883993
+     ]
+    },
+    "difference": {
+     "est": 6.957364341085271,
+     "ci95": [
+      2.8258796978629332,
+      12.21395250212044
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 36.21447028423772,
+     "ci95": [
+      28.393554230949047,
+      44.31328295206972
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 32.49354005167958,
+     "ci95": [
+      24.737947658402206,
+      40.5480234570629
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 42.99741602067183,
+     "ci95": [
+      35.29015068392948,
+      50.968665311653105
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 46.23385012919896,
+     "ci95": [
+      38.63456911636047,
+      54.14225589225588
+     ]
+    },
+    "gain at right calls": {
+     "est": 2.3861283643892337,
+     "ci95": [
+      0.8085451729478574,
+      4.226638483642793
+     ]
+    }
+   }
+  },
+  "cS2G, GTEx evidence": {
+   "all studies": {
+    "signals with a single call": 3789,
+    "wrong calls": 1204,
+    "genes": 678,
+    "gain recorded by the label from the call": {
+     "est": 6.729598051157126,
+     "ci95": [
+      4.593218068998227,
+      8.87330557222889
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.4035728786033292,
+     "ci95": [
+      -4.009659215376763,
+      -0.8447023474090722
+     ]
+    },
+    "difference": {
+     "est": 9.133170929760455,
+     "ci95": [
+      6.131314643614987,
+      12.202014191422315
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 39.689403166869674,
+     "ci95": [
+      36.33934662379371,
+      43.18169224790407
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 32.95980511571255,
+     "ci95": [
+      29.96882584809624,
+      36.198006894068
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 36.22034684763065,
+     "ci95": [
+      32.8653144940525,
+      39.75837027398899
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 38.62391972623398,
+     "ci95": [
+      35.06872487349398,
+      42.20267701429705
+     ]
+    },
+    "gain at right calls": {
+     "est": 3.5511333684765423,
+     "ci95": [
+      2.0561401261794146,
+      5.047545497714209
+     ]
+    }
+   },
+   "all studies, strict truth": {
+    "signals with a single call": 3081,
+    "wrong calls": 839,
+    "genes": 533,
+    "gain recorded by the label from the call": {
+     "est": 6.356837606837607,
+     "ci95": [
+      3.9442106922121454,
+      8.763162538082785
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -1.3969017094017093,
+     "ci95": [
+      -3.3801762888400275,
+      0.518860430117408
+     ]
+    },
+    "difference": {
+     "est": 7.753739316239317,
+     "ci95": [
+      4.055112340674973,
+      11.47746891086573
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 38.91559829059829,
+     "ci95": [
+      35.12689722362067,
+      42.64895742744871
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 32.55876068376069,
+     "ci95": [
+      28.876950228334156,
+      36.58507183180141
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 33.830128205128204,
+     "ci95": [
+      30.059804708400222,
+      37.706889549814264
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 35.227029914529915,
+     "ci95": [
+      31.30265541378519,
+      39.345262471179545
+     ]
+    },
+    "gain at right calls": {
+     "est": 4.253000387146729,
+     "ci95": [
+      2.7080267024135316,
+      5.836882213400736
+     ]
+    }
+   },
+   "first two studies": {
+    "signals with a single call": 1568,
+    "wrong calls": 578,
+    "genes": 426,
+    "gain recorded by the label from the call": {
+     "est": 6.298904538341158,
+     "ci95": [
+      3.6215398661596656,
+      9.069829495551227
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.640845070422535,
+     "ci95": [
+      -4.643521950069068,
+      -0.6793859783967707
+     ]
+    },
+    "difference": {
+     "est": 8.939749608763693,
+     "ci95": [
+      5.126487896957584,
+      13.045952548124736
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 43.00469483568075,
+     "ci95": [
+      38.54999198717949,
+      47.616332902670116
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 36.70579029733959,
+     "ci95": [
+      32.45622276617537,
+      41.30065364477085
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 31.22848200312989,
+     "ci95": [
+      27.2117431499559,
+      35.45047529552759
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 33.86932707355242,
+     "ci95": [
+      29.54330377685746,
+      38.20517973618585
+     ]
+    },
+    "gain at right calls": {
+     "est": 3.419846199349305,
+     "ci95": [
+      1.449837865434277,
+      5.365019671704509
+     ]
+    }
+   },
+   "first two studies, strict truth": {
+    "signals with a single call": 1299,
+    "wrong calls": 426,
+    "genes": 336,
+    "gain recorded by the label from the call": {
+     "est": 6.517857142857143,
+     "ci95": [
+      3.5580387454278646,
+      9.61608748148031
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.0039682539682535,
+     "ci95": [
+      -4.311422484700929,
+      0.2587747536825666
+     ]
+    },
+    "difference": {
+     "est": 8.521825396825397,
+     "ci95": [
+      4.097324854638986,
+      13.219045317869412
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 41.64682539682539,
+     "ci95": [
+      36.48395484525622,
+      46.82736120512199
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 35.12896825396825,
+     "ci95": [
+      30.14443830163645,
+      40.50249413145541
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 29.474206349206344,
+     "ci95": [
+      25.094069749522447,
+      34.182180537297334
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 31.4781746031746,
+     "ci95": [
+      26.689034302759126,
+      36.32744089742592
+     ]
+    },
+    "gain at right calls": {
+     "est": 4.2282430213464695,
+     "ci95": [
+      2.223542616708029,
+      6.231863843534821
+     ]
+    }
+   },
+   "further studies": {
+    "signals with a single call": 2221,
+    "wrong calls": 626,
+    "genes": 395,
+    "gain recorded by the label from the call": {
+     "est": 7.19409282700422,
+     "ci95": [
+      3.7110138901580916,
+      10.81632644762524
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -2.1476793248945145,
+     "ci95": [
+      -4.537293101304882,
+      0.14563155770782696
+     ]
+    },
+    "difference": {
+     "est": 9.341772151898734,
+     "ci95": [
+      4.515516823558412,
+      14.212797560752668
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 36.1139240506329,
+     "ci95": [
+      31.64780861158146,
+      40.682632192494
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 28.919831223628687,
+     "ci95": [
+      25.00466954022988,
+      33.18218978744158
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 41.60397830018084,
+     "ci95": [
+      37.06191963971836,
+      46.304579056695985
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 43.75165762507534,
+     "ci95": [
+      39.04979495983939,
+      48.60899227057053
+     ]
+    },
+    "gain at right calls": {
+     "est": 3.670048891567878,
+     "ci95": [
+      1.8664318345198119,
+      5.503836350360084
+     ]
+    }
+   },
+   "further studies, strict truth": {
+    "signals with a single call": 1782,
+    "wrong calls": 413,
+    "genes": 288,
+    "gain recorded by the label from the call": {
+     "est": 6.168981481481481,
+     "ci95": [
+      2.2522138305980772,
+      10.146718283983635
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -0.6886574074074073,
+     "ci95": [
+      -3.6788840500816553,
+      2.134992353166083
+     ]
+    },
+    "difference": {
+     "est": 6.857638888888888,
+     "ci95": [
+      1.2163057309881598,
+      12.640192469642217
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 35.729166666666664,
+     "ci95": [
+      30.62348743955655,
+      40.77580808080807
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 29.56018518518518,
+     "ci95": [
+      24.81612220427739,
+      34.60925787350869
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 38.91203703703704,
+     "ci95": [
+      33.4879536502352,
+      44.40093739250086
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 39.60069444444444,
+     "ci95": [
+      33.995670995671,
+      45.20309961600945
+     ]
+    },
+    "gain at right calls": {
+     "est": 4.275091575091575,
+     "ci95": [
+      2.2968836270351427,
+      6.290087933691706
+     ]
+    }
+   },
+   "all studies, silent loci earn no credit": {
+    "gain recorded by the label from the call": {
+     "est": 9.918798213560699,
+     "ci95": [
+      7.746230875596591,
+      12.177680154508613
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": 0.3045066991473813,
+     "ci95": [
+      -1.0888527978573797,
+      1.750886924879023
+     ]
+    }
+   }
+  },
+  "FLAMES without MAGMA, GTEx evidence": {
+   "first two studies": {
+    "signals with a single call": 1566,
+    "wrong calls": 577,
+    "genes": 425,
+    "gain recorded by the label from the call": {
+     "est": 5.666666666666666,
+     "ci95": [
+      2.582682990897324,
+      8.898312811383501
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": -0.23529411764705882,
+     "ci95": [
+      -2.392359562749328,
+      1.946762860143854
+     ]
+    },
+    "difference": {
+     "est": 5.901960784313725,
+     "ci95": [
+      1.5482669699704206,
+      10.27185670986622
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 37.65490196078431,
+     "ci95": [
+      33.298368829473475,
+      42.178881008668235
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 31.988235294117647,
+     "ci95": [
+      27.319818943210734,
+      36.623730772613825
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 25.839215686274507,
+     "ci95": [
+      22.11365380320693,
+      29.895081360783635
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 26.07450980392157,
+     "ci95": [
+      22.111254344470975,
+      30.077477886171295
+     ]
+    },
+    "gain at right calls": {
+     "est": 7.137681159420289,
+     "ci95": [
+      5.012427869979151,
+      9.366364838922177
+     ]
+    }
+   },
+   "first two studies, strict truth": {
+    "signals with a single call": 1299,
+    "wrong calls": 426,
+    "genes": 336,
+    "gain recorded by the label from the call": {
+     "est": 4.513888888888888,
+     "ci95": [
+      0.8473016806572921,
+      8.442283711730305
+     ]
+    },
+    "gain by the encoding gene": {
+     "est": 1.3392857142857142,
+     "ci95": [
+      -0.8698849104859334,
+      3.6475931292853585
+     ]
+    },
+    "difference": {
+     "est": 3.174603174603174,
+     "ci95": [
+      -1.5831609802833182,
+      8.218747792611424
+     ]
+    },
+    "names the called gene with the evidence, %": {
+     "est": 35.37698412698413,
+     "ci95": [
+      30.61579075989093,
+      40.45270993387608
+     ]
+    },
+    "names the called gene without it, %": {
+     "est": 30.863095238095237,
+     "ci95": [
+      25.770195086705204,
+      36.054216867469876
+     ]
+    },
+    "names the encoding gene with the evidence, %": {
+     "est": 24.146825396825395,
+     "ci95": [
+      19.641755040586546,
+      28.93985045898725
+     ]
+    },
+    "names the encoding gene without it, %": {
+     "est": 22.80753968253968,
+     "ci95": [
+      18.343005952380953,
+      27.507405295487732
+     ]
+    },
+    "gain at right calls": {
+     "est": 7.614942528735631,
+     "ci95": [
+      5.365865002931611,
+      9.896452896135635
+     ]
+    }
+   }
+  }
+ },
+ "strength": {
+  "quartiles of the highest posterior": [
+   0.9715869185422077,
+   0.9925882345155312,
+   0.9989987764622672
+  ],
+  "rank correlation of support with tissues and posterior": [
+   0.6156968253758461,
+   0.18462604368863178
+  ],
+  "crude: four or more against at most one supporting cohort": {
+   "est": -22.65912834825545,
+   "ci95": [
+    -26.818663016401043,
+    -18.484755951831332
+   ]
+  },
+  "support by tissues": {
+   "strata": {
+    "1": {
+     "calls": [
+      1376,
+      122
+     ],
+     "wrong, %": [
+      {
+       "est": 49.27990708478514,
+       "ci95": [
+        45.58681346384881,
+        52.922201088902
+       ]
+      },
+      {
+       "est": 23.157894736842106,
+       "ci95": [
+        14.130434782608695,
+        32.967032967032964
+       ]
+      }
+     ],
+     "difference": {
+      "est": -26.12201234794303,
+      "ci95": [
+       -35.27081830194125,
+       -16.394571047207524
+      ]
+     }
+    },
+    "10 or more": {
+     "calls": [
+      33,
+      450
+     ],
+     "wrong, %": [
+      {
+       "est": 28.571428571428573,
+       "ci95": [
+        11.11111111111111,
+        47.826086956521756
+       ]
+      },
+      {
+       "est": 19.741100323624597,
+       "ci95": [
+        15.150956055015097,
+        24.74576271186441
+       ]
+      }
+     ],
+     "difference": {
+      "est": -8.830328247803976,
+      "ci95": [
+       -28.21611343753334,
+       9.08617249864193
+      ]
+     }
+    },
+    "2-3": {
+     "calls": [
+      490,
+      182
+     ],
+     "wrong, %": [
+      {
+       "est": 39.53853046594982,
+       "ci95": [
+        34.29054811511223,
+        44.855448115000186
+       ]
+      },
+      {
+       "est": 18.88888888888889,
+       "ci95": [
+        12.500000000000002,
+        25.807123655913976
+       ]
+      }
+     ],
+     "difference": {
+      "est": -20.64964157706093,
+      "ci95": [
+       -29.052401114485324,
+       -11.943751683111794
+      ]
+     }
+    },
+    "4-9": {
+     "calls": [
+      230,
+      272
+     ],
+     "wrong, %": [
+      {
+       "est": 22.0,
+       "ci95": [
+        14.798073606283333,
+        29.854537486515635
+       ]
+      },
+      {
+       "est": 23.383084577114428,
+       "ci95": [
+        17.63001148658663,
+        29.343166557484434
+       ]
+      }
+     ],
+     "difference": {
+      "est": 1.3830845771144276,
+      "ci95": [
+       -7.8536255411255445,
+       10.59341584842892
+      ]
+     }
+    }
+   },
+   "share of all calls in the strata used": 1.0000000000000002,
+   "difference, averaged over the strata": {
+    "est": -17.81155446283887,
+    "ci95": [
+     -24.118335243283067,
+     -11.693074009862082
+    ]
+   }
+  },
+  "support by posterior": {
+   "strata": {
+    "highest quarter": {
+     "calls": [
+      451,
+      329
+     ],
+     "wrong, %": [
+      {
+       "est": 26.512896825396822,
+       "ci95": [
+        21.27585704291045,
+        31.504783052196846
+       ]
+      },
+      {
+       "est": 9.58904109589041,
+       "ci95": [
+        5.445544554455446,
+        13.692946058091286
+       ]
+      }
+     ],
+     "difference": {
+      "est": -16.923855729506414,
+      "ci95": [
+       -23.662311947083182,
+       -10.15498425196995
+      ]
+     }
+    },
+    "lowest quarter": {
+     "calls": [
+      640,
+      154
+     ],
+     "wrong, %": [
+      {
+       "est": 56.82170542635659,
+       "ci95": [
+        52.090325873850055,
+        61.33733800941776
+       ]
+      },
+      {
+       "est": 33.7037037037037,
+       "ci95": [
+        25.999671052631587,
+        41.563353466386545
+       ]
+      }
+     ],
+     "difference": {
+      "est": -23.118001722652885,
+      "ci95": [
+       -31.780517606491458,
+       -13.990160797351797
+      ]
+     }
+    },
+    "second": {
+     "calls": [
+      554,
+      228
+     ],
+     "wrong, %": [
+      {
+       "est": 44.53892668178382,
+       "ci95": [
+        39.10676813843855,
+        49.95046078056652
+       ]
+      },
+      {
+       "est": 20.901639344262296,
+       "ci95": [
+        14.973243668096607,
+        26.933276059564715
+       ]
+      }
+     ],
+     "difference": {
+      "est": -23.637287337521524,
+      "ci95": [
+       -31.38315024850937,
+       -15.74884364040987
+      ]
+     }
+    },
+    "third": {
+     "calls": [
+      484,
+      315
+     ],
+     "wrong, %": [
+      {
+       "est": 36.51399491094148,
+       "ci95": [
+        30.930905636094316,
+        41.742120635783174
+       ]
+      },
+      {
+       "est": 19.611780455153948,
+       "ci95": [
+        13.85250799924713,
+        25.556122448979586
+       ]
+      }
+     ],
+     "difference": {
+      "est": -16.90221445578753,
+      "ci95": [
+       -23.976826299282962,
+       -9.452039412101659
+      ]
+     }
+    }
+   },
+   "share of all calls in the strata used": 0.9999999999999999,
+   "difference, averaged over the strata": {
+    "est": -20.3003238645175,
+    "ci95": [
+     -24.56261082570202,
+     -15.982636019856313
+    ]
+   }
+  },
+  "support by both": {
+   "strata": {
+    "1 | lower half": {
+     "calls": [
+      859,
+      77
+     ],
+     "wrong, %": [
+      {
+       "est": 54.56167176350663,
+       "ci95": [
+        50.07429144933225,
+        58.892184646815274
+       ]
+      },
+      {
+       "est": 24.59016393442623,
+       "ci95": [
+        14.285714285714286,
+        35.714285714285715
+       ]
+      }
+     ],
+     "difference": {
+      "est": -29.9715078290804,
+      "ci95": [
+       -40.96664898632721,
+       -18.340480360370222
+      ]
+     }
+    },
+    "1 | upper half": {
+     "calls": [
+      517,
+      45
+     ],
+     "wrong, %": [
+      {
+       "est": 39.50299914310197,
+       "ci95": [
+        33.75929010683858,
+        45.05145891690008
+       ]
+      },
+      {
+       "est": 17.94871794871795,
+       "ci95": [
+        2.5,
+        35.714285714285715
+       ]
+      }
+     ],
+     "difference": {
+      "est": -21.554281194384018,
+      "ci95": [
+       -38.22717677187154,
+       -3.7613940390113756
+      ]
+     }
+    },
+    "10 or more | lower half": {
+     "calls": [
+      10,
+      119
+     ]
+    },
+    "10 or more | upper half": {
+     "calls": [
+      23,
+      331
+     ],
+     "wrong, %": [
+      {
+       "est": 26.31578947368421,
+       "ci95": [
+        5.555555555555555,
+        50.00000000000001
+       ]
+      },
+      {
+       "est": 13.596491228070175,
+       "ci95": [
+        8.823529411764708,
+        18.897885926023946
+       ]
+      }
+     ],
+     "difference": {
+      "est": -12.719298245614034,
+      "ci95": [
+       -37.773835516739446,
+       9.679458740017738
+      ]
+     }
+    },
+    "2-3 | lower half": {
+     "calls": [
+      245,
+      85
+     ],
+     "wrong, %": [
+      {
+       "est": 46.42857142857143,
+       "ci95": [
+        38.98305084745764,
+        53.85515471706887
+       ]
+      },
+      {
+       "est": 25.34246575342466,
+       "ci95": [
+        16.025,
+        35.256410256410255
+       ]
+      }
+     ],
+     "difference": {
+      "est": -21.086105675146772,
+      "ci95": [
+       -33.18209145741376,
+       -8.495586107476097
+      ]
+     }
+    },
+    "2-3 | upper half": {
+     "calls": [
+      245,
+      97
+     ],
+     "wrong, %": [
+      {
+       "est": 31.151832460732983,
+       "ci95": [
+        24.456219806763283,
+        38.19095477386934
+       ]
+      },
+      {
+       "est": 12.121212121212121,
+       "ci95": [
+        5.2614490772385505,
+        20.27027027027027
+       ]
+      }
+     ],
+     "difference": {
+      "est": -19.030620339520862,
+      "ci95": [
+       -28.944611081178294,
+       -8.744086066787789
+      ]
+     }
+    },
+    "4-9 | lower half": {
+     "calls": [
+      79,
+      101
+     ],
+     "wrong, %": [
+      {
+       "est": 29.41176470588235,
+       "ci95": [
+        17.24003232758621,
+        42.42528019925278
+       ]
+      },
+      {
+       "est": 26.74418604651163,
+       "ci95": [
+        18.055555555555557,
+        36.7816091954023
+       ]
+      }
+     ],
+     "difference": {
+      "est": -2.6675786593707222,
+      "ci95": [
+       -18.303061141786436,
+       12.3232973612542
+      ]
+     }
+    },
+    "4-9 | upper half": {
+     "calls": [
+      151,
+      171
+     ],
+     "wrong, %": [
+      {
+       "est": 16.956521739130434,
+       "ci95": [
+        8.256880733944953,
+        26.423352146744598
+       ]
+      },
+      {
+       "est": 19.37984496124031,
+       "ci95": [
+        12.120601173020528,
+        26.40037735849056
+       ]
+      }
+     ],
+     "difference": {
+      "est": 2.4233232221098753,
+      "ci95": [
+       -8.941864401704775,
+       13.144938992427006
+      ]
+     }
+    }
+   },
+   "share of all calls in the strata used": 0.9554888509362608,
+   "difference, averaged over the strata": {
+    "est": -19.070042860635855,
+    "ci95": [
+     -25.33479151192171,
+     -13.040134743790427
+    ]
+   }
+  },
+  "crude: four or more against one GTEx tissue": {
+   "est": -20.84619005844031,
+   "ci95": [
+    -25.18689770828263,
+    -16.585926941616354
+   ]
+  },
+  "tissues by support": {
+   "strata": {
+    "0": {
+     "calls": [
+      1050,
+      114
+     ],
+     "wrong, %": [
+      {
+       "est": 53.94272844272845,
+       "ci95": [
+        49.648796241748315,
+        58.115556391415375
+       ]
+      },
+      {
+       "est": 24.175824175824175,
+       "ci95": [
+        14.633461222252675,
+        34.83188627851549
+       ]
+      }
+     ],
+     "difference": {
+      "est": -29.766904266904277,
+      "ci95": [
+       -39.68713345542086,
+       -18.846744703289282
+      ]
+     }
+    },
+    "1": {
+     "calls": [
+      326,
+      149
+     ],
+     "wrong, %": [
+      {
+       "est": 35.767790262172284,
+       "ci95": [
+        29.96479786226433,
+        41.76476494212142
+       ]
+      },
+      {
+       "est": 22.22222222222222,
+       "ci95": [
+        13.636363636363637,
+        31.304449410808612
+       ]
+      }
+     ],
+     "difference": {
+      "est": -13.545568039950062,
+      "ci95": [
+       -23.671784901364518,
+       -3.358188134438585
+      ]
+     }
+    },
+    "2-3": {
+     "calls": [
+      204,
+      224
+     ],
+     "wrong, %": [
+      {
+       "est": 28.586497890295355,
+       "ci95": [
+        20.50342955449305,
+        37.01673319449264
+       ]
+      },
+      {
+       "est": 28.532608695652176,
+       "ci95": [
+        21.42771291208791,
+        35.91954022988506
+       ]
+      }
+     ],
+     "difference": {
+      "est": -0.05388919464317965,
+      "ci95": [
+       -10.405293486375507,
+       10.496296581154741
+      ]
+     }
+    },
+    "4-7": {
+     "calls": [
+      103,
+      326
+     ],
+     "wrong, %": [
+      {
+       "est": 25.301204819277107,
+       "ci95": [
+        15.151515151515152,
+        36.73544417767107
+       ]
+      },
+      {
+       "est": 25.918367346938776,
+       "ci95": [
+        20.30574033849217,
+        32.09339375284998
+       ]
+      }
+     ],
+     "difference": {
+      "est": 0.6171625276616695,
+      "ci95": [
+       -11.067613241240236,
+       11.787433116247776
+      ]
+     }
+    },
+    "8 or more": {
+     "calls": [
+      19,
+      396
+     ]
+    }
+   },
+   "share of all calls in the strata used": 0.8871453521767494,
+   "difference, averaged over the strata": {
+    "est": -15.975105209726648,
+    "ci95": [
+     -21.79553927356601,
+     -9.967689133324054
+    ]
+   }
+  },
+  "call against the nearest gene, by GTEx tissues": {
+   "1": {
+    "signals": 1702,
+    "wrong, %": {
+     "est": 44.661811057159895,
+     "ci95": [
+      41.2278600502701,
+      48.0399483761228
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 33.886830224039535,
+     "ci95": [
+      30.818097951868612,
+      36.93593361125892
+     ]
+    },
+    "call minus nearest gene": {
+     "est": 10.77498083312036,
+     "ci95": [
+      7.306284290257199,
+      14.3957147697219
+     ]
+    }
+   },
+   "2-3": {
+    "signals": 878,
+    "wrong, %": {
+     "est": 33.30076004343105,
+     "ci95": [
+      29.49774570076722,
+      37.283927597567015
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 31.585621219171706,
+     "ci95": [
+      27.532643298708944,
+      35.65282086374697
+     ]
+    },
+    "call minus nearest gene": {
+     "est": 1.7151388242593413,
+     "ci95": [
+      -2.052167455578228,
+      5.55666714305173
+     ]
+    }
+   },
+   "4-9": {
+    "signals": 676,
+    "wrong, %": {
+     "est": 24.617258176757133,
+     "ci95": [
+      20.56632863340564,
+      28.714688089688085
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 31.645789839944328,
+     "ci95": [
+      27.314814814814824,
+      36.16519016993907
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -7.028531663187195,
+     "ci95": [
+      -11.105342608248778,
+      -3.219460699812506
+     ]
+    }
+   },
+   "10 or more": {
+    "signals": 533,
+    "wrong, %": {
+     "est": 20.944741532976828,
+     "ci95": [
+      16.444444444444446,
+      25.559105929297328
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 26.024955436720138,
+     "ci95": [
+      20.8544632908258,
+      31.461429262995384
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -5.08021390374331,
+     "ci95": [
+      -9.095428062372378,
+      -1.4083390743008792
+     ]
+    }
+   },
+   "4 or more": {
+    "signals": 1209,
+    "wrong, %": {
+     "est": 23.815620998719584,
+     "ci95": [
+      20.710721788715485,
+      26.873994708994704
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 29.500640204865558,
+     "ci95": [
+      26.01533843243688,
+      33.0320697013436
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -5.685019206145974,
+     "ci95": [
+      -8.553276477423639,
+      -2.974266745937385
+     ]
+    }
+   },
+   "4 or more, first two studies": {
+    "signals": 477,
+    "wrong, %": {
+     "est": 27.99823633156966,
+     "ci95": [
+      23.929352536496847,
+      32.13907532288188
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 34.5679012345679,
+     "ci95": [
+      30.00403131392118,
+      39.01486197663388
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -6.5696649029982375,
+     "ci95": [
+      -9.952762662609953,
+      -3.2651072124756304
+     ]
+    }
+   },
+   "4 or more, further studies": {
+    "signals": 732,
+    "wrong, %": {
+     "est": 19.892473118279568,
+     "ci95": [
+      15.904749629864634,
+      23.742165725459294
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 24.74772539288668,
+     "ci95": [
+      20.79387896179942,
+      29.142202497612942
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -4.8552522746071105,
+     "ci95": [
+      -8.57744003308519,
+      -1.6193295187793422
+     ]
+    }
+   },
+   "4 or more, at most one supporting cohort": {
+    "signals": 263,
+    "wrong, %": {
+     "est": 23.25,
+     "ci95": [
+      16.666666666666668,
+      30.21437010322099
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 27.0,
+     "ci95": [
+      20.506739631336405,
+      33.92928762414056
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -3.75,
+     "ci95": [
+      -10.538177190643559,
+      2.8761061946902586
+     ]
+    }
+   },
+   "4 or more, no supporting cohort": {
+    "signals": 114,
+    "wrong, %": {
+     "est": 24.175824175824175,
+     "ci95": [
+      14.633461222252675,
+      34.83188627851549
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 29.67032967032967,
+     "ci95": [
+      18.42105263157895,
+      42.22222222222222
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -5.494505494505496,
+     "ci95": [
+      -16.853932584269664,
+      5.376344086021504
+     ]
+    }
+   },
+   "4 or more, four or more supporting cohorts": {
+    "signals": 722,
+    "wrong, %": {
+     "est": 21.776406035665296,
+     "ci95": [
+      18.098086473853343,
+      25.662036845587625
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 28.292181069958847,
+     "ci95": [
+      24.069757691056097,
+      32.73080040703253
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -6.515775034293551,
+     "ci95": [
+      -9.834243531535837,
+      -3.6141887626262688
+     ]
+    }
+   },
+   "fewer than 4, four or more supporting cohorts": {
+    "signals": 304,
+    "wrong, %": {
+     "est": 20.9480122324159,
+     "ci95": [
+      15.625,
+      26.236015887747868
+     ]
+    },
+    "nearest gene wrong, %": {
+     "est": 24.120795107033643,
+     "ci95": [
+      18.565280974299966,
+      29.39501401394774
+     ]
+    },
+    "call minus nearest gene": {
+     "est": -3.172782874617745,
+     "ci95": [
+      -8.545151965867943,
+      2.3669278252611536
+     ]
+    }
+   }
+  }
+ },
+ "mr": {
+  "protein assays: colocalisation": {
+   "picks": 311,
+   "wrong": 160,
+   "wrong, set aside": 102,
+   "right": 151,
+   "right, set aside": 40,
+   "wrong picks set aside, %": {
+    "est": 63.422818791946305,
+    "ci95": [
+     55.101878330950214,
+     71.7112414187643
+    ]
+   },
+   "right picks set aside, %": {
+    "est": 26.785714285714285,
+    "ci95": [
+     19.484738945913936,
+     34.55894690090802
+    ]
+   },
+   "difference": {
+    "est": 36.63710450623202,
+    "ci95": [
+     25.94997113877756,
+     47.24708719790628
+    ]
+   },
+   "picks that change among those kept": 6,
+   "wrong among those kept, after the step": 57
+  },
+  "protein assays: replication in GTEx": {
+   "picks": 311,
+   "wrong": 160,
+   "wrong, set aside": 32,
+   "right": 151,
+   "right, set aside": 22,
+   "wrong picks set aside, %": {
+    "est": 20.693512304250557,
+    "ci95": [
+     13.744485476355704,
+     27.694367962158914
+    ]
+   },
+   "right picks set aside, %": {
+    "est": 14.642857142857142,
+    "ci95": [
+     8.71550945232138,
+     21.019198755066586
+    ]
+   },
+   "difference": {
+    "est": 6.050655161393415,
+    "ci95": [
+     -3.8344697526697007,
+     15.67114998980687
+    ]
+   },
+   "picks that change among those kept": 6,
+   "wrong among those kept, after the step": 129
+  },
+  "protein assays: colocalisation, rule of Storm et al.": {
+   "picks": 311,
+   "wrong": 160,
+   "wrong, set aside": 100,
+   "right": 151,
+   "right, set aside": 39,
+   "wrong picks set aside, %": {
+    "est": 62.080536912751676,
+    "ci95": [
+     53.69090505329649,
+     70.45454545454545
+    ]
+   },
+   "right picks set aside, %": {
+    "est": 26.071428571428573,
+    "ci95": [
+     18.79194630872483,
+     33.71212121212121
+    ]
+   },
+   "difference": {
+    "est": 36.0091083413231,
+    "ci95": [
+     25.328795032421922,
+     46.68352698910114
+    ]
+   },
+   "picks that change among those kept": 5,
+   "wrong among those kept, after the step": 59
+  },
+  "protein assays: druggable genes": {
+   "picks": 311,
+   "wrong": 160,
+   "wrong, set aside": 105,
+   "right": 151,
+   "right, set aside": 62,
+   "wrong picks set aside, %": {
+    "est": 66.10738255033557,
+    "ci95": [
+     59.00605590062112,
+     73.07692307692308
+    ]
+   },
+   "right picks set aside, %": {
+    "est": 43.57142857142857,
+    "ci95": [
+     35.333333333333336,
+     51.908396946564885
+    ]
+   },
+   "difference": {
+    "est": 22.535953978907003,
+    "ci95": [
+     11.97549363348834,
+     32.84038422346829
+    ]
+   },
+   "picks that change among those kept": 11,
+   "wrong among those kept, after the step": 52
+  },
+  "protein assays: all three steps": {
+   "picks": 311,
+   "wrong": 160,
+   "wrong, set aside": 146,
+   "right": 151,
+   "right, set aside": 103,
+   "wrong picks set aside, %": {
+    "est": 91.2751677852349,
+    "ci95": [
+     86.33455288011572,
+     95.31302083333333
+    ]
+   },
+   "right picks set aside, %": {
+    "est": 70.71428571428571,
+    "ci95": [
+     62.5,
+     78.41851336449086
+    ]
+   },
+   "difference": {
+    "est": 20.56088207094919,
+    "ci95": [
+     10.75054263914617,
+     30.37469417957018
+    ]
+   },
+   "picks that change among those kept": 4,
+   "wrong among those kept, after the step": 14
+  },
+  "disease and trait loci: colocalisation": {
+   "picks": 862,
+   "wrong": 415,
+   "wrong, set aside": 261,
+   "right": 447,
+   "right, set aside": 226,
+   "wrong picks set aside, %": {
+    "est": 51.89625850340136,
+    "ci95": [
+     40.566542534539586,
+     62.43325198789753
+    ]
+   },
+   "right picks set aside, %": {
+    "est": 30.220767498456286,
+    "ci95": [
+     22.07506875009289,
+     38.8820787119471
+    ]
+   },
+   "difference": {
+    "est": 21.675491004945076,
+    "ci95": [
+     8.287815365083645,
+     34.65941629298173
+    ]
+   },
+   "picks that change among those kept": 25,
+   "wrong among those kept, after the step": 165
+  }
+ },
+ "shared": {
+  "top-1 accuracy: the strongest call supplies the label": {
+   "loci": 3328,
+   "genes": 655,
+   "reported": {
+    "est": 6.143,
+    "ci95": [
+     4.412,
+     7.949
+    ]
+   },
+   "by QTL-free labels": {
+    "est": 1.601,
+    "ci95": [
+     0.281,
+     3.038
+    ]
+   },
+   "overstatement": {
+    "est": 4.542,
+    "ci95": [
+     2.64,
+     6.516
+    ]
+   }
+  },
+  "top-1 accuracy: all called genes share the credit": {
+   "loci": 3328,
+   "genes": 655,
+   "reported": {
+    "est": 2.979,
+    "ci95": [
+     2.064,
+     4.012
+    ]
+   },
+   "by QTL-free labels": {
+    "est": 1.601,
+    "ci95": [
+     0.281,
+     3.038
+    ]
+   },
+   "overstatement": {
+    "est": 1.378,
+    "ci95": [
+     -0.134,
+     2.89
+    ]
+   }
+  },
+  "reciprocal rank x 100: the strongest call supplies the label": {
+   "loci": 3328,
+   "genes": 655,
+   "reported": {
+    "est": 6.592,
+    "ci95": [
+     5.314,
+     7.876
+    ]
+   },
+   "by QTL-free labels": {
+    "est": 1.131,
+    "ci95": [
+     0.264,
+     2.044
+    ]
+   },
+   "overstatement": {
+    "est": 5.462,
+    "ci95": [
+     4.053,
+     6.83
+    ]
+   }
+  },
+  "reciprocal rank x 100: all called genes share the credit": {
+   "loci": 3328,
+   "genes": 655,
+   "reported": {
+    "est": 5.026,
+    "ci95": [
+     4.197,
+     5.913
+    ]
+   },
+   "by QTL-free labels": {
+    "est": 1.131,
+    "ci95": [
+     0.264,
+     2.044
+    ]
+   },
+   "overstatement": {
+    "est": 3.895,
+    "ci95": [
+     2.825,
+     4.962
+    ]
+   }
+  }
+ },
+ "models": {
+  "labels built from QTL calls": {
+   "loci (rows)": 14267,
+   "trained on QTL-derived labels, minus nearest gene": {
+    "est": 29.750885363994357,
+    "ci95": [
+     28.096729906792586,
+     31.29202098315469
+    ]
+   },
+   "trained on QTL-free labels, minus nearest gene": {
+    "est": 3.8393273233020224,
+    "ci95": [
+     3.163230280759482,
+     4.481542333800196
+    ]
+   }
+  },
+  "QTL-free labels": {
+   "loci (rows)": 2940,
+   "trained on QTL-derived labels, minus nearest gene": {
+    "est": -3.9644560856069333,
+    "ci95": [
+     -6.71092632843092,
+     -1.130658594633868
+    ]
+   },
+   "trained on QTL-free labels, minus nearest gene": {
+    "est": 1.7342726698670532,
+    "ci95": [
+     0.16526309849393642,
+     3.4147704346983527
+    ]
+   },
+   "only the labelled gene has a QTL": {
+    "loci (rows)": 625,
+    "genes": 157,
+    "share of loci, every gene once, %": 21.20966680534287,
+    "trained on QTL-derived labels, %": {
+     "est": 96.32906874588183,
+     "ci95": [
+      93.70986420016403,
+      98.58781521675334
+     ]
+    },
+    "trained on QTL-free labels, %": {
+     "est": 87.63639358664616,
+     "ci95": [
+      82.67545092559365,
+      92.22808771370397
+     ]
+    },
+    "difference": {
+     "est": 8.692675159235662,
+     "ci95": [
+      4.197633904136378,
+      13.50209995356883
+     ]
+    }
+   },
+   "the labelled gene and others have a QTL": {
+    "loci (rows)": 711,
+    "genes": 157,
+    "share of loci, every gene once, %": 21.13429383388953,
+    "trained on QTL-derived labels, %": {
+     "est": 51.330364036176135,
+     "ci95": [
+      44.151466407480065,
+      58.46060207383675
+     ]
+    },
+    "trained on QTL-free labels, %": {
+     "est": 59.102753536272644,
+     "ci95": [
+      51.68954120797583,
+      66.23750342682487
+     ]
+    },
+    "difference": {
+     "est": -7.772389500096509,
+     "ci95": [
+      -13.870296032943505,
+      -1.6537637917149468
+     ]
+    }
+   },
+   "only other genes have a QTL": {
+    "loci (rows)": 630,
+    "genes": 167,
+    "share of loci, every gene once, %": 20.173692826777486,
+    "trained on QTL-derived labels, %": {
+     "est": 1.1793992796719486,
+     "ci95": [
+      0.13792910138972497,
+      2.673888724824903
+     ]
+    },
+    "trained on QTL-free labels, %": {
+     "est": 25.460199022049483,
+     "ci95": [
+      19.679954709652044,
+      31.689007642222876
+     ]
+    },
+    "difference": {
+     "est": -24.280799742377535,
+     "ci95": [
+      -30.700102826129367,
+      -18.495765359034976
+     ]
+    }
+   },
+   "no gene has a QTL": {
+    "loci (rows)": 974,
+    "genes": 278,
+    "share of loci, every gene once, %": 37.48234653399011,
+    "trained on QTL-derived labels, %": {
+     "est": 65.51324842822682,
+     "ci95": [
+      60.48849291744519,
+      70.72885572278511
+     ]
+    },
+    "trained on QTL-free labels, %": {
+     "est": 68.42619969400845,
+     "ci95": [
+      63.17614750840523,
+      73.53569273099274
+     ]
+    },
+    "difference": {
+     "est": -2.912951265781629,
+     "ci95": [
+      -5.203595538720531,
+      -0.7616174143104356
+     ]
+    }
+   }
+  }
+ },
+ "mixture": {
+  "0": {
+   "benchmark built from QTL calls": {
+    "est": 65.1875,
+    "ci95": [
+     62.506717309848746,
+     67.89897937267462
+    ],
+    "gene and label pairs": 1200,
+    "genes": 1143
+   },
+   "QTL-free labels": {
+    "est": 63.336753845214844,
+    "ci95": [
+     59.92389647438168,
+     66.89552888562137
+    ],
+    "gene and label pairs": 748,
+    "genes": 693
+   }
+  },
+  "10": {
+   "benchmark built from QTL calls": {
+    "est": 67.92222595214844,
+    "ci95": [
+     65.33703828682064,
+     70.53912954685035
+    ],
+    "gene and label pairs": 1200,
+    "genes": 1143
+   },
+   "QTL-free labels": {
+    "est": 63.47074508666992,
+    "ci95": [
+     60.05948965146511,
+     67.01258953641545
+    ],
+    "gene and label pairs": 748,
+    "genes": 693
+   }
+  },
+  "25": {
+   "benchmark built from QTL calls": {
+    "est": 73.53125,
+    "ci95": [
+     71.21029824864927,
+     75.84456699721511
+    ],
+    "gene and label pairs": 1200,
+    "genes": 1143
+   },
+   "QTL-free labels": {
+    "est": 63.155601501464844,
+    "ci95": [
+     59.7672337191531,
+     66.74165715395478
+    ],
+    "gene and label pairs": 748,
+    "genes": 693
+   }
+  },
+  "50": {
+   "benchmark built from QTL calls": {
+    "est": 82.22570037841797,
+    "ci95": [
+     80.39915603554304,
+     84.03860756629474
+    ],
+    "gene and label pairs": 1200,
+    "genes": 1143
+   },
+   "QTL-free labels": {
+    "est": 61.957603454589844,
+    "ci95": [
+     58.51199769931395,
+     65.50871434589466
+    ],
+    "gene and label pairs": 748,
+    "genes": 693
+   }
+  },
+  "75": {
+   "benchmark built from QTL calls": {
+    "est": 87.70972442626953,
+    "ci95": [
+     86.09243096249898,
+     89.24335754670452
+    ],
+    "gene and label pairs": 1200,
+    "genes": 1143
+   },
+   "QTL-free labels": {
+    "est": 59.97327423095703,
+    "ci95": [
+     56.52135250089506,
+     63.50779005016874
+    ],
+    "gene and label pairs": 748,
+    "genes": 693
+   }
+  },
+  "100": {
+   "benchmark built from QTL calls": {
+    "est": 90.6902847290039,
+    "ci95": [
+     89.15693983233962,
+     92.11988019013994
+    ],
+    "gene and label pairs": 1200,
+    "genes": 1143
+   },
+   "QTL-free labels": {
+    "est": 57.86157989501953,
+    "ci95": [
+     54.39516459164562,
+     61.37236142967361
+    ],
+    "gene and label pairs": 748,
+    "genes": 693
+   }
+  }
+ }
+}

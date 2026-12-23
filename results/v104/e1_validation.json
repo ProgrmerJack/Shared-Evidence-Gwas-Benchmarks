@@ -1,0 +1,54 @@
+{
+ "target_table_s05_all_otg": {
+  "x_yes": 127,
+  "n_yes": 484,
+  "x_no": 1392,
+  "n_no": 12538
+ },
+ "merge2_port": {
+  "x_yes": 127.0,
+  "n_yes": 484.0,
+  "x_no": 1392.0,
+  "n_no": 12538.0,
+  "rs_katz": [
+   2.3634552816566927,
+   2.019315397200583,
+   2.7662448749386996
+  ],
+  "n_ti": 25713,
+  "matches_target": true
+ },
+ "assoc_route_identical_mesh_similar_True": {
+  "x_yes": 127.0,
+  "n_yes": 484.0,
+  "x_no": 1392.0,
+  "n_no": 12538.0,
+  "rs_katz": [
+   2.3634552816566927,
+   2.019315397200583,
+   2.7662448749386996
+  ],
+  "n_ti": 25713,
+  "matches_target": true
+ },
+ "assoc_route_identical_mesh_similar_False": {
+  "x_yes": 127.0,
+  "n_yes": 484.0,
+  "x_no": 1392.0,
+  "n_no": 12538.0,
+  "rs_katz": [
+   2.3634552816566927,
+   2.019315397200583,
+   2.7662448749386996
+  ],
+  "n_ti": 25713,
+  "matches_target": true
+ },
+ "ti_sets": {
+  "merge2_port": 25713,
+  "pp_universe": 25713,
+  "common": 25713,
+  "in_clinic_merge2": 13022,
+  "in_clinic_pp": 13022
+ }
+}

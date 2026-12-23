@@ -1,0 +1,720 @@
+{
+ "PRIMARY: both sets pooled": {
+  "rows": 95290,
+  "error rate, %": {
+   "small": {
+    "est": 49.66758939065419,
+    "ci95": [
+     45.80935669511333,
+     53.36237742903171
+    ]
+   },
+   "middle": {
+    "est": 42.40748736766792,
+    "ci95": [
+     39.43683257996111,
+     45.29829262463619
+    ]
+   },
+   "large": {
+    "est": 41.855177928805624,
+    "ci95": [
+     38.72150257148997,
+     44.98534726566241
+    ]
+   }
+  },
+  "PRIMARY: error rate, large - small": {
+   "est": -7.812411461848569,
+   "ci95": [
+    -10.549107123503033,
+    -5.088917012668917
+   ],
+   "word": "larger maps err less"
+  },
+  "error rate, middle - small": {
+   "est": -7.260102022986274,
+   "ci95": [
+    -10.111408334279675,
+    -4.533494391054986
+   ],
+   "word": "larger maps err less"
+  },
+  "restricted to signals with a single call in every bin": {
+   "signals": 1209,
+   "error rate, small": {
+    "est": 44.03358225921507,
+    "ci95": [
+     39.667046201268015,
+     48.30797987882282
+    ]
+   },
+   "error rate, large": {
+    "est": 42.688906338741425,
+    "ci95": [
+     38.29821714975181,
+     47.18771627066772
+    ]
+   },
+   "large - small": {
+    "est": -1.344675920473648,
+    "ci95": [
+     -3.6098100709039476,
+     0.9508419417296596
+    ]
+   },
+   "word": "no detectable change"
+  },
+  "repeat rate of wrong GTEx calls, %": {
+   "small": {
+    "est": 59.593739593739606,
+    "ci95": [
+     50.53713980246412,
+     68.65463718820861
+    ]
+   },
+   "middle": {
+    "est": 67.22560097386967,
+    "ci95": [
+     61.106604850187686,
+     73.80833592783138
+    ]
+   },
+   "large": {
+    "est": 59.724748431644976,
+    "ci95": [
+     52.44617346938776,
+     66.85271631945419
+    ]
+   }
+  },
+  "repeat rate, large - small": {
+   "est": 0.13100883790536955,
+   "ci95": [
+    -10.108901298869878,
+    10.08571530017578
+   ],
+   "word": "undecided"
+  },
+  "error rate, blood/immune bulk / single-cell / OneK1K, %": [
+   {
+    "est": 44.47646252452498,
+    "ci95": [
+     41.75526215996126,
+     47.164613083148325
+    ]
+   },
+   {
+    "est": 46.911972616699444,
+    "ci95": [
+     42.82002966169423,
+     50.92352292045957
+    ]
+   },
+   {
+    "est": 45.7563909774436,
+    "ci95": [
+     41.23068930221773,
+     50.32159181435732
+    ]
+   }
+  ],
+  "single-cell - bulk": {
+   "est": 2.435510092174461,
+   "ci95": [
+    -0.7889897075874719,
+    5.702226615951318
+   ],
+   "word": "no detectable change"
+  },
+  "OneK1K - bulk": {
+   "est": 1.2799284529186181,
+   "ci95": [
+    -2.58576058164258,
+    5.255624611843725
+   ],
+   "word": "no detectable change"
+  }
+ },
+ "first protein set (UKB-PPP, Sun 2018)": {
+  "rows": 36915,
+  "error rate, %": {
+   "small": {
+    "est": 53.377327620746044,
+    "ci95": [
+     49.10480099176088,
+     57.80331510343831
+    ]
+   },
+   "middle": {
+    "est": 45.58796852768536,
+    "ci95": [
+     42.044650578290835,
+     49.10098003377936
+    ]
+   },
+   "large": {
+    "est": 45.91688739143167,
+    "ci95": [
+     42.10029328818891,
+     49.571753468606325
+    ]
+   }
+  },
+  "PRIMARY: error rate, large - small": {
+   "est": -7.460440229314372,
+   "ci95": [
+    -11.13641823546833,
+    -4.0640698911160404
+   ],
+   "word": "larger maps err less"
+  },
+  "error rate, middle - small": {
+   "est": -7.789359093060682,
+   "ci95": [
+    -11.446545106527022,
+    -4.275750010469529
+   ],
+   "word": "larger maps err less"
+  },
+  "restricted to signals with a single call in every bin": {
+   "signals": 454,
+   "error rate, small": {
+    "est": 48.432712486036586,
+    "ci95": [
+     43.42575687968696,
+     53.447883698998666
+    ]
+   },
+   "error rate, large": {
+    "est": 46.75040586251061,
+    "ci95": [
+     41.61826165968172,
+     51.88895221086536
+    ]
+   },
+   "large - small": {
+    "est": -1.6823066235259745,
+    "ci95": [
+     -4.47365931418672,
+     1.2992142347558353
+    ]
+   },
+   "word": "no detectable change"
+  },
+  "repeat rate of wrong GTEx calls, %": {
+   "small": {
+    "est": 67.09956709956711,
+    "ci95": [
+     56.66566265060241,
+     77.02767985376681
+    ]
+   },
+   "middle": {
+    "est": 71.94892473118279,
+    "ci95": [
+     64.28333333333333,
+     79.31042934415146
+    ]
+   },
+   "large": {
+    "est": 67.24137931034483,
+    "ci95": [
+     58.68709083469723,
+     75.82001366120218
+    ]
+   }
+  },
+  "repeat rate, large - small": {
+   "est": 0.1418122107777151,
+   "ci95": [
+    -11.288955684447489,
+    12.049441052233199
+   ],
+   "word": "undecided"
+  },
+  "error rate, blood/immune bulk / single-cell / OneK1K, %": [
+   {
+    "est": 47.65995229450077,
+    "ci95": [
+     44.60681095864558,
+     50.71780074403575
+    ]
+   },
+   {
+    "est": 51.063892387421795,
+    "ci95": [
+     46.42529481648933,
+     55.6142055211227
+    ]
+   },
+   {
+    "est": 48.677510608203676,
+    "ci95": [
+     43.30657119666049,
+     54.016859019513035
+    ]
+   }
+  ],
+  "single-cell - bulk": {
+   "est": 3.403940092921026,
+   "ci95": [
+    -0.6198392971157038,
+    7.3781644789640675
+   ],
+   "word": "no detectable change"
+  },
+  "OneK1K - bulk": {
+   "est": 1.0175583137029065,
+   "ci95": [
+    -3.998905322314271,
+    6.138707406874019
+   ],
+   "word": "no detectable change"
+  }
+ },
+ "replication (ARIC, MESA, EPIC)": {
+  "rows": 58375,
+  "error rate, %": {
+   "small": {
+    "est": 45.97815994649349,
+    "ci95": [
+     41.89070566416001,
+     50.150436516989984
+    ]
+   },
+   "middle": {
+    "est": 39.07397915573807,
+    "ci95": [
+     35.65367465065228,
+     42.607055535906035
+    ]
+   },
+   "large": {
+    "est": 37.6134187637946,
+    "ci95": [
+     34.01170036676111,
+     40.968926425026865
+    ]
+   }
+  },
+  "PRIMARY: error rate, large - small": {
+   "est": -8.364741182698893,
+   "ci95": [
+    -11.836223057760186,
+    -5.147429554172223
+   ],
+   "word": "larger maps err less"
+  },
+  "error rate, middle - small": {
+   "est": -6.904180790755419,
+   "ci95": [
+    -10.374582549912326,
+    -3.257791265019598
+   ],
+   "word": "larger maps err less"
+  },
+  "restricted to signals with a single call in every bin": {
+   "signals": 755,
+   "error rate, small": {
+    "est": 39.706372417573206,
+    "ci95": [
+     34.576624309136385,
+     44.71566430867535
+    ]
+   },
+   "error rate, large": {
+    "est": 38.69380735214557,
+    "ci95": [
+     33.38496045600346,
+     43.66179195310331
+    ]
+   },
+   "large - small": {
+    "est": -1.012565065427637,
+    "ci95": [
+     -3.994595724696244,
+     1.908818377551826
+    ]
+   },
+   "word": "no detectable change"
+  },
+  "repeat rate of wrong GTEx calls, %": {
+   "small": {
+    "est": 50.83694083694084,
+    "ci95": [
+     38.06760148064496,
+     63.26147342995168
+    ]
+   },
+   "middle": {
+    "est": 61.59394572476557,
+    "ci95": [
+     53.940618957066334,
+     69.6491745610073
+    ]
+   },
+   "large": {
+    "est": 52.20811755294514,
+    "ci95": [
+     43.279930823680814,
+     60.5065003052503
+    ]
+   }
+  },
+  "repeat rate, large - small": {
+   "est": 1.3711767160042996,
+   "ci95": [
+    -12.26525654721902,
+    15.15862612113511
+   ],
+   "word": "undecided"
+  },
+  "error rate, blood/immune bulk / single-cell / OneK1K, %": [
+   {
+    "est": 41.192167664795164,
+    "ci95": [
+     38.1400639133023,
+     44.20741845453498
+    ]
+   },
+   {
+    "est": 42.73954953846735,
+    "ci95": [
+     37.86202138741347,
+     47.49396903500685
+    ]
+   },
+   {
+    "est": 42.77625882889042,
+    "ci95": [
+     37.40085212482237,
+     48.23940762176206
+    ]
+   }
+  ],
+  "single-cell - bulk": {
+   "est": 1.5473818736721867,
+   "ci95": [
+    -2.629471824726235,
+    5.780894895132059
+   ],
+   "word": "no detectable change"
+  },
+  "OneK1K - bulk": {
+   "est": 1.5840911640952555,
+   "ci95": [
+    -3.3309361585850525,
+    6.664011266406398
+   ],
+   "word": "no detectable change"
+  }
+ },
+ "per dataset (blood/immune bulk; gene-weighted error rate; descriptive)": {
+  "rows": [
+   {
+    "dataset": "QTS000026|CL_0000545|naive|82",
+    "n": 82.0,
+    "single_call_genes": 214,
+    "error_rate_pct": 42.624610591900314
+   },
+   {
+    "dataset": "QTS000026|CL_0000624|naive|88",
+    "n": 88.0,
+    "single_call_genes": 253,
+    "error_rate_pct": 45.11198945981555
+   },
+   {
+    "dataset": "QTS000026|CL_0000899|naive|88",
+    "n": 88.0,
+    "single_call_genes": 254,
+    "error_rate_pct": 40.808023997000376
+   },
+   {
+    "dataset": "QTS000026|CL_0000625|anti-CD3-CD28_4h|88",
+    "n": 88.0,
+    "single_call_genes": 193,
+    "error_rate_pct": 39.55094991364422
+   },
+   {
+    "dataset": "QTS000026|CL_0000899|naive|89",
+    "n": 89.0,
+    "single_call_genes": 284,
+    "error_rate_pct": 43.48340040241448
+   },
+   {
+    "dataset": "QTS000026|CL_0000625|naive|89",
+    "n": 89.0,
+    "single_call_genes": 269,
+    "error_rate_pct": 47.416356877323416
+   },
+   {
+    "dataset": "QTS000026|CL_0000546|naive|89",
+    "n": 89.0,
+    "single_call_genes": 237,
+    "error_rate_pct": 45.189873417721515
+   },
+   {
+    "dataset": "QTS000026|CL_0000624|anti-CD3-CD28_4h|89",
+    "n": 89.0,
+    "single_call_genes": 208,
+    "error_rate_pct": 43.910256410256416
+   },
+   {
+    "dataset": "QTS000026|CL_0002677|naive|89",
+    "n": 89.0,
+    "single_call_genes": 238,
+    "error_rate_pct": 48.00420168067227
+   },
+   {
+    "dataset": "QTS000026|CL_0002678|naive|89",
+    "n": 89.0,
+    "single_call_genes": 222,
+    "error_rate_pct": 39.97747747747748
+   },
+   {
+    "dataset": "QTS000026|CL_0002038|naive|89",
+    "n": 89.0,
+    "single_call_genes": 253,
+    "error_rate_pct": 42.826086956521735
+   },
+   {
+    "dataset": "QTS000026|CL_0002396|naive|90",
+    "n": 90.0,
+    "single_call_genes": 311,
+    "error_rate_pct": 43.9871382636656
+   },
+   {
+    "dataset": "QTS000026|CL_0000623|naive|90",
+    "n": 90.0,
+    "single_call_genes": 219,
+    "error_rate_pct": 40.48706240487062
+   },
+   {
+    "dataset": "QTS000026|CL_0000236|naive|91",
+    "n": 91.0,
+    "single_call_genes": 245,
+    "error_rate_pct": 46.285714285714285
+   },
+   {
+    "dataset": "QTS000026|CL_0002057|naive|91",
+    "n": 91.0,
+    "single_call_genes": 330,
+    "error_rate_pct": 41.10606060606061
+   },
+   {
+    "dataset": "QTS000020|CL_0000775|naive|93",
+    "n": 93.0,
+    "single_call_genes": 153,
+    "error_rate_pct": 40.98039215686275
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|naive|96",
+    "n": 96.0,
+    "single_call_genes": 145,
+    "error_rate_pct": 45.74712643678161
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|MDP_90min|96",
+    "n": 96.0,
+    "single_call_genes": 43,
+    "error_rate_pct": 44.18604651162791
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|LPS_90min|96",
+    "n": 96.0,
+    "single_call_genes": 120,
+    "error_rate_pct": 45.416666666666664
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|MDP_6h|96",
+    "n": 96.0,
+    "single_call_genes": 59,
+    "error_rate_pct": 45.76271186440678
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|LPS_6h|96",
+    "n": 96.0,
+    "single_call_genes": 156,
+    "error_rate_pct": 38.46153846153847
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|IVT_90min|96",
+    "n": 96.0,
+    "single_call_genes": 139,
+    "error_rate_pct": 40.647482014388494
+   },
+   {
+    "dataset": "QTS000042|CL_0002057|IVT_6h|96",
+    "n": 96.0,
+    "single_call_genes": 41,
+    "error_rate_pct": 26.82926829268293
+   },
+   {
+    "dataset": "QTS000002|CL_0000624|naive|167",
+    "n": 167.0,
+    "single_call_genes": 632,
+    "error_rate_pct": 43.3499095840868
+   },
+   {
+    "dataset": "QTS000024|CL_0002057|LPS_6h|184",
+    "n": 184.0,
+    "single_call_genes": 458,
+    "error_rate_pct": 33.8901018922853
+   },
+   {
+    "dataset": "QTS000012|CL_0000084|naive|184",
+    "n": 184.0,
+    "single_call_genes": 399,
+    "error_rate_pct": 39.051796157059314
+   },
+   {
+    "dataset": "QTS000002|CL_0002057|naive|191",
+    "n": 191.0,
+    "single_call_genes": 796,
+    "error_rate_pct": 36.72150434713249
+   },
+   {
+    "dataset": "QTS000024|CL_0002057|R848_6h|191",
+    "n": 191.0,
+    "single_call_genes": 435,
+    "error_rate_pct": 37.06130268199234
+   },
+   {
+    "dataset": "QTS000029|UBERON_0000178|naive|195",
+    "n": 195.0,
+    "single_call_genes": 530,
+    "error_rate_pct": 38.632075471698116
+   },
+   {
+    "dataset": "QTS000024|CL_0002057|Pam3CSK4_6h|196",
+    "n": 196.0,
+    "single_call_genes": 472,
+    "error_rate_pct": 37.611817325800374
+   },
+   {
+    "dataset": "QTS000002|CL_0000775|naive|196",
+    "n": 196.0,
+    "single_call_genes": 546,
+    "error_rate_pct": 45.88843695986552
+   },
+   {
+    "dataset": "QTS000024|CL_0002057|Influenza_6h|198",
+    "n": 198.0,
+    "single_call_genes": 441,
+    "error_rate_pct": 30.616024187452755
+   },
+   {
+    "dataset": "QTS000024|CL_0002057|naive|200",
+    "n": 200.0,
+    "single_call_genes": 523,
+    "error_rate_pct": 36.35967707669428
+   },
+   {
+    "dataset": "QTS000007|CL_0000233|naive|205",
+    "n": 205.0,
+    "single_call_genes": 86,
+    "error_rate_pct": 37.7906976744186
+   },
+   {
+    "dataset": "QTS000014|CL_0000623|naive|247",
+    "n": 247.0,
+    "single_call_genes": 328,
+    "error_rate_pct": 42.02743902439024
+   },
+   {
+    "dataset": "QTS000010|CL_0002057|LPS_2h|256",
+    "n": 256.0,
+    "single_call_genes": 340,
+    "error_rate_pct": 43.056022408963585
+   },
+   {
+    "dataset": "QTS000007|CL_0000236|naive|262",
+    "n": 262.0,
+    "single_call_genes": 173,
+    "error_rate_pct": 35.356454720616576
+   },
+   {
+    "dataset": "QTS000018|CL_0000625|naive|269",
+    "n": 269.0,
+    "single_call_genes": 151,
+    "error_rate_pct": 41.05960264900662
+   },
+   {
+    "dataset": "QTS000007|CL_0000625|naive|277",
+    "n": 277.0,
+    "single_call_genes": 238,
+    "error_rate_pct": 35.64425770308123
+   },
+   {
+    "dataset": "QTS000007|CL_0000775|naive|280",
+    "n": 280.0,
+    "single_call_genes": 262,
+    "error_rate_pct": 44.82733551435841
+   },
+   {
+    "dataset": "QTS000018|CL_0000624|naive|280",
+    "n": 280.0,
+    "single_call_genes": 225,
+    "error_rate_pct": 44.762962962962966
+   },
+   {
+    "dataset": "QTS000009|CL_0000236|naive|281",
+    "n": 281.0,
+    "single_call_genes": 294,
+    "error_rate_pct": 42.743764172335595
+   },
+   {
+    "dataset": "QTS000007|CL_0002057|naive|286",
+    "n": 286.0,
+    "single_call_genes": 338,
+    "error_rate_pct": 38.234714003944774
+   },
+   {
+    "dataset": "QTS000007|CL_0000624|naive|290",
+    "n": 290.0,
+    "single_call_genes": 274,
+    "error_rate_pct": 36.350364963503644
+   },
+   {
+    "dataset": "QTS000010|CL_0002057|LPS_24h|325",
+    "n": 325.0,
+    "single_call_genes": 408,
+    "error_rate_pct": 44.76336367880486
+   },
+   {
+    "dataset": "QTS000010|CL_0002057|IFNg_24h|370",
+    "n": 370.0,
+    "single_call_genes": 427,
+    "error_rate_pct": 44.48533511765363
+   },
+   {
+    "dataset": "QTS000010|CL_0002057|naive|420",
+    "n": 420.0,
+    "single_call_genes": 485,
+    "error_rate_pct": 39.51693667157584
+   },
+   {
+    "dataset": "QTS000019|UBERON_0000178|naive|471",
+    "n": 471.0,
+    "single_call_genes": 1008,
+    "error_rate_pct": 37.53102166792643
+   },
+   {
+    "dataset": "QTS000015|UBERON_0000178|naive|670",
+    "n": 670.0,
+    "single_call_genes": 788,
+    "error_rate_pct": 39.109459350576095
+   }
+  ],
+  "Spearman rho, sample size vs error rate (datasets with >= 30 single-call genes)": -0.3368663737362477,
+  "datasets in the correlation": 49
+ },
+ "decision": {
+  "error rate, large - small": "larger maps err less",
+  "restricted": "no detectable change",
+  "repeat": "undecided",
+  "single-cell - bulk": "no detectable change",
+  "OneK1K - bulk": "no detectable change"
+ }
+}

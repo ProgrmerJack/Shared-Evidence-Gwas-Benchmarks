@@ -1,0 +1,57 @@
+{
+ "L2G params": {
+  "objective": "binary:logistic",
+  "max_depth": 5,
+  "min_child_weight": 10,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "reg_alpha": 1,
+  "reg_lambda": 1.0,
+  "scale_pos_weight": 0.8,
+  "eval_metric": "aucpr",
+  "eta": 0.05
+ },
+ "training loci without chromosome": 0,
+ "L2G raw refit": {
+  "22": {
+   "rows": 903,
+   "rows with features": 896,
+   "BASE max abs diff to l2g.npz": 0.0,
+   "BASE n compared": 896,
+   "BASE finite mismatch": 0,
+   "noVEP max abs diff to l2g.npz": 0.0,
+   "noVEP n compared": 896,
+   "noVEP finite mismatch": 0,
+   "VEP gain per locus equal (seed 901)": true,
+   "VEP gain sum own / stored (seed 901, unweighted)": [
+    11.0,
+    11.0
+   ]
+  },
+  "21": {
+   "rows": 401,
+   "rows with features": 399,
+   "BASE max abs diff to l2g.npz": 0.0,
+   "BASE n compared": 399,
+   "BASE finite mismatch": 0,
+   "noVEP max abs diff to l2g.npz": 0.0,
+   "noVEP n compared": 399,
+   "noVEP finite mismatch": 0,
+   "VEP gain per locus equal (seed 901)": true,
+   "VEP gain sum own / stored (seed 901, unweighted)": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "cS2G chr22 link rows whose strategy vector is found in the raw SNP group": [
+  8489,
+  8489
+ ],
+ "cS2G chr22 (locus, variant, SNP) groups: locus found in raw OT credible sets / position matches a lifted variant / PIP matches": [
+  4973,
+  4973,
+  4973,
+  "locus not in raw OT credible-set table: 1244"
+ ]
+}

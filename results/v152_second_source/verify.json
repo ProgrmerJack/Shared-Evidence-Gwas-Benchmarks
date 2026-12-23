@@ -1,0 +1,138 @@
+{
+ "counts": {
+  "first set: single GTEx calls": 1568,
+  "replication: single GTEx calls before / after several-gene assays, wrong": [
+   2224,
+   2221,
+   626
+  ],
+  "eligible": [
+   751,
+   1091
+  ]
+ },
+ "picks equal to the stored picks, %": {
+  "first protein set (UKB-PPP, Sun 2018)": [
+   100.0,
+   100.0
+  ],
+  "replication (ARIC, MESA, EPIC)": [
+   100.0,
+   100.0
+  ]
+ },
+ "rows (own, stored)": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "signals": [
+    751,
+    751
+   ],
+   "Delta_external": [
+    3.3030303030303028,
+    3.3030303030303028
+   ],
+   "Delta_external interval (own bootstrap, stored)": [
+    [
+     1.3204152721610187,
+     5.545349988161633
+    ],
+    [
+     1.3575628132041706,
+     5.5155981975985044
+    ]
+   ],
+   "Delta_GTEx": [
+    3.848484848484848,
+    3.848484848484848
+   ],
+   "share removed": [
+    0.14173228346456693,
+    0.14173228346456693
+   ],
+   "share removed interval (own)": [
+    -0.05172413793103448,
+    0.3962472253052162
+   ],
+   "word": [
+    "second-source labels still overstate",
+    "second-source labels still overstate"
+   ],
+   "match": true
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "signals": [
+    1091,
+    1091
+   ],
+   "Delta_external": [
+    2.277777777777778,
+    2.277777777777778
+   ],
+   "Delta_external interval (own bootstrap, stored)": [
+    [
+     0.24258597126875153,
+     4.359216560850814
+    ],
+    [
+     0.325786056049214,
+     4.206356822959511
+    ]
+   ],
+   "Delta_GTEx": [
+    2.9356725146198825,
+    2.935672514619883
+   ],
+   "share removed": [
+    0.22410358565737049,
+    0.22410358565737054
+   ],
+   "share removed interval (own)": [
+    -1.6001282051282046,
+    0.8984796537769787
+   ],
+   "word": [
+    "second-source labels still overstate",
+    "second-source labels still overstate"
+   ],
+   "match": true
+  },
+  "pooled": {
+   "signals": [
+    1842,
+    1842
+   ],
+   "Delta_external": [
+    2.78125,
+    2.78125
+   ],
+   "Delta_external interval (own bootstrap, stored)": [
+    [
+     1.4039046897629788,
+     4.236016568606301
+    ],
+    [
+     1.3874648385187587,
+     4.2629677363261305
+    ]
+   ],
+   "Delta_GTEx": [
+    3.3839285714285716,
+    3.3839285714285716
+   ],
+   "share removed": [
+    0.17810026385224273,
+    0.17810026385224273
+   ],
+   "share removed interval (own)": [
+    -0.21536892607421207,
+    0.46773051737360616
+   ],
+   "word": [
+    "second-source labels still overstate",
+    "second-source labels still overstate"
+   ],
+   "match": true
+  }
+ },
+ "verified": true
+}

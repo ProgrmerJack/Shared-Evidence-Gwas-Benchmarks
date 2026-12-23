@@ -1,0 +1,153 @@
+{
+ "strict_clean": {
+  "n": {
+   "burden": 68,
+   "crispri": 46,
+   "eqtl_coloc": 1568,
+   "eqtl_gtex": 1197,
+   "metabolite": 65,
+   "pqtl_coloc": 215,
+   "sqtl_coloc": 1267
+  },
+  "n_match": true,
+  "own": {
+   "L2G all_QTL": {
+    "est": 8.328442959202334,
+    "ci95": [
+     5.1830182330446375,
+     11.759923221889899
+    ]
+   },
+   "L2G shared": {
+    "est": 9.336484470121082,
+    "ci95": [
+     7.211454901240158,
+     11.590019063938156
+    ]
+   },
+   "L2G non_shared": {
+    "est": 1.0080415109187486,
+    "ci95": [
+     -1.5818458805658322,
+     3.656338855068073
+    ]
+   },
+   "L2G pQTL": {
+    "est": 15.423556176767974,
+    "ci95": [
+     9.544489424294602,
+     22.434743170343953
+    ]
+   },
+   "cS2G": {
+    "est": 10.13002108450019,
+    "ci95": [
+     7.590987661940013,
+     12.748941696452807
+    ]
+   }
+  },
+  "max_abs_diff": 0.0,
+  "ci_max_diff_in_half_widths": 0.03844453350802509,
+  "words": [
+   "overstatement",
+   "overstatement"
+  ],
+  "words_main": [
+   "overstatement",
+   "overstatement"
+  ],
+  "override_own": {
+   "QTL-built labels (all three)": [
+    3050,
+    250,
+    193.0,
+    10.5
+   ],
+   "non-shared labels (burden, CRISPRi, metabolite)": [
+    179,
+    11,
+    5.0,
+    2.0
+   ]
+  },
+  "override_match": true,
+  "all_match": true
+ },
+ "wide_clean": {
+  "n": {
+   "burden": 359,
+   "crispri": 224,
+   "eqtl_coloc": 5976,
+   "eqtl_gtex": 4993,
+   "metabolite": 128,
+   "pqtl_coloc": 1105,
+   "sqtl_coloc": 4794
+  },
+  "n_match": true,
+  "own": {
+   "L2G all_QTL": {
+    "est": 7.298323413956709,
+    "ci95": [
+     5.123741914502267,
+     9.54764694151096
+    ]
+   },
+   "L2G shared": {
+    "est": 8.502157228123044,
+    "ci95": [
+     7.0889112283689455,
+     10.196781491644927
+    ]
+   },
+   "L2G non_shared": {
+    "est": 1.2038338141663352,
+    "ci95": [
+     -0.32984577139638654,
+     2.826848694905775
+    ]
+   },
+   "L2G pQTL": {
+    "est": 13.801979677396993,
+    "ci95": [
+     9.969965568114263,
+     18.386523000404207
+    ]
+   },
+   "cS2G": {
+    "est": 7.886465150478514,
+    "ci95": [
+     4.912859470710676,
+     10.775821462887764
+    ]
+   }
+  },
+  "max_abs_diff": 1.7763568394002505e-15,
+  "ci_max_diff_in_half_widths": 0.041500313112589504,
+  "words": [
+   "overstatement",
+   "overstatement"
+  ],
+  "words_main": [
+   "overstatement",
+   "overstatement"
+  ],
+  "override_own": {
+   "QTL-built labels (all three)": [
+    11875,
+    929,
+    727.0,
+    41.0
+   ],
+   "non-shared labels (burden, CRISPRi, metabolite)": [
+    711,
+    63,
+    20.0,
+    11.0
+   ]
+  },
+  "override_match": true,
+  "all_match": true
+ },
+ "all_match": true
+}

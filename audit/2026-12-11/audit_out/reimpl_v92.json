@@ -1,0 +1,76 @@
+{
+ "n_unique_FinnGen": 48,
+ "n_unique_E2G": 82,
+ "design_A_within_unique_subset": {
+  "per_benchmark": [
+   {
+    "n": 48,
+    "int": 0.4444,
+    "dist": 0.5,
+    "adv_pp": -5.56,
+    "b10": 5,
+    "b01": 8,
+    "mcnemar_exact_p": 0.5810546875,
+    "MDE80_paired_pp": 21.2,
+    "MDE80_v92_formula_pp": 20.2
+   },
+   {
+    "n": 82,
+    "int": 0.4146,
+    "dist": 0.4573,
+    "adv_pp": -4.27,
+    "b10": 6,
+    "b01": 9,
+    "mcnemar_exact_p": 0.6072387695312499,
+    "MDE80_paired_pp": 13.4,
+    "MDE80_v92_formula_pp": 15.4
+   }
+  ],
+  "pooled": {
+   "n": 130,
+   "adv_pp": -4.74,
+   "boot95_pp": [
+    -12.69,
+    3.08
+   ],
+   "one_sided_upper95_pp": 1.79,
+   "MDE80_paired_pp": 11.5
+  }
+ },
+ "design_B_train_all_gene_blocked_eval_unique": {
+  "per_benchmark": [
+   {
+    "n": 48,
+    "int": 0.3125,
+    "dist": 0.5,
+    "adv_pp": -18.75,
+    "b10": 6,
+    "b01": 15,
+    "mcnemar_exact_p": 0.0783538818359375,
+    "MDE80_paired_pp": 25.9,
+    "MDE80_v92_formula_pp": 20.2
+   },
+   {
+    "n": 82,
+    "int": 0.4756,
+    "dist": 0.4573,
+    "adv_pp": 1.83,
+    "b10": 8,
+    "b01": 7,
+    "mcnemar_exact_p": 1.0,
+    "MDE80_paired_pp": 13.4,
+    "MDE80_v92_formula_pp": 15.4
+   }
+  ],
+  "pooled": {
+   "n": 130,
+   "adv_pp": -5.77,
+   "boot95_pp": [
+    -14.62,
+    3.08
+   ],
+   "one_sided_upper95_pp": 1.54,
+   "MDE80_paired_pp": 12.9
+  }
+ }
+}

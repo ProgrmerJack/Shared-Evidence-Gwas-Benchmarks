@@ -1,0 +1,50 @@
+{
+  "profiles": [
+    {
+      "class": "genome",
+      "n": 19155,
+      "median_LOEUF": 0.911,
+      "pct_constrained_LOEUF<0.6": 31.2,
+      "pct_TF": 8.2,
+      "pct_constrained_TF": 3.81,
+      "pct_eGene": 35.4
+    },
+    {
+      "class": "eGenes",
+      "n": 6778,
+      "median_LOEUF": 0.906,
+      "pct_constrained_LOEUF<0.6": 29.5,
+      "pct_TF": 7.6,
+      "pct_constrained_TF": 2.7,
+      "pct_eGene": 100.0
+    },
+    {
+      "class": "CRISPRi_benchmark_positives",
+      "n": 170,
+      "median_LOEUF": 0.752,
+      "pct_constrained_LOEUF<0.6": 39.4,
+      "pct_TF": 7.1,
+      "pct_constrained_TF": 3.53,
+      "pct_eGene": 40.0
+    },
+    {
+      "class": "ClinVar_disease_genes",
+      "n": 4629,
+      "median_LOEUF": 0.681,
+      "pct_constrained_LOEUF<0.6": 44.1,
+      "pct_TF": 8.6,
+      "pct_constrained_TF": 6.16,
+      "pct_eGene": 39.3
+    }
+  ],
+  "tests": {
+    "CRISPRi_pos_vs_genome_LOEUF_MWU_p": 0.00022938424634926175,
+    "CRISPRi_pos_vs_ClinVar_LOEUF_MWU_p": 0.08817109598325143,
+    "eGenes_vs_ClinVar_LOEUF_MWU_p": 5.694376935986847e-102,
+    "constrainedTF_CRISPRi_vs_ClinVar_OR_p": [
+      0.558,
+      0.1902259552794091
+    ]
+  },
+  "interpretation": "If CRISPRi-benchmark positives resemble eGenes (relaxed constraint, low TF) and are significantly LESS constrained / less constrained-TF-rich than ClinVar disease genes, then the benchmarks used to validate GWAS-to-gene methods are ascertained away from the disease-causal constrained-TF class -- so within-benchmark precision is unrepresentative of the genes that matter (the ascertainment half of the double bias)."
+}

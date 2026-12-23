@@ -1,0 +1,79 @@
+{
+ "error map rows equal (signal, encoding, called, lead)": true,
+ "rows (own, stored)": [
+  1204,
+  1204
+ ],
+ "PRIMARY: GWAS credible sets containing an error-map lead variant": {
+  "counts (own, stored)": {
+   "GWAS credible sets": [
+    13669,
+    13669
+   ],
+   "GWAS studies": [
+    6751,
+    6751
+   ],
+   "error-map signals hit": [
+    690,
+    690
+   ],
+   "(GWAS set, error-map signal) pairs": [
+    22088,
+    22088
+   ],
+   "pairs where the L2G top gene is the wrongly called gene": [
+    3114,
+    3114
+   ],
+   "pairs where the L2G top gene is the encoding gene": [
+    11950,
+    11950
+   ]
+  },
+  "match": true
+ },
+ "GWAS credible sets containing any variant of an error-map pQTL credible set": {
+  "counts (own, stored)": {
+   "GWAS credible sets": [
+    19019,
+    19019
+   ],
+   "GWAS studies": [
+    7465,
+    7465
+   ],
+   "error-map signals hit": [
+    750,
+    750
+   ],
+   "(GWAS set, error-map signal) pairs": [
+    28734,
+    28734
+   ],
+   "pairs where the L2G top gene is the wrongly called gene": [
+    5616,
+    5616
+   ],
+   "pairs where the L2G top gene is the encoding gene": [
+    14358,
+    14358
+   ]
+  },
+  "match": true
+ },
+ "named examples": {
+  "counts (own, stored)": {
+   "distinct (error-map signal, GWAS trait) loci meeting the rules": [
+    29,
+    29
+   ],
+   "evidence rows": [
+    433,
+    433
+   ]
+  },
+  "match": true
+ },
+ "verified": true
+}

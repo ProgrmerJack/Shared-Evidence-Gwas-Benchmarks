@@ -1,0 +1,17 @@
+{
+ "GWAS loci with a label assigned without QTL evidence": 5196,
+ "their genes": 940,
+ "of which with a colocalisation call": 3328,
+ "genes ": 655,
+ "with a GTEx call": 1564,
+ "genes  ": 401,
+ "label types": {
+  "burden": 3340,
+  "crispri": 1198,
+  "mendelian": 436,
+  "metabolite": 222
+ },
+ "protein signals": 3789,
+ "encoding genes": 1442,
+ "signals where the other cohorts also name one gene": 1842
+}

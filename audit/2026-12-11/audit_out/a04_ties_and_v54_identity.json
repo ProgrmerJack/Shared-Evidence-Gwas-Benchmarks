@@ -1,0 +1,54 @@
+{
+ "L2G_int_LOLO": {
+  "row_order_idxmax_correct": 242,
+  "best_case_correct": 246,
+  "worst_case_correct": 239,
+  "tied_loci": 9,
+  "prec_row_order": 0.6352,
+  "prec_range": [
+   0.6273,
+   0.6457
+  ]
+ },
+ "L2G_int_LOGO": {
+  "row_order_idxmax_correct": 182,
+  "best_case_correct": 190,
+  "worst_case_correct": 182,
+  "tied_loci": 24,
+  "prec_row_order": 0.4777,
+  "prec_range": [
+   0.4777,
+   0.4987
+  ]
+ },
+ "raw_distance_score": {
+  "tied_max_loci": 0,
+  "all_zero_loci": 0
+ },
+ "raw_l2g_2025_score": {
+  "tied_max_loci": 0,
+  "all_zero_loci": 0
+ },
+ "raw_ABC_score": {
+  "tied_max_loci": 88,
+  "all_zero_loci": 84
+ },
+ "raw_PoPS_Score": {
+  "tied_max_loci": 92,
+  "all_zero_loci": 87
+ },
+ "raw_MAGMA_Z": {
+  "tied_max_loci": 106,
+  "all_zero_loci": 102
+ },
+ "v54_reuse1_bin": {
+  "n_loci": 37,
+  "n_with_identical_LOLO_and_gene_blocked_training_sets": 37,
+  "n_loci_total_v54": 260,
+  "n_dropped_vs_381": 121
+ },
+ "XGB_score_mean_identity": {
+  "spearman_with_ABC_score": 0.05,
+  "is_constant_per_gene": true
+ }
+}

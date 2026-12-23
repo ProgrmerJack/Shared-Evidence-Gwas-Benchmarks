@@ -1,0 +1,141 @@
+========================================================================
+V34 REVIEWER RESPONSE ANALYSES
+========================================================================
+
+========================================================================
+ANALYSIS 1: ABC-Free Ensemble Ablation (XGBoost without ABC)
+========================================================================
+  Labeled rows after dropping NaN features: 1757
+  Positives: 417, Negatives: 1340
+  Unique loci: 294
+  Gene-independent loci: 29
+  Gene-independent rows: 87
+
+  Gene-independent LOLO CV (no ABC, no distance):
+    Precision: 0.457
+    Recall:    0.485
+    F1:        0.471
+
+  Rescued genes recovery without ABC:
+    Total rescued genes in benchmark: 10
+    Recovered (top at locus): 5 / 10
+    Recovery rate: 50.0%
+
+  Per-gene details:
+    EED           score=0.874  ✓ recovered
+    ZFP36L2       score=0.861  ✓ recovered
+    PRKAA1        score=0.807  ✓ recovered
+    CTR9          score=0.596  ✓ recovered
+    CDK6          score=0.548  ✗ not top
+    LARP1         score=0.520  ✗ not top
+    EEF2          score=0.376  ✓ recovered
+    KLF1          score=0.312  ✗ not top
+    GATA2         score=0.269  ✗ not top
+    CBFB          score=0.145  ✗ not top
+
+  LOLO Top-1 precision (gene-independent): 12/29 = 0.414
+
+========================================================================
+ANALYSIS 2: Formal Power Analysis for Primary Comparison
+========================================================================
+  Observed: FLAMES=42.5%, Distance=24.4%, diff=18.1%
+  N = 45 gene-independent loci
+  Critical value (one-sided, α=0.05): 17 correct out of 45
+  Power to detect 42.5% vs 24.4%: 0.785
+  Sample size for 80% power (18.1pp difference): N = 43
+  Sample size for 80% power (10pp difference, 24.4% vs 34.4%): N = 132
+
+  Normal approximation (two-proportion z-test):
+    Power with N=45: 0.571
+
+  Exact binomial test for observed 19/45 vs p0=0.244:
+    P-value (one-sided): 0.0065
+
+========================================================================
+ANALYSIS 3: Per-Cell-Type Constraint Gradients (LOEUF)
+========================================================================
+  gnomAD genes with LOEUF: 19155
+
+  Per-cell-type LOEUF comparison (distal < proximal = more constrained):
+  Cell Type        N_dist N_prox  Med_dist  Med_prox    P-value  Effect r
+  ---------------- ------ ------ --------- --------- ---------- ---------
+  GM12878               0      8       nan     0.665        N/A       N/A
+  HCT116                0      5       nan     0.419        N/A       N/A
+  Jurkat                1      4     0.412     0.723        N/A       N/A
+  K562                 39    100     1.034     0.841   9.31e-01    -0.162
+  WTC11                11     12     0.686     0.751   4.15e-01     0.061
+  K562_training        81    287     0.660     0.746   1.35e-01     0.080
+
+  Cell types with P < 0.05: 0/3
+
+========================================================================
+ANALYSIS 4: Drug Target Tier Separation
+========================================================================
+  Tier classification of 25 rescued genes:
+    Tier1_FDA: 4 genes - IKZF1, CDK6, JAK2, FGFR3
+    Tier2_Clinical: 5 genes - EED, GATA2, CBFB, RUNX1, NFE2
+    Tier3_Preclinical: 6 genes - MEIS1, SMAD5, PRKAA1, NFE2L2, SH2B3, ALDH2
+    non-drug: 10 genes - CTR9, LARP1, EEF2, NCOR1, ARNT, FLI1, ZFP36L2, HMBS, ATP2B4, KLF1
+
+  Tier 1 genes found in benchmark: ['CDK6']
+
+  LOEUF by tier:
+    Tier 1 (FDA): median=0.311, genes=4
+    Tier 2 (Clinical): median=0.330
+    Tier 3 (Preclinical): median=0.571
+    Non-drug: median=0.280
+    All drug targets: median=0.341
+
+  Tier 1 enrichment:
+    P(Tier1 | rescued) = 4/25 = 0.160
+    P(Tier1 | all benchmark genes) = 2/2996 = 0.0007
+    Fisher's exact test (one-sided): OR = inf, P = 0.0000
+    Contingency table: [[4, 21], [0, 2973]]
+
+  Drug target details:
+    Tier1_FDA          IKZF1    LOEUF=0.156  Lenalidomide target
+    Tier1_FDA          CDK6     LOEUF=0.282  Palbociclib (breast cancer)
+    Tier1_FDA          JAK2     LOEUF=0.341  Ruxolitinib (myelofibrosis)
+    Tier1_FDA          FGFR3    LOEUF=0.604  Erdafitinib (bladder cancer)
+    Tier2_Clinical     EED      LOEUF=0.187  MAK683 (PRC2 inhibitor)
+    Tier2_Clinical     GATA2    LOEUF=0.292  MDS predisposition
+    Tier2_Clinical     CBFB     LOEUF=0.330  CBF leukemia
+    Tier2_Clinical     RUNX1    LOEUF=0.438  FPD/AML predisposition
+    Tier2_Clinical     NFE2     LOEUF=0.515  nan
+    Tier3_Preclinical  MEIS1    LOEUF=0.136  nan
+    Tier3_Preclinical  SMAD5    LOEUF=0.160  BMP pathway (PAH)
+    Tier3_Preclinical  PRKAA1   LOEUF=0.478  AMPK activators
+    Tier3_Preclinical  NFE2L2   LOEUF=0.663  Bardoxolone
+    Tier3_Preclinical  SH2B3    LOEUF=0.803  Myeloproliferative neoplasms
+    Tier3_Preclinical  ALDH2    LOEUF=1.094  Disulfiram
+
+========================================================================
+ANALYSIS 5: Gene-Independent Loci Are Representative
+========================================================================
+  5a. Distance Distribution (positive gene distance to CS center):
+    GI loci: median=226.7 kb, n=35
+    Non-GI: median=217.3 kb, n=541
+    KS test: D=0.097, P=0.887
+
+  5b. Constraint Distribution (LOEUF of positive genes):
+    GI loci: median LOEUF=0.586, n=35
+    Non-GI: median LOEUF=0.755, n=136
+    KS test: D=0.190, P=0.231
+
+  5c. Trait Breakdown:
+    Trait                             GI loci   All loci
+    ------------------------------ ---------- ----------
+    Platelet count (PLT)              34.5% (10)   38.3% (146)
+    White blood cell count (WBC)      31.0% ( 9)   30.7% (117)
+    Red blood cell count (RBC)        24.1% ( 7)   26.5% (101)
+    LDL Cholesterol                   10.3% ( 3)    4.5% ( 17)
+
+    Chi-square test (GI vs non-GI trait distribution): χ²=3.16, P=0.368
+
+  Summary: Gene-independent loci (29) vs full set (381):
+    Distance: comparable (P=0.887)
+    Constraint: comparable (P=0.231)
+
+========================================================================
+ALL ANALYSES COMPLETE
+========================================================================

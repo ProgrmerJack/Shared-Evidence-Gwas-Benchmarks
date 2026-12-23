@@ -1,0 +1,173 @@
+{
+ "NONCODING": {
+  "genes": 354,
+  "effective": 223.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 22.0,
+   "half_width_worst": 6.2
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 20.4,
+   "half_width_worst": 5.9
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 40.3,
+   "half_width_worst": 8.3
+  }
+ },
+ "NONCODING with burden": {
+  "genes": 586,
+  "effective": 275.6,
+  "published against the same without the coding feature": {
+   "differ_pct": 19.4,
+   "half_width_worst": 5.2
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 17.3,
+   "half_width_worst": 4.9
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 33.6,
+   "half_width_worst": 6.8
+  }
+ },
+ "NONCODING, authors' definition (PIP up to 0.5)": {
+  "genes": 354,
+  "effective": 223.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 22.0,
+   "half_width_worst": 6.2
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 20.4,
+   "half_width_worst": 5.9
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 40.3,
+   "half_width_worst": 8.3
+  }
+ },
+ "CODING": {
+  "genes": 134,
+  "effective": 93.5,
+  "published against the same without the coding feature": {
+   "differ_pct": 22.7,
+   "half_width_worst": 9.7
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 20.8,
+   "half_width_worst": 9.2
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 42.3,
+   "half_width_worst": 13.2
+  }
+ },
+ "burden, noncoding": {
+  "genes": 232,
+  "effective": 160.2,
+  "published against the same without the coding feature": {
+   "differ_pct": 15.3,
+   "half_width_worst": 6.1
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 12.5,
+   "half_width_worst": 5.5
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 23.6,
+   "half_width_worst": 7.5
+  }
+ },
+ "burden, coding": {
+  "genes": 178,
+  "effective": 144.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 11.5,
+   "half_width_worst": 5.5
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 8.4,
+   "half_width_worst": 4.7
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 18.6,
+   "half_width_worst": 7.0
+  }
+ },
+ "CRISPRI, noncoding": {
+  "genes": 222,
+  "effective": 165.4,
+  "published against the same without the coding feature": {
+   "differ_pct": 25.8,
+   "half_width_worst": 7.7
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 23.5,
+   "half_width_worst": 7.4
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 47.2,
+   "half_width_worst": 10.5
+  }
+ },
+ "METAB, noncoding": {
+  "genes": 102,
+  "effective": 89.7,
+  "published against the same without the coding feature": {
+   "differ_pct": 16.5,
+   "half_width_worst": 8.4
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 17.0,
+   "half_width_worst": 8.5
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 30.5,
+   "half_width_worst": 11.4
+  }
+ },
+ "MENDEL, noncoding": {
+  "genes": 30,
+  "effective": 30.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 13.0,
+   "half_width_worst": 12.9
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 9.0,
+   "half_width_worst": 10.7
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 21.7,
+   "half_width_worst": 16.7
+  }
+ },
+ "ALL LOCI": {
+  "genes": 488,
+  "effective": 231.7,
+  "published against the same without the coding feature": {
+   "differ_pct": 22.2,
+   "half_width_worst": 6.1
+  },
+  "published against the published table without its coding loci": {
+   "differ_pct": 20.5,
+   "half_width_worst": 5.8
+  },
+  "published against QTL-built labels, equal size": {
+   "differ_pct": 40.8,
+   "half_width_worst": 8.2
+  }
+ },
+ "tied_pct": {
+  "PUB": 0.1,
+  "PUB_noC": 0.14,
+  "PUBnc": 0.11,
+  "PUBs_q": 0.25,
+  "PUBs_q_noC": 0.24,
+  "QTLs_q": 0.07,
+  "QTLs_q_noC": 0.14,
+  "NCs": 0.15
+ },
+ "coefficients": {}
+}

@@ -1,0 +1,144 @@
+{
+ "frozen loci": 1575,
+ "protein level studies dropped": 3,
+ "loci with any QTL colocalisation row": 1246,
+ "sets within 1 Mb that the release flags as trans": 0,
+ "kinds seen": {
+  "eqtl": 23394,
+  "pqtl": 16923,
+  "sqtl": 15708,
+  "tuqtl": 11477,
+  "sceqtl": 3884
+ },
+ "pqtl rows of other cohorts, not used": 91,
+ "loci used": {
+  "loci": 1572,
+  "genes": 334,
+  "blocks": 246
+ },
+ "single call": {
+  "eqtl": {
+   "loci": 422,
+   "genes": 104,
+   "blocks": 95
+  },
+  "sqtl": {
+   "loci": 510,
+   "genes": 113,
+   "blocks": 103
+  },
+  "pqtl": {
+   "loci": 228,
+   "genes": 61,
+   "blocks": 54
+  },
+  "any": {
+   "loci": 518,
+   "genes": 115,
+   "blocks": 101
+  }
+ },
+ "any call, one or more genes": {
+  "eqtl": 870,
+  "sqtl": 715,
+  "pqtl": 264,
+  "any": 1044
+ },
+ "primary": {
+  "all": {
+   "loci": 518,
+   "genes": 115,
+   "blocks": 101
+  },
+  "largest block": 76,
+  "labelled gene did not carry F63": {
+   "loci": 83,
+   "genes": 53,
+   "blocks": 51
+  },
+  "without a pQTL call": {
+   "loci": 365,
+   "genes": 87,
+   "blocks": 80
+  },
+  "studies without UK Biobank": {
+   "loci": 100,
+   "genes": 63,
+   "blocks": 60
+  },
+  "fine-mapped (SuSiE)": {
+   "loci": 68,
+   "genes": 33,
+   "blocks": 31
+  },
+  "by type": {
+   "metabolite": {
+    "loci": 8,
+    "genes": 8,
+    "blocks": 8
+   },
+   "mendelian": {
+    "loci": 38,
+    "genes": 33,
+    "blocks": 32
+   },
+   "burden": {
+    "loci": 472,
+    "genes": 79,
+    "blocks": 70
+   }
+  },
+  "by publication (largest eight)": {
+   "39091897": {
+    "loci": 337,
+    "genes": 35,
+    "blocks": 31
+   },
+   "42162431": {
+    "loci": 37,
+    "genes": 17,
+    "blocks": 17
+   },
+   "41606330": {
+    "loci": 27,
+    "genes": 6,
+    "blocks": 6
+   },
+   "42509370": {
+    "loci": 16,
+    "genes": 13,
+    "blocks": 13
+   },
+   "41896352": {
+    "loci": 14,
+    "genes": 13,
+    "blocks": 12
+   },
+   "40139892": {
+    "loci": 11,
+    "genes": 9,
+    "blocks": 9
+   },
+   "34662886": {
+    "loci": 10,
+    "genes": 7,
+    "blocks": 7
+   },
+   "39280063": {
+    "loci": 8,
+    "genes": 7,
+    "blocks": 7
+   }
+  },
+  "within 500 kb of an F63 locus with the same labelled gene": {
+   "loci": 433,
+   "genes": 61,
+   "blocks": 55
+  },
+  "a swap partner exists": {
+   "loci": 516,
+   "genes": 113,
+   "blocks": 100
+  }
+ }
+}

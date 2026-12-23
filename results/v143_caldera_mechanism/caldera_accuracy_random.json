@@ -1,0 +1,1095 @@
+{
+ "splits": [
+  0
+ ],
+ "sets": {
+  "NONCODING with burden": {
+   "genes": 438,
+   "windows": 318,
+   "accuracy": {
+    "SAMEm": 14.016897346024967,
+    "NAIVEm": 14.28784563923353,
+    "NAIVEm_RP": 14.123074147407248,
+    "NAIVEm_RP_noC": 14.22210499986276,
+    "SAMEm_NEAR": 13.893911187079903,
+    "MIX25": 14.040136093578786,
+    "MIX50": 14.11048200210962,
+    "MIX75": 14.15917127896671,
+    "SAMEm_noD": 15.48883417845207,
+    "NAIVEm_noD": 15.48883417845207,
+    "SAMEm_noP": 13.973969700357596,
+    "NAIVEm_noP": 13.973969700357596,
+    "SAMEm_l10": 14.045436158810356,
+    "NAIVEm_l10": 13.991041986265495,
+    "NAIVEm_RP_l10": 13.867861323701273,
+    "SAMEm_cv": 14.016897346024967,
+    "NAIVEm_cv": 14.3246289979347,
+    "NAIVEm_RP_cv": 14.221932037361029,
+    "SAMEm_NEAR_cv": 13.893911187079903
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": -0.27094829320856206,
+     "ci95": [
+      -1.207350798550679,
+      0.5013719275999351
+     ],
+     "word": "no material cost"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": -0.1061768013822828,
+     "ci95": [
+      -1.0343216057032867,
+      0.4705398767898756
+     ],
+     "word": "no material cost"
+    },
+    "a: the same without the coding feature": {
+     "est": -0.20520765383778894,
+     "ci95": [
+      -0.9657462522045838,
+      0.39746876770470413
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": 0.12298615894506604,
+     "ci95": [
+      -1.1150348307752893,
+      0.617991338588902
+     ],
+     "word": "no material cost"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": -0.16477149182627926,
+     "ci95": [
+      -0.8270263728317397,
+      0.8249026685058302
+     ],
+     "word": "no material cost"
+    },
+    "b: 25% at the coding signal": {
+     "est": -0.023238747553816275,
+     "ci95": [
+      -0.6401486028439172,
+      0.2934147054212825
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": -0.09358465608465547,
+     "ci95": [
+      -0.9781263778659615,
+      0.5269467816087565
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": -0.1422739329417407,
+     "ci95": [
+      -0.9967971505731902,
+      0.3570840409894257
+     ],
+     "word": "no material cost"
+    },
+    "c: without distance": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": 0.05439417254486045,
+     "ci95": [
+      -1.0512873972579693,
+      0.7649114990378741
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": 0.17757483510908045,
+     "ci95": [
+      -1.0479828131606534,
+      0.4975557678892115
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": -0.3077316519097302,
+     "ci95": [
+      -1.331583808102905,
+      0.5007810937259262
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": -0.2050346913360599,
+     "ci95": [
+      -1.0624052194149958,
+      0.9728343169685024
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": 0.12298615894506604,
+     "ci95": [
+      -1.1919621456860954,
+      0.617991338588902
+     ],
+     "word": "no material cost"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": -0.04188949051962556,
+    "ci95": [
+     -0.60905658064734,
+     0.7002908846875835
+    ],
+    "word": "proportional within 1 point"
+   }
+  },
+  "NONCODING": {
+   "genes": 191,
+   "windows": 160,
+   "accuracy": {
+    "SAMEm": 12.138744151350927,
+    "NAIVEm": 12.821761686462704,
+    "NAIVEm_RP": 12.596859334597003,
+    "NAIVEm_RP_noC": 12.378709247336964,
+    "SAMEm_NEAR": 12.240028120435943,
+    "MIX25": 12.232548688872743,
+    "MIX50": 12.283959392770358,
+    "MIX75": 12.308537635934986,
+    "SAMEm_noD": 13.938415462251223,
+    "NAIVEm_noD": 13.938415462251223,
+    "SAMEm_noP": 12.603611599202669,
+    "NAIVEm_noP": 12.603611599202669,
+    "SAMEm_l10": 12.20418917752894,
+    "NAIVEm_l10": 12.29820147703862,
+    "NAIVEm_RP_l10": 12.20418917752894,
+    "SAMEm_cv": 12.138744151350927,
+    "NAIVEm_cv": 12.821761686462704,
+    "NAIVEm_RP_cv": 12.226004186254944,
+    "SAMEm_NEAR_cv": 12.240028120435943
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": -0.6830175351117767,
+     "ci95": [
+      -2.585844885857847,
+      0.924576406649614
+     ],
+     "word": "no material cost"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": -0.4581151832460719,
+     "ci95": [
+      -2.191446223572802,
+      0.6325965877044581
+     ],
+     "word": "no material cost"
+    },
+    "a: the same without the coding feature": {
+     "est": -0.23996509598603666,
+     "ci95": [
+      -1.9451229246487858,
+      0.6367156048711747
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": -0.10128396908501536,
+     "ci95": [
+      -2.6325381491082114,
+      0.9014671629521354
+     ],
+     "word": "no material cost"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": -0.22490235186570473,
+     "ci95": [
+      -1.9317504229123241,
+      0.9353685380962417
+     ],
+     "word": "no material cost"
+    },
+    "b: 25% at the coding signal": {
+     "est": -0.09380453752181372,
+     "ci95": [
+      -1.2459813952915675,
+      0.3443276026297356
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": -0.1452152414194284,
+     "ci95": [
+      -1.861966971761033,
+      0.4160006393861898
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": -0.16979348458405913,
+     "ci95": [
+      -1.8377243745938896,
+      0.980832581723787
+     ],
+     "word": "no material cost"
+    },
+    "c: without distance": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": -0.09401229950968393,
+     "ci95": [
+      -2.3076909702631725,
+      1.13784683626537
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": 0.0,
+     "ci95": [
+      -1.7139395254629628,
+      0.7760563248151902
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": -0.6830175351117767,
+     "ci95": [
+      -2.4985429067460325,
+      1.0526028621325043
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": -0.08726003490401268,
+     "ci95": [
+      -1.4854399216099616,
+      1.1956018518518507
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": -0.10128396908501536,
+     "ci95": [
+      -2.3076909702631725,
+      0.9014671629521354
+     ],
+     "word": "no material cost"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": -0.19629352613645992,
+    "ci95": [
+     -1.0184856275246048,
+     1.3702542359536392
+    ],
+    "word": "undecided"
+   }
+  },
+  "BURDEN, noncoding": {
+   "genes": 247,
+   "windows": 214,
+   "accuracy": {
+    "SAMEm": 15.469234431785036,
+    "NAIVEm": 15.421538088542139,
+    "NAIVEm_RP": 15.303264549215967,
+    "NAIVEm_RP_noC": 15.647564873273376,
+    "SAMEm_NEAR": 15.172824813513065,
+    "MIX25": 15.43790611098303,
+    "MIX50": 15.522894222286931,
+    "MIX75": 15.59022806365924,
+    "SAMEm_noD": 16.68774095899602,
+    "NAIVEm_noD": 16.68774095899602,
+    "SAMEm_noP": 15.033639325137305,
+    "NAIVEm_noP": 15.033639325137305,
+    "SAMEm_l10": 15.469234431785036,
+    "NAIVEm_l10": 15.300080598663595,
+    "NAIVEm_RP_l10": 15.154344643211044,
+    "SAMEm_cv": 15.469234431785036,
+    "NAIVEm_cv": 15.486765259032461,
+    "NAIVEm_RP_cv": 15.765341833155599,
+    "SAMEm_NEAR_cv": 15.172824813513065
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": 0.04769634324290095,
+     "ci95": [
+      -1.020567861626807,
+      1.279011165791402
+     ],
+     "word": "no material cost"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": 0.16596988256906897,
+     "ci95": [
+      -0.9980943423825565,
+      0.8781749565947694
+     ],
+     "word": "no material cost"
+    },
+    "a: the same without the coding feature": {
+     "est": -0.17833044148833643,
+     "ci95": [
+      -0.7398683249266851,
+      0.6265018007322909
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": 0.29640961827196755,
+     "ci95": [
+      -0.8258769125785026,
+      1.1043874379019776
+     ],
+     "word": "no material cost"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": -0.11827353932616802,
+     "ci95": [
+      -0.8864269665359454,
+      1.697757561761846
+     ],
+     "word": "no material cost"
+    },
+    "b: 25% at the coding signal": {
+     "est": 0.03132832080200432,
+     "ci95": [
+      -0.6800539528738199,
+      0.496544251156797
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": -0.0536597905018966,
+     "ci95": [
+      -1.004787427928909,
+      0.8863255781083879
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": -0.12099363187419936,
+     "ci95": [
+      -1.1532484697683674,
+      0.9995934065176996
+     ],
+     "word": "no material cost"
+    },
+    "c: without distance": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": 0.16915383312144527,
+     "ci95": [
+      -0.6336259824263102,
+      1.2396057425819311
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": 0.3148897885739981,
+     "ci95": [
+      -0.8785240368375633,
+      0.5931036556036566
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": -0.017530827247426828,
+     "ci95": [
+      -1.012362825226282,
+      1.163883930670144
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": -0.29610740137055913,
+     "ci95": [
+      -1.4825112121849455,
+      1.2720131948527034
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": 0.29640961827196755,
+     "ci95": [
+      -0.8003074100215517,
+      1.1043874379019776
+     ],
+     "word": "no material cost"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": 0.07750796212334707,
+    "ci95": [
+     -0.6196867648480541,
+     0.9863702952092088
+    ],
+    "word": "proportional within 1 point"
+   }
+  },
+  "CRISPRI, noncoding": {
+   "genes": 165,
+   "windows": 144,
+   "accuracy": {
+    "SAMEm": 13.394950300452688,
+    "NAIVEm": 13.579534235036627,
+    "NAIVEm_RP": 13.92525333075572,
+    "NAIVEm_RP_noC": 13.672728078230469,
+    "SAMEm_NEAR": 13.51219416769656,
+    "MIX25": 13.50353615903855,
+    "MIX50": 13.517593398095789,
+    "MIX75": 13.493014273516664,
+    "SAMEm_noD": 15.326691030040305,
+    "NAIVEm_noD": 15.326691030040305,
+    "SAMEm_noP": 13.32700898251137,
+    "NAIVEm_noP": 13.32700898251137,
+    "SAMEm_l10": 13.470707876210266,
+    "NAIVEm_l10": 13.579534235036627,
+    "NAIVEm_RP_l10": 13.319192724695114,
+    "SAMEm_cv": 13.394950300452688,
+    "NAIVEm_cv": 13.579534235036627,
+    "NAIVEm_RP_cv": 13.495960401462792,
+    "SAMEm_NEAR_cv": 13.51219416769656
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": -0.18458393458393552,
+     "ci95": [
+      -2.357416069333182,
+      0.9926158372279044
+     ],
+     "word": "no material cost"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": -0.5303030303030312,
+     "ci95": [
+      -2.476298868312759,
+      0.766688860354147
+     ],
+     "word": "no material cost"
+    },
+    "a: the same without the coding feature": {
+     "est": -0.27777777777777857,
+     "ci95": [
+      -2.1338291763545394,
+      0.8918145000993839
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": -0.11724386724386981,
+     "ci95": [
+      -2.9171848328056496,
+      0.9655222411687916
+     ],
+     "word": "no material cost"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": 0.34571909571909565,
+     "ci95": [
+      -1.9117997154005135,
+      1.160673313444698
+     ],
+     "word": "no material cost"
+    },
+    "b: 25% at the coding signal": {
+     "est": -0.10858585858585963,
+     "ci95": [
+      -1.0614991412189627,
+      0.41389674409815846
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": -0.12264309764309855,
+     "ci95": [
+      -1.9474339242936656,
+      0.5328525641025624
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": -0.09806397306397381,
+     "ci95": [
+      -2.0926093049859484,
+      0.8171915317851286
+     ],
+     "word": "no material cost"
+    },
+    "c: without distance": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": -0.10882635882635938,
+     "ci95": [
+      -2.2645771707733826,
+      1.0077474974899325
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": 0.15151515151515227,
+     "ci95": [
+      -1.9267293956527867,
+      0.8883215164762488
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": -0.18458393458393552,
+     "ci95": [
+      -2.511592461638538,
+      0.9089063250291275
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": -0.1010101010101021,
+     "ci95": [
+      -1.8115746601602107,
+      1.286507171304696
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": -0.11724386724386981,
+     "ci95": [
+      -2.469653968608119,
+      0.9655222411687916
+     ],
+     "word": "no material cost"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": 0.030351130351129907,
+    "ci95": [
+     -1.062932725465793,
+     1.8872816764742733
+    ],
+    "word": "undecided"
+   }
+  },
+  "MENDEL, noncoding": {
+   "genes": 24,
+   "windows": 24,
+   "accuracy": {
+    "SAMEm": 4.5138888888888875,
+    "NAIVEm": 8.680555555555554,
+    "NAIVEm_RP": 4.5138888888888875,
+    "NAIVEm_RP_noC": 4.5138888888888875,
+    "SAMEm_NEAR": 4.5138888888888875,
+    "MIX25": 4.5138888888888875,
+    "MIX50": 4.8263888888888875,
+    "MIX75": 5.190972222222221,
+    "SAMEm_noD": 3.4722222222222223,
+    "NAIVEm_noD": 3.4722222222222223,
+    "SAMEm_noP": 8.680555555555554,
+    "NAIVEm_noP": 8.680555555555554,
+    "SAMEm_l10": 4.5138888888888875,
+    "NAIVEm_l10": 4.5138888888888875,
+    "NAIVEm_RP_l10": 5.555555555555555,
+    "SAMEm_cv": 4.5138888888888875,
+    "NAIVEm_cv": 8.680555555555554,
+    "NAIVEm_RP_cv": 4.5138888888888875,
+    "SAMEm_NEAR_cv": 4.5138888888888875
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": -4.166666666666668,
+     "ci95": [
+      -12.498355263157894,
+      2.201086956521739
+     ],
+     "word": "undecided"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": 0.0,
+     "ci95": [
+      -2.5071022727272725,
+      2.272727272727272
+     ],
+     "word": "undecided"
+    },
+    "a: the same without the coding feature": {
+     "est": 0.0,
+     "ci95": [
+      -3.791666666666667,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": 0.0,
+     "ci95": [
+      -3.81875,
+      2.507102272727271
+     ],
+     "word": "undecided"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": -4.166666666666668,
+     "ci95": [
+      -11.592105263157894,
+      2.201086956521739
+     ],
+     "word": "undecided"
+    },
+    "b: 25% at the coding signal": {
+     "est": 0.0,
+     "ci95": [
+      -3.640625,
+      0.6249999999999966
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": -0.31249999999999983,
+     "ci95": [
+      -3.640625,
+      0.6249999999999967
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": -0.6770833333333329,
+     "ci95": [
+      -3.791666666666667,
+      2.7054195804195778
+     ],
+     "word": "undecided"
+    },
+    "c: without distance": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": 0.0,
+     "ci95": [
+      -10.383771929824562,
+      2.507102272727271
+     ],
+     "word": "undecided"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": -1.0416666666666656,
+     "ci95": [
+      -2.2922585227272725,
+      0.2989130434782592
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": -4.166666666666668,
+     "ci95": [
+      -12.498355263157894,
+      2.272727272727272
+     ],
+     "word": "undecided"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": 0.0,
+     "ci95": [
+      -2.3352272727272725,
+      2.8260869565217357
+     ],
+     "word": "undecided"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": 0.0,
+     "ci95": [
+      -7.242105263157894,
+      2.507102272727271
+     ],
+     "word": "undecided"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": -1.7708333333333335,
+    "ci95": [
+     -6.249177631578947,
+     2.507102272727271
+    ],
+    "word": "undecided"
+   }
+  },
+  "METAB, noncoding": {
+   "genes": 2
+  },
+  "SUBTHRESHOLD with burden": {
+   "genes": 135,
+   "windows": 113,
+   "accuracy": {
+    "SAMEm": 8.990740740740739,
+    "NAIVEm": 8.688271604938272,
+    "NAIVEm_RP": 8.836419753086421,
+    "NAIVEm_RP_noC": 8.811728395061728,
+    "SAMEm_NEAR": 8.688271604938272,
+    "MIX25": 9.006172839506174,
+    "MIX50": 8.912345679012343,
+    "MIX75": 8.89104938271605,
+    "SAMEm_noD": 10.1358024691358,
+    "NAIVEm_noD": 11.030864197530864,
+    "SAMEm_noP": 8.688271604938272,
+    "NAIVEm_noP": 9.058641975308639,
+    "SAMEm_l10": 9.1141975308642,
+    "NAIVEm_l10": 8.688271604938272,
+    "NAIVEm_RP_l10": 8.836419753086421,
+    "SAMEm_cv": 8.990740740740739,
+    "NAIVEm_cv": 8.836419753086421,
+    "NAIVEm_RP_cv": 10.595679012345677,
+    "SAMEm_NEAR_cv": 8.688271604938272
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": 0.30246913580247003,
+     "ci95": [
+      -0.8320122302276616,
+      1.750748643084408
+     ],
+     "word": "no material cost"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": 0.15432098765432123,
+     "ci95": [
+      -1.124039264828739,
+      1.2088633151625303
+     ],
+     "word": "no material cost"
+    },
+    "a: the same without the coding feature": {
+     "est": 0.17901234567901092,
+     "ci95": [
+      -1.256116976705212,
+      1.4790583853083827
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": 0.30246913580247003,
+     "ci95": [
+      -1.2798199187393087,
+      1.750748643084408
+     ],
+     "word": "no material cost"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": 0.1481481481481488,
+     "ci95": [
+      -1.0140629824764569,
+      1.5243589743589738
+     ],
+     "word": "no material cost"
+    },
+    "b: 25% at the coding signal": {
+     "est": -0.01543209876543239,
+     "ci95": [
+      -0.2610294117647057,
+      1.08281358281358
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": 0.07839506172839457,
+     "ci95": [
+      -0.2574618364092063,
+      1.4790583853083827
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": 0.09969135802469084,
+     "ci95": [
+      -0.4746326939395733,
+      1.2259615384615363
+     ],
+     "word": "no material cost"
+    },
+    "c: without distance": {
+     "est": -0.8950617283950617,
+     "ci95": [
+      -2.1619564645880436,
+      1.9402939276485776
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": -0.37037037037037024,
+     "ci95": [
+      -1.3186076588227866,
+      1.8269230769230758
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": 0.4259259259259274,
+     "ci95": [
+      -0.7646102694433481,
+      1.750748643084408
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": 0.27777777777777857,
+     "ci95": [
+      -1.2998508575689771,
+      1.0089818127608834
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": 0.15432098765432123,
+     "ci95": [
+      -0.8905478309744969,
+      1.2504679019277556
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": -1.6049382716049378,
+     "ci95": [
+      -3.0340585103698836,
+      1.1666747343057549
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": 0.30246913580247003,
+     "ci95": [
+      -1.2798199187393087,
+      1.750748643084408
+     ],
+     "word": "no material cost"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": 0.07283950617283956,
+    "ci95": [
+     -0.9844616250866248,
+     0.44578598484848575
+    ],
+    "word": "proportional within 1 point"
+   }
+  },
+  "CODING with burden": {
+   "genes": 123,
+   "windows": 103,
+   "accuracy": {
+    "SAMEm": 14.167634533488192,
+    "NAIVEm": 14.167634533488192,
+    "NAIVEm_RP": 14.167634533488192,
+    "NAIVEm_RP_noC": 14.303135888501739,
+    "SAMEm_NEAR": 14.167634533488192,
+    "MIX25": 14.167634533488192,
+    "MIX50": 14.167634533488192,
+    "MIX75": 14.167634533488192,
+    "SAMEm_noD": 14.167634533488192,
+    "NAIVEm_noD": 14.167634533488192,
+    "SAMEm_noP": 14.167634533488192,
+    "NAIVEm_noP": 14.167634533488192,
+    "SAMEm_l10": 14.167634533488192,
+    "NAIVEm_l10": 14.167634533488192,
+    "NAIVEm_RP_l10": 14.167634533488192,
+    "SAMEm_cv": 14.167634533488192,
+    "NAIVEm_cv": 14.167634533488192,
+    "NAIVEm_RP_cv": 14.167634533488192,
+    "SAMEm_NEAR_cv": 14.167634533488192
+   },
+   "contrasts": {
+    "cost of training at the coding signal (matched)": {
+     "est": 0.0,
+     "ci95": [
+      -1.4868696118696079,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "a: cost left when position is randomised at the coding signal": {
+     "est": 0.0,
+     "ci95": [
+      -1.4868696118696079,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "a: the same without the coding feature": {
+     "est": -0.13550135501354887,
+     "ci95": [
+      -1.6441197691197642,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "a: cost created by moving the label to the nearest gene in the authors' design": {
+     "est": 0.0,
+     "ci95": [
+      -1.4868696118696079,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "a: randomising position at the coding signal (gain)": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "b: 25% at the coding signal": {
+     "est": 0.0,
+     "ci95": [
+      -1.4868696118696079,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "b: 50%": {
+     "est": 0.0,
+     "ci95": [
+      -1.4868696118696079,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "b: 75%": {
+     "est": 0.0,
+     "ci95": [
+      -1.4868696118696079,
+      0.8461538461538421
+     ],
+     "word": "no material cost"
+    },
+    "c: without distance": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "word": "no material cost"
+    },
+    "c: without PoPS": {
+     "est": 0.0,
+     "ci95": [
+      -0.8668414918414892,
+      0.5943223443223415
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost": {
+     "est": 0.0,
+     "ci95": [
+      -0.38461538461538297,
+      0.7666878575969487
+     ],
+     "word": "no material cost"
+    },
+    "ridge 10: cost left after randomising position": {
+     "est": 0.0,
+     "ci95": [
+      -0.38461538461538297,
+      0.7666878575969487
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost": {
+     "est": 0.0,
+     "ci95": [
+      -1.6136178636178597,
+      0.5288461538461516
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost left after randomising position": {
+     "est": 0.0,
+     "ci95": [
+      -1.6136178636178597,
+      0.5288461538461516
+     ],
+     "word": "no material cost"
+    },
+    "cv ridge: cost created by the nearest label": {
+     "est": 0.0,
+     "ci95": [
+      -1.6136178636178597,
+      0.5288461538461516
+     ],
+     "word": "no material cost"
+    }
+   },
+   "b: curvature (MIX50 minus the mean of 0% and 100%)": {
+    "est": 0.0,
+    "ci95": [
+     -0.4230769230769229,
+     0.7434348059348035
+    ],
+    "word": "proportional within 1 point"
+   }
+  }
+ }
+}

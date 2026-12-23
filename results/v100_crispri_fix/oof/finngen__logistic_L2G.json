@@ -1,0 +1,97 @@
+{
+ "job": "finngen__logistic_L2G",
+ "frame": "finngen",
+ "features": [
+  "distance_score",
+  "PoPS_Score",
+  "MAGMA_Z",
+  "l2g_2025_score"
+ ],
+ "model": [
+  "logistic"
+ ],
+ "schemes": [
+  "LOLO",
+  "LOGO"
+ ],
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "n_rows": 2157,
+ "n_loci": 341,
+ "leak_report_seed0": {
+  "LOLO": {
+   "test_locus_fold_pairs": 341,
+   "positive_gene_seen_as_positive_in_train": 289,
+   "positive_gene_seen_in_any_train_row": 289
+  },
+  "LOGO": {
+   "test_locus_fold_pairs": 341,
+   "positive_gene_seen_as_positive_in_train": 0,
+   "positive_gene_seen_in_any_train_row": 0
+  }
+ },
+ "data_inputs_sha256": {
+  "results/00_intermediates/benchmark/tables/benchmark_scored.tsv": "4f30c15673ff30e57948d996950d0bfa8bde29b2538ebe1b6891d86a09cf7bc7",
+  "results/00_intermediates/revision_v3/benchmark_with_abc.tsv": "32d1a4ca58f77aa964bec715fc7bc46f2d5f2380b32740d5fa9a9b0d591718cc",
+  "results/00_intermediates/revision_v3/benchmark_with_l2g_2025.tsv": "b8847cd3de723474593ec5e66fe8faa03daf20624accfa33799867b27966503d"
+ },
+ "cpu_seconds": 0.8,
+ "versions": {
+  "python": "3.14.10",
+  "xgboost": "3.1.2",
+  "sklearn": "1.8.0",
+  "pandas": "2.3.3",
+  "numpy": "2.3.5"
+ },
+ "command": "scripts/10_corrected/v100_01_oof.py --seeds 50 --workers 4 --only finngen__L2G_int finngen__ABC_int finngen__cS2G_int finngen__logistic_L2G finngen__ABC_int100 finngen_unique__ABC_int100"
+}

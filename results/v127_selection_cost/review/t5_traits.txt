@@ -1,0 +1,4 @@
+a gene on more than one chromosome: False
+BURDEN test rows whose trait is also in tuning on other chromosomes: LITTLE 0.64, SHARED 0.92 | test genes that also carry a label in LITTLE tuning types 0.07 (same chromosome, so never used together) | same credible set labelled by both 0.01 of these the same gene 0.81
+CRISPRI test rows whose trait is also in tuning on other chromosomes: LITTLE 0.82, SHARED 0.78 | test genes that also carry a label in LITTLE tuning types 0.14 (same chromosome, so never used together) | same credible set labelled by both 0.02 of these the same gene 0.35
+METAB test rows whose trait is also in tuning on other chromosomes: LITTLE 0.46, SHARED 0.31 | test genes that also carry a label in LITTLE tuning types 0.40 (same chromosome, so never used together) | same credible set labelled by both 0.16 of these the same gene 0.94

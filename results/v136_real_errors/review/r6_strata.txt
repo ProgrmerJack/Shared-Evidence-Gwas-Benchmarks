@@ -1,0 +1,65 @@
+all new signals                             | single 1568 wrong +37.9 [34.7, 41.1]   A|wrong +6.2 [3.6, 8.9]      B|wrong -2.6 [-4.6, -0.7]    | same single calls: reported +4.0 [2.5, 5.5]    true +0.8 [-0.6, 2.3]   | all loci 8368: true +0.1 [-0.6, 0.9]   changed 7.4% won 190 lost 171
+strongest per gene                          | single  458 wrong +25.5 [20.9, 30.1]   A|wrong +7.7 [2.1, 13.5]     B|wrong -6.0 [-11.5, -0.9]   | same single calls: reported +3.7 [1.3, 6.1]    true +0.2 [-2.5, 2.7]   | all loci 1694: true -0.1 [-1.4, 1.2]   changed 8.6% won 52 lost 54
+UKB-PPP                                     | single 1308 wrong +39.9 [36.4, 43.6]   A|wrong +7.0 [4.2, 9.8]      B|wrong -3.2 [-5.3, -1.1]    | same single calls: reported +4.4 [2.7, 6.1]    true +0.5 [-1.1, 2.1]   | all loci 7457: true +0.0 [-0.8, 0.7]   changed 7.3% won 162 lost 148
+UKB-PPP strongest                           | single  381 wrong +27.3 [21.9, 32.6]   A|wrong +8.7 [2.0, 15.6]     B|wrong -6.7 [-12.9, -1.0]   | same single calls: reported +3.9 [1.1, 6.6]    true -0.3 [-3.2, 2.7]   | all loci 1468: true -0.3 [-1.7, 1.0]   changed 8.7% won 46 lost 48
+Sun 2018                                    | single  260 wrong +23.1 [17.8, 28.5]   A|wrong +0.0 [-5.6, 5.7]     B|wrong -0.6 [-6.0, 5.0]     | same single calls: reported +1.7 [-1.2, 4.8]   true +1.6 [-1.3, 4.9]   | all loci  911: true +0.0 [-1.8, 1.9]   changed 8.2% won 28 lost 23
+Sun 2018 strongest                          | single  164 wrong +19.1 [13.2, 25.2]   A|wrong -3.3 [-10.0, 0.0]    B|wrong -3.3 [-10.0, 0.0]    | same single calls: reported +0.3 [-3.3, 4.1]   true +0.3 [-3.5, 4.2]   | all loci  517: true +0.5 [-1.4, 2.5]   changed 7.7% won 16 lost 14
+log10BF<6                                   | single  164 wrong +57.7 [49.6, 65.6]   A|wrong +5.6 [-1.1, 12.1]    B|wrong -2.2 [-5.7, 0.0]     | same single calls: reported +3.4 [-1.4, 8.4]   true -1.0 [-4.9, 2.7]   | all loci 1125: true -0.5 [-1.5, 0.5]   changed 7.6% won 14 lost 19
+log10BF 6-20                                | single  420 wrong +38.6 [33.5, 43.9]   A|wrong +4.5 [0.7, 8.8]      B|wrong -1.6 [-4.3, 0.8]     | same single calls: reported +4.2 [1.9, 6.7]    true +1.9 [-0.5, 4.5]   | all loci 2462: true +0.3 [-1.0, 1.6]   changed 7.2% won 55 lost 52
+log10BF>=20                                 | single  984 wrong +33.4 [29.5, 37.2]   A|wrong +7.4 [4.0, 11.0]     B|wrong -4.0 [-7.3, -0.8]    | same single calls: reported +3.8 [1.9, 5.6]    true +0.2 [-1.6, 2.0]   | all loci 4781: true +0.3 [-0.6, 1.2]   changed 7.4% won 121 lost 100
+top PIP>=.5                                 | single  792 wrong +34.2 [30.2, 38.0]   A|wrong +4.7 [1.1, 8.3]      B|wrong -3.0 [-6.4, 0.3]     | same single calls: reported +2.9 [1.0, 4.8]    true +0.5 [-1.4, 2.3]   | all loci 5638: true +0.2 [-0.4, 0.8]   changed 5.9% won 104 lost 90
+top PIP>=.9                                 | single  508 wrong +33.0 [28.1, 37.7]   A|wrong +5.4 [1.0, 10.3]     B|wrong -2.2 [-5.8, 1.3]     | same single calls: reported +3.1 [0.9, 5.5]    true +0.8 [-1.2, 3.0]   | all loci 4084: true -0.1 [-0.6, 0.4]   changed 5.0% won 56 lost 53
+top PIP<.5                                  | single  776 wrong +40.5 [36.4, 44.7]   A|wrong +6.9 [3.4, 10.3]     B|wrong -3.1 [-5.4, -0.9]    | same single calls: reported +5.6 [3.4, 7.7]    true +1.5 [-0.5, 3.6]   | all loci 2730: true +0.7 [-0.5, 1.8]   changed 10.4% won 86 lost 81
+no altering variant in true gene            | single 1410 wrong +39.4 [35.9, 42.9]   A|wrong +6.5 [3.8, 9.2]      B|wrong -2.5 [-4.6, -0.5]    | same single calls: reported +4.9 [3.3, 6.5]    true +1.3 [-0.3, 2.8]   | all loci 7081: true +0.3 [-0.5, 1.1]   changed 8.3% won 180 lost 158
+strongest, no altering variant              | single  376 wrong +26.6 [21.4, 31.9]   A|wrong +8.0 [1.9, 14.7]     B|wrong -6.0 [-11.8, 0.0]    | same single calls: reported +4.8 [2.2, 7.5]    true +1.1 [-1.8, 4.0]   | all loci 1276: true +0.3 [-1.3, 1.9]   changed 10.3% won 49 lost 45
+nearest gene right                          | single 1016 wrong +20.0 [16.7, 23.2]   A|wrong +8.6 [4.5, 13.3]     B|wrong -10.2 [-15.0, -6.0]  | same single calls: reported +2.1 [0.6, 3.7]    true -1.2 [-3.0, 0.4]   | all loci 4813: true -1.2 [-2.1, -0.3]  changed 4.7% won 71 lost 122
+nearest gene WRONG                          | single  552 wrong +72.5 [68.4, 76.4]   A|wrong +5.7 [2.6, 8.9]      B|wrong +0.2 [-1.6, 2.0]     | same single calls: reported +9.0 [5.7, 12.5]   true +5.1 [2.4, 8.1]    | all loci 3555: true +2.0 [0.8, 3.3]    changed 11.1% won 119 lost 49
+nearest wrong, strongest                    | single  108 wrong +60.2 [50.9, 69.2]   A|wrong +6.2 [-1.6, 14.7]    B|wrong -1.5 [-8.5, 4.9]     | same single calls: reported +10.2 [3.7, 17.5]  true +5.6 [-0.9, 12.0]  | all loci  478: true +1.9 [-0.8, 4.7]   changed 15.9% won 26 lost 17
+lead inside true gene                       | single  793 wrong +18.6 [15.2, 21.8]   A|wrong +9.4 [4.7, 14.6]     B|wrong -8.7 [-13.9, -4.1]   | same single calls: reported +2.1 [0.4, 3.8]    true -0.7 [-2.5, 1.0]   | all loci 3642: true -1.0 [-1.8, -0.1]  changed 4.2% won 52 lost 82
+0-50 kb                                     | single  497 wrong +48.0 [42.9, 53.1]   A|wrong +4.5 [0.9, 8.0]      B|wrong -3.2 [-6.2, -0.3]    | same single calls: reported +5.1 [2.5, 7.8]    true +1.3 [-1.2, 3.9]   | all loci 2263: true +0.8 [-0.7, 2.3]   changed 11.0% won 87 lost 71
+50-200 kb                                   | single  178 wrong +67.5 [60.5, 74.7]   A|wrong +8.4 [0.8, 15.9]     B|wrong +1.4 [-2.3, 5.3]     | same single calls: reported +11.4 [5.6, 17.5]  true +6.6 [2.5, 11.4]   | all loci 1218: true +2.2 [0.7, 3.7]    changed 11.1% won 41 lost 15
+>200 kb                                     | single  100 wrong +88.7 [82.4, 94.3]   A|wrong +2.6 [-4.4, 9.7]     B|wrong +0.0 [0.0, 0.0]      | same single calls: reported +6.0 [-1.2, 13.4]  true +3.6 [0.0, 8.0]    | all loci 1245: true +1.0 [0.3, 2.0]    changed 6.4% won 10 lost 3
+true gene has a GTEx eQTL set               | single 1495 wrong +34.3 [31.3, 37.2]   A|wrong +5.8 [3.1, 8.6]      B|wrong -2.3 [-4.4, -0.2]    | same single calls: reported +3.7 [2.1, 5.2]    true +1.2 [-0.4, 2.6]   | all loci 7520: true +0.4 [-0.4, 1.1]   changed 7.5% won 186 lost 152
+true gene has none                          | single   73 wrong +100.0 [100.0, 100.0] A|wrong +8.8 [1.1, 17.7]     B|wrong -5.4 [-11.7, -0.5]   | same single calls: reported +8.8 [1.1, 17.7]   true -5.4 [-11.7, -0.5] | all loci  848: true -2.2 [-4.2, -0.2]  changed 6.1% won 4 lost 19
+true gene has a GTEx eQTL credible set: 0.898465171192444 of genes; any bulk/sc cohort 0.9604486422668241
+
+GTEx-caused changes over all new loci:  newly answered 198 reranked 420
+cS2G silent without GTEx, answers with it 374 true gain -1.7 [-8.0, 4.7]
+answers both 5685 true gain +0.3 [-0.4, 1.1]
+silence counted as wrong (as published scores): single calls reported +8.3 [6.7, 10.0] true +5.0 [3.4, 6.7] | all loci true +2.3 [1.4, 3.0] | wrong calls A +8.8 [6.2, 11.6] B -0.6 [-2.3, 1.0]
+precision among answered loci: with +65.6 [63.5, 67.9] without +66.1 [63.9, 68.3] nearest on answered-with loci +65.0 [62.8, 67.2]
+
+MIX: share p of loci whose nearest gene is right; value of GTEx by the true gene, all loci / single calls true / reported
+all loci true nearest right -1.2 [-2.1, -0.3] nearest wrong +2.0 [0.8, 3.3] {0.3: np.float64(1.06), 0.5: np.float64(0.43), 0.7: np.float64(-0.21)}
+single true nearest right -1.2 [-3.0, 0.4] nearest wrong +5.1 [2.4, 8.1] {0.3: np.float64(3.19), 0.5: np.float64(1.92), 0.7: np.float64(0.66)}
+single reported nearest right +2.1 [0.6, 3.7] nearest wrong +9.0 [5.7, 12.5] {0.3: np.float64(6.95), 0.5: np.float64(5.57), 0.7: np.float64(4.19)}
+
+MISLABELLED TRUTH: share m of the wrong calls was in fact right
+primary m 0 enrich among followed x 1 | A on truly wrong +6.4 [3.3, 10.0]  B on truly wrong -1.9 [-4.2, 0.2]  true gain over the whole set -1.9 [-4.2, 0.2]
+primary m 0 enrich among followed x 3 | A on truly wrong +6.5 [3.5, 9.6]  B on truly wrong -2.0 [-4.3, -0.1]  true gain over the whole set -2.0 [-4.3, -0.1]
+primary m 0.05 enrich among followed x 1 | A on truly wrong +6.4 [3.6, 9.7]  B on truly wrong -2.1 [-4.4, 0.2]  true gain over the whole set -1.7 [-4.1, 0.6]
+primary m 0.05 enrich among followed x 3 | A on truly wrong +5.9 [2.5, 9.2]  B on truly wrong -1.8 [-4.1, 0.6]  true gain over the whole set -0.7 [-3.4, 2.3]
+primary m 0.1 enrich among followed x 1 | A on truly wrong +6.6 [3.7, 9.6]  B on truly wrong -2.0 [-4.4, 0.2]  true gain over the whole set -1.2 [-4.0, 1.4]
+primary m 0.1 enrich among followed x 3 | A on truly wrong +5.2 [1.6, 9.1]  B on truly wrong -1.4 [-4.1, 1.1]  true gain over the whole set +0.6 [-2.9, 3.9]
+primary m 0.2 enrich among followed x 1 | A on truly wrong +6.4 [2.9, 10.0]  B on truly wrong -2.0 [-4.7, 0.6]  true gain over the whole set -0.2 [-3.5, 3.5]
+primary m 0.2 enrich among followed x 3 | A on truly wrong +3.7 [0.4, 7.5]  B on truly wrong -0.7 [-3.7, 1.9]  true gain over the whole set +2.8 [-1.3, 7.0]
+all m 0 enrich among followed x 1 | A on truly wrong +6.2 [3.9, 8.8]  B on truly wrong -2.7 [-4.6, -0.8]  true gain over the whole set -2.7 [-4.6, -0.8]
+all m 0 enrich among followed x 3 | A on truly wrong +6.2 [4.1, 8.9]  B on truly wrong -2.6 [-4.8, -0.4]  true gain over the whole set -2.6 [-4.8, -0.4]
+all m 0.05 enrich among followed x 1 | A on truly wrong +6.2 [3.1, 8.8]  B on truly wrong -2.7 [-5.1, -0.7]  true gain over the whole set -2.3 [-4.6, -0.2]
+all m 0.05 enrich among followed x 3 | A on truly wrong +5.6 [2.9, 8.5]  B on truly wrong -2.4 [-4.6, -0.4]  true gain over the whole set -1.3 [-4.0, 1.3]
+all m 0.1 enrich among followed x 1 | A on truly wrong +6.1 [3.4, 9.0]  B on truly wrong -2.6 [-4.7, -0.6]  true gain over the whole set -1.7 [-4.1, 0.5]
+all m 0.1 enrich among followed x 3 | A on truly wrong +5.1 [2.5, 7.7]  B on truly wrong -2.2 [-4.4, -0.3]  true gain over the whole set -0.2 [-2.5, 2.3]
+all m 0.2 enrich among followed x 1 | A on truly wrong +6.1 [3.0, 9.0]  B on truly wrong -2.6 [-4.9, -0.5]  true gain over the whole set -0.8 [-3.3, 1.9]
+all m 0.2 enrich among followed x 3 | A on truly wrong +3.8 [0.5, 6.8]  B on truly wrong -1.6 [-4.1, 0.5]  true gain over the whole set +2.0 [-1.2, 4.7]
+strongest m 0 enrich among followed x 1 | A on truly wrong +7.4 [1.7, 12.7]  B on truly wrong -5.7 [-10.9, -0.8]  true gain over the whole set -5.7 [-10.9, -0.8]
+strongest m 0 enrich among followed x 3 | A on truly wrong +7.8 [2.5, 14.6]  B on truly wrong -6.1 [-11.4, -1.6]  true gain over the whole set -6.1 [-11.4, -1.6]
+strongest m 0.05 enrich among followed x 1 | A on truly wrong +7.5 [1.3, 13.1]  B on truly wrong -5.8 [-11.6, 0.0]  true gain over the whole set -5.1 [-11.0, 0.0]
+strongest m 0.05 enrich among followed x 3 | A on truly wrong +7.4 [1.0, 14.0]  B on truly wrong -5.7 [-11.2, -0.4]  true gain over the whole set -4.4 [-10.3, 1.8]
+strongest m 0.1 enrich among followed x 1 | A on truly wrong +7.4 [1.8, 13.3]  B on truly wrong -5.5 [-11.3, 0.0]  true gain over the whole set -4.1 [-10.3, 1.8]
+strongest m 0.1 enrich among followed x 3 | A on truly wrong +6.3 [0.9, 13.3]  B on truly wrong -5.1 [-11.7, 0.0]  true gain over the whole set -2.2 [-8.8, 4.8]
+strongest m 0.2 enrich among followed x 1 | A on truly wrong +7.7 [0.0, 14.7]  B on truly wrong -6.1 [-12.5, 0.5]  true gain over the whole set -3.5 [-10.0, 4.2]
+strongest m 0.2 enrich among followed x 3 | A on truly wrong +4.9 [-1.0, 11.5]  B on truly wrong -4.0 [-9.3, 1.6]  true gain over the whole set +0.5 [-7.9, 7.8]
+m 0 claim 2: single-call true gain 0.8  repeat rate given truly wrong, if mislabelled calls repeat at 94.3%: 71.5
+m 0.05 claim 2: single-call true gain 0.96  repeat rate given truly wrong, if mislabelled calls repeat at 94.3%: 70.3
+m 0.1 claim 2: single-call true gain 1.12  repeat rate given truly wrong, if mislabelled calls repeat at 94.3%: 69.0
+m 0.2 claim 2: single-call true gain 1.45  repeat rate given truly wrong, if mislabelled calls repeat at 94.3%: 65.8

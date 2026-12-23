@@ -1,0 +1,29 @@
+{
+  "summary": {
+    "source_file": "all_FLAMES.csv",
+    "n_rows_protein_coding": 26645,
+    "n_loci_total": 1181,
+    "loci_with_a_positive": 1181,
+    "n_positive_rows": 1536,
+    "n_unique_positive_genes": 846,
+    "positive_genes_reused_ge2_loci": 203,
+    "frac_positive_genes_reused": 0.24,
+    "reuse_count_max": 12,
+    "reuse_count_median": 1.0,
+    "CO_LOCATION_recurrent_genes_on_single_chromosome": 203,
+    "CO_LOCATION_recurrent_genes_on_multiple_chromosomes": 0,
+    "interpretation": "If nearly all recurrent positive genes are on a single chromosome, FLAMES's native LOCO CV holds all co-located recurrences out together and is therefore largely protected from the LOLO gene-label leakage; residual cross-chromosome reuse is the only part LOCO cannot block."
+  },
+  "reuse_histogram": {
+    "1": 643,
+    "2": 138,
+    "3": 38,
+    "4": 11,
+    "5": 8,
+    "6": 1,
+    "7": 4,
+    "8": 1,
+    "10": 1,
+    "12": 1
+  }
+}

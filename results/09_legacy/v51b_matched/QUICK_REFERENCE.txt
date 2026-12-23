@@ -1,0 +1,136 @@
+╔═══════════════════════════════════════════════════════════════════════╗
+║                 V51B MATCHED-CONTROL ANALYSES                          ║
+║                      QUICK REFERENCE CARD                              ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ EXECUTIVE SUMMARY                                                     │
+├───────────────────────────────────────────────────────────────────────┤
+│ Completed: 3 constraint-matched control analyses                     │
+│ Combined with: 5 v51 analyses (pooled LOLO/LOGO, Replogle, LOGO)    │
+│ Total: 8 adversarial analyses addressing reviewer concerns           │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────────────────────────────────────────────┐
+│ RESULTS AT A GLANCE                                                   │
+├───────────────────────────────────────────────────────────────────────┤
+│ ✓ Claims STRENGTHENED:           3/8                                 │
+│ ~ Claims WEAKER but significant:  1/8                                 │
+│ ✗ Claims REFUTED:                 4/8                                 │
+└───────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║ CLAIMS THAT SURVIVE MATCHING (4/8)                                   ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+┌─ 1. LOLO/LOGO GAP ────────────────────────────────────────────────────┐
+│   Result:  11.7pp gap [2.6pp, 21.1pp]                                │
+│   P-value: 0.014 (significant)                                       │
+│   Status:  ✓ STRENGTHENED                                            │
+│   Action:  Emphasize gene-independent evaluation                     │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌─ 2. LOGO NONLINEARITY ────────────────────────────────────────────────┐
+│   Result:  9.3pp gap [1.9pp, 16.2pp] (XGBoost vs logistic)          │
+│   P-value: 0.013 (significant)                                       │
+│   Status:  ✓ CONFIRMED                                               │
+│   Action:  Keep as is; nonlinearity adds value                       │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌─ 3. DRUG ENRICHMENT ──────────────────────────────────────────────────┐
+│   Result:  5.3-fold [2.42, 11.63] (was 49-fold)                     │
+│   P-value: 6.6e-5 (highly significant)                               │
+│   Status:  ~ WEAKER but still significant                            │
+│   Action:  Revise to 5.3x; emphasize both architecture + constraint  │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌─ 4. eGENE ENRICHMENT ─────────────────────────────────────────────────┐
+│   Result:  100% vs 82.6% null [68.0%, 96.0%]                        │
+│   P-value: 0.010 (significant)                                       │
+│   Status:  ✓ SURVIVES matching                                       │
+│   Action:  Keep; constraint-matched null confirms enrichment         │
+└───────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║ CLAIMS THAT DO NOT SURVIVE (4/8)                                     ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+┌─ 5. REPLOGLE FOOTPRINTS ──────────────────────────────────────────────┐
+│   Result:  Median 1461 vs null 1460 ± 216                           │
+│   P-value: 0.98 (not significant)                                    │
+│   Status:  ✗ NULL RESULT                                             │
+│   Action:  Remove or relegate to supplement as negative finding      │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌─ 6. PCHiC ENRICHMENT ─────────────────────────────────────────────────┐
+│   Result:  60.0% vs null 48.6% ± 9.7% [31.9%, 68.0%]               │
+│   P-value: 0.17 (not significant)                                    │
+│   Status:  ✗ DOES NOT exceed baseline                                │
+│   Action:  Remove; high rates reflect constraint, not rescue signal  │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌─ 7. ABC ENRICHMENT ───────────────────────────────────────────────────┐
+│   Result:  100% vs null 96.4% ± 3.6% [88.0%, 100%]                 │
+│   P-value: 0.40 (not significant)                                    │
+│   Status:  ✗ DOES NOT exceed baseline                                │
+│   Action:  Remove; high rates reflect constraint, not rescue signal  │
+└───────────────────────────────────────────────────────────────────────┘
+
+┌─ 8. OT GOLD STANDARD ─────────────────────────────────────────────────┐
+│   Result:  Ensemble 19.3% vs distance 29.7% (-10.3pp gap)           │
+│   P-value: N/A                                                        │
+│   Status:  ✗ ENSEMBLE WORSE than distance                            │
+│   Action:  Remove entirely or present as limitation                  │
+└───────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║ MANUSCRIPT REVISION PRIORITIES                                        ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+HIGH PRIORITY (must revise):
+  → Drug enrichment: 49x → 5.3x (still significant P=6.6e-5)
+  → Remove Replogle footprint claims (P=0.98)
+  → Remove PCHiC/ABC enrichment claims (P>0.15)
+  → Remove or caveat OT gold standard (ensemble worse)
+
+MEDIUM PRIORITY (add context):
+  → Emphasize LOLO/LOGO gap as gene-independent result
+  → Highlight eGene enrichment (only arch feature that survives)
+  → Add constraint-matched null discussion
+
+LOW PRIORITY (keep as is):
+  → LOGO nonlinearity confirmed (9.3pp gap, P=0.013)
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║ NET ASSESSMENT                                                        ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+Core GWAS prioritization claims (LOLO/LOGO gap, nonlinearity) are ROBUST.
+
+Biological characterization claims (drug enrichment, architectural features, 
+Replogle footprints) are OVERSTATED and require substantial revision.
+
+The ensemble model provides value for gene prioritization but biological 
+interpretation must be tempered by constraint confounding.
+
+╔═══════════════════════════════════════════════════════════════════════╗
+║ FILES GENERATED                                                       ║
+╚═══════════════════════════════════════════════════════════════════════╝
+
+Results:
+  results/v51b_matched/v51b_drug_matched.json
+  results/v51b_matched/v51b_arch_null.json
+  results/v51b_matched/v51b_ot_gold.json
+  results/v51b_matched/v51b_REPORT.md
+  results/v51b_matched/v51b_summary.json
+  results/v51b_matched/QUICK_REFERENCE.txt
+
+Scripts:
+  scripts/v51b_03_drug_matched.py
+  scripts/v51b_05_arch_null.py
+  scripts/v51b_06_ot_gold.py
+  scripts/v51b_08_report.py
+
+────────────────────────────────────────────────────────────────────────
+Generated: 2026-04-23 | V51b matched-control analysis pipeline
+────────────────────────────────────────────────────────────────────────

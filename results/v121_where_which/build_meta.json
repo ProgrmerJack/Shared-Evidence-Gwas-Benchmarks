@@ -1,0 +1,50 @@
+{
+ "protein": {
+  "leads_in_protein_papers": 27323,
+  "protein_named": 22445,
+  "encoding_gene_is_a_candidate": 569,
+  "genes": 560,
+  "papers": {
+   "40789849": 466,
+   "36349687": 103
+  }
+ },
+ "rows_without_candidates": 0,
+ "label_not_a_candidate": {
+  "heldout": 7
+ },
+ "sets_without_features": 0,
+ "dropped_without_features": {},
+ "rows": {
+  "burcri": {
+   "loci": 1061,
+   "genes": 454,
+   "training_positive_genes": 0,
+   "coding": 0.2582469368520264
+  },
+  "burcri_all": {
+   "loci": 2711,
+   "genes": 743,
+   "training_positive_genes": 1650,
+   "coding": 0.33087421615639984
+  },
+  "heldout": {
+   "loci": 1127,
+   "genes": 53,
+   "training_positive_genes": 0,
+   "coding": 0.4
+  },
+  "metabolite": {
+   "loci": 180,
+   "genes": 121,
+   "training_positive_genes": 120,
+   "coding": 0.2722222222222222
+  },
+  "protein": {
+   "loci": 569,
+   "genes": 560,
+   "training_positive_genes": 132,
+   "coding": 0.23022847100175747
+  }
+ }
+}

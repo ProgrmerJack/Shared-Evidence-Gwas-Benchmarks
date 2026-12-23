@@ -1,0 +1,24 @@
+{
+ "pairs_old": 2783,
+ "pairs_new": 2463,
+ "synonymous_rows": 447,
+ "write": true,
+ "UKB": {
+  "any_call_old": 1444,
+  "any_call_new": 1345,
+  "single_call_old": 1242,
+  "single_call_new": 1205,
+  "loci_changed": 195,
+  "single_lost": 88,
+  "single_gained": 51
+ },
+ "FinnGen": {
+  "any_call_old": 62,
+  "any_call_new": 61,
+  "single_call_old": 57,
+  "single_call_new": 56,
+  "loci_changed": 1,
+  "single_lost": 1,
+  "single_gained": 0
+ }
+}

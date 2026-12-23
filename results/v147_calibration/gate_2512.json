@@ -1,0 +1,19 @@
+{
+ "release": "2512",
+ "features absent from the rebuild, set to 0": [],
+ "loci": 14515,
+ "rows": 246311,
+ "max |refit FULL - released booster|": 0.0,
+ "loci scored": 14515,
+ "top >= 0.5": 13376,
+ "QTL-dependent at >= 0.5": 2310,
+ "of these pQTL-driven": 2091,
+ "eQTL/sQTL-dependent at >= 0.5": 219,
+ "genes with eQTL/sQTL-dependent picks at >= 0.5": 182,
+ "by cohort, eQTL/sQTL-dependent at >= 0.5": {
+  "UKB_PPP_EUR": 147,
+  "MESA_ALL": 30,
+  "Sun_2018": 29,
+  "EPIC": 13
+ }
+}

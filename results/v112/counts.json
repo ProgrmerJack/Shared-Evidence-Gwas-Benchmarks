@@ -1,0 +1,209 @@
+{
+ "primary_sources": [
+  "burden",
+  "crispri"
+ ],
+ "excluded_genes": 3236,
+ "added_to_v107_exclusions": 9,
+ "rows_dropped_by_exclusion": 1650,
+ "sets": {
+  "PRIMARY": {
+   "rows": 1061,
+   "loci": 1061,
+   "called_genes": 454,
+   "traits": 253,
+   "clusters": 403,
+   "effective_clusters": 159.6,
+   "largest_cluster_rows": 36
+  },
+  "source:burden": {
+   "rows": 878,
+   "loci": 878,
+   "called_genes": 409,
+   "traits": 180,
+   "clusters": 366,
+   "effective_clusters": 156.5,
+   "largest_cluster_rows": 36
+  },
+  "source:crispri": {
+   "rows": 183,
+   "loci": 183,
+   "called_genes": 47,
+   "traits": 125,
+   "clusters": 47,
+   "effective_clusters": 17.4,
+   "largest_cluster_rows": 29
+  },
+  "secondary:burden + CRISPRi + mouse": {
+   "rows": 1265,
+   "loci": 1176,
+   "called_genes": 593,
+   "traits": 259,
+   "clusters": 459,
+   "effective_clusters": 179.9,
+   "largest_cluster_rows": 38
+  },
+  "source:mouse_mp": {
+   "rows": 192,
+   "loci": 192,
+   "called_genes": 168,
+   "traits": 29,
+   "clusters": 155,
+   "effective_clusters": 127.1,
+   "largest_cluster_rows": 5
+  },
+  "source:mouse_impc": {
+   "rows": 12,
+   "loci": 12,
+   "called_genes": 11,
+   "traits": 12,
+   "clusters": 10,
+   "effective_clusters": 9.0,
+   "largest_cluster_rows": 2
+  },
+  "subset:UKB+FinnGen leads": {
+   "rows": 476,
+   "loci": 476,
+   "called_genes": 285,
+   "traits": 144,
+   "clusters": 265,
+   "effective_clusters": 136.0,
+   "largest_cluster_rows": 21
+  },
+  "subset:other-cohort leads": {
+   "rows": 585,
+   "loci": 585,
+   "called_genes": 297,
+   "traits": 170,
+   "clusters": 274,
+   "effective_clusters": 119.6,
+   "largest_cluster_rows": 30
+  },
+  "subset:loci not in v102": {
+   "rows": 589,
+   "loci": 589,
+   "called_genes": 298,
+   "traits": 170,
+   "clusters": 275,
+   "effective_clusters": 120.2,
+   "largest_cluster_rows": 30
+  },
+  "sens:no credible-set variant shared with L2G gold-standard loci": {
+   "rows": 1012,
+   "loci": 1012,
+   "called_genes": 443,
+   "traits": 232,
+   "clusters": 394,
+   "effective_clusters": 163.7,
+   "largest_cluster_rows": 30
+  },
+  "sens:uniform burden P <= 6.7e-7": {
+   "rows": 1051,
+   "loci": 1051,
+   "called_genes": 450,
+   "traits": 247,
+   "clusters": 399,
+   "effective_clusters": 157.8,
+   "largest_cluster_rows": 36
+  },
+  "sens:Genebass burden only": {
+   "rows": 712,
+   "loci": 712,
+   "called_genes": 337,
+   "traits": 160,
+   "clusters": 307,
+   "effective_clusters": 127.3,
+   "largest_cluster_rows": 30
+  },
+  "sens:umbrella traits removed": {
+   "rows": 1059,
+   "loci": 1059,
+   "called_genes": 454,
+   "traits": 251,
+   "clusters": 403,
+   "effective_clusters": 161.3,
+   "largest_cluster_rows": 35
+  },
+  "sens:plus held-out CRISPR": {
+   "rows": 1317,
+   "loci": 1305,
+   "called_genes": 487,
+   "traits": 382,
+   "clusters": 427,
+   "effective_clusters": 78.6,
+   "largest_cluster_rows": 117
+  },
+  "posthoc:called gene in no L2G training row": {
+   "rows": 671,
+   "loci": 671,
+   "called_genes": 315,
+   "traits": 161,
+   "clusters": 283,
+   "effective_clusters": 138.8,
+   "largest_cluster_rows": 16
+  },
+  "posthoc:same, and no variant shared": {
+   "rows": 668,
+   "loci": 668,
+   "called_genes": 314,
+   "traits": 159,
+   "clusters": 282,
+   "effective_clusters": 138.7,
+   "largest_cluster_rows": 16
+  },
+  "posthoc:burden, called gene in no L2G training row": {
+   "rows": 536,
+   "loci": 536,
+   "called_genes": 278,
+   "traits": 106,
+   "clusters": 252,
+   "effective_clusters": 133.0,
+   "largest_cluster_rows": 14
+  },
+  "sens:CRISPRi at blood-cell traits only (with burden)": {
+   "rows": 951,
+   "loci": 951,
+   "called_genes": 430,
+   "traits": 188,
+   "clusters": 383,
+   "effective_clusters": 167.0,
+   "largest_cluster_rows": 36
+  },
+  "sens:CRISPRi alone, blood-cell traits": {
+   "rows": 73,
+   "loci": 73,
+   "called_genes": 23,
+   "traits": 31,
+   "clusters": 23,
+   "effective_clusters": 12.7,
+   "largest_cluster_rows": 12
+  },
+  "separate:mouse_mp_sys": {
+   "rows": 167,
+   "loci": 167,
+   "called_genes": 143,
+   "traits": 26,
+   "clusters": 129,
+   "effective_clusters": 104.5,
+   "largest_cluster_rows": 4
+  },
+  "separate:crispri_ho": {
+   "rows": 256,
+   "loci": 256,
+   "called_genes": 38,
+   "traits": 199,
+   "clusters": 38,
+   "effective_clusters": 4.5,
+   "largest_cluster_rows": 117
+  },
+  "separate:coding_ind": {
+   "rows": 893,
+   "loci": 893,
+   "called_genes": 455,
+   "traits": 258,
+   "clusters": 397,
+   "effective_clusters": 177.1,
+   "largest_cluster_rows": 23
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "PRIMARY new outcomes": {
+  "words": {
+   "undecided": 10
+  },
+  "D_lower": [
+   -0.58,
+   -0.43
+  ]
+ },
+ "burcri": {
+  "words": {
+   "undecided": 10
+  },
+  "D_lower": [
+   -2.34,
+   -2.05
+  ]
+ },
+ "POOLED new + burcri": {
+  "words": {
+   "L2G's confidence adds over geometry": 10
+  },
+  "D_lower": [
+   0.14,
+   0.3
+  ]
+ }
+}

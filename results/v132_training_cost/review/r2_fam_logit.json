@@ -1,0 +1,294 @@
+{
+ "cfg": {
+  "tau": "0.25",
+  "tau_train": "None",
+  "M": "240",
+  "CAP": "5",
+  "groups": "8",
+  "learner": "logit",
+  "hp": "{}",
+  "tests": "['burden', 'crispri', 'metabolite', 'mendelian']",
+  "arms": "['LITTLE', 'QTL', 'EQTL', 'SQTL', 'PQTL', 'PQTL_noQ']",
+  "qtypes": "['EQTL', 'SQTL', 'PQTL']",
+  "negratio": "None"
+ },
+ "seeds": 20,
+ "boots": 120,
+ "tied_pct": {
+  "LITTLE": 0.0,
+  "QTL": 0.04,
+  "EQTL": 0.38,
+  "SQTL": 0.93,
+  "PQTL": 0.47,
+  "PQTL_noQ": 0.0
+ },
+ "lost": {
+  "burden": 15,
+  "mendelian": 1
+ },
+ "PRIMARY": {
+  "genes": 747,
+  "windows": 396,
+  "acc": {
+   "LITTLE": 64.36,
+   "QTL": 57.58,
+   "EQTL": 52.79,
+   "SQTL": 47.62,
+   "PQTL": 44.64,
+   "PQTL_noQ": 63.6
+  },
+  "nearest_body": 62.85,
+  "cost": {
+   "est": 6.78,
+   "ci": [
+    4.1,
+    10.48
+   ],
+   "seed_sd": 1.06
+  },
+  "cost EQTL": {
+   "est": 11.57,
+   "ci": [
+    7.71,
+    16.51
+   ],
+   "seed_sd": 1.88
+  },
+  "cost SQTL": {
+   "est": 16.75,
+   "ci": [
+    10.83,
+    22.83
+   ],
+   "seed_sd": 1.98
+  },
+  "cost PQTL": {
+   "est": 19.72,
+   "ci": [
+    6.75,
+    32.45
+   ],
+   "seed_sd": 4.04
+  },
+  "cost PQTL_noQ": {
+   "est": 0.76,
+   "ci": [
+    -1.51,
+    2.71
+   ],
+   "seed_sd": 0.3
+  }
+ },
+ "burden": {
+  "genes": 354,
+  "windows": 256,
+  "acc": {
+   "LITTLE": 67.84,
+   "QTL": 60.17,
+   "EQTL": 56.18,
+   "SQTL": 50.68,
+   "PQTL": 48.17,
+   "PQTL_noQ": 67.53
+  },
+  "nearest_body": 65.14,
+  "cost": {
+   "est": 7.68,
+   "ci": [
+    3.67,
+    12.11
+   ],
+   "seed_sd": 2.05
+  },
+  "cost EQTL": {
+   "est": 11.66,
+   "ci": [
+    6.42,
+    18.57
+   ],
+   "seed_sd": 3.07
+  },
+  "cost SQTL": {
+   "est": 17.16,
+   "ci": [
+    7.73,
+    24.13
+   ],
+   "seed_sd": 3.21
+  },
+  "cost PQTL": {
+   "est": 19.68,
+   "ci": [
+    3.36,
+    36.13
+   ],
+   "seed_sd": 8.96
+  },
+  "cost PQTL_noQ": {
+   "est": 0.31,
+   "ci": [
+    -2.25,
+    2.23
+   ],
+   "seed_sd": 0.42
+  }
+ },
+ "crispri": {
+  "genes": 252,
+  "windows": 200,
+  "acc": {
+   "LITTLE": 52.29,
+   "QTL": 46.99,
+   "EQTL": 42.4,
+   "SQTL": 37.55,
+   "PQTL": 35.97,
+   "PQTL_noQ": 52.04
+  },
+  "nearest_body": 53.24,
+  "cost": {
+   "est": 5.3,
+   "ci": [
+    0.99,
+    11.05
+   ],
+   "seed_sd": 1.3
+  },
+  "cost EQTL": {
+   "est": 9.89,
+   "ci": [
+    6.04,
+    18.41
+   ],
+   "seed_sd": 2.32
+  },
+  "cost SQTL": {
+   "est": 14.74,
+   "ci": [
+    6.51,
+    24.7
+   ],
+   "seed_sd": 4.13
+  },
+  "cost PQTL": {
+   "est": 16.32,
+   "ci": [
+    2.91,
+    31.11
+   ],
+   "seed_sd": 4.39
+  },
+  "cost PQTL_noQ": {
+   "est": 0.24,
+   "ci": [
+    -3.56,
+    3.13
+   ],
+   "seed_sd": 0.52
+  }
+ },
+ "metabolite": {
+  "genes": 141,
+  "windows": 121,
+  "acc": {
+   "LITTLE": 77.2,
+   "QTL": 70.02,
+   "EQTL": 62.83,
+   "SQTL": 57.92,
+   "PQTL": 51.31,
+   "PQTL_noQ": 74.37
+  },
+  "nearest_body": 74.27,
+  "cost": {
+   "est": 7.19,
+   "ci": [
+    -1.04,
+    16.6
+   ],
+   "seed_sd": 2.05
+  },
+  "cost EQTL": {
+   "est": 14.37,
+   "ci": [
+    3.48,
+    24.57
+   ],
+   "seed_sd": 2.99
+  },
+  "cost SQTL": {
+   "est": 19.29,
+   "ci": [
+    9.59,
+    30.11
+   ],
+   "seed_sd": 3.28
+  },
+  "cost PQTL": {
+   "est": 25.9,
+   "ci": [
+    7.0,
+    39.98
+   ],
+   "seed_sd": 8.43
+  },
+  "cost PQTL_noQ": {
+   "est": 2.84,
+   "ci": [
+    -1.79,
+    6.73
+   ],
+   "seed_sd": 1.15
+  }
+ },
+ "mendelian": {
+  "genes": 222,
+  "windows": 192,
+  "acc": {
+   "LITTLE": 64.87,
+   "QTL": 58.68,
+   "EQTL": 53.05,
+   "SQTL": 47.81,
+   "PQTL": 40.23,
+   "PQTL_noQ": 64.07
+  },
+  "nearest_body": 61.64,
+  "cost": {
+   "est": 6.19,
+   "ci": [
+    0.39,
+    11.43
+   ],
+   "seed_sd": 1.93
+  },
+  "cost EQTL": {
+   "est": 11.81,
+   "ci": [
+    4.54,
+    19.25
+   ],
+   "seed_sd": 2.78
+  },
+  "cost SQTL": {
+   "est": 17.06,
+   "ci": [
+    5.58,
+    27.47
+   ],
+   "seed_sd": 5.33
+  },
+  "cost PQTL": {
+   "est": 24.63,
+   "ci": [
+    5.6,
+    41.42
+   ],
+   "seed_sd": 6.0
+  },
+  "cost PQTL_noQ": {
+   "est": 0.79,
+   "ci": [
+    -3.46,
+    3.86
+   ],
+   "seed_sd": 0.94
+  }
+ }
+}

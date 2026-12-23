@@ -1,0 +1,142 @@
+{
+ "A": {
+  "loci": 429,
+  "positives": 431,
+  "negatives": 6050,
+  "ap": {
+   "distance": 0.6276954513087272,
+   "pathogenicity": 0.5351922989454848,
+   "molecularQTL": 0.3760684093598564,
+   "interaction": 0.2957377184887497,
+   "full": 0.654042137863912
+  },
+  "published": {
+   "distance": 0.62,
+   "pathogenicity": 0.48,
+   "molecularQTL": 0.36,
+   "interaction": 0.26,
+   "full": 0.65
+  },
+  "max_diff": 0.05519229894548483,
+  "same_order": true,
+  "at_half": {
+   "distance": {
+    "TP": 233,
+    "FP": 97,
+    "positives": 431
+   },
+   "pathogenicity": {
+    "TP": 199,
+    "FP": 86,
+    "positives": 431
+   },
+   "molecularQTL": {
+    "TP": 74,
+    "FP": 57,
+    "positives": 431
+   },
+   "interaction": {
+    "TP": 35,
+    "FP": 31,
+    "positives": 431
+   },
+   "full": {
+    "TP": 244,
+    "FP": 94,
+    "positives": 431
+   },
+   "without_QTL": {
+    "TP": 245,
+    "FP": 92,
+    "positives": 431
+   }
+  },
+  "within_limit": {
+   "distance": true,
+   "pathogenicity": false,
+   "molecularQTL": true,
+   "interaction": true,
+   "full": true
+  },
+  "all_within_limit": false,
+  "run": true
+ },
+ "B": {
+  "associations": 279,
+  "same_gene": 277,
+  "counts": {
+   "nearest": [
+    207,
+    239
+   ],
+   "wes": [
+    20,
+    23
+   ],
+   "monogenic": [
+    56,
+    65
+   ],
+   "drug_mr": [
+    22,
+    28
+   ],
+   "pav": [
+    40,
+    47
+   ],
+   "pops": [
+    212,
+    239
+   ],
+   "eqtl": [
+    87,
+    97
+   ],
+   "mouse": [
+    113,
+    120
+   ]
+  },
+  "published": {
+   "nearest": [
+    208,
+    239
+   ],
+   "wes": [
+    20,
+    23
+   ],
+   "monogenic": [
+    56,
+    65
+   ],
+   "drug_mr": [
+    22,
+    28
+   ],
+   "pav": [
+    41,
+    47
+   ],
+   "pops": [
+    212,
+    239
+   ],
+   "eqtl": [
+    88,
+    97
+   ],
+   "mouse": [
+    113,
+    120
+   ]
+  },
+  "eqtl_equal": false,
+  "different": [
+   "rs10131894",
+   "rs7173743"
+  ],
+  "passed": true
+ }
+}

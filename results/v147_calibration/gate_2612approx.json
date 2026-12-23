@@ -1,0 +1,24 @@
+{
+ "release": "2612approx",
+ "features absent from the rebuild, set to 0": [
+  "e2gMean",
+  "e2gMeanNeighbourhood",
+  "transPQtlColocH4Maximum",
+  "transPQtlColocH4MaximumNeighbourhood"
+ ],
+ "loci": 14515,
+ "rows": 246311,
+ "max |refit FULL - released booster|": 0.0,
+ "loci scored": 14515,
+ "top >= 0.5": 12445,
+ "QTL-dependent at >= 0.5": 3982,
+ "of these pQTL-driven": 3777,
+ "eQTL/sQTL-dependent at >= 0.5": 205,
+ "genes with eQTL/sQTL-dependent picks at >= 0.5": 163,
+ "by cohort, eQTL/sQTL-dependent at >= 0.5": {
+  "UKB_PPP_EUR": 137,
+  "MESA_ALL": 25,
+  "Sun_2018": 24,
+  "EPIC": 19
+ }
+}

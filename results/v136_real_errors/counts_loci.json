@@ -1,0 +1,63 @@
+{
+ "pqtl_sets": 33731,
+ "not_trans": 16053,
+ "gene_protein_coding": 16041,
+ "cis_1Mb_autosomes": 13682,
+ "encoding_gene_is_candidate": 11666,
+ "variant_rows": 134625,
+ "variants_without_annotation": 0,
+ "Sun_2018, gene new": {
+  "sets": 911,
+  "genes": 488,
+  "nearest_is_true_pct": 71.6,
+  "altering_variant_in_true_gene_pct": 20.9,
+  "in_another_candidate_pct": 3.6,
+  "paralogue_among_candidates_pct": 33.9
+ },
+ "Sun_2018, gene seen": {
+  "sets": 632,
+  "genes": 239,
+  "nearest_is_true_pct": 71.8,
+  "altering_variant_in_true_gene_pct": 17.1,
+  "in_another_candidate_pct": 2.2,
+  "paralogue_among_candidates_pct": 37.3
+ },
+ "UKB_PPP_EUR, gene new": {
+  "sets": 7457,
+  "genes": 1457,
+  "nearest_is_true_pct": 55.8,
+  "altering_variant_in_true_gene_pct": 14.7,
+  "in_another_candidate_pct": 2.5,
+  "paralogue_among_candidates_pct": 30.4
+ },
+ "UKB_PPP_EUR, gene seen": {
+  "sets": 2666,
+  "genes": 356,
+  "nearest_is_true_pct": 53.2,
+  "altering_variant_in_true_gene_pct": 11.9,
+  "in_another_candidate_pct": 1.6,
+  "paralogue_among_candidates_pct": 39.8
+ },
+ "ONE LOCUS PER GENE, gene new": {
+  "loci": 1694,
+  "from_ukb_ppp": 1457,
+  "blocks": 557,
+  "nearest_is_true_pct": 71.8,
+  "altering_variant_in_true_gene_pct": 24.7,
+  "in_another_candidate_pct": 2.5,
+  "paralogue_among_candidates_pct": 25.4
+ },
+ "ONE LOCUS PER GENE, gene seen": {
+  "loci": 427,
+  "from_ukb_ppp": 356,
+  "blocks": 249,
+  "nearest_is_true_pct": 76.8,
+  "altering_variant_in_true_gene_pct": 19.9,
+  "in_another_candidate_pct": 1.4,
+  "paralogue_among_candidates_pct": 34.4
+ },
+ "confidence": {
+  "SuSiE fine-mapped credible set with out-of-sample LD": 10123,
+  "SuSiE fine-mapped credible set with in-sample LD": 1543
+ }
+}

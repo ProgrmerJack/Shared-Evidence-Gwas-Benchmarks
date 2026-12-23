@@ -1,0 +1,152 @@
+{
+ "counts (own, stored)": {
+  "cut points": [
+   [
+    96.0,
+    200.0
+   ],
+   [
+    96.0,
+    200.0
+   ]
+  ],
+  "single calls per bin": [
+   [
+    6652,
+    7991,
+    9148
+   ],
+   [
+    6652,
+    7991,
+    9148
+   ]
+  ]
+ },
+ "rows": {
+  "error small": {
+   "estimate (own, stored)": [
+    49.66758939065419,
+    49.66758939065419
+   ],
+   "interval (own)": [
+    45.92024169322645,
+    53.4738225020719
+   ],
+   "match": true
+  },
+  "error middle": {
+   "estimate (own, stored)": [
+    42.407487367667926,
+    42.40748736766792
+   ],
+   "interval (own)": [
+    39.46696920695582,
+    45.25736159091871
+   ],
+   "match": true
+  },
+  "error large": {
+   "estimate (own, stored)": [
+    41.855177928805624,
+    41.855177928805624
+   ],
+   "interval (own)": [
+    38.66729889102148,
+    44.92543470334811
+   ],
+   "match": true
+  },
+  "large - small": {
+   "estimate (own, stored)": [
+    -7.812411461848569,
+    -7.812411461848569
+   ],
+   "interval (own)": [
+    -10.719787282765695,
+    -5.115901475831746
+   ],
+   "word (own, stored)": [
+    "larger maps err less",
+    "larger maps err less"
+   ],
+   "match": true
+  },
+  "middle - small": {
+   "estimate (own, stored)": [
+    -7.260102022986267,
+    -7.260102022986274
+   ],
+   "interval (own)": [
+    -10.114415696063295,
+    -4.42753688374254
+   ],
+   "word (own, stored)": [
+    "larger maps err less",
+    "larger maps err less"
+   ],
+   "match": true
+  },
+  "restricted large - small": {
+   "estimate (own, stored)": [
+    -1.3446759204736551,
+    -1.344675920473648
+   ],
+   "interval (own)": [
+    -3.5706793591452732,
+    0.901233035665254
+   ],
+   "word (own, stored)": [
+    "no detectable change",
+    "no detectable change"
+   ],
+   "match": true
+  },
+  "repeat large - small": {
+   "estimate (own, stored)": [
+    0.13100883790539797,
+    0.13100883790536955
+   ],
+   "interval (own)": [
+    -10.310182261521193,
+    10.45695840745618
+   ],
+   "word (own, stored)": [
+    "undecided",
+    "undecided"
+   ],
+   "match": true
+  },
+  "single-cell - bulk": {
+   "estimate (own, stored)": [
+    2.435510092174468,
+    2.435510092174461
+   ],
+   "interval (own)": [
+    -0.7639007559451361,
+    5.721098663509947
+   ],
+   "word (own, stored)": [
+    "no detectable change",
+    "no detectable change"
+   ],
+   "match": true
+  },
+  "OneK1K - bulk": {
+   "estimate (own, stored)": [
+    1.2799284529186323,
+    1.2799284529186181
+   ],
+   "interval (own)": [
+    -2.568682583148983,
+    5.355186200694342
+   ],
+   "word (own, stored)": [
+    "no detectable change",
+    "no detectable change"
+   ],
+   "match": true
+  }
+ },
+ "verified": true
+}

@@ -1,0 +1,48 @@
+{
+  "benchmark": "FLAMES paper all_FLAMES.csv (native pipeline)",
+  "model": "XGBClassifier max_depth=4 n_est=100 lr=0.1 (FLAMES grid centre), identical across schemes",
+  "metric": "top-1 precision (top XGB-score gene == TP)",
+  "results": {
+    "distance_baseline": {
+      "top1_precision": 0.2557,
+      "correct": 302,
+      "n_loci": 1181,
+      "wilson95": [
+        0.2317,
+        0.2814
+      ]
+    },
+    "LOLO_5fold_by_locus": {
+      "top1_precision": 0.282,
+      "correct": 333,
+      "n_loci": 1181,
+      "wilson95": [
+        0.257,
+        0.3083
+      ]
+    },
+    "LOCO_native_FLAMES": {
+      "top1_precision": 0.2633,
+      "correct": 311,
+      "n_loci": 1181,
+      "wilson95": [
+        0.239,
+        0.2892
+      ]
+    },
+    "LOGO_gene_blocked_5fold": {
+      "top1_precision": 0.2676,
+      "correct": 316,
+      "n_loci": 1181,
+      "wilson95": [
+        0.2431,
+        0.2935
+      ]
+    }
+  },
+  "deltas_pp": {
+    "LOLO_minus_LOGO_pp": 1.44,
+    "LOLO_minus_LOCO_pp": 1.87,
+    "LOCO_minus_LOGO_pp": -0.43
+  }
+}

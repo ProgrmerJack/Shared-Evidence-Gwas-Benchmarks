@@ -1,0 +1,69 @@
+{
+ "UKB": {
+  "loci_ge2_sources_with_all_picks": 1979,
+  "per_source_on_ge2": {
+   "pqtl_coloc": 1429,
+   "coding_ind": 636,
+   "coding_own": 1590,
+   "burden": 429,
+   "crispri": 9,
+   "clingen": 28,
+   "chembl": 39
+  },
+  "pqtl_and_any_independent": 310
+ },
+ "FinnGen": {
+  "loci_ge2_sources_with_all_picks": 201,
+  "per_source_on_ge2": {
+   "pqtl_coloc": 147,
+   "coding_ind": 34,
+   "coding_own": 141,
+   "burden": 17,
+   "crispri": 3,
+   "clingen": 38,
+   "chembl": 52
+  },
+  "pqtl_and_any_independent": 20
+ },
+ "P1a_M1_UKB_rows_by_stratum": {
+  "coding_in_cs": 3388,
+  "intragenic_noncoding": 1720,
+  "intergenic": 1038
+ },
+ "P1b": {
+  "training_K562": {
+   "pairs": 10356,
+   "positives": 471,
+   "positive_genes": 320,
+   "positive_genes_in_OT_gold_standard_or_ClinGen": 65,
+   "positive_genes_in_L2G_exclusion_set": 76,
+   "UKB": {
+    "loci_with_tested_element": 1360,
+    "loci_with_positive_candidate": 194,
+    "loci_with_single_positive_candidate": 154
+   },
+   "FinnGen": {
+    "loci_with_tested_element": 389,
+    "loci_with_positive_candidate": 33,
+    "loci_with_single_positive_candidate": 30
+   }
+  },
+  "heldout_5_cell_types": {
+   "pairs": 4378,
+   "positives": 190,
+   "positive_genes": 117,
+   "positive_genes_in_OT_gold_standard_or_ClinGen": 31,
+   "positive_genes_in_L2G_exclusion_set": 33,
+   "UKB": {
+    "loci_with_tested_element": 1326,
+    "loci_with_positive_candidate": 433,
+    "loci_with_single_positive_candidate": 245
+   },
+   "FinnGen": {
+    "loci_with_tested_element": 257,
+    "loci_with_positive_candidate": 71,
+    "loci_with_single_positive_candidate": 48
+   }
+  }
+ }
+}

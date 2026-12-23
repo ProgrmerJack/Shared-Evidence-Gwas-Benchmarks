@@ -1,0 +1,62 @@
+{
+ "choice": {
+  "A1": {
+   "setting": "position 0.3, variant 0.3, QTL 0.4",
+   "acc on C": 62.27
+  },
+  "A2": {
+   "setting": "position 0.3, variant 0.3, QTL 0.4",
+   "acc on C": 62.27
+  },
+  "B": {
+   "setting": "position 0.0, variant 0.1, QTL 0.9",
+   "acc on C": 56.16
+  },
+  "C": {
+   "setting": "position 0.5, variant 0.2, QTL 0.3",
+   "acc on C": 62.76
+  }
+ },
+ "C accuracy over all 66 settings: min, 10th pct, median, max": [
+  55.25,
+  58.14,
+  60.79,
+  62.76
+ ],
+ "settings within 1 point of the A1 choice on C": 28,
+ "no calibration: refit with all non-pQTL features (BASE), accuracy on C": 62.17,
+ "equal-ish blend 0.3/0.3/0.4 (= A1 choice) on C": 62.27,
+ "position-only model (1,0,0) on C": 60.25,
+ "nearest gene on C": 60.31,
+ "rank of the B choice among 66 on C (1 = worst)": 4,
+ "C accuracy, settings with QTL weight >= 0.8": [
+  55.25,
+  56.16,
+  57.03,
+  55.45,
+  58.04,
+  56.05
+ ],
+ "A1 without C genes": {
+  "setting": "position 0.3, variant 0.3, QTL 0.4",
+  "acc on C": 62.27,
+  "minus B choice": 6.11
+ },
+ "A1 without loci within 1 Mb of C": {
+  "setting": "position 0.3, variant 0.3, QTL 0.4",
+  "acc on C": 62.27,
+  "minus B choice": 6.11
+ },
+ "A1 choice across 2000 block draws (top 5)": {
+  "position 0.3, variant 0.3, QTL 0.4": 848,
+  "position 0.3, variant 0.2, QTL 0.5": 305,
+  "position 0.2, variant 0.3, QTL 0.5": 225,
+  "position 0.3, variant 0.4, QTL 0.3": 206,
+  "position 0.4, variant 0.4, QTL 0.2": 185
+ },
+ "C accuracy of A1 bootstrap choices: 2.5, 50, 97.5 pct": [
+  61.17,
+  62.27,
+  62.58
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "pairs_in_clinic": 13022,
+ "sets": {
+  "PRIMARY: unmatched loci": {
+   "loci": 173349,
+   "loci_L2G_body_share_no_gene": 28558,
+   "supported_in_clinic": {
+    "L2G": 513,
+    "body": 492,
+    "TSS": 495
+   },
+   "both": 465,
+   "L2G_only": 48,
+   "body_only": 27,
+   "genes_with_discordant_support": 52,
+   "forecast_half_width": 0.061030153013087556
+  },
+  "secondary: all placed loci": {
+   "loci": 238595,
+   "loci_L2G_body_share_no_gene": 37666,
+   "supported_in_clinic": {
+    "L2G": 581,
+    "body": 560,
+    "TSS": 561
+   },
+   "both": 531,
+   "L2G_only": 50,
+   "body_only": 29,
+   "genes_with_discordant_support": 56,
+   "forecast_half_width": 0.055279126323110744
+  },
+  "sens: unmatched, L2G share >= 0.5 applied to the loci (all raters)": {
+   "loci": 117509,
+   "loci_L2G_body_share_no_gene": 7293,
+   "supported_in_clinic": {
+    "L2G": 419,
+    "body": 414,
+    "TSS": 407
+   },
+   "both": 403,
+   "L2G_only": 16,
+   "body_only": 11,
+   "genes_with_discordant_support": 23,
+   "forecast_half_width": 0.040657848840641525
+  },
+  "sens: unmatched, L2G share < 0.5 (all raters)": {
+   "loci": 55840,
+   "loci_L2G_body_share_no_gene": 21265,
+   "supported_in_clinic": {
+    "L2G": 206,
+    "body": 190,
+    "TSS": 186
+   },
+   "both": 154,
+   "L2G_only": 52,
+   "body_only": 36,
+   "genes_with_discordant_support": 58,
+   "forecast_half_width": 0.16538806756908958
+  },
+  "sens: unmatched, as used by Minikel (L2G silent below share 0.5; body at every locus; NOT the same loci)": {
+   "loci": 173349,
+   "loci_L2G_body_share_no_gene": 63133,
+   "supported_in_clinic": {
+    "L2G": 419,
+    "body": 492,
+    "TSS": 495
+   },
+   "both": 404,
+   "L2G_only": 15,
+   "body_only": 88,
+   "genes_with_discordant_support": 70,
+   "forecast_half_width": 0.07896363425384273
+  },
+  "sens: unmatched, cS2G also has a pick": {
+   "loci": 90479,
+   "loci_L2G_body_share_no_gene": 14832,
+   "supported_in_clinic": {
+    "L2G": 358,
+    "body": 350,
+    "TSS": 345,
+    "cS2G": 345
+   },
+   "both": 325,
+   "L2G_only": 33,
+   "body_only": 25,
+   "genes_with_discordant_support": 38,
+   "forecast_half_width": 0.0747198159936213
+  },
+  "sens: unmatched, no tied picks": {
+   "loci": 164610,
+   "loci_L2G_body_share_no_gene": 27261,
+   "supported_in_clinic": {
+    "L2G": 497,
+    "body": 476,
+    "TSS": 486
+   },
+   "both": 448,
+   "L2G_only": 49,
+   "body_only": 28,
+   "genes_with_discordant_support": 51,
+   "forecast_half_width": 0.06369968437901002
+  },
+  "sens: unmatched, placed without the L2G fingerprint": {
+   "loci": 148785,
+   "loci_L2G_body_share_no_gene": 25058,
+   "supported_in_clinic": {
+    "L2G": 483,
+    "body": 462,
+    "TSS": 465
+   },
+   "both": 439,
+   "L2G_only": 44,
+   "body_only": 23,
+   "genes_with_discordant_support": 47,
+   "forecast_half_width": 0.06008103090143303
+  },
+  "reference: 25.12-matched loci (where the lead arose), 22.09 L2G": {
+   "loci": 65246,
+   "loci_L2G_body_share_no_gene": 9108,
+   "supported_in_clinic": {
+    "L2G": 329,
+    "body": 309,
+    "TSS": 314
+   },
+   "both": 296,
+   "L2G_only": 33,
+   "body_only": 13,
+   "genes_with_discordant_support": 33,
+   "forecast_half_width": 0.06985309226454217
+  },
+  "sens: unmatched, pairs with no support in the lead's analysis": {
+   "pairs_in_clinic": 12679,
+   "supported_in_clinic": {
+    "L2G": 248,
+    "body": 239,
+    "TSS": 245
+   },
+   "both": 217,
+   "L2G_only": 31,
+   "body_only": 22,
+   "forecast_half_width": 0.10586003322747303
+  },
+  "sens: unmatched, target genes outside the L2G 22.09 gold standard": {
+   "pairs_in_clinic": 10883,
+   "supported_in_clinic": {
+    "L2G": 275,
+    "body": 266,
+    "TSS": 275
+   },
+   "both": 248,
+   "L2G_only": 27,
+   "body_only": 18,
+   "forecast_half_width": 0.08651908509669845
+  }
+ },
+ "overlap_with_lead": {
+  "primary_supported_pairs": 540,
+  "of_which_supported_in_the_lead_analysis": 270,
+  "discordant_pairs": 75,
+  "of_which_supported_in_the_lead_analysis_": 22
+ }
+}

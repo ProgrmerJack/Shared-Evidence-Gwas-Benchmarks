@@ -1,0 +1,151 @@
+{
+ "labels_equal": true,
+ "labels": 636,
+ "A": {
+  "distance": {
+   "R": Infinity,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "first": [
+    0.718286732452469,
+    [
+     0.5582252444814905,
+     0.902544732778661
+    ]
+   ]
+  },
+  "molecularQTL": {
+   "R": Infinity,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "first": [
+    0.7809503889271042,
+    [
+     0.5856577454577385,
+     1.0343496765164182
+    ]
+   ]
+  },
+  "full": {
+   "R": Infinity,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "first": [
+    0.690453198953585,
+    [
+     0.5479913798982553,
+     0.8586988862381315
+    ]
+   ]
+  },
+  "relative": {
+   "R": NaN,
+   "ci": [
+    NaN,
+    NaN
+   ],
+   "first": [
+    1.0872404481991207,
+    [
+     0.8811498171506693,
+     1.3636518618195186
+    ]
+   ]
+  }
+ },
+ "A_ok": false,
+ "B": {
+  "nearest": {
+   "as_published": [
+    207,
+    239
+   ],
+   "own_vote_removed": [
+    124,
+    177
+   ]
+  },
+  "wes": {
+   "as_published": [
+    20,
+    23
+   ],
+   "own_vote_removed": [
+    13,
+    23
+   ]
+  },
+  "monogenic": {
+   "as_published": [
+    56,
+    65
+   ],
+   "own_vote_removed": [
+    44,
+    63
+   ]
+  },
+  "drug_mr": {
+   "as_published": [
+    22,
+    28
+   ],
+   "own_vote_removed": [
+    13,
+    26
+   ]
+  },
+  "pav": {
+   "as_published": [
+    40,
+    47
+   ],
+   "own_vote_removed": [
+    33,
+    44
+   ]
+  },
+  "pops": {
+   "as_published": [
+    212,
+    239
+   ],
+   "own_vote_removed": [
+    131,
+    172
+   ]
+  },
+  "eqtl": {
+   "as_published": [
+    87,
+    97
+   ],
+   "own_vote_removed": [
+    65,
+    80
+   ]
+  },
+  "mouse": {
+   "as_published": [
+    113,
+    120
+   ],
+   "own_vote_removed": [
+    87,
+    106
+   ]
+  },
+  "eqtl_share_ci_independent_rows": [
+   0.7236643944197845,
+   0.8928571428571429
+  ]
+ },
+ "B_ok": true,
+ "all_match": false
+}

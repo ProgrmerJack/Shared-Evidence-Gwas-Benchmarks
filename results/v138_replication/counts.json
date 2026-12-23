@@ -1,0 +1,101 @@
+{
+ "ARIC_AA": {
+  "signals": 1665,
+  "genes": 852,
+  "nearest_is_true_pct": 72.4,
+  "GTEx any call": 555,
+  "single": 329,
+  "wrong": 84,
+  "wrong, genes": 75,
+  "wrong, blocks": 57,
+  "wrong, genes not in UKB-PPP": 39
+ },
+ "ARIC_EA": {
+  "signals": 3244,
+  "genes": 1139,
+  "nearest_is_true_pct": 65.4,
+  "GTEx any call": 1221,
+  "single": 772,
+  "wrong": 261,
+  "wrong, genes": 184,
+  "wrong, blocks": 112,
+  "wrong, genes not in UKB-PPP": 84
+ },
+ "EPIC": {
+  "signals": 1496,
+  "genes": 886,
+  "nearest_is_true_pct": 73.1,
+  "GTEx any call": 741,
+  "single": 436,
+  "wrong": 94,
+  "wrong, genes": 91,
+  "wrong, blocks": 72,
+  "wrong, genes not in UKB-PPP": 6
+ },
+ "MESA_AFR": {
+  "signals": 1132,
+  "genes": 734,
+  "nearest_is_true_pct": 73.6,
+  "GTEx any call": 442,
+  "single": 265,
+  "wrong": 54,
+  "wrong, genes": 51,
+  "wrong, blocks": 43,
+  "wrong, genes not in UKB-PPP": 5
+ },
+ "MESA_ALL": {
+  "signals": 2994,
+  "genes": 1211,
+  "nearest_is_true_pct": 67.3,
+  "GTEx any call": 1170,
+  "single": 718,
+  "wrong": 221,
+  "wrong, genes": 198,
+  "wrong, blocks": 128,
+  "wrong, genes not in UKB-PPP": 16
+ },
+ "MESA_CHN": {
+  "signals": 621,
+  "genes": 524,
+  "nearest_is_true_pct": 71.0,
+  "GTEx any call": 321,
+  "single": 169,
+  "wrong": 31,
+  "wrong, genes": 31,
+  "wrong, blocks": 28,
+  "wrong, genes not in UKB-PPP": 4
+ },
+ "MESA_EUR": {
+  "signals": 1549,
+  "genes": 946,
+  "nearest_is_true_pct": 70.6,
+  "GTEx any call": 831,
+  "single": 488,
+  "wrong": 107,
+  "wrong, genes": 101,
+  "wrong, blocks": 81,
+  "wrong, genes not in UKB-PPP": 6
+ },
+ "MESA_HIS": {
+  "signals": 904,
+  "genes": 663,
+  "nearest_is_true_pct": 74.0,
+  "GTEx any call": 474,
+  "single": 276,
+  "wrong": 54,
+  "wrong, genes": 52,
+  "wrong, blocks": 44,
+  "wrong, genes not in UKB-PPP": 3
+ },
+ "UKB_INSAMPLE": {
+  "signals": 10159,
+  "genes": 1896,
+  "nearest_is_true_pct": 64.2,
+  "GTEx any call": 2968,
+  "single": 1902,
+  "wrong": 729,
+  "wrong, genes": 545,
+  "wrong, blocks": 245,
+  "wrong, genes not in UKB-PPP": 31
+ }
+}

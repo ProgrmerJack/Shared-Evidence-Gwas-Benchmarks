@@ -1,0 +1,14 @@
+{
+ "written": "2026-12-19, after v154_01_counts.py and before v154_02_analysis.py was written or run; not blind (expected effects use stored v136 results seen before: share of wrong calls 37.9%, method gaps at wrong calls, accuracies by the encoding gene at loci with a call)",
+ "decidability": "Ratio |expected difference of differences| / random-sign half-width (magnitude 1): first set cS2G vs nearest 0.81, L2G vs nearest 0 to 2.40, FLAMES vs nearest 0.71, cS2G vs L2G 0 to 1.63, FLAMES vs L2G 0 to 1.43, FLAMES vs cS2G 0.01; replication cS2G vs nearest 0.87, L2G vs nearest 0 to 2.00, cS2G vs L2G 0 to 1.27. All below 3, most below 2. A flip is possible by the stored numbers only for cS2G vs L2G (stored truth difference -2.4; expected DiD -2.3 to +3.2).",
+ "decision": "Run despite ratios below 2 (owner's standing instruction: report the risk, do not block). Reason: either outcome settles one sentence: a flip would add 'a benchmark built from the calls picks the wrong winner'; 'same winner' or 'undecided' everywhere supports the limit 'the inflation did not reverse method rankings at these signals'. Named sentence: Results, 'Benchmarks built from the calls overstate what the evidence adds', after the sentence on L2G (ktLEOver).",
+ "forecast words": {"cS2G vs nearest": "undecided", "L2G vs nearest": "same winner", "FLAMES vs nearest": "same winner (nearest ahead)", "cS2G vs L2G": "undecided or ranking changes sign, undecided", "FLAMES vs L2G": "same winner (L2G ahead)", "FLAMES vs cS2G": "same winner (cS2G ahead)"},
+ "words and exact text": {
+  "winner flips": "A benchmark built from the GTEx calls ranked M1 above M2, whereas the encoding gene ranked M2 above M1 (call-built difference a [..], true difference b [..]).",
+  "ranking changes sign, undecided": "The call-built benchmark and the encoding gene ordered M1 and M2 differently, but neither ordering was separable from zero in both judges.",
+  "same winner": "Both judges ranked the same method first; the call-built benchmark changed the margin by DiD [..] points.",
+  "undecided": "The judges did not separate M1 and M2 well enough to name a winner.",
+  "difference of differences interval above 0 (or below 0)": "The call-built benchmark widened (or narrowed) M1's lead over M2 by DiD [..] points."
+ },
+ "FLAMES": "FLAMES picks are those of v136 WITHOUT MAGMA (not the published method); no FLAMES picks exist for the replication set, so FLAMES pairs are first set only."
+}

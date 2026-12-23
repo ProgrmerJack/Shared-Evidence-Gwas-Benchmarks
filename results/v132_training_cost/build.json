@@ -1,0 +1,89 @@
+{
+ "dropped_conflicting": 2,
+ "called_gene_not_candidate": {},
+ "gate_published_score_max_diff": 0.0004999999999999449,
+ "rows": {
+  "BURDEN": {
+   "rows": 2023,
+   "genes": 355,
+   "nearest": 0.645,
+   "coding": 0.346
+  },
+  "CRISPRI": {
+   "rows": 1200,
+   "genes": 252,
+   "nearest": 0.521,
+   "coding": 0.142
+  },
+  "EQTL": {
+   "rows": 11781,
+   "genes": 4060,
+   "nearest": 0.697,
+   "coding": 0.113
+  },
+  "GTEX": {
+   "rows": 10541,
+   "genes": 3676,
+   "nearest": 0.684,
+   "coding": 0.134
+  },
+  "MENDEL": {
+   "rows": 312,
+   "genes": 223,
+   "nearest": 0.635,
+   "coding": 0.279
+  },
+  "METAB": {
+   "rows": 190,
+   "genes": 141,
+   "nearest": 0.737,
+   "coding": 0.274
+  },
+  "PQTL": {
+   "rows": 2143,
+   "genes": 715,
+   "nearest": 0.581,
+   "coding": 0.323
+  },
+  "SQTL": {
+   "rows": 10214,
+   "genes": 3585,
+   "nearest": 0.661,
+   "coding": 0.157
+  },
+  "XE": {
+   "rows": 10195,
+   "genes": 4073,
+   "nearest": 0.694,
+   "coding": 0.109
+  },
+  "XG": {
+   "rows": 8660,
+   "genes": 3552,
+   "nearest": 0.687,
+   "coding": 0.136
+  },
+  "XP": {
+   "rows": 1648,
+   "genes": 636,
+   "nearest": 0.599,
+   "coding": 0.349
+  },
+  "XS": {
+   "rows": 8409,
+   "genes": 3444,
+   "nearest": 0.662,
+   "coding": 0.153
+  }
+ },
+ "gate_stored_pick": {
+  "v102": {
+   "compared": 22707,
+   "identical": 22707
+  },
+  "v112_labelled": {
+   "compared": 3112,
+   "identical": 3112
+  }
+ }
+}

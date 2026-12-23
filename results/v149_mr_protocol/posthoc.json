@@ -1,0 +1,45 @@
+{
+ "note": "POST HOC (Note 57b); not registered",
+ "all nominations (equals v149_03 P1)": {
+  "pairs": 399,
+  "W": {
+   "est": 54.399766899766895,
+   "ci95": [
+    48.85964078447069,
+    59.713254231052254
+   ]
+  }
+ },
+ "encoding gene has an eQTLGen instrument at the assay": {
+  "pairs": 340,
+  "assays": 267,
+  "encoding_genes": 247,
+  "W": {
+   "est": 47.19973009446693,
+   "ci95": [
+    41.20748797639736,
+    52.97619047619048
+   ]
+  }
+ },
+ "encoding gene has no eQTLGen instrument at the assay": {
+  "pairs": 59,
+  "assays": 44,
+  "encoding_genes": 39,
+  "W": {
+   "est": 100.0,
+   "ci95": [
+    100.0,
+    100.0
+   ]
+  }
+ },
+ "assays tested by SMR": 1649,
+ "assays whose encoding gene has an eQTLGen instrument": 1139,
+ "symbol check (GTEx .epi map)": {
+  "ids in map": 29855,
+  "wrong pairs": 238,
+  "wrong pairs with both ids in map": 225,
+  "wrong pairs whose symbols are equal": 0
+ }
+}

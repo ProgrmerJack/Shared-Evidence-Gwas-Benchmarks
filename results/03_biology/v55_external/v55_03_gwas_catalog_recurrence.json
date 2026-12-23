@@ -1,0 +1,28 @@
+{
+  "p_threshold": 5e-08,
+  "date_cutoff": "2020-01-01",
+  "excluded_source": "FinnGen (case-insensitive substring in STUDY column)",
+  "total_catalog_rows_filtered": 649334,
+  "rescued_n": 25,
+  "pool_n": 9364,
+  "rescued_median_unique_traits": 51.0,
+  "rescued_mean_unique_traits": 94.12,
+  "rescued_median_unique_studies": 23.0,
+  "rescued_mean_unique_studies": 31.12,
+  "pool_median_unique_traits": 7.0,
+  "pool_mean_unique_traits": 20.99423323366083,
+  "mannwhitney_unique_traits": {
+    "U": 193967.5,
+    "P_two_sided": 1.259264089663515e-08
+  },
+  "bootstrap_loeuf_matched_5000": {
+    "boot_median_P_rescued_greater_or_equal": 0.0,
+    "boot_mean_P_rescued_greater_or_equal": 0.0044,
+    "boot_median_p50": 7.0,
+    "boot_mean_p50": 17.84
+  },
+  "rescued_with_any_hit_rate": 1.0,
+  "pool_with_any_hit_rate": 0.8935284066638188,
+  "rescued_with_ge3_traits_rate": 0.96,
+  "pool_with_ge3_traits_rate": 0.7335540367364374
+}

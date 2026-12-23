@@ -1,0 +1,550 @@
+{
+ "result": "VERIFIED",
+ "differences": [],
+ "checks": 204,
+ "detail": {
+  "loci and labels equal": true,
+  "calls equal: eqtl (422 loci)": true,
+  "calls equal: sqtl (510 loci)": true,
+  "calls equal: pqtl (228 loci)": true,
+  "calls equal: any (518 loci)": true,
+  "nearest genes equal": true,
+  "blocks equal": true,
+  "top-1 accuracy | training rows of new studies left out | loci": true,
+  "top-1 accuracy | training rows of new studies left out | genes": true,
+  "top-1 accuracy | training rows of new studies left out | A": true,
+  "top-1 accuracy | training rows of new studies left out | B": true,
+  "top-1 accuracy | training rows of new studies left out | O": true,
+  "top-1 accuracy | training rows of new studies left out | interval ends": true,
+  "top-1 accuracy | training rows of new studies left out | word": true,
+  "top-1 accuracy | swap reference | loci": true,
+  "top-1 accuracy | swap reference | genes": true,
+  "top-1 accuracy | swap reference | A": true,
+  "top-1 accuracy | swap reference | B": true,
+  "top-1 accuracy | swap reference | O": true,
+  "top-1 accuracy | swap reference | interval ends": true,
+  "top-1 accuracy | all QTL | all | loci": true,
+  "top-1 accuracy | all QTL | all | genes": true,
+  "top-1 accuracy | all QTL | all | A": true,
+  "top-1 accuracy | all QTL | all | B": true,
+  "top-1 accuracy | all QTL | all | O": true,
+  "top-1 accuracy | all QTL | all | interval ends": true,
+  "top-1 accuracy | all QTL | all | word": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | loci": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | genes": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | A": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | B": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | O": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | interval ends": true,
+  "top-1 accuracy | all QTL | labelled gene did not carry F63 | word": true,
+  "top-1 accuracy | all QTL | without a pQTL call | loci": true,
+  "top-1 accuracy | all QTL | without a pQTL call | genes": true,
+  "top-1 accuracy | all QTL | without a pQTL call | A": true,
+  "top-1 accuracy | all QTL | without a pQTL call | B": true,
+  "top-1 accuracy | all QTL | without a pQTL call | O": true,
+  "top-1 accuracy | all QTL | without a pQTL call | interval ends": true,
+  "top-1 accuracy | all QTL | without a pQTL call | word": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | loci": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | genes": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | A": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | B": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | O": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | interval ends": true,
+  "top-1 accuracy | all QTL | studies without UK Biobank | word": true,
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most | loci": true,
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most | genes": true,
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most | A": true,
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most | B": true,
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most | O": true,
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most | interval ends": true,
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most | loci": true,
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most | genes": true,
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most | A": true,
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most | B": true,
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most | O": true,
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most | interval ends": true,
+  "top-1 accuracy | eQTL | all | loci": true,
+  "top-1 accuracy | eQTL | all | genes": true,
+  "top-1 accuracy | eQTL | all | A": true,
+  "top-1 accuracy | eQTL | all | B": true,
+  "top-1 accuracy | eQTL | all | O": true,
+  "top-1 accuracy | eQTL | all | interval ends": true,
+  "top-1 accuracy | eQTL | all | word": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | loci": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | genes": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | A": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | B": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | O": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | interval ends": true,
+  "top-1 accuracy | eQTL | labelled gene did not carry F63 | word": true,
+  "top-1 accuracy | sQTL | all | loci": true,
+  "top-1 accuracy | sQTL | all | genes": true,
+  "top-1 accuracy | sQTL | all | A": true,
+  "top-1 accuracy | sQTL | all | B": true,
+  "top-1 accuracy | sQTL | all | O": true,
+  "top-1 accuracy | sQTL | all | interval ends": true,
+  "top-1 accuracy | sQTL | all | word": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | loci": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | genes": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | A": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | B": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | O": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | interval ends": true,
+  "top-1 accuracy | sQTL | labelled gene did not carry F63 | word": true,
+  "top-1 accuracy | pQTL | all | loci": true,
+  "top-1 accuracy | pQTL | all | genes": true,
+  "top-1 accuracy | pQTL | all | A": true,
+  "top-1 accuracy | pQTL | all | B": true,
+  "top-1 accuracy | pQTL | all | O": true,
+  "top-1 accuracy | pQTL | all | interval ends": true,
+  "top-1 accuracy | pQTL | all | word": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | loci": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | genes": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | A": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | B": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | O": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | interval ends": true,
+  "top-1 accuracy | pQTL | labelled gene did not carry F63 | word": true,
+  "reciprocal rank x 100 | training rows of new studies left out | loci": true,
+  "reciprocal rank x 100 | training rows of new studies left out | genes": true,
+  "reciprocal rank x 100 | training rows of new studies left out | A": true,
+  "reciprocal rank x 100 | training rows of new studies left out | B": true,
+  "reciprocal rank x 100 | training rows of new studies left out | O": true,
+  "reciprocal rank x 100 | training rows of new studies left out | interval ends": true,
+  "reciprocal rank x 100 | training rows of new studies left out | word": true,
+  "reciprocal rank x 100 | swap reference | loci": true,
+  "reciprocal rank x 100 | swap reference | genes": true,
+  "reciprocal rank x 100 | swap reference | A": true,
+  "reciprocal rank x 100 | swap reference | B": true,
+  "reciprocal rank x 100 | swap reference | O": true,
+  "reciprocal rank x 100 | swap reference | interval ends": true,
+  "reciprocal rank x 100 | all QTL | all | loci": true,
+  "reciprocal rank x 100 | all QTL | all | genes": true,
+  "reciprocal rank x 100 | all QTL | all | A": true,
+  "reciprocal rank x 100 | all QTL | all | B": true,
+  "reciprocal rank x 100 | all QTL | all | O": true,
+  "reciprocal rank x 100 | all QTL | all | interval ends": true,
+  "reciprocal rank x 100 | all QTL | all | word": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | loci": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | genes": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | A": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | B": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | O": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | interval ends": true,
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63 | word": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | loci": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | genes": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | A": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | B": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | O": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | interval ends": true,
+  "reciprocal rank x 100 | all QTL | without a pQTL call | word": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | loci": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | genes": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | A": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | B": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | O": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | interval ends": true,
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank | word": true,
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most | loci": true,
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most | genes": true,
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most | A": true,
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most | B": true,
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most | O": true,
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most | interval ends": true,
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most | loci": true,
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most | genes": true,
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most | A": true,
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most | B": true,
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most | O": true,
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most | interval ends": true,
+  "reciprocal rank x 100 | eQTL | all | loci": true,
+  "reciprocal rank x 100 | eQTL | all | genes": true,
+  "reciprocal rank x 100 | eQTL | all | A": true,
+  "reciprocal rank x 100 | eQTL | all | B": true,
+  "reciprocal rank x 100 | eQTL | all | O": true,
+  "reciprocal rank x 100 | eQTL | all | interval ends": true,
+  "reciprocal rank x 100 | eQTL | all | word": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | loci": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | genes": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | A": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | B": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | O": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | interval ends": true,
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63 | word": true,
+  "reciprocal rank x 100 | sQTL | all | loci": true,
+  "reciprocal rank x 100 | sQTL | all | genes": true,
+  "reciprocal rank x 100 | sQTL | all | A": true,
+  "reciprocal rank x 100 | sQTL | all | B": true,
+  "reciprocal rank x 100 | sQTL | all | O": true,
+  "reciprocal rank x 100 | sQTL | all | interval ends": true,
+  "reciprocal rank x 100 | sQTL | all | word": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | loci": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | genes": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | A": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | B": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | O": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | interval ends": true,
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63 | word": true,
+  "reciprocal rank x 100 | pQTL | all | loci": true,
+  "reciprocal rank x 100 | pQTL | all | genes": true,
+  "reciprocal rank x 100 | pQTL | all | A": true,
+  "reciprocal rank x 100 | pQTL | all | B": true,
+  "reciprocal rank x 100 | pQTL | all | O": true,
+  "reciprocal rank x 100 | pQTL | all | interval ends": true,
+  "reciprocal rank x 100 | pQTL | all | word": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | loci": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | genes": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | A": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | B": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | O": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | interval ends": true,
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63 | word": true,
+  "14 QTL features": true,
+  "same candidates have features": true,
+  "largest score difference, seed 101": {
+   "FULL": 0.0,
+   "MOVED": 0.0,
+   "no_Q": 0.0
+  },
+  "seed 101 gives the stored scores: FULL": true,
+  "seed 101 gives the stored scores: MOVED": true,
+  "seed 101 gives the stored scores: no_Q": true,
+  "six other seeds": {
+   "top-1 accuracy": {
+    "loci": 518,
+    "genes": 115,
+    "A": 0.975142942194471,
+    "B": 2.560386473429952,
+    "O": -1.585243531235481,
+    "ci": [
+     -7.970448938598064,
+     3.085769473136246
+    ]
+   },
+   "reciprocal rank x 100": {
+    "loci": 518,
+    "genes": 115,
+    "A": 1.7961274501473399,
+    "B": 2.1287303328021094,
+    "O": -0.3326028826547692,
+    "ci": [
+     -3.9725843238710317,
+     2.4602395062062543
+    ]
+   }
+  },
+  "top-1 accuracy | O of six other seeds inside the stored interval": true,
+  "reciprocal rank x 100 | O of six other seeds inside the stored interval": true
+ },
+ "recomputed": {
+  "top-1 accuracy | training rows of new studies left out": {
+   "loci": 518,
+   "genes": 115,
+   "A": 0.3997068303958475,
+   "B": 2.478260869565217,
+   "O": -2.078554039169369,
+   "ci": [
+    -8.457096368401997,
+    2.166819413171963
+   ]
+  },
+  "top-1 accuracy | swap reference": {
+   "loci": 516,
+   "genes": 113,
+   "A": 5.549125825314898,
+   "B": -5.021432796543074,
+   "O": 10.570558621857973,
+   "ci": [
+    5.169698281528512,
+    16.687570407048526
+   ]
+  },
+  "top-1 accuracy | all QTL | all": {
+   "loci": 518,
+   "genes": 115,
+   "A": 0.5919994224898935,
+   "B": 2.340579710144927,
+   "O": -1.7485802876550338,
+   "ci": [
+    -8.090114092952017,
+    2.507800003341787
+   ]
+  },
+  "top-1 accuracy | all QTL | labelled gene did not carry F63": {
+   "loci": 83,
+   "genes": 53,
+   "A": -0.2506474287828343,
+   "B": -1.2106918238993711,
+   "O": 0.960044395116537,
+   "ci": [
+    -0.2727272727272727,
+    2.8959276018099542
+   ]
+  },
+  "top-1 accuracy | all QTL | without a pQTL call": {
+   "loci": 365,
+   "genes": 87,
+   "A": -1.4834818799599927,
+   "B": 2.0019157088122608,
+   "O": -3.485397588772254,
+   "ci": [
+    -11.0190273128887,
+    1.1043401354444211
+   ]
+  },
+  "top-1 accuracy | all QTL | studies without UK Biobank": {
+   "loci": 100,
+   "genes": 63,
+   "A": 0.8002645502645501,
+   "B": -0.33068783068783075,
+   "O": 1.130952380952381,
+   "ci": [
+    -2.0161290322580645,
+    5.409836065573771
+   ]
+  },
+  "top-1 accuracy | all QTL | post hoc: without the block that lowers it most": {
+   "loci": 480,
+   "genes": 112,
+   "A": 2.4502144607843137,
+   "B": 1.5104166666666667,
+   "O": 0.9397977941176473,
+   "ci": [
+    -0.8517068923052862,
+    3.2173913334820625
+   ]
+  },
+  "top-1 accuracy | all QTL | without the 5 genes that favour it most": {
+   "loci": 490,
+   "genes": 110,
+   "A": -0.474340175953079,
+   "B": 2.7651515151515147,
+   "O": -3.2394916911045946,
+   "ci": [
+    -9.02965518480604,
+    0.0
+   ]
+  },
+  "top-1 accuracy | eQTL | all": {
+   "loci": 422,
+   "genes": 104,
+   "A": 0.5346736596736597,
+   "B": 0.6730769230769231,
+   "O": -0.13840326340326342,
+   "ci": [
+    -1.0194445165533115,
+    0.7693001443001434
+   ]
+  },
+  "top-1 accuracy | eQTL | labelled gene did not carry F63": {
+   "loci": 72,
+   "genes": 46,
+   "A": 1.3043478260869565,
+   "B": 1.1956521739130435,
+   "O": 0.10869565217391304,
+   "ci": [
+    -1.6304347826086956,
+    1.9565217391304348
+   ]
+  },
+  "top-1 accuracy | sQTL | all": {
+   "loci": 510,
+   "genes": 113,
+   "A": -0.10133052000955553,
+   "B": -0.010801498666505024,
+   "O": -0.0905290213430505,
+   "ci": [
+    -1.2861301304546842,
+    0.8905335327490369
+   ]
+  },
+  "top-1 accuracy | sQTL | labelled gene did not carry F63": {
+   "loci": 91,
+   "genes": 62,
+   "A": -0.545540796963947,
+   "B": 0.0,
+   "O": -0.545540796963947,
+   "ci": [
+    -2.678928884986831,
+    0.9836065573770492
+   ]
+  },
+  "top-1 accuracy | pQTL | all": {
+   "loci": 228,
+   "genes": 61,
+   "A": 12.826949348465742,
+   "B": 5.727327658680117,
+   "O": 7.099621689785624,
+   "ci": [
+    1.8390151515151516,
+    13.744140624999996
+   ]
+  },
+  "top-1 accuracy | pQTL | labelled gene did not carry F63": {
+   "loci": 39,
+   "genes": 30,
+   "A": 14.083333333333334,
+   "B": 3.4166666666666665,
+   "O": 10.666666666666668,
+   "ci": [
+    1.4814814814814814,
+    21.213068181818166
+   ]
+  },
+  "reciprocal rank x 100 | training rows of new studies left out": {
+   "loci": 518,
+   "genes": 115,
+   "A": 1.4083567171022364,
+   "B": 1.952981733701548,
+   "O": -0.5446250165993115,
+   "ci": [
+    -4.3035362028817845,
+    2.044156098446097
+   ]
+  },
+  "reciprocal rank x 100 | swap reference": {
+   "loci": 516,
+   "genes": 113,
+   "A": 16.845965039913754,
+   "B": -2.929314635535626,
+   "O": 19.775279675449376,
+   "ci": [
+    14.971662377487965,
+    24.921506083127205
+   ]
+  },
+  "reciprocal rank x 100 | all QTL | all": {
+   "loci": 518,
+   "genes": 115,
+   "A": 1.405260619194777,
+   "B": 1.8008177130393233,
+   "O": -0.39555709384454674,
+   "ci": [
+    -4.07309732266702,
+    2.1324549503148256
+   ]
+  },
+  "reciprocal rank x 100 | all QTL | labelled gene did not carry F63": {
+   "loci": 83,
+   "genes": 53,
+   "A": 0.5157834349448926,
+   "B": -0.8048792172379813,
+   "O": 1.320662652182874,
+   "ci": [
+    -0.014064225855878075,
+    3.1373465287631346
+   ]
+  },
+  "reciprocal rank x 100 | all QTL | without a pQTL call": {
+   "loci": 365,
+   "genes": 87,
+   "A": 0.12127766567319131,
+   "B": 1.423587532635653,
+   "O": -1.302309866962462,
+   "ci": [
+    -5.820329618051345,
+    1.653041001791699
+   ]
+  },
+  "reciprocal rank x 100 | all QTL | studies without UK Biobank": {
+   "loci": 100,
+   "genes": 63,
+   "A": 0.3767445811096603,
+   "B": 0.02286667578572252,
+   "O": 0.3538779053239379,
+   "ci": [
+    -2.4228095278617303,
+    3.2546641184456497
+   ]
+  },
+  "reciprocal rank x 100 | all QTL | post hoc: without the block that lowers it most": {
+   "loci": 480,
+   "genes": 112,
+   "A": 2.2906837867020102,
+   "B": 1.1352447894268292,
+   "O": 1.1554389972751813,
+   "ci": [
+    0.01979996757350359,
+    2.5681095487950243
+   ]
+  },
+  "reciprocal rank x 100 | all QTL | without the 5 genes that favour it most": {
+   "loci": 511,
+   "genes": 110,
+   "A": 0.583638266387613,
+   "B": 2.1175215484805046,
+   "O": -1.533883282092892,
+   "ci": [
+    -4.937950408253914,
+    0.5140273286011875
+   ]
+  },
+  "reciprocal rank x 100 | eQTL | all": {
+   "loci": 422,
+   "genes": 104,
+   "A": 1.4317394892829092,
+   "B": 0.3338086777783002,
+   "O": 1.097930811504609,
+   "ci": [
+    0.2082042652317342,
+    2.162143185419755
+   ]
+  },
+  "reciprocal rank x 100 | eQTL | labelled gene did not carry F63": {
+   "loci": 72,
+   "genes": 46,
+   "A": 1.636358295325086,
+   "B": 0.1298736973396134,
+   "O": 1.506484597985472,
+   "ci": [
+    -0.07759671069938318,
+    3.5858813258183555
+   ]
+  },
+  "reciprocal rank x 100 | sQTL | all": {
+   "loci": 510,
+   "genes": 113,
+   "A": -0.16773550507206209,
+   "B": 0.022042987531338484,
+   "O": -0.18977849260340052,
+   "ci": [
+    -0.9613759976160143,
+    0.5334437506255018
+   ]
+  },
+  "reciprocal rank x 100 | sQTL | labelled gene did not carry F63": {
+   "loci": 91,
+   "genes": 62,
+   "A": -0.15848042060528328,
+   "B": -0.1286187689504195,
+   "O": -0.029861651654863812,
+   "ci": [
+    -1.146815265138245,
+    0.9828016706803158
+   ]
+  },
+  "reciprocal rank x 100 | pQTL | all": {
+   "loci": 228,
+   "genes": 61,
+   "A": 11.549907884793013,
+   "B": 4.755042928927976,
+   "O": 6.794864955865036,
+   "ci": [
+    1.9449791191254988,
+    12.98816752275489
+   ]
+  },
+  "reciprocal rank x 100 | pQTL | labelled gene did not carry F63": {
+   "loci": 39,
+   "genes": 30,
+   "A": 14.677165912516227,
+   "B": 3.106952205678922,
+   "O": 11.570213706837304,
+   "ci": [
+    2.581301853546129,
+    21.983953782046147
+   ]
+  }
+ }
+}

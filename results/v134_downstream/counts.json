@@ -1,0 +1,393 @@
+{
+ "script_sha256": "1e41f1c454de132b75064ca8545389285a442f3e3af151cf6be0b13839826ceb",
+ "draws": 200,
+ "n_boot": 1000,
+ "families": {
+  "L2G 25.12, free weights": {
+   "disease genes (approved targets + monogenic)": {
+    "rows": 357,
+    "genes": 216,
+    "clusters": 213,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 20.0,
+      "half_width": 3.8,
+      "ratio_for_3.8_points": 1.0
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 19.0,
+      "half_width": 3.9,
+      "ratio_for_3.8_points": 0.97
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 9.3,
+      "half_width": 2.1,
+      "ratio_for_3.8_points": 1.81
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 6.7,
+      "half_width": 1.7,
+      "ratio_for_3.8_points": 2.21
+     }
+    }
+   },
+   "approved drug targets": {
+    "rows": 143,
+    "genes": 58,
+    "clusters": 58,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 22.5,
+      "half_width": 7.2,
+      "ratio_for_3.8_points": 0.53
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 20.4,
+      "half_width": 7.0,
+      "ratio_for_3.8_points": 0.54
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 11.9,
+      "half_width": 4.3,
+      "ratio_for_3.8_points": 0.89
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 9.1,
+      "half_width": 3.9,
+      "ratio_for_3.8_points": 0.96
+     }
+    }
+   },
+   "monogenic disease genes": {
+    "rows": 223,
+    "genes": 170,
+    "clusters": 169,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 18.4,
+      "half_width": 4.2,
+      "ratio_for_3.8_points": 0.9
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 17.9,
+      "half_width": 4.5,
+      "ratio_for_3.8_points": 0.85
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 8.0,
+      "half_width": 2.2,
+      "ratio_for_3.8_points": 1.7
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 5.5,
+      "half_width": 1.7,
+      "ratio_for_3.8_points": 2.19
+     }
+    }
+   },
+   "CRISPRi": {
+    "rows": 855,
+    "genes": 205,
+    "clusters": 200,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 27.2,
+      "half_width": 4.6,
+      "ratio_for_3.8_points": 0.82
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 27.7,
+      "half_width": 4.9,
+      "ratio_for_3.8_points": 0.77
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 13.9,
+      "half_width": 2.6,
+      "ratio_for_3.8_points": 1.45
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 7.0,
+      "half_width": 1.7,
+      "ratio_for_3.8_points": 2.27
+     }
+    }
+   }
+  },
+  "L2G 25.12, jointly fitted, position kept": {
+   "disease genes (approved targets + monogenic)": {
+    "rows": 357,
+    "genes": 216,
+    "clusters": 213,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 7.4,
+      "half_width": 1.7,
+      "ratio_for_3.8_points": 2.2
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 3.8,
+      "half_width": 1.0,
+      "ratio_for_3.8_points": 3.86
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 7.0,
+      "half_width": 1.8,
+      "ratio_for_3.8_points": 2.14
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 5.6,
+      "half_width": 1.4,
+      "ratio_for_3.8_points": 2.78
+     }
+    }
+   },
+   "approved drug targets": {
+    "rows": 143,
+    "genes": 58,
+    "clusters": 58,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 9.0,
+      "half_width": 3.7,
+      "ratio_for_3.8_points": 1.02
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 3.8,
+      "half_width": 1.9,
+      "ratio_for_3.8_points": 1.97
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 9.0,
+      "half_width": 3.9,
+      "ratio_for_3.8_points": 0.96
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 5.0,
+      "half_width": 2.4,
+      "ratio_for_3.8_points": 1.59
+     }
+    }
+   },
+   "monogenic disease genes": {
+    "rows": 223,
+    "genes": 170,
+    "clusters": 169,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 6.6,
+      "half_width": 1.8,
+      "ratio_for_3.8_points": 2.13
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 3.6,
+      "half_width": 1.1,
+      "ratio_for_3.8_points": 3.48
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 5.8,
+      "half_width": 1.8,
+      "ratio_for_3.8_points": 2.15
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 5.6,
+      "half_width": 1.6,
+      "ratio_for_3.8_points": 2.4
+     }
+    }
+   },
+   "CRISPRi": {
+    "rows": 855,
+    "genes": 205,
+    "clusters": 200,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 9.5,
+      "half_width": 2.0,
+      "ratio_for_3.8_points": 1.87
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 5.1,
+      "half_width": 1.1,
+      "ratio_for_3.8_points": 3.43
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 7.9,
+      "half_width": 1.9,
+      "ratio_for_3.8_points": 2.04
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 8.0,
+      "half_width": 1.7,
+      "ratio_for_3.8_points": 2.22
+     }
+    }
+   }
+  },
+  "cS2G": {
+   "disease genes (approved targets + monogenic)": {
+    "rows": 346,
+    "genes": 214,
+    "clusters": 209,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 12.6,
+      "half_width": 2.5,
+      "ratio_for_3.8_points": 1.55
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 9.6,
+      "half_width": 2.4,
+      "ratio_for_3.8_points": 1.58
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 10.2,
+      "half_width": 2.1,
+      "ratio_for_3.8_points": 1.84
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 7.5,
+      "half_width": 1.6,
+      "ratio_for_3.8_points": 2.37
+     }
+    }
+   },
+   "approved drug targets": {
+    "rows": 116,
+    "genes": 49,
+    "clusters": 49,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 13.0,
+      "half_width": 5.2,
+      "ratio_for_3.8_points": 0.74
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 8.3,
+      "half_width": 4.6,
+      "ratio_for_3.8_points": 0.82
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 10.2,
+      "half_width": 4.2,
+      "ratio_for_3.8_points": 0.91
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 6.9,
+      "half_width": 2.9,
+      "ratio_for_3.8_points": 1.3
+     }
+    }
+   },
+   "monogenic disease genes": {
+    "rows": 236,
+    "genes": 173,
+    "clusters": 171,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 12.1,
+      "half_width": 2.7,
+      "ratio_for_3.8_points": 1.43
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 9.6,
+      "half_width": 2.7,
+      "ratio_for_3.8_points": 1.41
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 9.8,
+      "half_width": 2.3,
+      "ratio_for_3.8_points": 1.66
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 7.5,
+      "half_width": 1.8,
+      "ratio_for_3.8_points": 2.1
+     }
+    }
+   },
+   "CRISPRi": {
+    "rows": 830,
+    "genes": 198,
+    "clusters": 193,
+    "label_free": {
+     "LITTLE - SHARED": {
+      "genes_named_differently_pct": 13.6,
+      "half_width": 2.5,
+      "ratio_for_3.8_points": 1.52
+     },
+     "PUBLISHED - SHARED": {
+      "genes_named_differently_pct": 9.0,
+      "half_width": 2.1,
+      "ratio_for_3.8_points": 1.8
+     },
+     "LITTLE - LITTLE (two draws)": {
+      "genes_named_differently_pct": 11.6,
+      "half_width": 2.3,
+      "ratio_for_3.8_points": 1.69
+     },
+     "SHARED - SHARED (two draws)": {
+      "genes_named_differently_pct": 8.9,
+      "half_width": 1.8,
+      "ratio_for_3.8_points": 2.08
+     }
+    }
+   }
+  }
+ },
+ "drug_counts": {
+  "L2G 25.12, matched OTG loci": {
+   "supported": {
+    "SHARED": 299.1,
+    "LITTLE": 312.7,
+    "PUBLISHED": 310.0
+   },
+   "only_SHARED_against_LITTLE": 21.5,
+   "only_LITTLE": 35.2,
+   "only_SHARED_against_PUBLISHED": 23.1,
+   "only_PUBLISHED": 34.0,
+   "forecast_log_rs": {
+    "SHARED - LITTLE": {
+     "half_width": 0.086,
+     "largest_possible": -0.049,
+     "expected_from_F49": 0.009,
+     "ratio_largest": 0.57,
+     "ratio_expected": 0.1
+    },
+    "SHARED - PUBLISHED": {
+     "half_width": 0.083,
+     "largest_possible": -0.055,
+     "expected_from_F49": 0.007,
+     "ratio_largest": 0.66,
+     "ratio_expected": 0.08
+    }
+   }
+  },
+  "cS2G, OTG lead variants": {
+   "supported": {
+    "SHARED": 383.8,
+    "LITTLE": 393.1,
+    "PUBLISHED": 393.0
+   },
+   "only_SHARED_against_LITTLE": 14.4,
+   "only_LITTLE": 23.7,
+   "only_SHARED_against_PUBLISHED": 11.9,
+   "only_PUBLISHED": 21.1,
+   "forecast_log_rs": {
+    "SHARED - LITTLE": {
+     "half_width": 0.055,
+     "largest_possible": -0.022,
+     "expected_from_F49": 0.002,
+     "ratio_largest": 0.39,
+     "ratio_expected": 0.04
+    },
+    "SHARED - PUBLISHED": {
+     "half_width": 0.051,
+     "largest_possible": -0.02,
+     "expected_from_F49": 0.004,
+     "ratio_largest": 0.4,
+     "ratio_expected": 0.08
+    }
+   }
+  }
+ }
+}

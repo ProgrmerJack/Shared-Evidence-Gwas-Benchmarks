@@ -1,0 +1,94 @@
+{
+ "NC tests only": {
+  "genes": 497,
+  "accuracy": {
+   "PUBs": 58.71902209064152,
+   "NCs": 57.28527431843732,
+   "PUB": 61.39349179372816,
+   "PUB_noC": 62.29647702284258
+  },
+  "PRIMARY: published against its loci without a coding variant, equal size": {
+   "est": -1.433747772204208,
+   "ci95": [
+    -4.663331843881203,
+    1.323872710772596
+   ]
+  },
+  "published against the same without the coding feature": {
+   "est": 0.9029852291144169,
+   "ci95": [
+    -0.8018600741970762,
+    3.0963735565074106
+   ]
+  }
+ },
+ "NC with burden": {
+  "genes": 730,
+  "accuracy": {
+   "PUBs": 58.04691939413274,
+   "NCs": 56.63027550501491,
+   "PUB": 59.98319747633889,
+   "PUB_noC": 60.61301920243758
+  },
+  "PRIMARY: published against its loci without a coding variant, equal size": {
+   "est": -1.4166438891178412,
+   "ci95": [
+    -3.68537618422258,
+    0.6760295113574418
+   ]
+  },
+  "published against the same without the coding feature": {
+   "est": 0.6298217260986894,
+   "ci95": [
+    -0.6707670051477815,
+    2.0638902556632783
+   ]
+  }
+ },
+ "COD tests only": {
+  "genes": 175,
+  "accuracy": {
+   "PUBs": 63.6211407639979,
+   "NCs": 56.633961276818425,
+   "PUB": 63.022239665096805,
+   "PUB_noC": 60.760073260073256
+  },
+  "PRIMARY: published against its loci without a coding variant, equal size": {
+   "est": -6.987179487179473,
+   "ci95": [
+    -11.328202046351088,
+    -3.0335059629676735
+   ]
+  },
+  "published against the same without the coding feature": {
+   "est": -2.262166405023547,
+   "ci95": [
+    -4.743059934145994,
+    0.23758830977171258
+   ]
+  }
+ },
+ "COD with burden": {
+  "genes": 355,
+  "accuracy": {
+   "PUBs": 70.43981839756486,
+   "NCs": 61.80764071609143,
+   "PUB": 71.16781887908647,
+   "PUB_noC": 67.2197142971791
+  },
+  "PRIMARY: published against its loci without a coding variant, equal size": {
+   "est": -8.63217768147344,
+   "ci95": [
+    -12.395090557590567,
+    -5.397304255489663
+   ]
+  },
+  "published against the same without the coding feature": {
+   "est": -3.9481045819073857,
+   "ci95": [
+    -5.869654261627728,
+    -1.9674434381660948
+   ]
+  }
+ }
+}

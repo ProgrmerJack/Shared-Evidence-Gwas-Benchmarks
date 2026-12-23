@@ -1,0 +1,6 @@
+{
+ "Error: No probe is retained for analysis.": 17414,
+ "Error: no SNPs in common.": 1727,
+ "ERROR: no data are included in the analysis.": 1492,
+ "Error: No SNP passed Allele Frequency check. please check the frequecny colomn in your GWAS summmay data and your .esi file.": 3
+}

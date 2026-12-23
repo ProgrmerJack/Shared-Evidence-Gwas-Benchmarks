@@ -1,0 +1,66 @@
+{
+  "benchmark": "ENCODE-rE2G (no L2G feature)",
+  "tests": {
+    "LOGO_full_vs_distance": {
+      "n": 555,
+      "ens": 0.564,
+      "dist": 0.5387,
+      "adv_pp": 2.52,
+      "b10": 59,
+      "b01": 45,
+      "mcnemar_p": 0.20217310609617536,
+      "boot95_pp": [
+        -1.08,
+        6.31
+      ]
+    },
+    "LOTO_full_vs_distance": {
+      "n": 555,
+      "ens": 0.6072,
+      "dist": 0.5387,
+      "adv_pp": 6.85,
+      "b10": 68,
+      "b01": 30,
+      "mcnemar_p": 0.00015615831700632914
+    },
+    "LOGO_reuse_eq_1_UNIQUE": {
+      "n": 83,
+      "ens": 0.4819,
+      "dist": 0.4699,
+      "adv_pp": 1.2,
+      "b10": 9,
+      "b01": 8,
+      "mcnemar_p": 1.0
+    },
+    "LOGO_reuse_eq_2": {
+      "n": 82,
+      "ens": 0.5,
+      "dist": 0.5366,
+      "adv_pp": -3.66,
+      "b10": 6,
+      "b01": 9,
+      "mcnemar_p": 0.6072387695312499
+    },
+    "LOGO_reuse_ge_3": {
+      "n": 390,
+      "ens": 0.5949,
+      "dist": 0.5538,
+      "adv_pp": 4.1,
+      "b10": 44,
+      "b01": 28,
+      "mcnemar_p": 0.07636915467183139
+    }
+  },
+  "LOTO_per_trait_wilcoxon": {
+    "n_traits": 31,
+    "ens_mean": 0.6308,
+    "dist_mean": 0.5544,
+    "wins": 19,
+    "p_greater": 0.0017520439205949488
+  },
+  "VERDICT_B3": {
+    "genuine_advantage_at_unique_gene_loci": false,
+    "LOGO_full_sig": false,
+    "LOTO_sig": true
+  }
+}

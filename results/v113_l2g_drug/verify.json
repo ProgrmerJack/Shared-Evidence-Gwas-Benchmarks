@@ -1,0 +1,124 @@
+{
+ "drug_only_rows": 1443,
+ "positives_removed": 1474,
+ "positives_removed_match": true,
+ "main_draws_valid": true,
+ "drug": {
+  "A": {
+   "est": 5.033557046979865,
+   "ci95": [
+    0.5242502343017807,
+    9.67757873262782
+   ]
+  },
+  "E": {
+   "est": -0.025167785234899355,
+   "ci95": [
+    -1.1092863657761565,
+    1.071677740863786
+   ]
+  },
+  "raw_drop": {
+   "est": 0.0,
+   "ci95": [
+    -1.3513513513513513,
+    1.4426136363636346
+   ]
+  },
+  "I": {
+   "est": 1.5100671140939599,
+   "ci95": [
+    -0.1798886977374622,
+    4.046649205202311
+   ]
+  },
+  "raw_drop_loco": {
+   "est": 0.16778523489932887,
+   "ci95": [
+    0.0,
+    0.5474577542245774
+   ]
+  },
+  "n": 298,
+  "E_with_own_random_draws": {
+   "est": -0.11744966442953017,
+   "ci95": [
+    -1.5636213865686246,
+    1.137469362745097
+   ]
+  }
+ },
+ "control": {
+  "A": {
+   "est": 2.507324768988055,
+   "ci95": [
+    1.007363420404443,
+    4.206871276163678
+   ]
+  },
+  "E": {
+   "est": 0.16903313049357674,
+   "ci95": [
+    -0.45306848014130335,
+    0.772651215694753
+   ]
+  },
+  "raw_drop": {
+   "est": 0.3380662609871535,
+   "ci95": [
+    -0.3214022522626258,
+    1.0000941028858212
+   ]
+  },
+  "I": {
+   "est": 0.6085192697768762,
+   "ci95": [
+    -0.057703806189881905,
+    1.3682573609875648
+   ]
+  },
+  "raw_drop_loco": {
+   "est": -0.5409060175794456,
+   "ci95": [
+    -1.434466357060309,
+    0.24272828122295473
+   ]
+  },
+  "n": 1479,
+  "E_with_own_random_draws": {
+   "est": 0.21974306964164972,
+   "ci95": [
+    -0.4107221393909808,
+    0.8338793874375262
+   ]
+  }
+ },
+ "exact_contrasts_max_abs_diff_pp": 7.632783294297951e-15,
+ "ci_max_abs_diff_pp": 0.09103246335389392,
+ "decision_own_bootstrap": "not mainly from drug labels",
+ "decision_from_main_intervals": "not mainly from drug labels",
+ "decision_match": true,
+ "rs_picks_identical": {
+  "FULL_REL": true,
+  "NODRUG_REL": true,
+  "FULL_LOCO": true,
+  "NODRUG_LOCO": true
+ },
+ "rs": {
+  "FULL_REL": 2.3949273964322004,
+  "NODRUG_REL": 2.3949273964322004,
+  "FULL_LOCO": 2.4209439626048135,
+  "NODRUG_LOCO": 2.4468157365646905
+ },
+ "rs_max_abs_diff": 0.0,
+ "all_match": true,
+ "tests": {
+  "family_missing_feature_raises": true,
+  "duplicate_feature_raises": true,
+  "nonfinite_ci_raises": true,
+  "tie_and_noncandidate": true,
+  "credible_set_without_candidates_raises": true,
+  "single_cluster_bootstrap_is_constant": true
+ },
+ "tests_all_pass": true
+}

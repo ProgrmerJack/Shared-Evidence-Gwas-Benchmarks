@@ -1,0 +1,165 @@
+{
+ "L2G>=0.5": {
+  "TP": 732,
+  "FP": 95,
+  "FN": 402,
+  "TN": 17382,
+  "recall_spec_prec_fdr": [
+   0.646,
+   0.995,
+   0.885,
+   0.115
+  ],
+  "published": [
+   0.646,
+   0.995,
+   0.885,
+   0.115
+  ],
+  "equal": true
+ },
+ "L2G>=0.05": {
+  "TP": 951,
+  "FP": 1197,
+  "FN": 183,
+  "TN": 16280,
+  "recall_spec_prec_fdr": [
+   0.839,
+   0.932,
+   0.443,
+   0.557
+  ],
+  "published": [
+   0.839,
+   0.932,
+   0.443,
+   0.557
+  ],
+  "equal": true
+ },
+ "L2G>=0.8": {
+  "TP": 384,
+  "FP": 32,
+  "FN": 750,
+  "TN": 17445,
+  "recall_spec_prec_fdr": [
+   0.339,
+   0.998,
+   0.923,
+   0.077
+  ],
+  "published": [
+   0.339,
+   0.998,
+   0.923,
+   0.077
+  ],
+  "equal": true
+ },
+ "eQTL_coloc": {
+  "TP": 247,
+  "FP": 460,
+  "FN": 887,
+  "TN": 17017,
+  "recall_spec_prec_fdr": [
+   0.218,
+   0.974,
+   0.349,
+   0.651
+  ],
+  "published": [
+   0.218,
+   0.974,
+   0.349,
+   0.651
+  ],
+  "equal": true
+ },
+ "pQTL_coloc": {
+  "TP": 209,
+  "FP": 132,
+  "FN": 925,
+  "TN": 17345,
+  "recall_spec_prec_fdr": [
+   0.184,
+   0.992,
+   0.613,
+   0.387
+  ],
+  "published": [
+   0.184,
+   0.992,
+   0.613,
+   0.387
+  ],
+  "equal": true
+ },
+ "PAV": {
+  "TP": 281,
+  "FP": 67,
+  "FN": 853,
+  "TN": 17410,
+  "recall_spec_prec_fdr": [
+   0.248,
+   0.996,
+   0.807,
+   0.193
+  ],
+  "published": [
+   0.248,
+   0.996,
+   0.807,
+   0.193
+  ],
+  "equal": true
+ },
+ "Nearest to TSS": {
+  "TP": 796,
+  "FP": 294,
+  "FN": 338,
+  "TN": 17183,
+  "recall_spec_prec_fdr": [
+   0.702,
+   0.983,
+   0.73,
+   0.27
+  ],
+  "published": [
+   0.702,
+   0.983,
+   0.73,
+   0.27
+  ],
+  "equal": true
+ },
+ "Combined": {
+  "TP": 882,
+  "FP": 235,
+  "FN": 252,
+  "TN": 17242,
+  "recall_spec_prec_fdr": [
+   0.778,
+   0.987,
+   0.79,
+   0.21
+  ],
+  "published": [
+   0.776,
+   0.986,
+   0.788,
+   0.212
+  ],
+  "equal": false
+ },
+ "ranking": {
+  "pr_area": 0.783,
+  "average_precision": 0.756,
+  "roc_auc": 0.909,
+  "published": {
+   "average_precision": 0.81,
+   "roc_auc": 0.95
+  },
+  "pairs_without_released_score": 16463
+ },
+ "passed": true
+}

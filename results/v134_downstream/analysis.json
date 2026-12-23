@@ -1,0 +1,3252 @@
+{
+ "script_sha256": "1683110a3c31c83fdeca9b2d046ae17d510387827d7ad97c2f7b8a7899cc47ea",
+ "draws": 200,
+ "n_boot": 1000,
+ "families": {
+  "L2G 25.12, free weights": {
+   "disease genes (approved targets + monogenic)": {
+    "rows": 357,
+    "genes": 216,
+    "clusters": 213,
+    "accuracy": {
+     "SHARED": 56.6,
+     "LITTLE": 61.1,
+     "PUBLISHED": 63.4,
+     "BODY": 56.5
+    },
+    "chance": 12.8,
+    "accuracy_ci95": {
+     "SHARED": [
+      49.45,
+      63.02
+     ],
+     "LITTLE": [
+      54.96,
+      67.66
+     ],
+     "PUBLISHED": [
+      57.05,
+      69.5
+     ],
+     "BODY": [
+      50.57,
+      62.69
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 4.4,
+      "ci95": [
+       3.8,
+       5.2
+      ]
+     },
+     "LITTLE": {
+      "est": 4.8,
+      "ci95": [
+       4.1,
+       5.6
+      ]
+     },
+     "PUBLISHED": {
+      "est": 5.0,
+      "ci95": [
+       4.3,
+       5.8
+      ]
+     },
+     "BODY": {
+      "est": 4.4,
+      "ci95": [
+       3.8,
+       5.2
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 4.55,
+      "ci95": [
+       -0.43,
+       9.82
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 6.84,
+      "ci95": [
+       2.56,
+       11.37
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -0.01,
+      "ci95": [
+       -5.06,
+       4.73
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 2.29,
+      "ci95": [
+       -0.86,
+       5.78
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 4.56,
+      "ci95": [
+       0.56,
+       8.67
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.77,
+      "ci95": [
+       1.59,
+       2.02
+      ]
+     },
+     "LITTLE": {
+      "est": 1.64,
+      "ci95": [
+       1.48,
+       1.82
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.58,
+      "ci95": [
+       1.44,
+       1.75
+      ]
+     },
+     "BODY": {
+      "est": 1.77,
+      "ci95": [
+       1.6,
+       1.98
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.13,
+     "ci95": [
+      -0.01,
+      0.31
+     ]
+    }
+   },
+   "approved drug targets": {
+    "rows": 143,
+    "genes": 58,
+    "clusters": 58,
+    "accuracy": {
+     "SHARED": 43.9,
+     "LITTLE": 47.5,
+     "PUBLISHED": 51.1,
+     "BODY": 46.9
+    },
+    "chance": 12.7,
+    "accuracy_ci95": {
+     "SHARED": [
+      31.32,
+      57.43
+     ],
+     "LITTLE": [
+      34.85,
+      60.22
+     ],
+     "PUBLISHED": [
+      38.5,
+      63.12
+     ],
+     "BODY": [
+      34.58,
+      58.52
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 3.5,
+      "ci95": [
+       2.4,
+       5.0
+      ]
+     },
+     "LITTLE": {
+      "est": 3.7,
+      "ci95": [
+       2.6,
+       5.4
+      ]
+     },
+     "PUBLISHED": {
+      "est": 4.0,
+      "ci95": [
+       2.8,
+       5.7
+      ]
+     },
+     "BODY": {
+      "est": 3.7,
+      "ci95": [
+       2.6,
+       5.3
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 3.63,
+      "ci95": [
+       -5.46,
+       12.93
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 7.2,
+      "ci95": [
+       0.86,
+       15.8
+      ]
+     },
+     "BODY - SHARED": {
+      "est": 2.99,
+      "ci95": [
+       -5.29,
+       13.39
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 3.57,
+      "ci95": [
+       -1.29,
+       10.06
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 0.64,
+      "ci95": [
+       -5.92,
+       7.3
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 2.28,
+      "ci95": [
+       1.74,
+       3.19
+      ]
+     },
+     "LITTLE": {
+      "est": 2.1,
+      "ci95": [
+       1.66,
+       2.87
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.96,
+      "ci95": [
+       1.58,
+       2.6
+      ]
+     },
+     "BODY": {
+      "est": 2.13,
+      "ci95": [
+       1.71,
+       2.89
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.17,
+     "ci95": [
+      -0.26,
+      0.71
+     ]
+    }
+   },
+   "monogenic disease genes": {
+    "rows": 223,
+    "genes": 170,
+    "clusters": 169,
+    "accuracy": {
+     "SHARED": 61.1,
+     "LITTLE": 66.2,
+     "PUBLISHED": 68.0,
+     "BODY": 60.8
+    },
+    "chance": 12.5,
+    "accuracy_ci95": {
+     "SHARED": [
+      54.36,
+      68.17
+     ],
+     "LITTLE": [
+      59.17,
+      73.78
+     ],
+     "PUBLISHED": [
+      61.88,
+      75.05
+     ],
+     "BODY": [
+      54.02,
+      67.92
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 4.9,
+      "ci95": [
+       4.1,
+       5.7
+      ]
+     },
+     "LITTLE": {
+      "est": 5.3,
+      "ci95": [
+       4.4,
+       6.3
+      ]
+     },
+     "PUBLISHED": {
+      "est": 5.4,
+      "ci95": [
+       4.6,
+       6.4
+      ]
+     },
+     "BODY": {
+      "est": 4.9,
+      "ci95": [
+       4.1,
+       5.7
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 5.12,
+      "ci95": [
+       -0.43,
+       11.06
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 6.89,
+      "ci95": [
+       1.84,
+       11.96
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -0.35,
+      "ci95": [
+       -6.67,
+       5.26
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 1.77,
+      "ci95": [
+       -1.88,
+       5.82
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 5.46,
+      "ci95": [
+       0.96,
+       10.45
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.64,
+      "ci95": [
+       1.47,
+       1.84
+      ]
+     },
+     "LITTLE": {
+      "est": 1.51,
+      "ci95": [
+       1.36,
+       1.69
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.47,
+      "ci95": [
+       1.33,
+       1.62
+      ]
+     },
+     "BODY": {
+      "est": 1.65,
+      "ci95": [
+       1.47,
+       1.85
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.13,
+     "ci95": [
+      -0.01,
+      0.29
+     ]
+    }
+   },
+   "CRISPRi": {
+    "rows": 855,
+    "genes": 205,
+    "clusters": 200,
+    "accuracy": {
+     "SHARED": 54.5,
+     "LITTLE": 57.2,
+     "PUBLISHED": 58.6,
+     "BODY": 56.8
+    },
+    "chance": 13.8,
+    "accuracy_ci95": {
+     "SHARED": [
+      47.69,
+      61.05
+     ],
+     "LITTLE": [
+      50.12,
+      64.22
+     ],
+     "PUBLISHED": [
+      52.56,
+      64.64
+     ],
+     "BODY": [
+      50.56,
+      62.91
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 3.9,
+      "ci95": [
+       3.4,
+       4.6
+      ]
+     },
+     "LITTLE": {
+      "est": 4.1,
+      "ci95": [
+       3.5,
+       4.8
+      ]
+     },
+     "PUBLISHED": {
+      "est": 4.2,
+      "ci95": [
+       3.7,
+       4.9
+      ]
+     },
+     "BODY": {
+      "est": 4.1,
+      "ci95": [
+       3.6,
+       4.7
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 2.71,
+      "ci95": [
+       -2.82,
+       7.76
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 4.1,
+      "ci95": [
+       -0.4,
+       9.38
+      ]
+     },
+     "BODY - SHARED": {
+      "est": 2.39,
+      "ci95": [
+       -2.83,
+       7.85
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 1.38,
+      "ci95": [
+       -2.08,
+       5.39
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 0.33,
+      "ci95": [
+       -3.97,
+       4.95
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.84,
+      "ci95": [
+       1.64,
+       2.1
+      ]
+     },
+     "LITTLE": {
+      "est": 1.75,
+      "ci95": [
+       1.56,
+       2.0
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.71,
+      "ci95": [
+       1.55,
+       1.9
+      ]
+     },
+     "BODY": {
+      "est": 1.76,
+      "ci95": [
+       1.59,
+       1.98
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.09,
+     "ci95": [
+      -0.1,
+      0.26
+     ]
+    }
+   },
+   "reach": {
+    "loci": 155434,
+    "credible_sets": 151886,
+    "share_pct": {
+     "SHARED - LITTLE": {
+      "mean": 20.3,
+      "range_over_developers": [
+       18.62,
+       22.06
+      ]
+     },
+     "SHARED - PUBLISHED": {
+      "mean": 20.4,
+      "range_over_developers": [
+       19.35,
+       21.62
+      ]
+     },
+     "LITTLE - PUBLISHED": {
+      "mean": 9.4,
+      "range_over_developers": [
+       7.56,
+       11.32
+      ]
+     },
+     "two SHARED developers": {
+      "mean": 8.1,
+      "range_over_developers": [
+       5.84,
+       9.93
+      ]
+     },
+     "two LITTLE developers": {
+      "mean": 10.5,
+      "range_over_developers": [
+       8.88,
+       12.04
+      ]
+     }
+    },
+    "number_of_loci": {
+     "SHARED - LITTLE": 31620,
+     "SHARED - PUBLISHED": 31683,
+     "LITTLE - PUBLISHED": 14686,
+     "two SHARED developers": 12550,
+     "two LITTLE developers": 16317
+    },
+    "by_area": [
+     {
+      "area": "measurement",
+      "loci": 123576,
+      "SHARED - LITTLE": 20.2,
+      "SHARED - PUBLISHED": 20.3,
+      "LITTLE - PUBLISHED": 9.3,
+      "two SHARED developers": 8.0,
+      "two LITTLE developers": 10.3
+     },
+     {
+      "area": "phenotype",
+      "loci": 5185,
+      "SHARED - LITTLE": 21.0,
+      "SHARED - PUBLISHED": 21.0,
+      "LITTLE - PUBLISHED": 10.5,
+      "two SHARED developers": 8.0,
+      "two LITTLE developers": 11.1
+     },
+     {
+      "area": "cardiovascular disease",
+      "loci": 4260,
+      "SHARED - LITTLE": 22.0,
+      "SHARED - PUBLISHED": 23.0,
+      "LITTLE - PUBLISHED": 10.5,
+      "two SHARED developers": 8.0,
+      "two LITTLE developers": 11.4
+     },
+     {
+      "area": "musculoskeletal or connective tissue disease",
+      "loci": 2227,
+      "SHARED - LITTLE": 22.4,
+      "SHARED - PUBLISHED": 21.7,
+      "LITTLE - PUBLISHED": 11.2,
+      "two SHARED developers": 9.6,
+      "two LITTLE developers": 12.5
+     },
+     {
+      "area": "integumentary system disease",
+      "loci": 1937,
+      "SHARED - LITTLE": 23.0,
+      "SHARED - PUBLISHED": 22.9,
+      "LITTLE - PUBLISHED": 11.2,
+      "two SHARED developers": 8.3,
+      "two LITTLE developers": 12.2
+     },
+     {
+      "area": "endocrine system disease",
+      "loci": 1922,
+      "SHARED - LITTLE": 19.6,
+      "SHARED - PUBLISHED": 19.8,
+      "LITTLE - PUBLISHED": 8.8,
+      "two SHARED developers": 7.7,
+      "two LITTLE developers": 10.1
+     },
+     {
+      "area": "nutritional or metabolic disease",
+      "loci": 1912,
+      "SHARED - LITTLE": 23.1,
+      "SHARED - PUBLISHED": 23.7,
+      "LITTLE - PUBLISHED": 10.6,
+      "two SHARED developers": 7.6,
+      "two LITTLE developers": 11.7
+     },
+     {
+      "area": "reproductive system or breast disease",
+      "loci": 1715,
+      "SHARED - LITTLE": 13.0,
+      "SHARED - PUBLISHED": 12.0,
+      "LITTLE - PUBLISHED": 6.9,
+      "two SHARED developers": 8.8,
+      "two LITTLE developers": 8.4
+     },
+     {
+      "area": "biological_process",
+      "loci": 1671,
+      "SHARED - LITTLE": 18.5,
+      "SHARED - PUBLISHED": 18.3,
+      "LITTLE - PUBLISHED": 10.0,
+      "two SHARED developers": 8.4,
+      "two LITTLE developers": 11.2
+     },
+     {
+      "area": "cancer or benign tumor",
+      "loci": 1462,
+      "SHARED - LITTLE": 18.4,
+      "SHARED - PUBLISHED": 18.1,
+      "LITTLE - PUBLISHED": 9.2,
+      "two SHARED developers": 8.5,
+      "two LITTLE developers": 10.5
+     },
+     {
+      "area": "nervous system disease",
+      "loci": 1359,
+      "SHARED - LITTLE": 22.8,
+      "SHARED - PUBLISHED": 22.9,
+      "LITTLE - PUBLISHED": 11.5,
+      "two SHARED developers": 9.7,
+      "two LITTLE developers": 12.5
+     },
+     {
+      "area": "respiratory or thoracic disease",
+      "loci": 1279,
+      "SHARED - LITTLE": 19.8,
+      "SHARED - PUBLISHED": 19.3,
+      "LITTLE - PUBLISHED": 10.2,
+      "two SHARED developers": 7.7,
+      "two LITTLE developers": 10.8
+     },
+     {
+      "area": "immune system disease",
+      "loci": 1270,
+      "SHARED - LITTLE": 21.1,
+      "SHARED - PUBLISHED": 21.6,
+      "LITTLE - PUBLISHED": 10.3,
+      "two SHARED developers": 8.1,
+      "two LITTLE developers": 11.6
+     },
+     {
+      "area": "disorder of visual system",
+      "loci": 1005,
+      "SHARED - LITTLE": 20.9,
+      "SHARED - PUBLISHED": 20.9,
+      "LITTLE - PUBLISHED": 10.0,
+      "two SHARED developers": 7.7,
+      "two LITTLE developers": 10.8
+     },
+     {
+      "area": "gastrointestinal disease",
+      "loci": 922,
+      "SHARED - LITTLE": 23.2,
+      "SHARED - PUBLISHED": 22.9,
+      "LITTLE - PUBLISHED": 10.4,
+      "two SHARED developers": 8.9,
+      "two LITTLE developers": 12.0
+     },
+     {
+      "area": "genetic, familial or congenital disease",
+      "loci": 889,
+      "SHARED - LITTLE": 22.7,
+      "SHARED - PUBLISHED": 22.1,
+      "LITTLE - PUBLISHED": 10.5,
+      "two SHARED developers": 9.2,
+      "two LITTLE developers": 11.3
+     },
+     {
+      "area": "urinary system disease",
+      "loci": 624,
+      "SHARED - LITTLE": 19.3,
+      "SHARED - PUBLISHED": 20.9,
+      "LITTLE - PUBLISHED": 10.5,
+      "two SHARED developers": 6.8,
+      "two LITTLE developers": 10.8
+     },
+     {
+      "area": "medical procedure",
+      "loci": 594,
+      "SHARED - LITTLE": 21.2,
+      "SHARED - PUBLISHED": 21.2,
+      "LITTLE - PUBLISHED": 11.4,
+      "two SHARED developers": 8.6,
+      "two LITTLE developers": 11.9
+     },
+     {
+      "area": "psychiatric disorder",
+      "loci": 546,
+      "SHARED - LITTLE": 21.6,
+      "SHARED - PUBLISHED": 21.0,
+      "LITTLE - PUBLISHED": 10.0,
+      "two SHARED developers": 7.5,
+      "two LITTLE developers": 11.3
+     },
+     {
+      "area": "pregnancy or perinatal disease",
+      "loci": 342,
+      "SHARED - LITTLE": 12.1,
+      "SHARED - PUBLISHED": 12.0,
+      "LITTLE - PUBLISHED": 7.0,
+      "two SHARED developers": 8.4,
+      "two LITTLE developers": 8.3
+     },
+     {
+      "area": "hematologic disease",
+      "loci": 313,
+      "SHARED - LITTLE": 18.1,
+      "SHARED - PUBLISHED": 17.3,
+      "LITTLE - PUBLISHED": 9.8,
+      "two SHARED developers": 9.2,
+      "two LITTLE developers": 10.2
+     },
+     {
+      "area": "infectious disease",
+      "loci": 223,
+      "SHARED - LITTLE": 19.5,
+      "SHARED - PUBLISHED": 20.1,
+      "LITTLE - PUBLISHED": 8.9,
+      "two SHARED developers": 7.8,
+      "two LITTLE developers": 9.9
+     }
+    ]
+   },
+   "validated_loci": [
+    {
+     "locus": "EDN1",
+     "snp": "rs9349379",
+     "pip": 1.0,
+     "trait": "spontaneous coronary artery dissection",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "SORT1",
+     "snp": "rs12740374",
+     "pip": 1.0,
+     "trait": "total lipids in small VLDL",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.12,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "MYB",
+     "snp": "rs7775698",
+     "pip": 1.0,
+     "trait": "platelet count",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112339"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112339"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112339"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "RBM38",
+     "snp": "rs737092",
+     "pip": 0.79,
+     "trait": "erythrocyte volume",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.69,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.79,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "IRX3/IRX5",
+     "snp": "rs1421085",
+     "pip": 0.25,
+     "trait": "lean body mass",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000140718"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000140718"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000140718"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "MAP3K1",
+     "snp": "rs74345699 ",
+     "pip": 0.1,
+     "trait": "Abnormality of the breast",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000155542"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.69,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "PAG1",
+     "snp": "rs2370615",
+     "pip": 0.08,
+     "trait": "childhood onset asthma",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "CAMK1D",
+     "snp": "rs11257655",
+     "pip": 0.08,
+     "trait": "type 2 diabetes nephropathy",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.43,
+      "gene_named_most": "ENSG00000151465"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000151465"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000151465"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "RFX6",
+     "snp": "rs339331",
+     "pip": 0.05,
+     "trait": "prostate cancer",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "BLK",
+     "snp": "rs922483",
+     "pip": 0.01,
+     "trait": "lupus erythematosus",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "IL2RA",
+     "snp": "rs61839660",
+     "pip": 1.0,
+     "trait": "dermatitis",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "BCL11A",
+     "snp": "rs7606173",
+     "pip": 1.0,
+     "trait": "Red cell distribution width",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "SCN5A",
+     "snp": "rs6801957",
+     "pip": 1.0,
+     "trait": "EFO_0000275",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000185313"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000185313"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000185313"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "TMEM106B",
+     "snp": "rs1990620",
+     "pip": 0.03,
+     "trait": "type 2 diabetes mellitus",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "BODY": true
+    }
+   ]
+  },
+  "L2G 25.12, jointly fitted, position kept": {
+   "disease genes (approved targets + monogenic)": {
+    "rows": 357,
+    "genes": 216,
+    "clusters": 213,
+    "accuracy": {
+     "SHARED": 62.0,
+     "LITTLE": 62.2,
+     "PUBLISHED": 63.4,
+     "BODY": 56.5
+    },
+    "chance": 12.8,
+    "accuracy_ci95": {
+     "SHARED": [
+      55.82,
+      68.52
+     ],
+     "LITTLE": [
+      55.38,
+      68.94
+     ],
+     "PUBLISHED": [
+      57.06,
+      69.94
+     ],
+     "BODY": [
+      50.42,
+      62.69
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 4.9,
+      "ci95": [
+       4.2,
+       5.7
+      ]
+     },
+     "LITTLE": {
+      "est": 4.9,
+      "ci95": [
+       4.2,
+       5.7
+      ]
+     },
+     "PUBLISHED": {
+      "est": 5.0,
+      "ci95": [
+       4.3,
+       5.8
+      ]
+     },
+     "BODY": {
+      "est": 4.4,
+      "ci95": [
+       3.8,
+       5.1
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.14,
+      "ci95": [
+       -3.32,
+       3.49
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 1.36,
+      "ci95": [
+       -0.77,
+       3.99
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -5.49,
+      "ci95": [
+       -9.65,
+       -1.85
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 1.22,
+      "ci95": [
+       -0.86,
+       4.19
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 5.63,
+      "ci95": [
+       2.19,
+       9.34
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.61,
+      "ci95": [
+       1.46,
+       1.79
+      ]
+     },
+     "LITTLE": {
+      "est": 1.61,
+      "ci95": [
+       1.45,
+       1.81
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.58,
+      "ci95": [
+       1.43,
+       1.75
+      ]
+     },
+     "BODY": {
+      "est": 1.77,
+      "ci95": [
+       1.6,
+       1.98
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.0,
+     "ci95": [
+      -0.09,
+      0.09
+     ]
+    }
+   },
+   "approved drug targets": {
+    "rows": 143,
+    "genes": 58,
+    "clusters": 58,
+    "accuracy": {
+     "SHARED": 50.1,
+     "LITTLE": 50.2,
+     "PUBLISHED": 51.1,
+     "BODY": 46.9
+    },
+    "chance": 12.7,
+    "accuracy_ci95": {
+     "SHARED": [
+      36.95,
+      62.44
+     ],
+     "LITTLE": [
+      37.18,
+      62.81
+     ],
+     "PUBLISHED": [
+      38.21,
+      63.24
+     ],
+     "BODY": [
+      34.19,
+      58.22
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 3.9,
+      "ci95": [
+       2.7,
+       5.6
+      ]
+     },
+     "LITTLE": {
+      "est": 4.0,
+      "ci95": [
+       2.8,
+       5.6
+      ]
+     },
+     "PUBLISHED": {
+      "est": 4.0,
+      "ci95": [
+       2.8,
+       5.6
+      ]
+     },
+     "BODY": {
+      "est": 3.7,
+      "ci95": [
+       2.6,
+       5.2
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.15,
+      "ci95": [
+       -4.92,
+       4.96
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 1.01,
+      "ci95": [
+       -1.3,
+       5.17
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -3.2,
+      "ci95": [
+       -8.76,
+       2.14
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 0.86,
+      "ci95": [
+       -1.72,
+       5.46
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 3.35,
+      "ci95": [
+       -0.72,
+       8.45
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 2.0,
+      "ci95": [
+       1.6,
+       2.71
+      ]
+     },
+     "LITTLE": {
+      "est": 1.99,
+      "ci95": [
+       1.59,
+       2.69
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.96,
+      "ci95": [
+       1.58,
+       2.62
+      ]
+     },
+     "BODY": {
+      "est": 2.13,
+      "ci95": [
+       1.72,
+       2.92
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.01,
+     "ci95": [
+      -0.21,
+      0.21
+     ]
+    }
+   },
+   "monogenic disease genes": {
+    "rows": 223,
+    "genes": 170,
+    "clusters": 169,
+    "accuracy": {
+     "SHARED": 66.5,
+     "LITTLE": 66.7,
+     "PUBLISHED": 68.0,
+     "BODY": 60.8
+    },
+    "chance": 12.5,
+    "accuracy_ci95": {
+     "SHARED": [
+      59.06,
+      73.78
+     ],
+     "LITTLE": [
+      60.05,
+      73.48
+     ],
+     "PUBLISHED": [
+      61.52,
+      74.46
+     ],
+     "BODY": [
+      54.43,
+      67.38
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 5.3,
+      "ci95": [
+       4.4,
+       6.2
+      ]
+     },
+     "LITTLE": {
+      "est": 5.3,
+      "ci95": [
+       4.4,
+       6.2
+      ]
+     },
+     "PUBLISHED": {
+      "est": 5.4,
+      "ci95": [
+       4.6,
+       6.4
+      ]
+     },
+     "BODY": {
+      "est": 4.9,
+      "ci95": [
+       4.1,
+       5.7
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.28,
+      "ci95": [
+       -3.85,
+       3.92
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 1.53,
+      "ci95": [
+       -1.18,
+       4.74
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -5.71,
+      "ci95": [
+       -10.54,
+       -0.87
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 1.25,
+      "ci95": [
+       -1.19,
+       4.75
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 5.99,
+      "ci95": [
+       1.47,
+       10.28
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.5,
+      "ci95": [
+       1.36,
+       1.69
+      ]
+     },
+     "LITTLE": {
+      "est": 1.5,
+      "ci95": [
+       1.36,
+       1.67
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.47,
+      "ci95": [
+       1.34,
+       1.63
+      ]
+     },
+     "BODY": {
+      "est": 1.65,
+      "ci95": [
+       1.48,
+       1.84
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.01,
+     "ci95": [
+      -0.08,
+      0.09
+     ]
+    }
+   },
+   "CRISPRi": {
+    "rows": 855,
+    "genes": 205,
+    "clusters": 200,
+    "accuracy": {
+     "SHARED": 57.8,
+     "LITTLE": 58.1,
+     "PUBLISHED": 58.6,
+     "BODY": 56.8
+    },
+    "chance": 13.8,
+    "accuracy_ci95": {
+     "SHARED": [
+      51.59,
+      64.2
+     ],
+     "LITTLE": [
+      51.53,
+      64.38
+     ],
+     "PUBLISHED": [
+      52.51,
+      64.91
+     ],
+     "BODY": [
+      50.8,
+      62.55
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 4.2,
+      "ci95": [
+       3.6,
+       4.8
+      ]
+     },
+     "LITTLE": {
+      "est": 4.2,
+      "ci95": [
+       3.6,
+       4.9
+      ]
+     },
+     "PUBLISHED": {
+      "est": 4.2,
+      "ci95": [
+       3.7,
+       4.9
+      ]
+     },
+     "BODY": {
+      "est": 4.1,
+      "ci95": [
+       3.5,
+       4.7
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.26,
+      "ci95": [
+       -2.64,
+       3.25
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 0.73,
+      "ci95": [
+       -1.27,
+       3.42
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -0.98,
+      "ci95": [
+       -4.86,
+       3.1
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 0.47,
+      "ci95": [
+       -1.72,
+       2.76
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 1.24,
+      "ci95": [
+       -2.4,
+       4.9
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.73,
+      "ci95": [
+       1.56,
+       1.94
+      ]
+     },
+     "LITTLE": {
+      "est": 1.72,
+      "ci95": [
+       1.55,
+       1.94
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.71,
+      "ci95": [
+       1.54,
+       1.9
+      ]
+     },
+     "BODY": {
+      "est": 1.76,
+      "ci95": [
+       1.6,
+       1.97
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.01,
+     "ci95": [
+      -0.08,
+      0.1
+     ]
+    }
+   },
+   "reach": {
+    "loci": 155434,
+    "credible_sets": 151886,
+    "share_pct": {
+     "SHARED - LITTLE": {
+      "mean": 7.5,
+      "range_over_developers": [
+       5.82,
+       9.6
+      ]
+     },
+     "SHARED - PUBLISHED": {
+      "mean": 4.4,
+      "range_over_developers": [
+       2.63,
+       6.56
+      ]
+     },
+     "LITTLE - PUBLISHED": {
+      "mean": 4.9,
+      "range_over_developers": [
+       3.01,
+       6.83
+      ]
+     },
+     "two SHARED developers": {
+      "mean": 6.7,
+      "range_over_developers": [
+       4.11,
+       8.57
+      ]
+     },
+     "two LITTLE developers": {
+      "mean": 6.2,
+      "range_over_developers": [
+       4.24,
+       8.41
+      ]
+     }
+    },
+    "number_of_loci": {
+     "SHARED - LITTLE": 11600,
+     "SHARED - PUBLISHED": 6891,
+     "LITTLE - PUBLISHED": 7587,
+     "two SHARED developers": 10485,
+     "two LITTLE developers": 9630
+    },
+    "by_area": [
+     {
+      "area": "measurement",
+      "loci": 123576,
+      "SHARED - LITTLE": 7.3,
+      "SHARED - PUBLISHED": 4.4,
+      "LITTLE - PUBLISHED": 4.8,
+      "two SHARED developers": 6.6,
+      "two LITTLE developers": 6.1
+     },
+     {
+      "area": "phenotype",
+      "loci": 5185,
+      "SHARED - LITTLE": 8.4,
+      "SHARED - PUBLISHED": 4.9,
+      "LITTLE - PUBLISHED": 5.6,
+      "two SHARED developers": 7.4,
+      "two LITTLE developers": 7.0
+     },
+     {
+      "area": "cardiovascular disease",
+      "loci": 4260,
+      "SHARED - LITTLE": 7.7,
+      "SHARED - PUBLISHED": 4.4,
+      "LITTLE - PUBLISHED": 5.1,
+      "two SHARED developers": 6.8,
+      "two LITTLE developers": 6.5
+     },
+     {
+      "area": "musculoskeletal or connective tissue disease",
+      "loci": 2227,
+      "SHARED - LITTLE": 8.7,
+      "SHARED - PUBLISHED": 5.1,
+      "LITTLE - PUBLISHED": 5.7,
+      "two SHARED developers": 7.7,
+      "two LITTLE developers": 7.4
+     },
+     {
+      "area": "integumentary system disease",
+      "loci": 1937,
+      "SHARED - LITTLE": 8.2,
+      "SHARED - PUBLISHED": 4.7,
+      "LITTLE - PUBLISHED": 5.5,
+      "two SHARED developers": 7.3,
+      "two LITTLE developers": 7.0
+     },
+     {
+      "area": "endocrine system disease",
+      "loci": 1922,
+      "SHARED - LITTLE": 6.8,
+      "SHARED - PUBLISHED": 4.3,
+      "LITTLE - PUBLISHED": 4.4,
+      "two SHARED developers": 6.4,
+      "two LITTLE developers": 5.8
+     },
+     {
+      "area": "nutritional or metabolic disease",
+      "loci": 1912,
+      "SHARED - LITTLE": 7.7,
+      "SHARED - PUBLISHED": 4.8,
+      "LITTLE - PUBLISHED": 5.0,
+      "two SHARED developers": 7.1,
+      "two LITTLE developers": 6.5
+     },
+     {
+      "area": "reproductive system or breast disease",
+      "loci": 1715,
+      "SHARED - LITTLE": 6.5,
+      "SHARED - PUBLISHED": 4.3,
+      "LITTLE - PUBLISHED": 3.8,
+      "two SHARED developers": 6.3,
+      "two LITTLE developers": 5.3
+     },
+     {
+      "area": "biological_process",
+      "loci": 1671,
+      "SHARED - LITTLE": 8.6,
+      "SHARED - PUBLISHED": 5.1,
+      "LITTLE - PUBLISHED": 5.5,
+      "two SHARED developers": 7.7,
+      "two LITTLE developers": 7.0
+     },
+     {
+      "area": "cancer or benign tumor",
+      "loci": 1462,
+      "SHARED - LITTLE": 7.8,
+      "SHARED - PUBLISHED": 4.6,
+      "LITTLE - PUBLISHED": 5.1,
+      "two SHARED developers": 6.9,
+      "two LITTLE developers": 6.6
+     },
+     {
+      "area": "nervous system disease",
+      "loci": 1359,
+      "SHARED - LITTLE": 9.4,
+      "SHARED - PUBLISHED": 5.6,
+      "LITTLE - PUBLISHED": 6.3,
+      "two SHARED developers": 8.3,
+      "two LITTLE developers": 7.7
+     },
+     {
+      "area": "respiratory or thoracic disease",
+      "loci": 1279,
+      "SHARED - LITTLE": 8.0,
+      "SHARED - PUBLISHED": 4.5,
+      "LITTLE - PUBLISHED": 5.8,
+      "two SHARED developers": 7.0,
+      "two LITTLE developers": 7.0
+     },
+     {
+      "area": "immune system disease",
+      "loci": 1270,
+      "SHARED - LITTLE": 8.0,
+      "SHARED - PUBLISHED": 4.7,
+      "LITTLE - PUBLISHED": 5.3,
+      "two SHARED developers": 7.2,
+      "two LITTLE developers": 7.1
+     },
+     {
+      "area": "disorder of visual system",
+      "loci": 1005,
+      "SHARED - LITTLE": 8.2,
+      "SHARED - PUBLISHED": 4.8,
+      "LITTLE - PUBLISHED": 5.5,
+      "two SHARED developers": 7.3,
+      "two LITTLE developers": 7.0
+     },
+     {
+      "area": "gastrointestinal disease",
+      "loci": 922,
+      "SHARED - LITTLE": 7.7,
+      "SHARED - PUBLISHED": 4.5,
+      "LITTLE - PUBLISHED": 4.9,
+      "two SHARED developers": 6.9,
+      "two LITTLE developers": 6.3
+     },
+     {
+      "area": "genetic, familial or congenital disease",
+      "loci": 889,
+      "SHARED - LITTLE": 8.2,
+      "SHARED - PUBLISHED": 4.9,
+      "LITTLE - PUBLISHED": 5.4,
+      "two SHARED developers": 7.4,
+      "two LITTLE developers": 6.7
+     },
+     {
+      "area": "urinary system disease",
+      "loci": 624,
+      "SHARED - LITTLE": 7.8,
+      "SHARED - PUBLISHED": 4.4,
+      "LITTLE - PUBLISHED": 5.2,
+      "two SHARED developers": 6.9,
+      "two LITTLE developers": 6.9
+     },
+     {
+      "area": "medical procedure",
+      "loci": 594,
+      "SHARED - LITTLE": 8.7,
+      "SHARED - PUBLISHED": 4.8,
+      "LITTLE - PUBLISHED": 6.1,
+      "two SHARED developers": 7.4,
+      "two LITTLE developers": 7.8
+     },
+     {
+      "area": "psychiatric disorder",
+      "loci": 546,
+      "SHARED - LITTLE": 8.6,
+      "SHARED - PUBLISHED": 4.8,
+      "LITTLE - PUBLISHED": 6.0,
+      "two SHARED developers": 6.9,
+      "two LITTLE developers": 7.3
+     },
+     {
+      "area": "pregnancy or perinatal disease",
+      "loci": 342,
+      "SHARED - LITTLE": 6.1,
+      "SHARED - PUBLISHED": 4.2,
+      "LITTLE - PUBLISHED": 3.1,
+      "two SHARED developers": 6.1,
+      "two LITTLE developers": 4.1
+     },
+     {
+      "area": "hematologic disease",
+      "loci": 313,
+      "SHARED - LITTLE": 8.1,
+      "SHARED - PUBLISHED": 5.0,
+      "LITTLE - PUBLISHED": 4.1,
+      "two SHARED developers": 7.9,
+      "two LITTLE developers": 5.7
+     },
+     {
+      "area": "infectious disease",
+      "loci": 223,
+      "SHARED - LITTLE": 7.5,
+      "SHARED - PUBLISHED": 3.3,
+      "LITTLE - PUBLISHED": 5.5,
+      "two SHARED developers": 5.1,
+      "two LITTLE developers": 7.1
+     }
+    ]
+   },
+   "validated_loci": [
+    {
+     "locus": "EDN1",
+     "snp": "rs9349379",
+     "pip": 1.0,
+     "trait": "spontaneous coronary artery dissection",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "SORT1",
+     "snp": "rs12740374",
+     "pip": 1.0,
+     "trait": "total lipids in small VLDL",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "MYB",
+     "snp": "rs7775698",
+     "pip": 1.0,
+     "trait": "platelet count",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112339"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112339"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112339"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "RBM38",
+     "snp": "rs737092",
+     "pip": 0.79,
+     "trait": "erythrocyte volume",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "IRX3/IRX5",
+     "snp": "rs1421085",
+     "pip": 0.25,
+     "trait": "lean body mass",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000140718"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000140718"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000140718"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "MAP3K1",
+     "snp": "rs74345699 ",
+     "pip": 0.1,
+     "trait": "Abnormality of the breast",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "PAG1",
+     "snp": "rs2370615",
+     "pip": 0.08,
+     "trait": "childhood onset asthma",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "CAMK1D",
+     "snp": "rs11257655",
+     "pip": 0.08,
+     "trait": "type 2 diabetes nephropathy",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000151465"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000151465"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000151465"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "RFX6",
+     "snp": "rs339331",
+     "pip": 0.05,
+     "trait": "prostate cancer",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "BLK",
+     "snp": "rs922483",
+     "pip": 0.01,
+     "trait": "lupus erythematosus",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "IL2RA",
+     "snp": "rs61839660",
+     "pip": 1.0,
+     "trait": "dermatitis",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "BCL11A",
+     "snp": "rs7606173",
+     "pip": 1.0,
+     "trait": "Red cell distribution width",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "SCN5A",
+     "snp": "rs6801957",
+     "pip": 1.0,
+     "trait": "EFO_0000275",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000185313"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000185313"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000185313"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "TMEM106B",
+     "snp": "rs1990620",
+     "pip": 0.03,
+     "trait": "type 2 diabetes mellitus",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "BODY": true
+    }
+   ]
+  },
+  "cS2G": {
+   "disease genes (approved targets + monogenic)": {
+    "rows": 346,
+    "genes": 214,
+    "clusters": 209,
+    "accuracy": {
+     "SHARED": 59.5,
+     "LITTLE": 59.9,
+     "PUBLISHED": 61.3,
+     "BODY": 56.8
+    },
+    "chance": 11.6,
+    "accuracy_ci95": {
+     "SHARED": [
+      52.86,
+      66.03
+     ],
+     "LITTLE": [
+      52.75,
+      66.68
+     ],
+     "PUBLISHED": [
+      55.05,
+      67.85
+     ],
+     "BODY": [
+      50.73,
+      63.27
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 5.1,
+      "ci95": [
+       4.4,
+       5.9
+      ]
+     },
+     "LITTLE": {
+      "est": 5.2,
+      "ci95": [
+       4.4,
+       5.9
+      ]
+     },
+     "PUBLISHED": {
+      "est": 5.3,
+      "ci95": [
+       4.6,
+       6.1
+      ]
+     },
+     "BODY": {
+      "est": 4.9,
+      "ci95": [
+       4.3,
+       5.6
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.42,
+      "ci95": [
+       -4.31,
+       5.16
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 1.83,
+      "ci95": [
+       -1.69,
+       5.76
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -2.69,
+      "ci95": [
+       -7.41,
+       2.43
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 1.41,
+      "ci95": [
+       -2.06,
+       5.19
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 3.11,
+      "ci95": [
+       -2.58,
+       8.3
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.68,
+      "ci95": [
+       1.51,
+       1.89
+      ]
+     },
+     "LITTLE": {
+      "est": 1.67,
+      "ci95": [
+       1.5,
+       1.9
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.63,
+      "ci95": [
+       1.47,
+       1.82
+      ]
+     },
+     "BODY": {
+      "est": 1.76,
+      "ci95": [
+       1.58,
+       1.97
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.01,
+     "ci95": [
+      -0.12,
+      0.15
+     ]
+    }
+   },
+   "approved drug targets": {
+    "rows": 116,
+    "genes": 49,
+    "clusters": 49,
+    "accuracy": {
+     "SHARED": 46.3,
+     "LITTLE": 46.7,
+     "PUBLISHED": 47.6,
+     "BODY": 49.0
+    },
+    "chance": 10.5,
+    "accuracy_ci95": {
+     "SHARED": [
+      32.81,
+      60.62
+     ],
+     "LITTLE": [
+      32.47,
+      60.95
+     ],
+     "PUBLISHED": [
+      33.56,
+      61.05
+     ],
+     "BODY": [
+      35.94,
+      62.15
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 4.4,
+      "ci95": [
+       3.0,
+       6.4
+      ]
+     },
+     "LITTLE": {
+      "est": 4.4,
+      "ci95": [
+       3.0,
+       6.5
+      ]
+     },
+     "PUBLISHED": {
+      "est": 4.5,
+      "ci95": [
+       3.1,
+       6.5
+      ]
+     },
+     "BODY": {
+      "est": 4.7,
+      "ci95": [
+       3.2,
+       6.6
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.36,
+      "ci95": [
+       -7.48,
+       9.18
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 1.26,
+      "ci95": [
+       -3.4,
+       8.16
+      ]
+     },
+     "BODY - SHARED": {
+      "est": 2.67,
+      "ci95": [
+       -5.55,
+       11.13
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 0.9,
+      "ci95": [
+       -6.12,
+       8.16
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": -2.31,
+      "ci95": [
+       -12.57,
+       8.63
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 2.16,
+      "ci95": [
+       1.65,
+       3.05
+      ]
+     },
+     "LITTLE": {
+      "est": 2.14,
+      "ci95": [
+       1.64,
+       3.08
+      ]
+     },
+     "PUBLISHED": {
+      "est": 2.1,
+      "ci95": [
+       1.64,
+       2.98
+      ]
+     },
+     "BODY": {
+      "est": 2.04,
+      "ci95": [
+       1.61,
+       2.78
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.02,
+     "ci95": [
+      -0.39,
+      0.41
+     ]
+    }
+   },
+   "monogenic disease genes": {
+    "rows": 236,
+    "genes": 173,
+    "clusters": 171,
+    "accuracy": {
+     "SHARED": 63.5,
+     "LITTLE": 64.0,
+     "PUBLISHED": 65.5,
+     "BODY": 60.1
+    },
+    "chance": 11.8,
+    "accuracy_ci95": {
+     "SHARED": [
+      55.74,
+      70.84
+     ],
+     "LITTLE": [
+      55.7,
+      71.0
+     ],
+     "PUBLISHED": [
+      58.0,
+      71.88
+     ],
+     "BODY": [
+      53.14,
+      66.64
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 5.4,
+      "ci95": [
+       4.6,
+       6.2
+      ]
+     },
+     "LITTLE": {
+      "est": 5.4,
+      "ci95": [
+       4.6,
+       6.4
+      ]
+     },
+     "PUBLISHED": {
+      "est": 5.6,
+      "ci95": [
+       4.8,
+       6.4
+      ]
+     },
+     "BODY": {
+      "est": 5.1,
+      "ci95": [
+       4.4,
+       5.9
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 0.51,
+      "ci95": [
+       -5.41,
+       5.76
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 2.0,
+      "ci95": [
+       -2.47,
+       6.25
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -3.41,
+      "ci95": [
+       -9.17,
+       2.6
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 1.5,
+      "ci95": [
+       -2.66,
+       6.1
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 3.92,
+      "ci95": [
+       -2.8,
+       10.33
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.58,
+      "ci95": [
+       1.41,
+       1.79
+      ]
+     },
+     "LITTLE": {
+      "est": 1.56,
+      "ci95": [
+       1.41,
+       1.8
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.53,
+      "ci95": [
+       1.39,
+       1.72
+      ]
+     },
+     "BODY": {
+      "est": 1.66,
+      "ci95": [
+       1.5,
+       1.88
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.01,
+     "ci95": [
+      -0.14,
+      0.15
+     ]
+    }
+   },
+   "CRISPRi": {
+    "rows": 830,
+    "genes": 198,
+    "clusters": 193,
+    "accuracy": {
+     "SHARED": 56.6,
+     "LITTLE": 58.0,
+     "PUBLISHED": 58.9,
+     "BODY": 55.7
+    },
+    "chance": 13.4,
+    "accuracy_ci95": {
+     "SHARED": [
+      49.85,
+      63.12
+     ],
+     "LITTLE": [
+      51.7,
+      64.68
+     ],
+     "PUBLISHED": [
+      52.61,
+      65.24
+     ],
+     "BODY": [
+      49.28,
+      61.6
+     ]
+    },
+    "enrichment_over_random_candidate": {
+     "SHARED": {
+      "est": 4.2,
+      "ci95": [
+       3.6,
+       5.0
+      ]
+     },
+     "LITTLE": {
+      "est": 4.3,
+      "ci95": [
+       3.7,
+       5.1
+      ]
+     },
+     "PUBLISHED": {
+      "est": 4.4,
+      "ci95": [
+       3.8,
+       5.2
+      ]
+     },
+     "BODY": {
+      "est": 4.2,
+      "ci95": [
+       3.6,
+       4.9
+      ]
+     }
+    },
+    "contrasts": {
+     "LITTLE - SHARED": {
+      "est": 1.41,
+      "ci95": [
+       -2.43,
+       6.2
+      ],
+      "word": "undecided"
+     },
+     "PUBLISHED - SHARED": {
+      "est": 2.28,
+      "ci95": [
+       -0.6,
+       6.43
+      ]
+     },
+     "BODY - SHARED": {
+      "est": -0.9,
+      "ci95": [
+       -6.19,
+       4.64
+      ]
+     },
+     "PUBLISHED - LITTLE": {
+      "est": 0.86,
+      "ci95": [
+       -2.62,
+       4.2
+      ]
+     },
+     "LITTLE - BODY": {
+      "est": 2.31,
+      "ci95": [
+       -2.45,
+       7.84
+      ]
+     }
+    },
+    "experiments_per_true_gene": {
+     "SHARED": {
+      "est": 1.77,
+      "ci95": [
+       1.58,
+       2.01
+      ]
+     },
+     "LITTLE": {
+      "est": 1.72,
+      "ci95": [
+       1.55,
+       1.93
+      ]
+     },
+     "PUBLISHED": {
+      "est": 1.7,
+      "ci95": [
+       1.53,
+       1.9
+      ]
+     },
+     "BODY": {
+      "est": 1.8,
+      "ci95": [
+       1.62,
+       2.03
+      ]
+     }
+    },
+    "experiments_shared_minus_little": {
+     "est": 0.04,
+     "ci95": [
+      -0.08,
+      0.2
+     ]
+    }
+   },
+   "reach": {
+    "loci": 66720,
+    "credible_sets": 64659,
+    "share_pct": {
+     "SHARED - LITTLE": {
+      "mean": 14.3,
+      "range_over_developers": [
+       11.19,
+       17.02
+      ]
+     },
+     "SHARED - PUBLISHED": {
+      "mean": 10.4,
+      "range_over_developers": [
+       8.84,
+       11.68
+      ]
+     },
+     "LITTLE - PUBLISHED": {
+      "mean": 9.8,
+      "range_over_developers": [
+       8.07,
+       11.19
+      ]
+     },
+     "two SHARED developers": {
+      "mean": 9.7,
+      "range_over_developers": [
+       7.51,
+       11.75
+      ]
+     },
+     "two LITTLE developers": {
+      "mean": 10.7,
+      "range_over_developers": [
+       8.74,
+       12.18
+      ]
+     }
+    },
+    "number_of_loci": {
+     "SHARED - LITTLE": 9520,
+     "SHARED - PUBLISHED": 6921,
+     "LITTLE - PUBLISHED": 6517,
+     "two SHARED developers": 6442,
+     "two LITTLE developers": 7136
+    },
+    "by_area": [
+     {
+      "area": "measurement",
+      "loci": 51802,
+      "SHARED - LITTLE": 14.3,
+      "SHARED - PUBLISHED": 10.4,
+      "LITTLE - PUBLISHED": 9.8,
+      "two SHARED developers": 9.7,
+      "two LITTLE developers": 10.7
+     },
+     {
+      "area": "phenotype",
+      "loci": 2959,
+      "SHARED - LITTLE": 13.5,
+      "SHARED - PUBLISHED": 10.0,
+      "LITTLE - PUBLISHED": 9.3,
+      "two SHARED developers": 9.1,
+      "two LITTLE developers": 10.3
+     },
+     {
+      "area": "cardiovascular disease",
+      "loci": 2428,
+      "SHARED - LITTLE": 14.0,
+      "SHARED - PUBLISHED": 10.0,
+      "LITTLE - PUBLISHED": 9.9,
+      "two SHARED developers": 9.2,
+      "two LITTLE developers": 11.2
+     },
+     {
+      "area": "musculoskeletal or connective tissue disease",
+      "loci": 1103,
+      "SHARED - LITTLE": 15.0,
+      "SHARED - PUBLISHED": 11.6,
+      "LITTLE - PUBLISHED": 10.5,
+      "two SHARED developers": 10.4,
+      "two LITTLE developers": 11.4
+     },
+     {
+      "area": "immune system disease",
+      "loci": 864,
+      "SHARED - LITTLE": 15.4,
+      "SHARED - PUBLISHED": 11.5,
+      "LITTLE - PUBLISHED": 10.3,
+      "two SHARED developers": 10.3,
+      "two LITTLE developers": 11.0
+     },
+     {
+      "area": "respiratory or thoracic disease",
+      "loci": 859,
+      "SHARED - LITTLE": 16.5,
+      "SHARED - PUBLISHED": 11.6,
+      "LITTLE - PUBLISHED": 11.3,
+      "two SHARED developers": 10.5,
+      "two LITTLE developers": 12.3
+     },
+     {
+      "area": "integumentary system disease",
+      "loci": 823,
+      "SHARED - LITTLE": 12.5,
+      "SHARED - PUBLISHED": 9.2,
+      "LITTLE - PUBLISHED": 8.7,
+      "two SHARED developers": 8.4,
+      "two LITTLE developers": 8.9
+     },
+     {
+      "area": "endocrine system disease",
+      "loci": 812,
+      "SHARED - LITTLE": 14.1,
+      "SHARED - PUBLISHED": 10.8,
+      "LITTLE - PUBLISHED": 9.0,
+      "two SHARED developers": 9.4,
+      "two LITTLE developers": 10.4
+     },
+     {
+      "area": "biological_process",
+      "loci": 725,
+      "SHARED - LITTLE": 15.4,
+      "SHARED - PUBLISHED": 10.6,
+      "LITTLE - PUBLISHED": 10.8,
+      "two SHARED developers": 10.0,
+      "two LITTLE developers": 11.7
+     },
+     {
+      "area": "cancer or benign tumor",
+      "loci": 630,
+      "SHARED - LITTLE": 11.8,
+      "SHARED - PUBLISHED": 7.6,
+      "LITTLE - PUBLISHED": 9.0,
+      "two SHARED developers": 8.1,
+      "two LITTLE developers": 9.6
+     },
+     {
+      "area": "nutritional or metabolic disease",
+      "loci": 577,
+      "SHARED - LITTLE": 16.2,
+      "SHARED - PUBLISHED": 11.5,
+      "LITTLE - PUBLISHED": 11.3,
+      "two SHARED developers": 10.7,
+      "two LITTLE developers": 12.1
+     },
+     {
+      "area": "nervous system disease",
+      "loci": 542,
+      "SHARED - LITTLE": 15.6,
+      "SHARED - PUBLISHED": 11.2,
+      "LITTLE - PUBLISHED": 10.5,
+      "two SHARED developers": 11.0,
+      "two LITTLE developers": 11.5
+     },
+     {
+      "area": "gastrointestinal disease",
+      "loci": 511,
+      "SHARED - LITTLE": 15.2,
+      "SHARED - PUBLISHED": 12.4,
+      "LITTLE - PUBLISHED": 9.9,
+      "two SHARED developers": 10.7,
+      "two LITTLE developers": 12.3
+     },
+     {
+      "area": "genetic, familial or congenital disease",
+      "loci": 460,
+      "SHARED - LITTLE": 15.2,
+      "SHARED - PUBLISHED": 12.0,
+      "LITTLE - PUBLISHED": 10.2,
+      "two SHARED developers": 10.2,
+      "two LITTLE developers": 11.8
+     },
+     {
+      "area": "disorder of visual system",
+      "loci": 280,
+      "SHARED - LITTLE": 13.0,
+      "SHARED - PUBLISHED": 11.3,
+      "LITTLE - PUBLISHED": 8.8,
+      "two SHARED developers": 9.3,
+      "two LITTLE developers": 10.7
+     },
+     {
+      "area": "psychiatric disorder",
+      "loci": 260,
+      "SHARED - LITTLE": 12.4,
+      "SHARED - PUBLISHED": 9.7,
+      "LITTLE - PUBLISHED": 8.0,
+      "two SHARED developers": 9.2,
+      "two LITTLE developers": 9.5
+     },
+     {
+      "area": "reproductive system or breast disease",
+      "loci": 247,
+      "SHARED - LITTLE": 10.6,
+      "SHARED - PUBLISHED": 7.5,
+      "LITTLE - PUBLISHED": 6.8,
+      "two SHARED developers": 8.7,
+      "two LITTLE developers": 7.6
+     },
+     {
+      "area": "medical procedure",
+      "loci": 232,
+      "SHARED - LITTLE": 12.0,
+      "SHARED - PUBLISHED": 9.7,
+      "LITTLE - PUBLISHED": 7.8,
+      "two SHARED developers": 9.3,
+      "two LITTLE developers": 9.5
+     },
+     {
+      "area": "urinary system disease",
+      "loci": 209,
+      "SHARED - LITTLE": 15.6,
+      "SHARED - PUBLISHED": 12.6,
+      "LITTLE - PUBLISHED": 11.1,
+      "two SHARED developers": 8.8,
+      "two LITTLE developers": 10.3
+     }
+    ]
+   },
+   "validated_loci": [
+    {
+     "locus": "EDN1",
+     "snp": "rs9349379",
+     "pip": 1.0,
+     "trait": "spontaneous coronary artery dissection",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000112137"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "SORT1",
+     "snp": "rs12740374",
+     "pip": 1.0,
+     "trait": "total lipids in small VLDL",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.34,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000143126"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "MYB",
+     "snp": "rs7775698",
+     "pip": 1.0,
+     "trait": "platelet count",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.95,
+      "gene_named_most": "ENSG00000118513"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000118513"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000118513"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "RBM38",
+     "snp": "rs737092",
+     "pip": 0.79,
+     "trait": "erythrocyte volume",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.8,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.58,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000132819"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "IRX3/IRX5",
+     "snp": "rs1421085",
+     "pip": 0.25,
+     "trait": "lean body mass",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000103494"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000103494"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000103494"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "MAP3K1",
+     "snp": "rs74345699 ",
+     "pip": 0.1,
+     "trait": "Abnormality of the breast",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.95,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000095015"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "PAG1",
+     "snp": "rs2370615",
+     "pip": 0.08,
+     "trait": "childhood onset asthma",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 0.0,
+      "gene_named_most": "ENSG00000205189"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "CAMK1D",
+     "snp": "rs11257655",
+     "pip": 0.08,
+     "trait": "type 2 diabetes nephropathy",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000183049"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000183049"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000183049"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "RFX6",
+     "snp": "rs339331",
+     "pip": 0.05,
+     "trait": "prostate cancer",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000185002"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "BLK",
+     "snp": "rs922483",
+     "pip": 0.01,
+     "trait": "lupus erythematosus",
+     "trait_of_the_listed_kind": true,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000136573"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "IL2RA",
+     "snp": "rs61839660",
+     "pip": 1.0,
+     "trait": "dermatitis",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 0.96,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000134460"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "BCL11A",
+     "snp": "rs7606173",
+     "pip": 1.0,
+     "trait": "Red cell distribution width",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000119866"
+     },
+     "BODY": true
+    },
+    {
+     "locus": "SCN5A",
+     "snp": "rs6801957",
+     "pip": 1.0,
+     "trait": "EFO_0000275",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000183873"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000183873"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000183873"
+     },
+     "BODY": false
+    },
+    {
+     "locus": "TMEM106B",
+     "snp": "rs1990620",
+     "pip": 0.03,
+     "trait": "type 2 diabetes mellitus",
+     "trait_of_the_listed_kind": false,
+     "SHARED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "LITTLE": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "PUBLISHED": {
+      "share_of_draws_naming_the_validated_gene": 1.0,
+      "gene_named_most": "ENSG00000106460"
+     },
+     "BODY": true
+    }
+   ]
+  }
+ },
+ "drug_counts": {
+  "L2G 25.12, matched OTG loci": {
+   "supported": {
+    "SHARED": 299.1,
+    "LITTLE": 312.7,
+    "PUBLISHED": 310.0
+   },
+   "only_SHARED_against_LITTLE": 21.5,
+   "only_LITTLE": 35.2,
+   "only_SHARED_against_PUBLISHED": 23.1,
+   "only_PUBLISHED": 34.0,
+   "forecast_log_rs": {
+    "SHARED - LITTLE": {
+     "half_width": 0.086,
+     "largest_possible": -0.049,
+     "expected_from_F49": 0.009,
+     "ratio_largest": 0.57,
+     "ratio_expected": 0.1
+    },
+    "SHARED - PUBLISHED": {
+     "half_width": 0.083,
+     "largest_possible": -0.055,
+     "expected_from_F49": 0.007,
+     "ratio_largest": 0.66,
+     "ratio_expected": 0.08
+    }
+   }
+  },
+  "cS2G, OTG lead variants": {
+   "supported": {
+    "SHARED": 383.8,
+    "LITTLE": 393.1,
+    "PUBLISHED": 393.0
+   },
+   "only_SHARED_against_LITTLE": 14.4,
+   "only_LITTLE": 23.7,
+   "only_SHARED_against_PUBLISHED": 11.9,
+   "only_PUBLISHED": 21.1,
+   "forecast_log_rs": {
+    "SHARED - LITTLE": {
+     "half_width": 0.055,
+     "largest_possible": -0.022,
+     "expected_from_F49": 0.002,
+     "ratio_largest": 0.39,
+     "ratio_expected": 0.04
+    },
+    "SHARED - PUBLISHED": {
+     "half_width": 0.051,
+     "largest_possible": -0.02,
+     "expected_from_F49": 0.004,
+     "ratio_largest": 0.4,
+     "ratio_expected": 0.08
+    }
+   }
+  }
+ }
+}

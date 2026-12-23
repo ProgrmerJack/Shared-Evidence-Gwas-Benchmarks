@@ -1,0 +1,1665 @@
+{
+ "primary_sources": [
+  "burden",
+  "crispri"
+ ],
+ "excluded_genes": 3236,
+ "added_to_v107_exclusions": 9,
+ "rows_dropped_by_exclusion": 1650,
+ "sets": {
+  "PRIMARY": {
+   "rows": 1061,
+   "loci": 1061,
+   "called_genes": 454,
+   "traits": 253,
+   "clusters": 403,
+   "effective_clusters": 159.6,
+   "largest_cluster_rows": 36,
+   "top1": {
+    "TSS": 0.4057,
+    "body": 0.4754,
+    "L2G": 0.4821,
+    "cS2G": 0.4496
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 1.74,
+     "ci95_pp": [
+      -0.27,
+      3.75
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.12,
+     "ci95_pp": [
+      -4.34,
+      2.1
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.67,
+    "ci95_pp": [
+     -1.65,
+     2.81
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.58,
+    "ci95_pp": [
+     -5.66,
+     0.93
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 7.63,
+    "ci95_pp": [
+     3.31,
+     11.78
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.38,
+    "ci95_pp": [
+     0.1,
+     8.84
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 6.97,
+    "ci95_pp": [
+     3.47,
+     10.61
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.25,
+    "ci95_pp": [
+     0.47,
+     6.04
+    ]
+   }
+  },
+  "source:burden": {
+   "rows": 878,
+   "loci": 878,
+   "called_genes": 409,
+   "traits": 180,
+   "clusters": 366,
+   "effective_clusters": 156.5,
+   "largest_cluster_rows": 36,
+   "top1": {
+    "TSS": 0.3787,
+    "body": 0.4507,
+    "L2G": 0.4675,
+    "cS2G": 0.4282
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.51,
+     "ci95_pp": [
+      0.45,
+      4.57
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.09,
+     "ci95_pp": [
+      -4.37,
+      2.18
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 1.68,
+    "ci95_pp": [
+     -0.12,
+     3.69
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.25,
+    "ci95_pp": [
+     -5.37,
+     0.85
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 8.88,
+    "ci95_pp": [
+     5.09,
+     12.82
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.95,
+    "ci95_pp": [
+     0.41,
+     9.66
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 7.2,
+    "ci95_pp": [
+     3.55,
+     10.98
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.93,
+    "ci95_pp": [
+     1.39,
+     6.69
+    ]
+   }
+  },
+  "source:crispri": {
+   "rows": 183,
+   "loci": 183,
+   "called_genes": 47,
+   "traits": 125,
+   "clusters": 47,
+   "effective_clusters": 17.4,
+   "largest_cluster_rows": 29,
+   "top1": {
+    "TSS": 0.5355,
+    "body": 0.5938,
+    "L2G": 0.5519,
+    "cS2G": 0.5519
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": -4.43,
+     "ci95_pp": [
+      -10.69,
+      1.82
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.0,
+     "ci95_pp": [
+      -13.31,
+      11.31
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": -4.19,
+    "ci95_pp": [
+     -15.19,
+     4.43
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -4.19,
+    "ci95_pp": [
+     -16.84,
+     7.9
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 1.64,
+    "ci95_pp": [
+     -13.48,
+     15.24
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 1.64,
+    "ci95_pp": [
+     -12.64,
+     13.91
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 5.83,
+    "ci95_pp": [
+     -2.87,
+     15.77
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     -9.52,
+     11.46
+    ]
+   }
+  },
+  "secondary:burden + CRISPRi + mouse": {
+   "rows": 1265,
+   "loci": 1176,
+   "called_genes": 593,
+   "traits": 259,
+   "clusters": 459,
+   "effective_clusters": 179.9,
+   "largest_cluster_rows": 38,
+   "top1": {
+    "TSS": 0.368,
+    "body": 0.4288,
+    "L2G": 0.4344,
+    "cS2G": 0.4
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 1.3,
+     "ci95_pp": [
+      -0.58,
+      3.18
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -2.07,
+     "ci95_pp": [
+      -4.89,
+      0.76
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.56,
+    "ci95_pp": [
+     -1.41,
+     2.46
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.88,
+    "ci95_pp": [
+     -5.73,
+     0.08
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 6.64,
+    "ci95_pp": [
+     2.94,
+     10.46
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 3.2,
+    "ci95_pp": [
+     -0.8,
+     7.16
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 6.08,
+    "ci95_pp": [
+     2.89,
+     9.37
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.44,
+    "ci95_pp": [
+     0.98,
+     5.87
+    ]
+   }
+  },
+  "source:mouse_mp": {
+   "rows": 192,
+   "loci": 192,
+   "called_genes": 168,
+   "traits": 29,
+   "clusters": 155,
+   "effective_clusters": 127.1,
+   "largest_cluster_rows": 5,
+   "top1": {
+    "TSS": 0.1719,
+    "body": 0.1875,
+    "L2G": 0.1875,
+    "cS2G": 0.1406
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 0.43,
+     "ci95_pp": [
+      -2.44,
+      3.3
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -4.3,
+     "ci95_pp": [
+      -8.34,
+      -0.26
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     -2.54,
+     2.67
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -4.69,
+    "ci95_pp": [
+     -9.09,
+     -1.02
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 1.56,
+    "ci95_pp": [
+     -2.62,
+     5.7
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": -3.12,
+    "ci95_pp": [
+     -8.33,
+     1.58
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 1.56,
+    "ci95_pp": [
+     -2.29,
+     5.76
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.69,
+    "ci95_pp": [
+     0.97,
+     9.04
+    ]
+   }
+  },
+  "source:mouse_impc": {
+   "rows": 12,
+   "loci": 12,
+   "called_genes": 11,
+   "traits": 12,
+   "clusters": 10,
+   "effective_clusters": 9.0,
+   "largest_cluster_rows": 2,
+   "top1": {
+    "TSS": 0.1667,
+    "body": 0.1667,
+    "L2G": 0.1667,
+    "cS2G": 0.1667
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.0,
+     "ci95_pp": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "word": "no material gain"
+   },
+   "cS2G-body": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "word": "no material gain"
+   },
+   "L2G-TSS": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "subset:UKB+FinnGen leads": {
+   "rows": 476,
+   "loci": 476,
+   "called_genes": 285,
+   "traits": 144,
+   "clusters": 265,
+   "effective_clusters": 136.0,
+   "largest_cluster_rows": 21,
+   "top1": {
+    "TSS": 0.4097,
+    "body": 0.4972,
+    "L2G": 0.4958,
+    "cS2G": 0.4737
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 0.78,
+     "ci95_pp": [
+      -1.74,
+      3.3
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.38,
+     "ci95_pp": [
+      -5.03,
+      2.27
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": -0.14,
+    "ci95_pp": [
+     -2.5,
+     2.34
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.35,
+    "ci95_pp": [
+     -6.84,
+     1.8
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 8.61,
+    "ci95_pp": [
+     4.47,
+     13.15
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 6.41,
+    "ci95_pp": [
+     0.71,
+     12.04
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 8.75,
+    "ci95_pp": [
+     4.82,
+     12.94
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 2.21,
+    "ci95_pp": [
+     -1.27,
+     6.15
+    ]
+   }
+  },
+  "subset:other-cohort leads": {
+   "rows": 585,
+   "loci": 585,
+   "called_genes": 297,
+   "traits": 170,
+   "clusters": 274,
+   "effective_clusters": 119.6,
+   "largest_cluster_rows": 30,
+   "top1": {
+    "TSS": 0.4026,
+    "body": 0.4577,
+    "L2G": 0.4709,
+    "cS2G": 0.4299
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 3.37,
+     "ci95_pp": [
+      0.73,
+      6.02
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -0.88,
+     "ci95_pp": [
+      -5.0,
+      3.25
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 1.32,
+    "ci95_pp": [
+     -1.68,
+     4.31
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.78,
+    "ci95_pp": [
+     -7.22,
+     1.54
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 6.84,
+    "ci95_pp": [
+     1.68,
+     12.43
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 2.74,
+    "ci95_pp": [
+     -2.5,
+     7.97
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 5.51,
+    "ci95_pp": [
+     1.06,
+     10.17
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.1,
+    "ci95_pp": [
+     -0.09,
+     8.46
+    ]
+   }
+  },
+  "subset:loci not in v102": {
+   "rows": 589,
+   "loci": 589,
+   "called_genes": 298,
+   "traits": 170,
+   "clusters": 275,
+   "effective_clusters": 120.2,
+   "largest_cluster_rows": 30,
+   "top1": {
+    "TSS": 0.4032,
+    "body": 0.458,
+    "L2G": 0.4728,
+    "cS2G": 0.4304
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 3.35,
+     "ci95_pp": [
+      0.77,
+      5.94
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.06,
+     "ci95_pp": [
+      -5.13,
+      3.0
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 1.49,
+    "ci95_pp": [
+     -1.64,
+     4.47
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.76,
+    "ci95_pp": [
+     -7.28,
+     1.64
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 6.96,
+    "ci95_pp": [
+     1.69,
+     12.44
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 2.72,
+    "ci95_pp": [
+     -2.26,
+     7.92
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 5.48,
+    "ci95_pp": [
+     1.14,
+     10.01
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.24,
+    "ci95_pp": [
+     0.0,
+     8.4
+    ]
+   }
+  },
+  "sens:no credible-set variant shared with L2G gold-standard loci": {
+   "rows": 1012,
+   "loci": 1012,
+   "called_genes": 443,
+   "traits": 232,
+   "clusters": 394,
+   "effective_clusters": 163.7,
+   "largest_cluster_rows": 30,
+   "top1": {
+    "TSS": 0.4135,
+    "body": 0.4886,
+    "L2G": 0.4956,
+    "cS2G": 0.4625
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 1.8,
+     "ci95_pp": [
+      -0.27,
+      3.86
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.25,
+     "ci95_pp": [
+      -4.57,
+      2.08
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.7,
+    "ci95_pp": [
+     -1.76,
+     2.9
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.61,
+    "ci95_pp": [
+     -6.15,
+     0.8
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 8.2,
+    "ci95_pp": [
+     3.7,
+     12.56
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.89,
+    "ci95_pp": [
+     0.23,
+     9.65
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 7.5,
+    "ci95_pp": [
+     3.91,
+     11.19
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.31,
+    "ci95_pp": [
+     0.58,
+     6.32
+    ]
+   }
+  },
+  "sens:uniform burden P <= 6.7e-7": {
+   "rows": 1051,
+   "loci": 1051,
+   "called_genes": 450,
+   "traits": 247,
+   "clusters": 399,
+   "effective_clusters": 157.8,
+   "largest_cluster_rows": 36,
+   "top1": {
+    "TSS": 0.4087,
+    "body": 0.478,
+    "L2G": 0.4857,
+    "cS2G": 0.452
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.01,
+     "ci95_pp": [
+      0.04,
+      3.98
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.13,
+     "ci95_pp": [
+      -4.38,
+      2.12
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.77,
+    "ci95_pp": [
+     -1.66,
+     2.94
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.61,
+    "ci95_pp": [
+     -5.9,
+     0.69
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 7.71,
+    "ci95_pp": [
+     3.64,
+     11.9
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.33,
+    "ci95_pp": [
+     -0.23,
+     8.88
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 6.94,
+    "ci95_pp": [
+     3.35,
+     10.79
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.38,
+    "ci95_pp": [
+     0.81,
+     6.38
+    ]
+   }
+  },
+  "sens:Genebass burden only": {
+   "rows": 712,
+   "loci": 712,
+   "called_genes": 337,
+   "traits": 160,
+   "clusters": 307,
+   "effective_clusters": 127.3,
+   "largest_cluster_rows": 30,
+   "top1": {
+    "TSS": 0.4361,
+    "body": 0.502,
+    "L2G": 0.5056,
+    "cS2G": 0.4789
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.13,
+     "ci95_pp": [
+      -0.03,
+      4.28
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -0.32,
+     "ci95_pp": [
+      -3.94,
+      3.29
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.36,
+    "ci95_pp": [
+     -2.66,
+     3.33
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.31,
+    "ci95_pp": [
+     -6.49,
+     1.74
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 6.95,
+    "ci95_pp": [
+     1.72,
+     12.01
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.28,
+    "ci95_pp": [
+     -1.19,
+     9.81
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 6.59,
+    "ci95_pp": [
+     2.64,
+     10.54
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 2.67,
+    "ci95_pp": [
+     -0.47,
+     6.31
+    ]
+   }
+  },
+  "sens:umbrella traits removed": {
+   "rows": 1059,
+   "loci": 1059,
+   "called_genes": 454,
+   "traits": 251,
+   "clusters": 403,
+   "effective_clusters": 161.3,
+   "largest_cluster_rows": 35,
+   "top1": {
+    "TSS": 0.4056,
+    "body": 0.4754,
+    "L2G": 0.483,
+    "cS2G": 0.4504
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 1.75,
+     "ci95_pp": [
+      -0.26,
+      3.76
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.11,
+     "ci95_pp": [
+      -4.33,
+      2.11
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.76,
+    "ci95_pp": [
+     -1.49,
+     2.83
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.49,
+    "ci95_pp": [
+     -5.54,
+     0.97
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 7.74,
+    "ci95_pp": [
+     3.5,
+     11.81
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.49,
+    "ci95_pp": [
+     0.28,
+     8.99
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 6.98,
+    "ci95_pp": [
+     3.47,
+     10.63
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.26,
+    "ci95_pp": [
+     0.47,
+     6.04
+    ]
+   }
+  },
+  "sens:plus held-out CRISPR": {
+   "rows": 1317,
+   "loci": 1305,
+   "called_genes": 487,
+   "traits": 382,
+   "clusters": 427,
+   "effective_clusters": 78.6,
+   "largest_cluster_rows": 117,
+   "top1": {
+    "TSS": 0.3694,
+    "body": 0.4065,
+    "L2G": 0.4188,
+    "cS2G": 0.3964
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.33,
+     "ci95_pp": [
+      0.31,
+      4.34
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -0.18,
+     "ci95_pp": [
+      -3.28,
+      2.93
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 1.22,
+    "ci95_pp": [
+     -0.78,
+     3.27
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -1.02,
+    "ci95_pp": [
+     -4.1,
+     2.01
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 4.94,
+    "ci95_pp": [
+     0.67,
+     9.56
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 2.7,
+    "ci95_pp": [
+     -1.13,
+     6.76
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 3.71,
+    "ci95_pp": [
+     -0.32,
+     7.8
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 2.24,
+    "ci95_pp": [
+     -0.15,
+     5.05
+    ]
+   }
+  },
+  "posthoc:called gene in no L2G training row": {
+   "rows": 671,
+   "loci": 671,
+   "called_genes": 315,
+   "traits": 161,
+   "clusters": 283,
+   "effective_clusters": 138.8,
+   "largest_cluster_rows": 16,
+   "top1": {
+    "TSS": 0.4449,
+    "body": 0.5317,
+    "L2G": 0.5328,
+    "cS2G": 0.4858
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.42,
+     "ci95_pp": [
+      -0.15,
+      4.98
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.19,
+     "ci95_pp": [
+      -5.35,
+      2.97
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.11,
+    "ci95_pp": [
+     -3.14,
+     3.07
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -4.58,
+    "ci95_pp": [
+     -8.86,
+     -0.3
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 8.79,
+    "ci95_pp": [
+     3.13,
+     14.64
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.1,
+    "ci95_pp": [
+     -2.02,
+     10.07
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 8.68,
+    "ci95_pp": [
+     3.76,
+     13.71
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.69,
+    "ci95_pp": [
+     0.68,
+     8.95
+    ]
+   }
+  },
+  "posthoc:same, and no variant shared": {
+   "rows": 668,
+   "loci": 668,
+   "called_genes": 314,
+   "traits": 159,
+   "clusters": 282,
+   "effective_clusters": 138.7,
+   "largest_cluster_rows": 16,
+   "top1": {
+    "TSS": 0.4469,
+    "body": 0.5341,
+    "L2G": 0.5352,
+    "cS2G": 0.488
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.4,
+     "ci95_pp": [
+      -0.17,
+      4.98
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.29,
+     "ci95_pp": [
+      -5.5,
+      2.91
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.11,
+    "ci95_pp": [
+     -3.16,
+     3.14
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -4.6,
+    "ci95_pp": [
+     -9.1,
+     -0.31
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 8.83,
+    "ci95_pp": [
+     2.9,
+     14.77
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 4.12,
+    "ci95_pp": [
+     -1.88,
+     10.16
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 8.72,
+    "ci95_pp": [
+     3.9,
+     13.73
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.72,
+    "ci95_pp": [
+     0.73,
+     8.98
+    ]
+   }
+  },
+  "posthoc:burden, called gene in no L2G training row": {
+   "rows": 536,
+   "loci": 536,
+   "called_genes": 278,
+   "traits": 106,
+   "clusters": 252,
+   "effective_clusters": 133.0,
+   "largest_cluster_rows": 14,
+   "top1": {
+    "TSS": 0.4319,
+    "body": 0.5219,
+    "L2G": 0.5457,
+    "cS2G": 0.4907
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 3.48,
+     "ci95_pp": [
+      0.85,
+      6.11
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.17,
+     "ci95_pp": [
+      -5.42,
+      3.08
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 2.38,
+    "ci95_pp": [
+     -0.17,
+     4.86
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -3.12,
+    "ci95_pp": [
+     -7.6,
+     1.32
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 11.38,
+    "ci95_pp": [
+     5.92,
+     17.01
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 5.88,
+    "ci95_pp": [
+     -0.65,
+     12.76
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 9.0,
+    "ci95_pp": [
+     3.86,
+     14.36
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 5.5,
+    "ci95_pp": [
+     1.49,
+     9.7
+    ]
+   }
+  },
+  "sens:CRISPRi at blood-cell traits only (with burden)": {
+   "rows": 951,
+   "loci": 951,
+   "called_genes": 430,
+   "traits": 188,
+   "clusters": 383,
+   "effective_clusters": 167.0,
+   "largest_cluster_rows": 36,
+   "top1": {
+    "TSS": 0.3875,
+    "body": 0.4663,
+    "L2G": 0.4821,
+    "cS2G": 0.4427
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 2.15,
+     "ci95_pp": [
+      0.07,
+      4.24
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -1.25,
+     "ci95_pp": [
+      -4.46,
+      1.96
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 1.59,
+    "ci95_pp": [
+     -0.16,
+     3.29
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -2.36,
+    "ci95_pp": [
+     -5.45,
+     0.64
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 9.46,
+    "ci95_pp": [
+     5.53,
+     13.83
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 5.52,
+    "ci95_pp": [
+     1.15,
+     10.08
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 7.88,
+    "ci95_pp": [
+     4.28,
+     11.68
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.94,
+    "ci95_pp": [
+     1.01,
+     6.87
+    ]
+   }
+  },
+  "sens:CRISPRi alone, blood-cell traits": {
+   "rows": 73,
+   "loci": 73,
+   "called_genes": 23,
+   "traits": 31,
+   "clusters": 23,
+   "effective_clusters": 12.7,
+   "largest_cluster_rows": 12,
+   "top1": {
+    "TSS": 0.4932,
+    "body": 0.653,
+    "L2G": 0.6575,
+    "cS2G": 0.6164
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": -4.41,
+     "ci95_pp": [
+      -15.76,
+      6.95
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -4.17,
+     "ci95_pp": [
+      -21.62,
+      13.28
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.46,
+    "ci95_pp": [
+     -8.47,
+     7.02
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -3.65,
+    "ci95_pp": [
+     -21.95,
+     13.58
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 16.44,
+    "ci95_pp": [
+     -4.29,
+     34.89
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 12.33,
+    "ci95_pp": [
+     -2.67,
+     27.16
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 15.98,
+    "ci95_pp": [
+     -1.37,
+     32.7
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.11,
+    "ci95_pp": [
+     -15.39,
+     25.0
+    ]
+   }
+  },
+  "separate:mouse_mp_sys": {
+   "rows": 167,
+   "loci": 167,
+   "called_genes": 143,
+   "traits": 26,
+   "clusters": 129,
+   "effective_clusters": 104.5,
+   "largest_cluster_rows": 4,
+   "top1": {
+    "TSS": 0.1317,
+    "body": 0.1317,
+    "L2G": 0.1317,
+    "cS2G": 0.0958
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 0.52,
+     "ci95_pp": [
+      -2.17,
+      3.21
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": -3.23,
+     "ci95_pp": [
+      -7.42,
+      0.96
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     -2.42,
+     2.47
+    ],
+    "word": "undecided"
+   },
+   "cS2G-body": {
+    "diff_pp": -3.59,
+    "ci95_pp": [
+     -7.79,
+     0.0
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     -4.55,
+     4.71
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": -3.59,
+    "ci95_pp": [
+     -9.36,
+     1.81
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     -4.45,
+     4.6
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 3.59,
+    "ci95_pp": [
+     -0.59,
+     7.78
+    ]
+   }
+  },
+  "separate:crispri_ho": {
+   "rows": 256,
+   "loci": 256,
+   "called_genes": 38,
+   "traits": 199,
+   "clusters": 38,
+   "effective_clusters": 4.5,
+   "largest_cluster_rows": 117,
+   "top1": {
+    "TSS": 0.2188,
+    "body": 0.1211,
+    "L2G": 0.1562,
+    "cS2G": 0.1758
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 8.19,
+     "ci95_pp": [
+      0.33,
+      16.04
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 10.18,
+     "ci95_pp": [
+      0.72,
+      19.65
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 3.52,
+    "ci95_pp": [
+     0.69,
+     11.32
+    ],
+    "word": "real gain"
+   },
+   "cS2G-body": {
+    "diff_pp": 5.47,
+    "ci95_pp": [
+     0.45,
+     16.25
+    ],
+    "word": "real gain"
+   },
+   "L2G-TSS": {
+    "diff_pp": -6.25,
+    "ci95_pp": [
+     -26.21,
+     4.51
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": -4.3,
+    "ci95_pp": [
+     -18.18,
+     3.25
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": -9.77,
+    "ci95_pp": [
+     -31.56,
+     -0.41
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": -1.95,
+    "ci95_pp": [
+     -10.55,
+     3.73
+    ]
+   }
+  },
+  "separate:coding_ind": {
+   "rows": 893,
+   "loci": 893,
+   "called_genes": 455,
+   "traits": 258,
+   "clusters": 397,
+   "effective_clusters": 177.1,
+   "largest_cluster_rows": 23,
+   "top1": {
+    "TSS": 0.3718,
+    "body": 0.4458,
+    "L2G": 0.4759,
+    "cS2G": 0.4278
+   },
+   "cluster_balanced": {
+    "L2G-body": {
+     "diff_pp": 3.58,
+     "ci95_pp": [
+      1.0,
+      6.15
+     ]
+    },
+    "cS2G-body": {
+     "diff_pp": 0.05,
+     "ci95_pp": [
+      -3.37,
+      3.46
+     ]
+    }
+   },
+   "L2G-body": {
+    "diff_pp": 3.01,
+    "ci95_pp": [
+     1.25,
+     4.95
+    ],
+    "word": "real gain"
+   },
+   "cS2G-body": {
+    "diff_pp": -1.8,
+    "ci95_pp": [
+     -4.87,
+     1.1
+    ],
+    "word": "undecided"
+   },
+   "L2G-TSS": {
+    "diff_pp": 10.41,
+    "ci95_pp": [
+     6.08,
+     14.86
+    ]
+   },
+   "cS2G-TSS": {
+    "diff_pp": 5.6,
+    "ci95_pp": [
+     1.28,
+     10.0
+    ]
+   },
+   "body-TSS": {
+    "diff_pp": 7.4,
+    "ci95_pp": [
+     3.25,
+     11.62
+    ]
+   },
+   "L2G-cS2G": {
+    "diff_pp": 4.82,
+    "ci95_pp": [
+     2.08,
+     7.51
+    ]
+   }
+  }
+ },
+ "decision": {
+  "L2G": "undecided",
+  "cS2G": "undecided"
+ }
+}

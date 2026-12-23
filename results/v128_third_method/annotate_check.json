@@ -1,0 +1,96 @@
+{
+ "loci": 40,
+ "features": {
+  "weighted_distance": {
+   "max_abs_diff": 2.9802322387695312e-08,
+   "genes_off": 0,
+   "nonzero": 661
+  },
+  "weighted_TSS_distance": {
+   "max_abs_diff": 2.9802322387695312e-08,
+   "genes_off": 0,
+   "nonzero": 693
+  },
+  "CLPP_GTEX_tissue_weighted_eQTL_sum": {
+   "max_abs_diff": 8.881784197001252e-16,
+   "genes_off": 0,
+   "nonzero": 81
+  },
+  "CLPP_eQTLgen_sum": {
+   "max_abs_diff": 1.3877787807814457e-17,
+   "genes_off": 0,
+   "nonzero": 14
+  },
+  "mean_CLPP_eQTL_eQTLCatalog_max": {
+   "max_abs_diff": 0.0,
+   "genes_off": 0,
+   "nonzero": 32
+  },
+  "max_CLPP_rQTL_eQTLCatalog_max": {
+   "max_abs_diff": 0.0,
+   "genes_off": 0,
+   "nonzero": 52
+  },
+  "HACER_CAGE_max": {
+   "max_abs_diff": 0.0,
+   "genes_off": 0,
+   "nonzero": 17
+  },
+  "HACER_PRO-seq_GRO-seq_sum": {
+   "max_abs_diff": 5.551115123125783e-17,
+   "genes_off": 0,
+   "nonzero": 17
+  },
+  "cicero_sum": {
+   "max_abs_diff": 6.938893903907228e-18,
+   "genes_off": 0,
+   "nonzero": 17
+  },
+  "Jung_HiC_sum": {
+   "max_abs_diff": 7.105427357601002e-15,
+   "genes_off": 0,
+   "nonzero": 148
+  },
+  "Javierre_HiC_sum": {
+   "max_abs_diff": 2.842170943040401e-14,
+   "genes_off": 0,
+   "nonzero": 74
+  },
+  "ABC_EP_sum": {
+   "max_abs_diff": 1.7763568394002505e-15,
+   "genes_off": 0,
+   "nonzero": 132
+  },
+  "ABC_CRISPR_sum": {
+   "max_abs_diff": 8.673617379884035e-19,
+   "genes_off": 0,
+   "nonzero": 22
+  },
+  "F5_ep_sum": {
+   "max_abs_diff": 0.0,
+   "genes_off": 0,
+   "nonzero": 7
+  },
+  "GeneHancer_sum": {
+   "max_abs_diff": 8.881784197001252e-16,
+   "genes_off": 0,
+   "nonzero": 122
+  },
+  "RoadmapEpi_sum": {
+   "max_abs_diff": 1.7763568394002505e-15,
+   "genes_off": 0,
+   "nonzero": 37
+  },
+  "EpiMap_sum": {
+   "max_abs_diff": 1.1102230246251565e-16,
+   "genes_off": 0,
+   "nonzero": 129
+  },
+  "Promoter_sum": {
+   "max_abs_diff": 2.6645352591003757e-15,
+   "genes_off": 0,
+   "nonzero": 18
+  }
+ },
+ "passes": true
+}

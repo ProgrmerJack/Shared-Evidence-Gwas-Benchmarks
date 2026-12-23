@@ -1,0 +1,12 @@
+[
+ "What is true by construction: labels made from false evidence are wrong, a method that reads the evidence moves towards them, and accuracy on them is low. What is measured: how much credit the false evidence earns, where, and whether another judge notices.",
+ "The size depends on method and evidence. Large: pQTL evidence in both L2G releases, GTEx evidence in cS2G, moderate in FLAMES. About 1 point or nothing: eQTL and sQTL evidence in L2G (registered word there: passes).",
+ "FLAMES: the prediction that it would pass failed. True GTEx evidence earns it nothing, false GTEx evidence earns 7 points, because the two are judged at different genes: FLAMES reads the evidence, but at true labels it changes nothing on balance.",
+ "The words 'fails', the share scale and the same-rank words are not calibrated and carry no conclusion (Notes 38a, 38b).",
+ "Position-matched decoys: in 8 of 9 rows the gain from true evidence is not larger than from evidence placed by position alone. This does not show that the evidence is worthless: a method that already knows the answer gains less from true evidence. The tolerance was set with blind methods that read L2G's evidence, not cS2G's or FLAMES's.",
+ "A report of accuracy would reveal false evidence if a normal value were known: it falls from 63-80% to 5-32%. A report of the lead over the nearest gene would not for cS2G and FLAMES (it rises by 25 and 14 points) nor for pQTL evidence in L2G (unchanged within a wide interval).",
+ "Cross-source labels: the penalty has the expected sign by construction where the two sources agree (87-97% of loci). They cannot catch an error that both sources share. UKB-PPP against Sun 2018 rests on 74 gene clusters.",
+ "Reference labels without QTL evidence never reward the false evidence (no lower bound above 0), but only cS2G is clearly penalised there.",
+ "The first run of the checker disagreed for cS2G (-0.9 against +26.6). Cause: the checker matched gene symbols to gene ids and moved no link; with the same moves both programs pick the same genes at 146 of 146 test loci. The main code was not changed.",
+ "Separate recomputation of the position-matched decoys: four of five cells agree in numbers and word. For pQTL evidence in L2G 25.12 the numbers agree within Monte Carlo error, but the interval ends on either side of the tolerance of 4 points (4.4 here, below 4 there), so the word differs: 'not settled' is kept, the more cautious of the two."
+]

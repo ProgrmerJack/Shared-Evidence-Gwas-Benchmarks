@@ -1,0 +1,259 @@
+{
+ "PRIMARY": {
+  "rows": 629,
+  "loci": 603,
+  "genes": 137,
+  "traits": 321,
+  "clusters": 135,
+  "effective_clusters_row_weighted": 51.3,
+  "largest_cluster_rows": 40
+ },
+ "primary_without_genes_known_to_L2G": {
+  "rows": 401,
+  "loci": 387,
+  "genes": 106,
+  "traits": 230,
+  "clusters": 106,
+  "effective_clusters_row_weighted": 50.7,
+  "largest_cluster_rows": 24
+ },
+ "primary_relevant_trait": {
+  "rows": 78,
+  "loci": 76,
+  "genes": 22,
+  "traits": 44,
+  "clusters": 21,
+  "effective_clusters_row_weighted": 13.3,
+  "largest_cluster_rows": 12
+ },
+ "primary_UKB": {
+  "rows": 216,
+  "loci": 205,
+  "genes": 76,
+  "traits": 123,
+  "clusters": 75,
+  "effective_clusters_row_weighted": 40.6,
+  "largest_cluster_rows": 11
+ },
+ "primary_FinnGen": {
+  "rows": 100,
+  "loci": 89,
+  "genes": 41,
+  "traits": 67,
+  "clusters": 40,
+  "effective_clusters_row_weighted": 22.3,
+  "largest_cluster_rows": 12
+ },
+ "primary_other_cohorts": {
+  "rows": 313,
+  "loci": 309,
+  "genes": 101,
+  "traits": 187,
+  "clusters": 100,
+  "effective_clusters_row_weighted": 47.7,
+  "largest_cluster_rows": 21
+ },
+ "screen": {
+  "ASTRO_NHA": {
+   "rows": 40,
+   "loci": 37,
+   "genes": 17,
+   "traits": 38,
+   "clusters": 17,
+   "effective_clusters_row_weighted": 11.6,
+   "largest_cluster_rows": 6,
+   "rows_before_removing_known_loci": 40,
+   "rows_relevant_trait": 0,
+   "in_primary": true
+  },
+  "BMD_hFOB": {
+   "rows": 22,
+   "loci": 21,
+   "genes": 5,
+   "traits": 22,
+   "clusters": 5,
+   "effective_clusters_row_weighted": 4.3,
+   "largest_cluster_rows": 7,
+   "rows_before_removing_known_loci": 22,
+   "rows_relevant_trait": 3,
+   "in_primary": true
+  },
+  "BREAST": {
+   "rows": 64,
+   "loci": 62,
+   "genes": 21,
+   "traits": 61,
+   "clusters": 21,
+   "effective_clusters_row_weighted": 7.9,
+   "largest_cluster_rows": 19,
+   "rows_before_removing_known_loci": 65,
+   "rows_relevant_trait": 0,
+   "in_primary": true
+  },
+  "CAD_SMC_9p21": {
+   "rows": 0,
+   "rows_before_removing_known_loci": 0,
+   "rows_relevant_trait": 0,
+   "in_primary": true
+  },
+  "CAD_SMC_TAP": {
+   "rows": 156,
+   "loci": 150,
+   "genes": 16,
+   "traits": 113,
+   "clusters": 14,
+   "effective_clusters_row_weighted": 9.0,
+   "largest_cluster_rows": 30,
+   "rows_before_removing_known_loci": 156,
+   "rows_relevant_trait": 49,
+   "in_primary": true
+  },
+  "CRC_HCT116_TAP": {
+   "rows": 0,
+   "rows_before_removing_known_loci": 6,
+   "rows_relevant_trait": 0,
+   "in_primary": true
+  },
+  "CRC_HT29": {
+   "rows": 271,
+   "loci": 263,
+   "genes": 72,
+   "traits": 195,
+   "clusters": 72,
+   "effective_clusters_row_weighted": 22.7,
+   "largest_cluster_rows": 40,
+   "rows_before_removing_known_loci": 275,
+   "rows_relevant_trait": 3,
+   "in_primary": true
+  },
+  "EC_TAP": {
+   "rows": 10,
+   "loci": 8,
+   "genes": 1,
+   "traits": 10,
+   "clusters": 1,
+   "effective_clusters_row_weighted": 1.0,
+   "largest_cluster_rows": 10,
+   "rows_before_removing_known_loci": 10,
+   "rows_relevant_trait": 0,
+   "in_primary": false
+  },
+  "HFF1_stiffness": {
+   "rows": 26,
+   "loci": 25,
+   "genes": 5,
+   "traits": 26,
+   "clusters": 5,
+   "effective_clusters_row_weighted": 3.6,
+   "largest_cluster_rows": 9,
+   "rows_before_removing_known_loci": 26,
+   "rows_relevant_trait": 0,
+   "in_primary": true
+  },
+  "K562_essential_DHS": {
+   "rows": 4,
+   "loci": 4,
+   "genes": 2,
+   "traits": 4,
+   "clusters": 2,
+   "effective_clusters_row_weighted": 2.0,
+   "largest_cluster_rows": 2,
+   "rows_before_removing_known_loci": 27,
+   "rows_relevant_trait": 0,
+   "in_primary": false
+  },
+  "K562_random_TAP": {
+   "rows": 13,
+   "loci": 13,
+   "genes": 5,
+   "traits": 13,
+   "clusters": 5,
+   "effective_clusters_row_weighted": 3.3,
+   "largest_cluster_rows": 6,
+   "rows_before_removing_known_loci": 23,
+   "rows_relevant_trait": 0,
+   "in_primary": false
+  },
+  "MHC": {
+   "rows": 0,
+   "rows_before_removing_known_loci": 0,
+   "rows_relevant_trait": 0,
+   "in_primary": false
+  },
+  "TCELL_crisprQTL": {
+   "rows": 55,
+   "loci": 50,
+   "genes": 5,
+   "traits": 53,
+   "clusters": 4,
+   "effective_clusters_row_weighted": 1.8,
+   "largest_cluster_rows": 39,
+   "rows_before_removing_known_loci": 55,
+   "rows_relevant_trait": 0,
+   "in_primary": false
+  },
+  "TCELL_emVar": {
+   "rows": 56,
+   "loci": 51,
+   "genes": 5,
+   "traits": 45,
+   "clusters": 5,
+   "effective_clusters_row_weighted": 4.2,
+   "largest_cluster_rows": 18,
+   "rows_before_removing_known_loci": 62,
+   "rows_relevant_trait": 23,
+   "in_primary": true
+  },
+  "WTC11_random_TAP": {
+   "rows": 44,
+   "loci": 43,
+   "genes": 12,
+   "traits": 42,
+   "clusters": 11,
+   "effective_clusters_row_weighted": 3.9,
+   "largest_cluster_rows": 20,
+   "rows_before_removing_known_loci": 47,
+   "rows_relevant_trait": 0,
+   "in_primary": false
+  }
+ },
+ "with_promoters": {
+  "rows": 711,
+  "loci": 684,
+  "genes": 163,
+  "traits": 332,
+  "clusters": 159,
+  "effective_clusters_row_weighted": 59.6,
+  "largest_cluster_rows": 40
+ },
+ "all_screens": {
+  "rows": 715,
+  "loci": 683,
+  "genes": 161,
+  "traits": 355,
+  "clusters": 156,
+  "effective_clusters_row_weighted": 59.6,
+  "largest_cluster_rows": 39
+ },
+ "gene_also_labelled_by_burden_or_K562": 99,
+ "old_K562_all_genes": {
+  "rows": 261,
+  "loci": 252,
+  "genes": 68,
+  "traits": 153,
+  "clusters": 67,
+  "effective_clusters_row_weighted": 25.4,
+  "largest_cluster_rows": 29
+ },
+ "old_K562_without_genes_known_to_L2G": {
+  "rows": 186,
+  "loci": 180,
+  "genes": 48,
+  "traits": 128,
+  "clusters": 48,
+  "effective_clusters_row_weighted": 17.9,
+  "largest_cluster_rows": 29
+ },
+ "candidates_per_locus_median": 12.0,
+ "max_pip_of_variant_in_element_median": 0.03343623274954945
+}

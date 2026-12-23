@@ -1,0 +1,84 @@
+{
+ "pqtl_coloc|coding_ind": {
+  "n": 244,
+  "agree": 0.5615,
+  "null": 0.0808,
+  "pred": 0.5895,
+  "pipeline": {
+   "n": 244,
+   "agree": 0.5615,
+   "null": 0.0808,
+   "pred_single_causal": 0.5895
+  }
+ },
+ "pqtl_coloc|burden": {
+  "n": 115,
+  "agree": 0.6,
+  "null": 0.0896,
+  "pred": 0.5487,
+  "pipeline": {
+   "n": 115,
+   "agree": 0.6,
+   "null": 0.0896,
+   "pred_single_causal": 0.5487
+  }
+ },
+ "coding_ind|burden": {
+  "n": 282,
+  "agree": 0.8652,
+  "null": 0.1352,
+  "pred": 0.5147,
+  "pipeline": {
+   "n": 282,
+   "agree": 0.8652,
+   "null": 0.1352,
+   "pred_single_causal": 0.5147
+  }
+ },
+ "val_Height": {
+  "r_indep": 0.7193,
+  "r_pipeline": 0.7193
+ },
+ "val_HbA1c": {
+  "r_indep": 0.7293,
+  "r_pipeline": 0.7293
+ },
+ "val_Plt": {
+  "r_indep": 0.7577,
+  "r_pipeline": 0.7577
+ },
+ "val_ALP": {
+  "r_indep": 0.6578,
+  "r_pipeline": 0.6578
+ },
+ "val_MCH": {
+  "r_indep": 0.6437,
+  "r_pipeline": 0.6437
+ },
+ "val_Neutro": {
+  "r_indep": 0.6054,
+  "r_pipeline": 0.6054
+ },
+ "val_Mono": {
+  "r_indep": 0.6082,
+  "r_pipeline": 0.6082
+ },
+ "val_RBC": {
+  "r_indep": 0.6349,
+  "r_pipeline": 0.6349
+ },
+ "val_MCV": {
+  "r_indep": 0.7352,
+  "r_pipeline": 0.7352
+ },
+ "val_HDLC": {
+  "r_indep": 0.8247,
+  "r_pipeline": 0.8247
+ },
+ "val_Lym": {
+  "r_indep": 0.7827,
+  "r_pipeline": 0.7827
+ },
+ "failures": [],
+ "all_pass": true
+}

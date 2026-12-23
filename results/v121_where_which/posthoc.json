@@ -1,0 +1,281 @@
+{
+ "PRIMARY new outcomes|all": {
+  "loci": 749,
+  "L2G_minus_GEOMVEP": {
+   "est": -0.12,
+   "ci95": [
+    -1.73,
+    1.24
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 3.94,
+   "ci95": [
+    1.91,
+    5.97
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 2.66,
+   "ci95": [
+    -0.51,
+    5.75
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -1.17,
+   "ci95": [
+    -3.87,
+    1.83
+   ]
+  }
+ },
+ "PRIMARY new outcomes|coding variant in the set": {
+  "loci": 180,
+  "L2G_minus_GEOMVEP": {
+   "est": -1.64,
+   "ci95": [
+    -3.94,
+    0.44
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 2.0,
+   "ci95": [
+    -0.74,
+    6.15
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": -1.91,
+   "ci95": [
+    -6.72,
+    3.06
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -2.27,
+   "ci95": [
+    -6.71,
+    1.76
+   ]
+  }
+ },
+ "PRIMARY new outcomes|no coding variant": {
+  "loci": 569,
+  "L2G_minus_GEOMVEP": {
+   "est": 0.71,
+   "ci95": [
+    -1.56,
+    2.8
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 1.77,
+   "ci95": [
+    -0.4,
+    3.47
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 1.03,
+   "ci95": [
+    -2.74,
+    4.77
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -1.45,
+   "ci95": [
+    -4.36,
+    2.41
+   ]
+  }
+ },
+ "burcri|all": {
+  "loci": 1061,
+  "L2G_minus_GEOMVEP": {
+   "est": -1.55,
+   "ci95": [
+    -3.68,
+    0.97
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 4.97,
+   "ci95": [
+    2.48,
+    6.73
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 2.47,
+   "ci95": [
+    -1.98,
+    6.99
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -0.95,
+   "ci95": [
+    -5.3,
+    3.42
+   ]
+  }
+ },
+ "burcri|coding variant in the set": {
+  "loci": 274,
+  "L2G_minus_GEOMVEP": {
+   "est": -3.54,
+   "ci95": [
+    -7.73,
+    -1.24
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 3.23,
+   "ci95": [
+    -0.73,
+    7.47
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 1.08,
+   "ci95": [
+    -8.23,
+    9.59
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": 1.4,
+   "ci95": [
+    -4.45,
+    8.18
+   ]
+  }
+ },
+ "burcri|no coding variant": {
+  "loci": 787,
+  "L2G_minus_GEOMVEP": {
+   "est": 0.39,
+   "ci95": [
+    -3.22,
+    4.15
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 1.59,
+   "ci95": [
+    -0.92,
+    3.82
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": -0.92,
+   "ci95": [
+    -6.77,
+    4.44
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -2.91,
+   "ci95": [
+    -8.43,
+    2.11
+   ]
+  }
+ },
+ "POOLED new + burcri|all": {
+  "loci": 1810,
+  "L2G_minus_GEOMVEP": {
+   "est": -0.79,
+   "ci95": [
+    -2.45,
+    0.71
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 4.18,
+   "ci95": [
+    2.62,
+    5.59
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 3.03,
+   "ci95": [
+    0.04,
+    6.01
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -0.36,
+   "ci95": [
+    -2.93,
+    2.32
+   ]
+  }
+ },
+ "POOLED new + burcri|coding variant in the set": {
+  "loci": 454,
+  "L2G_minus_GEOMVEP": {
+   "est": -2.61,
+   "ci95": [
+    -4.82,
+    -0.73
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 2.68,
+   "ci95": [
+    0.02,
+    5.22
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 0.3,
+   "ci95": [
+    -6.19,
+    6.04
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": 0.23,
+   "ci95": [
+    -4.07,
+    4.6
+   ]
+  }
+ },
+ "POOLED new + burcri|no coding variant": {
+  "loci": 1356,
+  "L2G_minus_GEOMVEP": {
+   "est": 0.67,
+   "ci95": [
+    -1.68,
+    2.92
+   ]
+  },
+  "GEOMVEP_minus_GEOM": {
+   "est": 1.37,
+   "ci95": [
+    -0.05,
+    2.85
+   ]
+  },
+  "L2G_minus_geo": {
+   "est": 0.65,
+   "ci95": [
+    -2.62,
+    4.02
+   ]
+  },
+  "GEOM_minus_geo": {
+   "est": -1.39,
+   "ci95": [
+    -4.39,
+    1.62
+   ]
+  }
+ }
+}

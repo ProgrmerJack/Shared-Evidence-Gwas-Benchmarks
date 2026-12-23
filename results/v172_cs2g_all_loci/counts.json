@@ -1,0 +1,20 @@
+{
+ "called genes recounted equal to the stored number, share of loci": 1.0,
+ "single calls equal to the stored call": true,
+ "all": {
+  "loci": 1564,
+  "genes": 401,
+  "blocks": 283
+ },
+ "one called gene (F63)": {
+  "loci": 914,
+  "genes": 258,
+  "blocks": 211
+ },
+ "several called genes (added)": {
+  "loci": 650,
+  "genes": 178,
+  "blocks": 133
+ },
+ "loci with a tie for the highest h4": 2
+}

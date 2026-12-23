@@ -1,0 +1,82 @@
+{
+  "benchmark": "FinnGen blood (v61-authoritative pipeline)",
+  "metric": "top-1 precision",
+  "results": {
+    "L2G_integrated_primary": {
+      "LOLO": {
+        "top1": 0.6352,
+        "correct": 242,
+        "n": 381,
+        "wilson95": [
+          0.5857,
+          0.6819
+        ]
+      },
+      "LOCO": {
+        "top1": 0.4068,
+        "correct": 155,
+        "n": 381,
+        "wilson95": [
+          0.3587,
+          0.4568
+        ]
+      },
+      "LOGO": {
+        "top1": 0.4777,
+        "correct": 182,
+        "n": 381,
+        "wilson95": [
+          0.428,
+          0.5278
+        ]
+      },
+      "deltas_pp": {
+        "LOLO_minus_LOGO": 15.75,
+        "LOLO_minus_LOCO": 22.84,
+        "LOCO_minus_LOGO": -7.09
+      }
+    },
+    "chromatin_ensemble": {
+      "LOLO": {
+        "top1": 0.5801,
+        "correct": 221,
+        "n": 381,
+        "wilson95": [
+          0.5299,
+          0.6286
+        ]
+      },
+      "LOCO": {
+        "top1": 0.3648,
+        "correct": 139,
+        "n": 381,
+        "wilson95": [
+          0.3181,
+          0.4143
+        ]
+      },
+      "LOGO": {
+        "top1": 0.3386,
+        "correct": 129,
+        "n": 381,
+        "wilson95": [
+          0.2929,
+          0.3875
+        ]
+      },
+      "deltas_pp": {
+        "LOLO_minus_LOGO": 24.15,
+        "LOLO_minus_LOCO": 21.53,
+        "LOCO_minus_LOGO": 2.62
+      }
+    },
+    "distance_raw_invariant": {
+      "top1": 0.3465,
+      "n": 381
+    },
+    "L2G_raw_raw_invariant": {
+      "top1": 0.4173,
+      "n": 381
+    }
+  }
+}

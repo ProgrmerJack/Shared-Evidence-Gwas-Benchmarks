@@ -1,0 +1,16 @@
+{
+ "peg_list": {
+  "study": "PEGSt000001 (Aragam et al. 2022, coronary artery disease)",
+  "genes": 44,
+  "genes_with_QTL_support": 27,
+  "share_with_QTL_support_pct": 61.4,
+  "fewest_other_evidence_lines_among_QTL_genes": 3
+ },
+ "issue_4787": {
+  "training_positives_added": 428,
+  "before": 12733,
+  "after": 13161,
+  "added_share_of_positives_pct": 3.3,
+  "source": "Open Targets issue 4787 body, as stored in Data/pegasus_registry/opentargets_issue_4787.json"
+ }
+}

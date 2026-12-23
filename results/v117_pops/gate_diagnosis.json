@@ -1,0 +1,80 @@
+{
+ "own_trait_is_best_match": {
+  "Height": true,
+  "HbA1c": true,
+  "Plt": true,
+  "ALP": false,
+  "MCH": true,
+  "Neutro": false,
+  "Mono": false,
+  "RBC": true,
+  "MCV": true,
+  "HDLC": true,
+  "Lym": true
+ },
+ "own_r": {
+  "Height": 0.719,
+  "HbA1c": 0.729,
+  "Plt": 0.758,
+  "ALP": 0.658,
+  "MCH": 0.644,
+  "Neutro": 0.605,
+  "Mono": 0.608,
+  "RBC": 0.635,
+  "MCV": 0.735,
+  "HDLC": 0.825,
+  "Lym": 0.783
+ },
+ "best_other": {
+  "Height": [
+   "RBC",
+   0.477
+  ],
+  "HbA1c": [
+   "MCV",
+   0.652
+  ],
+  "Plt": [
+   "Neutro",
+   0.698
+  ],
+  "ALP": [
+   "HDLC",
+   0.702
+  ],
+  "MCH": [
+   "MCV",
+   0.637
+  ],
+  "Neutro": [
+   "Lym",
+   0.691
+  ],
+  "Mono": [
+   "HDLC",
+   0.737
+  ],
+  "RBC": [
+   "Neutro",
+   0.603
+  ],
+  "MCV": [
+   "MCH",
+   0.714
+  ],
+  "HDLC": [
+   "MCV",
+   0.646
+  ],
+  "Lym": [
+   "Mono",
+   0.671
+  ]
+ },
+ "median_r": 0.7193083983397607,
+ "median_r_ci95_over_genes": [
+  0.6751828062611679,
+  0.7505262476149036
+ ],
+ "traits_at_or_above_0.75": 3
+}

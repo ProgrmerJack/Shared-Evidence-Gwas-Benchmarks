@@ -1,0 +1,25 @@
+primary +5.4 [2.4, 8.7] | shared +5.5 [2.6, 8.5] | each type equal weight +5.6 [2.3, 8.9]
+burden 354 +5.4 [0.8, 10.0] shared +6.4 [2.1, 10.8] SL +3.4 [-2.2, 7.6]
+crispri 252 +4.5 [0.7, 8.7] shared +3.7 [-1.3, 8.5] SL +4.2 [-0.2, 9.1]
+metabolite 141 +6.9 [-0.0, 14.3] shared +6.6 [-0.1, 14.6] SL +2.4 [-5.2, 9.7]
+mendelian 222 +3.7 [-1.6, 9.0] shared +3.3 [-1.4, 9.6] SL +4.4 [-2.3, 8.1]
+without burden +5.3 [2.3, 9.0] shared +4.8 [0.9, 8.8]
+all four types +5.0 [1.6, 7.9] shared +5.0 [2.6, 7.9]
+primary minus mendelian 1.7 [-3.2, 7.0]; sd of the mendelian cost 2.76 -> power to show a cost of 5.5: 50%
+
+test labels filtered harder (training labels as registered)
+  share <= 0.02: genes 467 +4.2 [0.7, 7.6] shared +4.2 [0.6, 7.7] | burden + metabolite only +3.9 [-2.7, 10.2]
+  share <= 0.05: genes 568 +5.1 [1.7, 8.6] shared +5.1 [1.9, 8.1] | burden + metabolite only +5.6 [0.5, 10.6]
+  share <= 0.1: genes 625 +5.1 [2.0, 8.4] shared +5.4 [2.1, 8.6] | burden + metabolite only +5.5 [0.9, 10.3]
+  share <= 0.15: genes 658 +5.0 [2.1, 7.9] shared +5.1 [2.0, 8.6] | burden + metabolite only +5.3 [1.0, 9.8]
+  share <= 0.25: genes 747 +5.4 [2.4, 8.7] shared +5.5 [2.6, 8.5] | burden + metabolite only +5.8 [1.8, 9.9]
+  mean coincidental share of burden labels, genes once 0.088; cost / (1 - share): burden +5.9, at 50% +10.7
+  labels within 250 kb of the gene body +6.2 [3.1, 9.7] shared +6.5 [3.4, 9.9]
+
+leave one out: chromosome
+  range 4.81 16 5.75 7
+  trait (60 largest): range 5.21 | response to statin | 5.42
+
+genes: gain > 0.25 in 87 , loss < -0.25 in 43 of 747 | sum of the 10 largest = 1.34 points of 5.36
+cost without the 20 genes that favour it most 2.75  and without 20 at each end 5.34
+largest window share 16_29.0 0.39

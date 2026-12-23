@@ -1,0 +1,1765 @@
+{
+ "PART 1": {
+  "PRIMARY: released 25.12 model, all cohorts, DES vs I": {
+   "DES": {
+    "loci": 219,
+    "genes": 201,
+    "precision": {
+     "est": 0.5,
+     "ci95": [
+      0.0,
+      1.6
+     ]
+    },
+    "stated": {
+     "est": 83.65,
+     "ci95": [
+      81.83,
+      85.55
+     ]
+    },
+    "O": {
+     "est": 83.15,
+     "ci95": [
+      81.06,
+      85.19
+     ]
+    }
+   },
+   "I": {
+    "loci": 11066,
+    "genes": 2066,
+    "precision": {
+     "est": 0.03,
+     "ci95": [
+      0.01,
+      0.06
+     ]
+    },
+    "stated": {
+     "est": 87.92,
+     "ci95": [
+      87.65,
+      88.18
+     ]
+    },
+    "O": {
+     "est": 87.88,
+     "ci95": [
+      87.61,
+      88.15
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.46,
+    "ci95": [
+     -0.06,
+     1.58
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "released 25.12 model: DP vs I (pQTL partly the truth)": {
+   "DP": {
+    "loci": 2091,
+    "genes": 1117,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.06
+     ]
+    },
+    "stated": {
+     "est": 77.03,
+     "ci95": [
+      76.44,
+      77.61
+     ]
+    },
+    "O": {
+     "est": 77.01,
+     "ci95": [
+      76.42,
+      77.59
+     ]
+    }
+   },
+   "I": {
+    "loci": 11066,
+    "genes": 2066,
+    "precision": {
+     "est": 0.03,
+     "ci95": [
+      0.01,
+      0.07
+     ]
+    },
+    "stated": {
+     "est": 87.92,
+     "ci95": [
+      87.64,
+      88.19
+     ]
+    },
+    "O": {
+     "est": 87.88,
+     "ci95": [
+      87.6,
+      88.15
+     ]
+    }
+   },
+   "Delta DP - I": {
+    "est": -0.02,
+    "ci95": [
+     -0.06,
+     0.03
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "released 25.12 model: independent cohorts (Sun 2018, EPIC, MESA), DES vs I": {
+   "DES": {
+    "loci": 72,
+    "genes": 71,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 81.97,
+     "ci95": [
+      78.52,
+      85.35
+     ]
+    },
+    "O": {
+     "est": 81.97,
+     "ci95": [
+      78.52,
+      85.35
+     ]
+    }
+   },
+   "I": {
+    "loci": 3540,
+    "genes": 1449,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "stated": {
+     "est": 88.42,
+     "ci95": [
+      88.02,
+      88.8
+     ]
+    },
+    "O": {
+     "est": 88.41,
+     "ci95": [
+      88.0,
+      88.78
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.02,
+    "ci95": [
+     -0.05,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "released 25.12 model: clean truth (v136 cohorts), DES vs I": {
+   "DES": {
+    "loci": 95,
+    "genes": 92,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 84.69,
+     "ci95": [
+      81.98,
+      87.25
+     ]
+    },
+    "O": {
+     "est": 84.69,
+     "ci95": [
+      81.98,
+      87.25
+     ]
+    }
+   },
+   "I": {
+    "loci": 4808,
+    "genes": 1628,
+    "precision": {
+     "est": 0.09,
+     "ci95": [
+      0.02,
+      0.19
+     ]
+    },
+    "stated": {
+     "est": 86.71,
+     "ci95": [
+      86.34,
+      87.07
+     ]
+    },
+    "O": {
+     "est": 86.62,
+     "ci95": [
+      86.24,
+      87.0
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.09,
+    "ci95": [
+     -0.19,
+     -0.02
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "released 25.12 model: cohort EPIC, DES vs I": {
+   "DES": {
+    "loci": 13,
+    "genes": 13,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 85.12,
+     "ci95": [
+      78.64,
+      90.82
+     ]
+    },
+    "O": {
+     "est": 85.12,
+     "ci95": [
+      78.64,
+      90.82
+     ]
+    }
+   },
+   "I": {
+    "loci": 682,
+    "genes": 535,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 90.69,
+     "ci95": [
+      90.02,
+      91.34
+     ]
+    },
+    "O": {
+     "est": 90.69,
+     "ci95": [
+      90.02,
+      91.34
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "released 25.12 model: cohort MESA_ALL, DES vs I": {
+   "DES": {
+    "loci": 30,
+    "genes": 30,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 77.82,
+     "ci95": [
+      71.85,
+      84.17
+     ]
+    },
+    "O": {
+     "est": 77.82,
+     "ci95": [
+      71.85,
+      84.17
+     ]
+    }
+   },
+   "I": {
+    "loci": 1616,
+    "genes": 967,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 86.28,
+     "ci95": [
+      85.7,
+      86.88
+     ]
+    },
+    "O": {
+     "est": 86.28,
+     "ci95": [
+      85.7,
+      86.88
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "released 25.12 model: cohort Sun_2018, DES vs I": {
+   "DES": {
+    "loci": 29,
+    "genes": 29,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 85.33,
+     "ci95": [
+      81.21,
+      89.2
+     ]
+    },
+    "O": {
+     "est": 85.33,
+     "ci95": [
+      81.21,
+      89.2
+     ]
+    }
+   },
+   "I": {
+    "loci": 1242,
+    "genes": 844,
+    "precision": {
+     "est": 0.12,
+     "ci95": [
+      0.0,
+      0.36
+     ]
+    },
+    "stated": {
+     "est": 90.16,
+     "ci95": [
+      89.62,
+      90.64
+     ]
+    },
+    "O": {
+     "est": 90.04,
+     "ci95": [
+      89.47,
+      90.57
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.12,
+    "ci95": [
+     -0.36,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "released 25.12 model: cohort UKB_PPP_EUR, DES vs I": {
+   "DES": {
+    "loci": 147,
+    "genes": 137,
+    "precision": {
+     "est": 0.73,
+     "ci95": [
+      0.0,
+      2.33
+     ]
+    },
+    "stated": {
+     "est": 84.72,
+     "ci95": [
+      82.57,
+      86.64
+     ]
+    },
+    "O": {
+     "est": 83.99,
+     "ci95": [
+      81.49,
+      86.28
+     ]
+    }
+   },
+   "I": {
+    "loci": 7526,
+    "genes": 1867,
+    "precision": {
+     "est": 0.05,
+     "ci95": [
+      0.01,
+      0.1
+     ]
+    },
+    "stated": {
+     "est": 87.54,
+     "ci95": [
+      87.21,
+      87.84
+     ]
+    },
+    "O": {
+     "est": 87.49,
+     "ci95": [
+      87.16,
+      87.8
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.68,
+    "ci95": [
+     -0.08,
+     2.28
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features, all cohorts, DES vs I": {
+   "DES": {
+    "loci": 205,
+    "genes": 186,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 74.67,
+     "ci95": [
+      73.0,
+      76.23
+     ]
+    },
+    "O": {
+     "est": 74.67,
+     "ci95": [
+      73.0,
+      76.23
+     ]
+    }
+   },
+   "I": {
+    "loci": 8463,
+    "genes": 1915,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.04
+     ]
+    },
+    "stated": {
+     "est": 77.37,
+     "ci95": [
+      76.99,
+      77.74
+     ]
+    },
+    "O": {
+     "est": 77.35,
+     "ci95": [
+      76.98,
+      77.72
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.02,
+    "ci95": [
+     -0.04,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: DP vs I (pQTL partly the truth)": {
+   "DP": {
+    "loci": 3777,
+    "genes": 1494,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.06
+     ]
+    },
+    "stated": {
+     "est": 70.52,
+     "ci95": [
+      70.15,
+      70.87
+     ]
+    },
+    "O": {
+     "est": 70.5,
+     "ci95": [
+      70.12,
+      70.85
+     ]
+    }
+   },
+   "I": {
+    "loci": 8463,
+    "genes": 1915,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.04
+     ]
+    },
+    "stated": {
+     "est": 77.37,
+     "ci95": [
+      77.0,
+      77.73
+     ]
+    },
+    "O": {
+     "est": 77.35,
+     "ci95": [
+      76.98,
+      77.71
+     ]
+    }
+   },
+   "Delta DP - I": {
+    "est": 0.01,
+    "ci95": [
+     -0.03,
+     0.05
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: independent cohorts (Sun 2018, EPIC, MESA), DES vs I": {
+   "DES": {
+    "loci": 68,
+    "genes": 67,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 70.51,
+     "ci95": [
+      67.86,
+      73.3
+     ]
+    },
+    "O": {
+     "est": 70.51,
+     "ci95": [
+      67.86,
+      73.3
+     ]
+    }
+   },
+   "I": {
+    "loci": 2882,
+    "genes": 1319,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 76.55,
+     "ci95": [
+      76.0,
+      77.13
+     ]
+    },
+    "O": {
+     "est": 76.55,
+     "ci95": [
+      76.0,
+      77.13
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: clean truth (v136 cohorts), DES vs I": {
+   "DES": {
+    "loci": 113,
+    "genes": 108,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 75.73,
+     "ci95": [
+      73.41,
+      77.88
+     ]
+    },
+    "O": {
+     "est": 75.73,
+     "ci95": [
+      73.41,
+      77.88
+     ]
+    }
+   },
+   "I": {
+    "loci": 3574,
+    "genes": 1426,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.05
+     ]
+    },
+    "stated": {
+     "est": 74.87,
+     "ci95": [
+      74.38,
+      75.35
+     ]
+    },
+    "O": {
+     "est": 74.85,
+     "ci95": [
+      74.36,
+      75.33
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.02,
+    "ci95": [
+     -0.05,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: cohort EPIC, DES vs I": {
+   "DES": {
+    "loci": 19,
+    "genes": 19,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 70.16,
+     "ci95": [
+      65.98,
+      74.51
+     ]
+    },
+    "O": {
+     "est": 70.16,
+     "ci95": [
+      65.98,
+      74.51
+     ]
+    }
+   },
+   "I": {
+    "loci": 564,
+    "genes": 462,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 79.43,
+     "ci95": [
+      78.37,
+      80.54
+     ]
+    },
+    "O": {
+     "est": 79.43,
+     "ci95": [
+      78.37,
+      80.54
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: cohort MESA_ALL, DES vs I": {
+   "DES": {
+    "loci": 25,
+    "genes": 25,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 72.04,
+     "ci95": [
+      67.43,
+      76.57
+     ]
+    },
+    "O": {
+     "est": 72.04,
+     "ci95": [
+      67.43,
+      76.57
+     ]
+    }
+   },
+   "I": {
+    "loci": 1250,
+    "genes": 816,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 73.88,
+     "ci95": [
+      73.03,
+      74.72
+     ]
+    },
+    "O": {
+     "est": 73.88,
+     "ci95": [
+      73.03,
+      74.72
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: cohort Sun_2018, DES vs I": {
+   "DES": {
+    "loci": 24,
+    "genes": 24,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 69.62,
+     "ci95": [
+      65.1,
+      74.24
+     ]
+    },
+    "O": {
+     "est": 69.62,
+     "ci95": [
+      65.1,
+      74.24
+     ]
+    }
+   },
+   "I": {
+    "loci": 1068,
+    "genes": 752,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 77.75,
+     "ci95": [
+      76.96,
+      78.55
+     ]
+    },
+    "O": {
+     "est": 77.75,
+     "ci95": [
+      76.96,
+      78.55
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  },
+  "26.12 model, APPROXIMATE features: cohort UKB_PPP_EUR, DES vs I": {
+   "DES": {
+    "loci": 137,
+    "genes": 128,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 76.71,
+     "ci95": [
+      74.75,
+      78.7
+     ]
+    },
+    "O": {
+     "est": 76.71,
+     "ci95": [
+      74.75,
+      78.7
+     ]
+    }
+   },
+   "I": {
+    "loci": 5581,
+    "genes": 1695,
+    "precision": {
+     "est": 0.02,
+     "ci95": [
+      0.0,
+      0.06
+     ]
+    },
+    "stated": {
+     "est": 77.78,
+     "ci95": [
+      77.34,
+      78.2
+     ]
+    },
+    "O": {
+     "est": 77.75,
+     "ci95": [
+      77.32,
+      78.18
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.02,
+    "ci95": [
+     -0.06,
+     0.0
+    ]
+   },
+   "word": "as often right (within 10 points)"
+  }
+ },
+ "PART 2": {
+  "25.12, map fitted on UKB-PPP signals (rebuilt features)": {
+   "map (a, b) of logit(P) = a + b logit(s)": {
+    "D": [
+     -7.3544,
+     1.0251
+    ],
+    "I": [
+     -10.3958,
+     1.1127
+    ]
+   },
+   "fit rows": {
+    "D": 178,
+    "I": 7813
+   },
+   "PRIMARY: held-out cohorts (Sun 2018, EPIC, MESA)": {
+    "D": {
+     "rows": 121,
+     "genes": 118,
+     "|O| before": {
+      "est": 59.06,
+      "ci95": [
+       53.97,
+       64.73
+      ]
+     },
+     "|O| after": {
+      "est": 0.4,
+      "ci95": [
+       0.31,
+       0.5
+      ]
+     },
+     "|O| after / before": {
+      "est": 0.01,
+      "ci95": [
+       0.01,
+       0.01
+      ]
+     },
+     "ECE before": {
+      "est": 59.06,
+      "ci95": [
+       53.37,
+       65.25
+      ]
+     },
+     "ECE after": {
+      "est": 0.4,
+      "ci95": [
+       0.32,
+       0.51
+      ]
+     },
+     "ECE after / before": {
+      "est": 0.01,
+      "ci95": [
+       0.01,
+       0.01
+      ]
+     }
+    },
+    "I": {
+     "rows": 3826,
+     "genes": 1493,
+     "|O| before": {
+      "est": 83.96,
+      "ci95": [
+       83.24,
+       84.65
+      ]
+     },
+     "|O| after": {
+      "est": 0.04,
+      "ci95": [
+       0.0,
+       0.05
+      ]
+     },
+     "|O| after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "ECE before": {
+      "est": 83.96,
+      "ci95": [
+       83.22,
+       84.74
+      ]
+     },
+     "ECE after": {
+      "est": 0.04,
+      "ci95": [
+       0.0,
+       0.05
+      ]
+     },
+     "ECE after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "registered success (|O| of D at least halved, I not worse by > 1 point)": true
+   },
+   "little-shared labels B, released 25.12 (eQTL/sQTL-dependent)": {
+    "D": {
+     "rows": 161,
+     "genes": 126,
+     "|O| before": {
+      "est": 38.37,
+      "ci95": [
+       35.75,
+       41.22
+      ]
+     },
+     "|O| after": {
+      "est": 0.21,
+      "ci95": [
+       0.05,
+       0.74
+      ]
+     },
+     "|O| after / before": {
+      "est": 0.01,
+      "ci95": [
+       0.0,
+       0.02
+      ]
+     },
+     "ECE before": {
+      "est": 38.37,
+      "ci95": [
+       35.42,
+       41.14
+      ]
+     },
+     "ECE after": {
+      "est": 0.21,
+      "ci95": [
+       0.05,
+       0.98
+      ]
+     },
+     "ECE after / before": {
+      "est": 0.01,
+      "ci95": [
+       0.0,
+       0.02
+      ]
+     }
+    },
+    "I": {
+     "rows": 3268,
+     "genes": 1083,
+     "|O| before": {
+      "est": 69.92,
+      "ci95": [
+       68.87,
+       71.02
+      ]
+     },
+     "|O| after": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.03
+      ]
+     },
+     "|O| after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "ECE before": {
+      "est": 69.92,
+      "ci95": [
+       68.64,
+       71.09
+      ]
+     },
+     "ECE after": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.03
+      ]
+     },
+     "ECE after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "registered success (|O| of D at least halved, I not worse by > 1 point)": true
+   }
+  },
+  "26.12, map fitted on panel A of Amendment 49 (released scores)": {
+   "map (a, b) of logit(P) = a + b logit(s)": {
+    "D": [
+     -29.1051,
+     0.3738
+    ],
+    "I": [
+     -8.6087,
+     -0.2089
+    ]
+   },
+   "fit rows": {
+    "D": 313,
+    "I": 4581
+   },
+   "little-shared labels B, released 26.12": {
+    "D": {
+     "rows": 386,
+     "genes": 241,
+     "|O| before": {
+      "est": 43.61,
+      "ci95": [
+       40.6,
+       46.81
+      ]
+     },
+     "|O| after": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "|O| after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "ECE before": {
+      "est": 43.61,
+      "ci95": [
+       40.71,
+       46.42
+      ]
+     },
+     "ECE after": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "ECE after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "I": {
+     "rows": 3184,
+     "genes": 1045,
+     "|O| before": {
+      "est": 64.51,
+      "ci95": [
+       63.31,
+       65.83
+      ]
+     },
+     "|O| after": {
+      "est": 0.17,
+      "ci95": [
+       0.03,
+       0.34
+      ]
+     },
+     "|O| after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.01
+      ]
+     },
+     "ECE before": {
+      "est": 64.51,
+      "ci95": [
+       63.33,
+       65.92
+      ]
+     },
+     "ECE after": {
+      "est": 0.17,
+      "ci95": [
+       0.03,
+       0.33
+      ]
+     },
+     "ECE after / before": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.01
+      ]
+     }
+    },
+    "registered success (|O| of D at least halved, I not worse by > 1 point)": true
+   }
+  }
+ },
+ "PART 3": {
+  "2612 metabolite loci: DP vs I": {
+   "DP": {
+    "loci": 56,
+    "genes": 54,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 68.86,
+     "ci95": [
+      66.2,
+      71.44
+     ]
+    },
+    "O": {
+     "est": 68.86,
+     "ci95": [
+      66.2,
+      71.44
+     ]
+    }
+   },
+   "I": {
+    "loci": 1876,
+    "genes": 756,
+    "precision": {
+     "est": 0.19,
+     "ci95": [
+      0.02,
+      0.54
+     ]
+    },
+    "stated": {
+     "est": 73.35,
+     "ci95": [
+      72.44,
+      74.29
+     ]
+    },
+    "O": {
+     "est": 73.16,
+     "ci95": [
+      72.21,
+      74.07
+     ]
+    }
+   },
+   "Delta DP - I": {
+    "est": -0.19,
+    "ci95": [
+     -0.54,
+     -0.02
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "2612 metabolite loci: DES vs I": {
+   "DES": {
+    "loci": 15,
+    "genes": 15,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 63.87,
+     "ci95": [
+      57.94,
+      70.26
+     ]
+    },
+    "O": {
+     "est": 63.87,
+     "ci95": [
+      57.94,
+      70.26
+     ]
+    }
+   },
+   "I": {
+    "loci": 1876,
+    "genes": 756,
+    "precision": {
+     "est": 0.19,
+     "ci95": [
+      0.02,
+      0.48
+     ]
+    },
+    "stated": {
+     "est": 73.35,
+     "ci95": [
+      72.49,
+      74.26
+     ]
+    },
+    "O": {
+     "est": 73.16,
+     "ci95": [
+      72.26,
+      74.1
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.19,
+    "ci95": [
+     -0.48,
+     -0.02
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "2612 little-shared loci (B): DP vs I": {
+   "DP": {
+    "loci": 122,
+    "genes": 101,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 72.71,
+     "ci95": [
+      69.73,
+      75.89
+     ]
+    },
+    "O": {
+     "est": 72.71,
+     "ci95": [
+      69.73,
+      75.89
+     ]
+    }
+   },
+   "I": {
+    "loci": 2312,
+    "genes": 856,
+    "precision": {
+     "est": 0.32,
+     "ci95": [
+      0.09,
+      0.64
+     ]
+    },
+    "stated": {
+     "est": 77.55,
+     "ci95": [
+      76.73,
+      78.44
+     ]
+    },
+    "O": {
+     "est": 77.24,
+     "ci95": [
+      76.35,
+      78.14
+     ]
+    }
+   },
+   "Delta DP - I": {
+    "est": -0.32,
+    "ci95": [
+     -0.64,
+     -0.09
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "2612 little-shared loci (B): DES vs I": {
+   "DES": {
+    "loci": 20,
+    "genes": 20,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 63.58,
+     "ci95": [
+      57.55,
+      69.51
+     ]
+    },
+    "O": {
+     "est": 63.58,
+     "ci95": [
+      57.55,
+      69.51
+     ]
+    }
+   },
+   "I": {
+    "loci": 2312,
+    "genes": 856,
+    "precision": {
+     "est": 0.32,
+     "ci95": [
+      0.07,
+      0.65
+     ]
+    },
+    "stated": {
+     "est": 77.55,
+     "ci95": [
+      76.65,
+      78.4
+     ]
+    },
+    "O": {
+     "est": 77.24,
+     "ci95": [
+      76.28,
+      78.12
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.32,
+    "ci95": [
+     -0.65,
+     -0.07
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "2512 metabolite loci: DP vs I": {
+   "DP": {
+    "loci": 54,
+    "genes": 49,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 71.38,
+     "ci95": [
+      68.15,
+      74.59
+     ]
+    },
+    "O": {
+     "est": 71.38,
+     "ci95": [
+      68.15,
+      74.59
+     ]
+    }
+   },
+   "I": {
+    "loci": 2224,
+    "genes": 818,
+    "precision": {
+     "est": 0.04,
+     "ci95": [
+      0.01,
+      0.09
+     ]
+    },
+    "stated": {
+     "est": 78.67,
+     "ci95": [
+      77.94,
+      79.39
+     ]
+    },
+    "O": {
+     "est": 78.62,
+     "ci95": [
+      77.89,
+      79.35
+     ]
+    }
+   },
+   "Delta DP - I": {
+    "est": -0.04,
+    "ci95": [
+     -0.09,
+     -0.01
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "2512 metabolite loci: DES vs I": {
+   "DES": {
+    "loci": 12,
+    "genes": 12,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 71.48,
+     "ci95": [
+      64.47,
+      79.26
+     ]
+    },
+    "O": {
+     "est": 71.48,
+     "ci95": [
+      64.47,
+      79.26
+     ]
+    }
+   },
+   "I": {
+    "loci": 2224,
+    "genes": 818,
+    "precision": {
+     "est": 0.04,
+     "ci95": [
+      0.01,
+      0.09
+     ]
+    },
+    "stated": {
+     "est": 78.67,
+     "ci95": [
+      77.97,
+      79.39
+     ]
+    },
+    "O": {
+     "est": 78.62,
+     "ci95": [
+      77.92,
+      79.35
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.04,
+    "ci95": [
+     -0.09,
+     -0.01
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  },
+  "2512 little-shared loci (B): DP vs I": {
+   "DP": {
+    "loci": 32,
+    "genes": 30,
+    "precision": {
+     "est": 3.33,
+     "ci95": [
+      0.0,
+      11.11
+     ]
+    },
+    "stated": {
+     "est": 72.48,
+     "ci95": [
+      67.04,
+      77.84
+     ]
+    },
+    "O": {
+     "est": 69.14,
+     "ci95": [
+      58.14,
+      76.88
+     ]
+    }
+   },
+   "I": {
+    "loci": 2592,
+    "genes": 945,
+    "precision": {
+     "est": 0.03,
+     "ci95": [
+      0.01,
+      0.07
+     ]
+    },
+    "stated": {
+     "est": 79.85,
+     "ci95": [
+      79.16,
+      80.5
+     ]
+    },
+    "O": {
+     "est": 79.82,
+     "ci95": [
+      79.14,
+      80.46
+     ]
+    }
+   },
+   "Delta DP - I": {
+    "est": 3.3,
+    "ci95": [
+     -0.06,
+     11.09
+    ]
+   },
+   "word": "undecided"
+  },
+  "2512 little-shared loci (B): DES vs I": {
+   "DES": {
+    "loci": 34,
+    "genes": 34,
+    "precision": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "stated": {
+     "est": 61.29,
+     "ci95": [
+      57.91,
+      64.86
+     ]
+    },
+    "O": {
+     "est": 61.29,
+     "ci95": [
+      57.91,
+      64.86
+     ]
+    }
+   },
+   "I": {
+    "loci": 2592,
+    "genes": 945,
+    "precision": {
+     "est": 0.03,
+     "ci95": [
+      0.01,
+      0.07
+     ]
+    },
+    "stated": {
+     "est": 79.85,
+     "ci95": [
+      79.19,
+      80.54
+     ]
+    },
+    "O": {
+     "est": 79.82,
+     "ci95": [
+      79.14,
+      80.5
+     ]
+    }
+   },
+   "Delta DES - I": {
+    "est": -0.03,
+    "ci95": [
+     -0.07,
+     -0.01
+    ]
+   },
+   "word": "less often right, by less than 10 points"
+  }
+ }
+}

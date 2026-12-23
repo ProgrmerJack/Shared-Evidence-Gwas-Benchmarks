@@ -1,0 +1,229 @@
+{
+  "chembl_release": 36,
+  "rescued_n": 25,
+  "rescued_with_any_compound": 7,
+  "rescued_with_approved_drug": 6,
+  "rescued_with_phase3_or_above": 7,
+  "total_compounds_targeting_rescued": 80,
+  "total_approved_drugs_targeting_rescued": 35,
+  "active_pharmacology_set": [
+    "JAK2",
+    "FGFR3",
+    "CDK6",
+    "EEF2",
+    "NFE2L2",
+    "ALDH2",
+    "PRKAA1"
+  ],
+  "active_pharmacology_verified_in_chembl36": [
+    "JAK2",
+    "FGFR3",
+    "CDK6",
+    "EEF2",
+    "NFE2L2",
+    "ALDH2",
+    "PRKAA1"
+  ],
+  "per_gene": [
+    {
+      "gene": "JAK2",
+      "n_compounds": 29,
+      "max_phase": 4.0,
+      "n_phase_ge3": 18,
+      "n_approved": 16,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "FGFR3",
+      "n_compounds": 24,
+      "max_phase": 4.0,
+      "n_phase_ge3": 12,
+      "n_approved": 7,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "CDK6",
+      "n_compounds": 12,
+      "max_phase": 4.0,
+      "n_phase_ge3": 8,
+      "n_approved": 7,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "EEF2",
+      "n_compounds": 11,
+      "max_phase": 4.0,
+      "n_phase_ge3": 5,
+      "n_approved": 3,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "NFE2L2",
+      "n_compounds": 2,
+      "max_phase": 4.0,
+      "n_phase_ge3": 2,
+      "n_approved": 1,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "ALDH2",
+      "n_compounds": 1,
+      "max_phase": 4.0,
+      "n_phase_ge3": 1,
+      "n_approved": 1,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "PRKAA1",
+      "n_compounds": 1,
+      "max_phase": 3.0,
+      "n_phase_ge3": 1,
+      "n_approved": 0,
+      "active_pharmacology": true
+    },
+    {
+      "gene": "LARP1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "MEIS1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "FLI1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "NFE2",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "SH2B3",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "KLF1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "GATA2",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "HMBS",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "ZFP36L2",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "ATP2B4",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "EED",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "RUNX1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "CTR9",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "IKZF1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "NCOR1",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "CBFB",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "SMAD5",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    },
+    {
+      "gene": "ARNT",
+      "n_compounds": 0,
+      "max_phase": 0.0,
+      "n_phase_ge3": 0,
+      "n_approved": 0,
+      "active_pharmacology": false
+    }
+  ]
+}

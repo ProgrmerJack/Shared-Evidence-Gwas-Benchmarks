@@ -1,0 +1,7 @@
+method	benchmark	n_loci	pct_positive_genes_reused	LOLO	LOCO	LOTO	LOGO	LOLO_minus_LOGO_pp	LOLO_minus_LOGO_ci95_pp	LOCO_minus_LOGO_pp	LOCO_minus_LOGO_ci95_pp	LOTO_minus_LOGO_pp	LOTO_minus_LOGO_ci95_pp	distance_top1
+XGB distance+PoPS+MAGMA+L2G	FinnGen	381	68.2	0.6357	0.4121	0.6299	0.4027	23.3	[16.63, 30.16]	0.94	[-3.44, 5.29]	22.72	[16.02, 29.09]	0.3465
+XGB distance+PoPS+MAGMA+ABC	FinnGen	381	68.2	0.5785	0.3694	0.5297	0.3312	24.72	[17.55, 31.7]	3.82	[0.48, 7.79]	19.85	[12.72, 26.98]	0.3465
+XGB distance+PoPS+MAGMA+cS2G	FinnGen	381	68.2	0.5217	0.321	0.4944	0.3106	21.11	[14.14, 28.23]	1.04	[-3.25, 5.95]	18.38	[11.54, 25.73]	0.3465
+logistic distance+PoPS+MAGMA+L2G	FinnGen	381	68.2	0.4125			0.3804	3.22	[1.32, 5.64]					0.3465
+XGB 22 features	ENCODE-rE2G	555	59.0	0.6694	0.5838	0.6072	0.5845	8.49	[5.74, 11.64]	-0.07	[-2.01, 1.78]	2.27	[-0.3, 5.51]	0.5387
+FLAMES native 41 features	FLAMES	1181	24.0	0.2766	0.2674		0.2674	0.92	[0.45, 1.47]	-0.0	[-0.61, 0.6]			0.2554

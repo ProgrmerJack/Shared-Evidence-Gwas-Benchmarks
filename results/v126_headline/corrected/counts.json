@@ -1,0 +1,42 @@
+{
+ "strict_clean": {
+  "burden": 67,
+  "coding_ind": 102,
+  "crispri": 28,
+  "eqtl_coloc": 1955,
+  "eqtl_gtex": 1510,
+  "metabolite": 65,
+  "pqtl_coloc": 252,
+  "sqtl_coloc": 1553
+ },
+ "wide_clean": {
+  "burden": 353,
+  "coding_ind": 401,
+  "crispri": 198,
+  "eqtl_coloc": 7249,
+  "eqtl_gtex": 6118,
+  "metabolite": 128,
+  "pqtl_coloc": 1315,
+  "sqtl_coloc": 5784
+ },
+ "strict": {
+  "burden": 105,
+  "coding_ind": 121,
+  "crispri": 45,
+  "eqtl_coloc": 2795,
+  "eqtl_gtex": 2136,
+  "metabolite": 68,
+  "pqtl_coloc": 322,
+  "sqtl_coloc": 2161
+ },
+ "wide": {
+  "burden": 1705,
+  "coding_ind": 1009,
+  "crispri": 440,
+  "eqtl_coloc": 17449,
+  "eqtl_gtex": 14618,
+  "metabolite": 145,
+  "pqtl_coloc": 3402,
+  "sqtl_coloc": 13625
+ }
+}

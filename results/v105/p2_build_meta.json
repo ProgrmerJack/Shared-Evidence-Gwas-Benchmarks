@@ -1,0 +1,17 @@
+{
+ "otg_loci": 244640,
+ "otg_rows": 448966,
+ "placement": {
+  "study_absent": 0,
+  "no_p_match": 1677,
+  "effect_mismatch": 1,
+  "ambiguous": 43092,
+  "placed": 199870,
+  "ambiguous_resolved_by_fingerprint": 42413,
+  "placed_total": 242283
+ },
+ "placed_with_r0": 172083,
+ "r0_symbol_equals_otg2209_l2g_share_gene": 0.9883195899653074,
+ "placed_with_tss": 238680,
+ "placed_with_cs2g": 125214
+}

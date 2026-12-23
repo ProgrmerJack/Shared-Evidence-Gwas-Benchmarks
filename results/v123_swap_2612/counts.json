@@ -1,0 +1,488 @@
+{
+ "loci": {
+  "UKB": {
+   "v102": 70669,
+   "mapped": 70660
+  },
+  "FinnGen": {
+   "v102": 14935,
+   "mapped": 14935
+  }
+ },
+ "pairs": {
+  "eqtl: INTERVAL vs other new bulk": {
+   "UKB": {
+    "A": {
+     "rows": 10882,
+     "genes": 2799,
+     "strata": {
+      "same": 3563,
+      "own_only": 3456,
+      "mixed": 2797,
+      "different": 1066
+     }
+    },
+    "B": {
+     "rows": 13889,
+     "genes": 3228,
+     "strata": {
+      "own_only": 8493,
+      "same": 3563,
+      "different": 1066,
+      "mixed": 767
+     }
+    },
+    "disagreement_loci": 1066,
+    "disagreement_clusters": 307,
+    "disagreement_effective_clusters": 43.4,
+    "third_reference_at_disagreement": {
+     "rows": 21,
+     "gene_clusters": 18,
+     "names_A_gene": 4,
+     "names_B_gene": 6
+    },
+    "third_reference_rows": 1326,
+    "of_them_disagreement_loci_in_v117": 27
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 1787,
+     "genes": 785,
+     "strata": {
+      "own_only": 670,
+      "same": 514,
+      "mixed": 502,
+      "different": 101
+     }
+    },
+    "B": {
+     "rows": 2269,
+     "genes": 968,
+     "strata": {
+      "own_only": 1538,
+      "same": 514,
+      "mixed": 116,
+      "different": 101
+     }
+    },
+    "disagreement_loci": 101,
+    "disagreement_clusters": 62,
+    "disagreement_effective_clusters": 43.4,
+    "third_reference_at_disagreement": {
+     "rows": 1,
+     "gene_clusters": 1,
+     "names_A_gene": 1,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 86,
+    "of_them_disagreement_loci_in_v117": 1
+   }
+  },
+  "sqtl: INTERVAL vs other new bulk": {
+   "UKB": {
+    "A": {
+     "rows": 10683,
+     "genes": 2382,
+     "strata": {
+      "same": 4720,
+      "own_only": 3785,
+      "mixed": 1552,
+      "different": 626
+     }
+    },
+    "B": {
+     "rows": 11163,
+     "genes": 2556,
+     "strata": {
+      "own_only": 5041,
+      "same": 4720,
+      "mixed": 776,
+      "different": 626
+     }
+    },
+    "disagreement_loci": 626,
+    "disagreement_clusters": 238,
+    "disagreement_effective_clusters": 109.2,
+    "third_reference_at_disagreement": {
+     "rows": 15,
+     "gene_clusters": 12,
+     "names_A_gene": 2,
+     "names_B_gene": 1
+    },
+    "third_reference_rows": 1326,
+    "of_them_disagreement_loci_in_v117": 15
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 1706,
+     "genes": 722,
+     "strata": {
+      "same": 734,
+      "own_only": 608,
+      "mixed": 252,
+      "different": 112
+     }
+    },
+    "B": {
+     "rows": 1940,
+     "genes": 804,
+     "strata": {
+      "own_only": 938,
+      "same": 734,
+      "mixed": 156,
+      "different": 112
+     }
+    },
+    "disagreement_loci": 112,
+    "disagreement_clusters": 55,
+    "disagreement_effective_clusters": 18.2,
+    "third_reference_at_disagreement": {
+     "rows": 0,
+     "gene_clusters": 0,
+     "names_A_gene": 0,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 86,
+    "of_them_disagreement_loci_in_v117": 3
+   }
+  },
+  "sceqtl: FinnGen multiome vs IBDverse": {
+   "UKB": {
+    "A": {
+     "rows": 13065,
+     "genes": 2904,
+     "strata": {
+      "own_only": 8768,
+      "same": 2864,
+      "different": 865,
+      "mixed": 568
+     }
+    },
+    "B": {
+     "rows": 8659,
+     "genes": 1979,
+     "strata": {
+      "own_only": 2955,
+      "same": 2864,
+      "mixed": 1975,
+      "different": 865
+     }
+    },
+    "disagreement_loci": 865,
+    "disagreement_clusters": 240,
+    "disagreement_effective_clusters": 26.7,
+    "third_reference_at_disagreement": {
+     "rows": 5,
+     "gene_clusters": 4,
+     "names_A_gene": 2,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 1326
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 2412,
+     "genes": 976,
+     "strata": {
+      "own_only": 1800,
+      "same": 409,
+      "different": 105,
+      "mixed": 98
+     }
+    },
+    "B": {
+     "rows": 1381,
+     "genes": 596,
+     "strata": {
+      "own_only": 545,
+      "same": 409,
+      "mixed": 322,
+      "different": 105
+     }
+    },
+    "disagreement_loci": 105,
+    "disagreement_clusters": 57,
+    "disagreement_effective_clusters": 30.2,
+    "third_reference_at_disagreement": {
+     "rows": 1,
+     "gene_clusters": 1,
+     "names_A_gene": 0,
+     "names_B_gene": 1
+    },
+    "third_reference_rows": 86
+   }
+  },
+  "eqtl: GTEx v10 vs all new bulk": {
+   "UKB": {
+    "A": {
+     "rows": 17765,
+     "genes": 4080,
+     "strata": {
+      "own_only": 9106,
+      "same": 5736,
+      "mixed": 1715,
+      "different": 1208
+     }
+    },
+    "B": {
+     "rows": 15512,
+     "genes": 3552,
+     "strata": {
+      "same": 5736,
+      "mixed": 4420,
+      "own_only": 4148,
+      "different": 1208
+     }
+    },
+    "disagreement_loci": 1208,
+    "disagreement_clusters": 405,
+    "disagreement_effective_clusters": 24.0,
+    "third_reference_at_disagreement": {
+     "rows": 21,
+     "gene_clusters": 14,
+     "names_A_gene": 2,
+     "names_B_gene": 3
+    },
+    "third_reference_rows": 1326,
+    "of_them_disagreement_loci_in_v117": 54
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 3413,
+     "genes": 1411,
+     "strata": {
+      "own_only": 1963,
+      "same": 939,
+      "mixed": 287,
+      "different": 224
+     }
+    },
+    "B": {
+     "rows": 2722,
+     "genes": 1121,
+     "strata": {
+      "same": 939,
+      "own_only": 861,
+      "mixed": 698,
+      "different": 224
+     }
+    },
+    "disagreement_loci": 224,
+    "disagreement_clusters": 117,
+    "disagreement_effective_clusters": 65.0,
+    "third_reference_at_disagreement": {
+     "rows": 0,
+     "gene_clusters": 0,
+     "names_A_gene": 0,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 86,
+    "of_them_disagreement_loci_in_v117": 11
+   }
+  },
+  "sqtl: GTEx v10 vs all new bulk": {
+   "UKB": {
+    "A": {
+     "rows": 13959,
+     "genes": 3296,
+     "strata": {
+      "own_only": 6550,
+      "same": 5510,
+      "mixed": 1233,
+      "different": 666
+     }
+    },
+    "B": {
+     "rows": 13546,
+     "genes": 2954,
+     "strata": {
+      "same": 5510,
+      "own_only": 4494,
+      "mixed": 2876,
+      "different": 666
+     }
+    },
+    "disagreement_loci": 666,
+    "disagreement_clusters": 277,
+    "disagreement_effective_clusters": 119.0,
+    "third_reference_at_disagreement": {
+     "rows": 18,
+     "gene_clusters": 14,
+     "names_A_gene": 3,
+     "names_B_gene": 5
+    },
+    "third_reference_rows": 1326,
+    "of_them_disagreement_loci_in_v117": 26
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 2613,
+     "genes": 1114,
+     "strata": {
+      "own_only": 1371,
+      "same": 915,
+      "mixed": 198,
+      "different": 129
+     }
+    },
+    "B": {
+     "rows": 2280,
+     "genes": 921,
+     "strata": {
+      "same": 915,
+      "own_only": 794,
+      "mixed": 442,
+      "different": 129
+     }
+    },
+    "disagreement_loci": 129,
+    "disagreement_clusters": 83,
+    "disagreement_effective_clusters": 58.0,
+    "third_reference_at_disagreement": {
+     "rows": 2,
+     "gene_clusters": 2,
+     "names_A_gene": 0,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 86,
+    "of_them_disagreement_loci_in_v117": 3
+   }
+  },
+  "eqtl: blood-derived (INTERVAL, GAinS) vs cell lines and macrophages": {
+   "UKB": {
+    "A": {
+     "rows": 12714,
+     "genes": 3075,
+     "strata": {
+      "own_only": 5532,
+      "same": 3774,
+      "mixed": 1936,
+      "different": 1472
+     }
+    },
+    "B": {
+     "rows": 12619,
+     "genes": 2911,
+     "strata": {
+      "own_only": 5795,
+      "same": 3774,
+      "mixed": 1578,
+      "different": 1472
+     }
+    },
+    "disagreement_loci": 1472,
+    "disagreement_clusters": 374,
+    "disagreement_effective_clusters": 39.1,
+    "third_reference_at_disagreement": {
+     "rows": 27,
+     "gene_clusters": 17,
+     "names_A_gene": 8,
+     "names_B_gene": 6
+    },
+    "third_reference_rows": 1326,
+    "of_them_disagreement_loci_in_v117": 43
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 2014,
+     "genes": 879,
+     "strata": {
+      "own_only": 982,
+      "same": 559,
+      "mixed": 340,
+      "different": 133
+     }
+    },
+    "B": {
+     "rows": 2049,
+     "genes": 850,
+     "strata": {
+      "own_only": 1133,
+      "same": 559,
+      "mixed": 224,
+      "different": 133
+     }
+    },
+    "disagreement_loci": 133,
+    "disagreement_clusters": 72,
+    "disagreement_effective_clusters": 40.7,
+    "third_reference_at_disagreement": {
+     "rows": 1,
+     "gene_clusters": 1,
+     "names_A_gene": 1,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 86,
+    "of_them_disagreement_loci_in_v117": 0
+   }
+  },
+  "sqtl: blood-derived (INTERVAL, GAinS) vs cell lines and macrophages": {
+   "UKB": {
+    "A": {
+     "rows": 11298,
+     "genes": 2485,
+     "strata": {
+      "own_only": 5887,
+      "same": 3891,
+      "mixed": 886,
+      "different": 634
+     }
+    },
+    "B": {
+     "rows": 9326,
+     "genes": 2194,
+     "strata": {
+      "same": 3891,
+      "own_only": 3549,
+      "mixed": 1252,
+      "different": 634
+     }
+    },
+    "disagreement_loci": 634,
+    "disagreement_clusters": 239,
+    "disagreement_effective_clusters": 106.2,
+    "third_reference_at_disagreement": {
+     "rows": 12,
+     "gene_clusters": 10,
+     "names_A_gene": 2,
+     "names_B_gene": 2
+    },
+    "third_reference_rows": 1326,
+    "of_them_disagreement_loci_in_v117": 13
+   },
+   "FinnGen": {
+    "A": {
+     "rows": 1854,
+     "genes": 769,
+     "strata": {
+      "own_only": 886,
+      "same": 688,
+      "mixed": 149,
+      "different": 131
+     }
+    },
+    "B": {
+     "rows": 1750,
+     "genes": 721,
+     "strata": {
+      "same": 688,
+      "own_only": 680,
+      "mixed": 251,
+      "different": 131
+     }
+    },
+    "disagreement_loci": 131,
+    "disagreement_clusters": 66,
+    "disagreement_effective_clusters": 20.2,
+    "third_reference_at_disagreement": {
+     "rows": 0,
+     "gene_clusters": 0,
+     "names_A_gene": 0,
+     "names_B_gene": 0
+    },
+    "third_reference_rows": 86,
+    "of_them_disagreement_loci_in_v117": 4
+   }
+  }
+ }
+}

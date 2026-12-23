@@ -1,0 +1,348 @@
+{
+ "sizes": {
+  "A1'": {
+   "loci": 2501,
+   "units": 539
+  },
+  "A2'": {
+   "loci": 4055,
+   "units": 730
+  },
+  "A1": {
+   "loci": 7457,
+   "units": 1457
+  },
+  "B": {
+   "loci": 21737,
+   "units": 7668
+  },
+  "C_nc": {
+   "loci": 2660,
+   "units": 636
+  },
+  "C_coding": {
+   "loci": 964,
+   "units": 307
+  },
+  "C": {
+   "loci": 3624,
+   "units": 822
+  }
+ },
+ "REVISED PRIMARY D(A1', C_nc)": {
+  "est": 0.21510673234811165,
+  "ci families and loci": [
+   -0.40703915808400937,
+   0.8349384500970156
+  ],
+  "ci loci only": [
+   -0.18830049261083742,
+   0.5845785440613026
+  ],
+  "word": "undecided",
+  "rho known truth": 0.0421455938697318,
+  "rho QTL-built": -0.17296113847837985
+ },
+ "replication D(A2', C_nc)": {
+  "est": 0.28626163108921726,
+  "ci families and loci": [
+   -0.31789236258283143,
+   0.8481894110716253
+  ],
+  "ci loci only": [
+   -0.08648056923918993,
+   0.5615900383141762
+  ],
+  "word": "undecided",
+  "rho known truth": 0.11330049261083742,
+  "rho QTL-built": -0.17296113847837985
+ },
+ "D(A1', C_coding)": {
+  "est": -0.1620142309797482,
+  "ci families and loci": [
+   -0.7700120509365569,
+   0.5694423892938736
+  ],
+  "ci loci only": [
+   -0.4885331143951833,
+   0.27045703338806754
+  ],
+  "word": "undecided",
+  "rho known truth": -0.1926655719759168,
+  "rho QTL-built": -0.03065134099616858
+ },
+ "original definition D(A1, C), families resampled": {
+  "est": 0.2714833059660646,
+  "ci families and loci": [
+   -0.1892536232475211,
+   0.8486578604389554
+  ],
+  "ci loci only": [
+   0.041023535851122055,
+   0.670580186097427
+  ],
+  "word": "undecided",
+  "rho known truth": 0.2326217843459223,
+  "rho QTL-built": -0.03886152162014231
+ },
+ "gains": {
+  "A1'": {
+   "L2G eQTL": 0.4013694796281859,
+   "L2G sQTL": -0.7179772800121123,
+   "L2G eQTL+sQTL": 0.8504450722176032,
+   "L2G position": -0.20549795318136857,
+   "L2G variant effect": -0.525502611758896,
+   "L2G distance to lead": -0.4054649797056351,
+   "L2G distance, credible-set mean": -0.6430977486846888,
+   "L2G distance to TSS": -1.4401631442894658,
+   "L2G distance to gene body": -0.1068307948270494,
+   "L2G distance relative to neighbours": -0.8177242047022604,
+   "L2G gene density": -0.790228018707544,
+   "L2G credible-set confidence": -0.3231375827605738,
+   "L2G variant effect maximum": -0.9275370830916408,
+   "L2G variant effect mean": 0.15235733776305316,
+   "L2G eQTL h4": -0.11738605268821661,
+   "L2G eQTL CLPP": -0.11721307397186528,
+   "L2G sQTL h4": -0.01257121525038977,
+   "L2G sQTL CLPP": -0.1585850208470682,
+   "cS2G Exon": 0.5774441399117303,
+   "cS2G Promoter": 0.461690583375442,
+   "cS2G GTEx": -0.12904287054603525,
+   "cS2G eQTLGen": 0.6011540798213258,
+   "cS2G EpiMap": -1.124497193041742,
+   "cS2G ABC": 0.1176039149310403,
+   "cS2G Cicero": -0.10981611697544295,
+   "cS2G both eQTL strategies": -0.17286037757985526,
+   "cS2G enhancer strategies": 0.000398377864883746,
+   "cS2G Exon + Promoter": 1.5787609239982556
+  },
+  "A2'": {
+   "L2G eQTL": 0.37531325579827507,
+   "L2G sQTL": 1.285501331854723,
+   "L2G eQTL+sQTL": 0.9342681480248567,
+   "L2G position": 2.3325597067462898,
+   "L2G variant effect": 2.0587153295222436,
+   "L2G distance to lead": 1.501084719569387,
+   "L2G distance, credible-set mean": 0.5433595201242534,
+   "L2G distance to TSS": 2.2302460327125124,
+   "L2G distance to gene body": 0.5811047272880329,
+   "L2G distance relative to neighbours": -0.17828230731242525,
+   "L2G gene density": -0.4480028427389361,
+   "L2G credible-set confidence": 0.24413205636083857,
+   "L2G variant effect maximum": 1.143693923935037,
+   "L2G variant effect mean": 0.22788948164505385,
+   "L2G eQTL h4": -0.012477418648926014,
+   "L2G eQTL CLPP": 0.06306987044537612,
+   "L2G sQTL h4": 0.5439592243825255,
+   "L2G sQTL CLPP": 0.46775550179984005,
+   "cS2G Exon": 1.5364527168447282,
+   "cS2G Promoter": 0.7047070562249571,
+   "cS2G GTEx": 1.289417971150824,
+   "cS2G eQTLGen": -0.31050469673353187,
+   "cS2G EpiMap": -0.4290263645090434,
+   "cS2G ABC": -0.34018790773845525,
+   "cS2G Cicero": -0.10775164749346111,
+   "cS2G both eQTL strategies": 0.9409304041669314,
+   "cS2G enhancer strategies": -0.5647859468101111,
+   "cS2G Exon + Promoter": 1.81962327321281
+  },
+  "A1": {
+   "L2G eQTL": 0.12796997452583808,
+   "L2G sQTL": -0.11997093312040195,
+   "L2G eQTL+sQTL": 0.8324167381364851,
+   "L2G position": 0.5499781082649365,
+   "L2G variant effect": 1.0382209683136456,
+   "L2G distance to lead": -0.3429258292218442,
+   "L2G distance, credible-set mean": -0.15991407127522764,
+   "L2G distance to TSS": -0.44298800409651706,
+   "L2G distance to gene body": -0.31352523703160107,
+   "L2G distance relative to neighbours": -0.31432904136068074,
+   "L2G gene density": -0.46649042506733585,
+   "L2G credible-set confidence": -0.2068521226745018,
+   "L2G variant effect maximum": 0.2566609924659768,
+   "L2G variant effect mean": 0.20786890417629825,
+   "L2G eQTL h4": -0.07834817449340027,
+   "L2G eQTL CLPP": -0.13924650113385234,
+   "L2G sQTL h4": -0.153530759745344,
+   "L2G sQTL CLPP": -0.10892542045394657,
+   "cS2G Exon": 3.9851401339073607,
+   "cS2G Promoter": 0.4995738575728325,
+   "cS2G GTEx": -0.08094779816541717,
+   "cS2G eQTLGen": -0.13364821845180674,
+   "cS2G EpiMap": -0.36894401513482705,
+   "cS2G ABC": 0.2577056774445974,
+   "cS2G Cicero": -0.22149331260519162,
+   "cS2G both eQTL strategies": 0.038170989843390936,
+   "cS2G enhancer strategies": -0.31302454117423056,
+   "cS2G Exon + Promoter": 4.783041169525982
+  },
+  "B": {
+   "L2G eQTL": 1.3636758824551474,
+   "L2G sQTL": 1.2157305975771626,
+   "L2G eQTL+sQTL": 4.884005680171247,
+   "L2G position": -6.463223787167066,
+   "L2G variant effect": 1.2587665913173776,
+   "L2G distance to lead": -1.0114183040629996,
+   "L2G distance, credible-set mean": 0.28009621515097166,
+   "L2G distance to TSS": -0.9957688517938346,
+   "L2G distance to gene body": -0.33472439575723867,
+   "L2G distance relative to neighbours": -2.0605112154406706,
+   "L2G gene density": 0.7328435634381987,
+   "L2G credible-set confidence": -0.022967020228364655,
+   "L2G variant effect maximum": 0.7129194922621723,
+   "L2G variant effect mean": -0.002245986205297376,
+   "L2G eQTL h4": 0.1660580768561887,
+   "L2G eQTL CLPP": 0.07498695878977123,
+   "L2G sQTL h4": 0.09396916478293077,
+   "L2G sQTL CLPP": -0.06310496725206839,
+   "cS2G Exon": 1.675143453312371,
+   "cS2G Promoter": 0.5462093548947677,
+   "cS2G GTEx": 2.8690662493477563,
+   "cS2G eQTLGen": -0.2095287776038824,
+   "cS2G EpiMap": -0.5633802816901069,
+   "cS2G ABC": -0.1336724047991571,
+   "cS2G Cicero": -0.2842983828899151,
+   "cS2G both eQTL strategies": 3.4380977221350624,
+   "cS2G enhancer strategies": -2.032472613458407,
+   "cS2G Exon + Promoter": 2.3076421491912984
+  },
+  "C_nc": {
+   "L2G eQTL": 0.23056373448433745,
+   "L2G sQTL": -0.138644973191819,
+   "L2G eQTL+sQTL": -0.1718035655248596,
+   "L2G position": 3.3892009381082464,
+   "L2G variant effect": 0.2388894390443413,
+   "L2G distance to lead": 0.8302587224576142,
+   "L2G distance, credible-set mean": -0.3949590032925306,
+   "L2G distance to TSS": 1.308204423157796,
+   "L2G distance to gene body": -0.8843776728097823,
+   "L2G distance relative to neighbours": 1.0438839135197089,
+   "L2G gene density": 0.3677947077006886,
+   "L2G credible-set confidence": -0.2899677211781815,
+   "L2G variant effect maximum": -0.509404000327577,
+   "L2G variant effect mean": -0.13843138210420167,
+   "L2G eQTL h4": -0.31126223924636875,
+   "L2G eQTL CLPP": -0.05832091143766172,
+   "L2G sQTL h4": -0.19389962448492526,
+   "L2G sQTL CLPP": -0.3583866094874247,
+   "cS2G Exon": 1.3333599454710459,
+   "cS2G Promoter": 0.40976427592524833,
+   "cS2G GTEx": 0.8924287609513296,
+   "cS2G eQTLGen": -0.2324166530573309,
+   "cS2G EpiMap": 1.3158367410273275,
+   "cS2G ABC": 1.3536802547581295,
+   "cS2G Cicero": 0.0,
+   "cS2G both eQTL strategies": 0.4670172898491333,
+   "cS2G enhancer strategies": 1.586064584925321,
+   "cS2G Exon + Promoter": 1.3204200209681434
+  },
+  "C_coding": {
+   "L2G eQTL": -0.6598791719501117,
+   "L2G sQTL": 0.5012429944478485,
+   "L2G eQTL+sQTL": 0.14919664387412934,
+   "L2G position": 0.4358790942869936,
+   "L2G variant effect": 5.571475176014065,
+   "L2G distance to lead": 0.6684478865157509,
+   "L2G distance, credible-set mean": 0.44179051326030927,
+   "L2G distance to TSS": 0.2975217054788731,
+   "L2G distance to gene body": -0.2032192896364986,
+   "L2G distance relative to neighbours": 0.23310513587132367,
+   "L2G gene density": -0.5904649328193533,
+   "L2G credible-set confidence": -0.10799263024926783,
+   "L2G variant effect maximum": 3.0564125370905675,
+   "L2G variant effect mean": 0.05397647174547094,
+   "L2G eQTL h4": -0.20857871922598492,
+   "L2G eQTL CLPP": -0.129664080717545,
+   "L2G sQTL h4": -0.3136444510487256,
+   "L2G sQTL CLPP": -0.22327770234089975,
+   "cS2G Exon": 7.8640470010874095,
+   "cS2G Promoter": 0.21543956757155597,
+   "cS2G GTEx": -0.42564048304410773,
+   "cS2G eQTLGen": 0.11864241920461559,
+   "cS2G EpiMap": 0.55862817446771,
+   "cS2G ABC": -0.32635736572009844,
+   "cS2G Cicero": 0.0,
+   "cS2G both eQTL strategies": -1.0617795322482102,
+   "cS2G enhancer strategies": -0.6447119480958935,
+   "cS2G Exon + Promoter": 8.996250685984737
+  },
+  "C": {
+   "L2G eQTL": -0.03201777511702863,
+   "L2G sQTL": 0.050050727907511375,
+   "L2G eQTL+sQTL": -0.07714424603647861,
+   "L2G position": 2.5182998365491085,
+   "L2G variant effect": 1.811408466119438,
+   "L2G distance to lead": 0.7825425429424012,
+   "L2G distance, credible-set mean": -0.14821106512943125,
+   "L2G distance to TSS": 1.0101655575343773,
+   "L2G distance to gene body": -0.6835117944487942,
+   "L2G distance relative to neighbours": 0.804794451579752,
+   "L2G gene density": 0.08521481270734428,
+   "L2G credible-set confidence": -0.2363053316631747,
+   "L2G variant effect maximum": 0.5421148366363956,
+   "L2G variant effect mean": -0.08169248918032915,
+   "L2G eQTL h4": -0.28098203430195495,
+   "L2G eQTL CLPP": -0.07935920255536016,
+   "L2G sQTL h4": -0.22921101514104353,
+   "L2G sQTL CLPP": -0.31854452579765213,
+   "cS2G Exon": 3.2591854570296372,
+   "cS2G Promoter": 0.35246012435793583,
+   "cS2G GTEx": 0.5037450965114333,
+   "cS2G eQTLGen": -0.12889331597678205,
+   "cS2G EpiMap": 1.0925445264972893,
+   "cS2G ABC": 0.85825622320655,
+   "cS2G Cicero": 0.0,
+   "cS2G both eQTL strategies": 0.01619245367010124,
+   "cS2G enhancer strategies": 0.9282338970830858,
+   "cS2G Exon + Promoter": 3.5839353894438046
+  }
+ },
+ "calibration on C_nc": {
+  "L2G blend": {
+   "choice on A1'": 39,
+   "choice on B": 1,
+   "accuracy on C_nc: choice A1'": 58.517072036537414,
+   "choice B": 52.88227959002891,
+   "uncalibrated refit (all features except pQTL)": 58.39591967101456,
+   "best possible": 59.31235806267394,
+   "A1' minus comparator": {
+    "est": 0.12115236552285324,
+    "ci": [
+     -2.292776050441316,
+     1.7237642934029196
+    ]
+   },
+   "A1' minus choice on B": {
+    "est": 5.634792446508506,
+    "ci": [
+     2.761919740316311,
+     7.947964084230922
+    ]
+   },
+   "word against comparator": "undecided"
+  },
+  "cS2G": {
+   "choice on A1'": 0,
+   "choice on B": 30,
+   "accuracy on C_nc: choice A1'": 56.495219029789844,
+   "choice B": 57.00190737722627,
+   "published weights": 58.95316538701137,
+   "best possible": 59.40164673863163,
+   "A1' minus comparator": {
+    "est": -2.457946357221523,
+    "ci": [
+     -4.535511026741879,
+     0.8946520367879547
+    ]
+   },
+   "A1' minus choice on B": {
+    "est": -0.5066883474364232,
+    "ci": [
+     -2.357095775562088,
+     3.4251784313370304
+    ]
+   },
+   "word against comparator": "undecided"
+  }
+ }
+}

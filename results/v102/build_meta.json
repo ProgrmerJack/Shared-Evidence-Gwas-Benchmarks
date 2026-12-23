@@ -1,0 +1,56 @@
+{
+ "source_meta": {
+  "genebass_gene_trait_pairs": 2783,
+  "genebass_traits": 250,
+  "clingen_moderate_plus_pairs": 2999,
+  "chembl_approved_efo_accession_pairs": 8888,
+  "chembl_approved_efo_gene_pairs": 8833,
+  "chembl_accessions_unmapped": 18
+ },
+ "UKB": {
+  "n_loci": 70669,
+  "n_traits": 843,
+  "lead_maf_missing": 156,
+  "loci_with_l2g_top": 70387,
+  "loci_with_cs2g_top": 50424,
+  "calls_any": {
+   "burden": 1444,
+   "clingen": 91,
+   "chembl": 216,
+   "crispri": 200,
+   "coding_own": 3671,
+   "coding_ind": 2422
+  },
+  "calls_single": {
+   "burden": 1242,
+   "clingen": 79,
+   "chembl": 184,
+   "crispri": 158,
+   "coding_own": 3671,
+   "coding_ind": 2279
+  }
+ },
+ "FinnGen": {
+  "n_loci": 14935,
+  "n_traits": 975,
+  "lead_maf_missing": 11,
+  "loci_with_l2g_top": 14838,
+  "loci_with_cs2g_top": 10489,
+  "calls_any": {
+   "burden": 62,
+   "clingen": 184,
+   "chembl": 428,
+   "crispri": 39,
+   "coding_own": 600,
+   "coding_ind": 132
+  },
+  "calls_single": {
+   "burden": 57,
+   "clingen": 164,
+   "chembl": 360,
+   "crispri": 36,
+   "coding_own": 600,
+   "coding_ind": 130
+  }
+ }
+}

@@ -1,0 +1,81 @@
+gene_symbol	target_name	target_type	drug_chembl_id	drug_name	max_phase	molecule_type	mechanism_of_action	action_type
+ALDH2	Aldehyde dehydrogenase, mitochondrial	SINGLE PROTEIN	CHEMBL964	DISULFIRAM	4	Small molecule	Aldehyde dehydrogenase inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL428690	ALVOCIDIB	3	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL574737	UCN-01	2	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL3301610	ABEMACICLIB	4	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL3545110	RIBOCICLIB	4	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL3707266	RIBOCICLIB SUCCINATE	4	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL3894860	TRILACICLIB	4	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase 6	SINGLE PROTEIN	CHEMBL4650272	TRILACICLIB DIHYDROCHLORIDE	4	Small molecule	Cyclin-dependent kinase 6 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL495727	AT-9283	2	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL603469	LESTAURTINIB	3	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL1078178	MOMELOTINIB	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL1231124	AZD-1480	2	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL1287853	FEDRATINIB	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL1795071	RUXOLITINIB PHOSPHATE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL1944698	ZOTIRACICLIB	2	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL2035185	CT-1578	1	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL2035187	PACRITINIB	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL2105759	BARICITINIB	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL2107823	GANDOTINIB	2	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL3301607	FILGOTINIB	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL3545215	BMS-911543	2	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL3545241	AC-430	1	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL3545328	XL-019	1	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL4297216	FEDRATINIB HYDROCHLORIDE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL4298167	FILGOTINIB MALEATE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL4303389	NS-018	2	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL4594382	DEURUXOLITINIB PHOSPHATE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL5095023	LS-104	1	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL5095049	PACRITINIB CITRATE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL5315119	UPADACITINIB HEMIHYDRATE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+JAK2	Tyrosine-protein kinase JAK2	SINGLE PROTEIN	CHEMBL6068336	MOMELOTINIB DIHYDROCHLORIDE MONOHYDRATE	4	Small molecule	Tyrosine-protein kinase JAK2 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL522892	DOVITINIB	3	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL482968	ENMD-2076	2	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL1201733	PAZOPANIB HYDROCHLORIDE	4	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL1908391	MASITINIB	3	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL3686884	E-7090	2	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL3907479	FGFR INHIBITOR DEBIO 1347	2	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL4297522	PEMIGATINIB	4	Small molecule	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL4297848	VOFATAMAB	2	Antibody	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor 3	SINGLE PROTEIN	CHEMBL4650297	HMPL-453	2	Unknown	Fibroblast growth factor receptor 3 inhibitor	INHIBITOR
+NFE2L2	Nuclear factor erythroid 2-related factor 2	SINGLE PROTEIN	CHEMBL4303525	OMAVELOXOLONE	4	Small molecule	Nuclear factor erythroid 2-related factor 2 activator	ACTIVATOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL1201550	DENILEUKIN DIFTITOX	4	Protein	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL1743043	MOXETUMOMAB PASUDOTOX	4	Antibody drug conjugate	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL1743052	OPORTUZUMAB MONATOX	3	Antibody drug conjugate	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL2108583	CINTREDEKIN BESUDOTOX	3	Protein	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL2109306	LMB-1	2	Unknown	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL2109307	LMB-7	1	Unknown	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL2109367	LMB-2	2	Unknown	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL2109503	LMB-9	1	Unknown	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL4297555	RESIMMUNE	2	Unknown	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL4297573	TAGRAXOFUSP	4	Protein	Elongation factor 2 inhibitor	INHIBITOR
+EEF2	Elongation factor 2	SINGLE PROTEIN	CHEMBL4297777	LMB-100	2	Unknown	Elongation factor 2 disrupting agent	DISRUPTING AGENT
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL274654	ORANTINIB	3	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL52885	ENMD-981693	2	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL377300	BRIVANIB	3	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL270995	BRIVANIB ALANINATE	3	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL1834657	INFIGRATINIB PHOSPHATE	4	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL1852688	INFIGRATINIB	4	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3039504	NINTEDANIB ESYLATE	4	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3348846	FEXAGRATINIB	2	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3545300	CP-459632	1	Unknown	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3545376	ERDAFITINIB	4	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3701238	FUTIBATINIB	4	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3828009	LY-2874455	1	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL3963485	ROGARATINIB	2	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL4297187	DERAZANTINIB	2	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+FGFR3	Fibroblast growth factor receptor	PROTEIN FAMILY	CHEMBL5314391	XL-999	2	Small molecule	Fibroblast growth factor receptor inhibitor	INHIBITOR
+PRKAA1	AMP-activated protein kinase, AMPK	PROTEIN COMPLEX GROUP	CHEMBL1551724	ACADESINE	3	Small molecule	AMP-activated protein kinase, AMPK activator	ACTIVATOR
+CDK6	CDK6/cyclin D1	PROTEIN COMPLEX	CHEMBL189963	PALBOCICLIB	4	Small molecule	CDK6/cyclin D1 inhibitor	INHIBITOR
+JAK2	Janus Kinase (JAK)	PROTEIN FAMILY	CHEMBL2103743	TOFACITINIB CITRATE	4	Small molecule	Janus Kinase (JAK) inhibitor	INHIBITOR
+JAK2	Janus Kinase (JAK)	PROTEIN FAMILY	CHEMBL3137308	PEFICITINIB	4	Small molecule	Janus Kinase (JAK) inhibitor	INHIBITOR
+JAK2	Janus Kinase (JAK)	PROTEIN FAMILY	CHEMBL4297507	DELGOCITINIB	3	Small molecule	Janus Kinase (JAK) inhibitor	INHIBITOR
+JAK2	Janus Kinase (JAK)	PROTEIN FAMILY	CHEMBL4594275	GUSACITINIB	2	Small molecule	Janus Kinase (JAK) inhibitor	INHIBITOR
+JAK2	Janus Kinase (JAK)	PROTEIN FAMILY	CHEMBL4650343	IZENCITINIB	2	Small molecule	Janus Kinase (JAK) inhibitor	INHIBITOR
+JAK2	Janus Kinase (JAK)	PROTEIN FAMILY	CHEMBL4802163	NEZULCITINIB	2	Small molecule	Janus Kinase (JAK) inhibitor	INHIBITOR
+NFE2L2	Keap1/Nrf2	PROTEIN-PROTEIN INTERACTION	CHEMBL1762621	BARDOXOLONE METHYL	3	Small molecule	Keap1/Nrf2 inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase	PROTEIN FAMILY	CHEMBL488436	AZD-5438	1	Small molecule	Cyclin-dependent kinase inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase	PROTEIN FAMILY	CHEMBL445813	AT-7519	2	Small molecule	Cyclin-dependent kinase inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase	PROTEIN FAMILY	CHEMBL1230607	PHA-793887	1	Small molecule	Cyclin-dependent kinase inhibitor	INHIBITOR
+CDK6	Cyclin-dependent kinase	PROTEIN FAMILY	CHEMBL4442620	RONICICLIB	2	Small molecule	Cyclin-dependent kinase inhibitor	INHIBITOR

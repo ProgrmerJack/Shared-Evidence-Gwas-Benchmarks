@@ -1,0 +1,31 @@
+e2g_trait	ot_name	efo
+Height	body height	OBA_VT0001253
+HbA1c	HbA1c measurement	EFO_0004541
+Plt	platelet count	EFO_0004309
+GGT	gamma-glutamyl transferase measurement	EFO_0004532
+TP	total blood protein measurement	EFO_0004536
+ALP	alkaline phosphatase measurement	EFO_0004533
+Eosino	eosinophil count	EFO_0004842
+SHBG	sex hormone-binding globulin measurement	EFO_0004696
+MCH	mean corpuscular hemoglobin	EFO_0004527
+CRP	C-reactive protein measurement	EFO_0004458
+Neutro	neutrophil count	EFO_0004833
+Mono	monocyte count	EFO_0005091
+RBC	erythrocyte count	EFO_0004305
+MCV	mean corpuscular volume	OBA_0003460
+MCHC	mean corpuscular hemoglobin concentration	EFO_0004528
+Alb	serum albumin measurement	OBA_2050068
+Ca	calcium measurement	EFO_0004838
+IGF1	insulin-like growth factor 1 measurement	
+HDLC	high density lipoprotein cholesterol measurement	EFO_0004612
+AST	aspartate aminotransferase measurement	EFO_0004736
+UA	urate measurement	EFO_0004531
+Lym	lymphocyte count	EFO_0004587
+eBMD	heel bone mineral density	EFO_0009270
+TG	triglyceride measurement	EFO_0004530
+Hb	hemoglobin measurement	EFO_0004509
+ApoA	apolipoprotein A 1 measurement	EFO_0004614
+ApoB	apolipoprotein B measurement	EFO_0004615
+TC	total cholesterol measurement	EFO_0004574
+AG	albumin:globulin ratio measurement	EFO_0005128
+FEV1FVC	FEV/FVC ratio	EFO_0004713

@@ -1,0 +1,186 @@
+{
+ "26.12": {
+  "eqtl|A INTERVAL": {
+   "rows": 1443,
+   "positives": 657,
+   "positive_gene_clusters": 103,
+   "share_of_training_rows_pct": 0.9338415640390103,
+   "observed_pct": 41.10873615470923,
+   "predicted_pct": 32.222829599542486,
+   "excess_pp": {
+    "est": 8.885906555166741,
+    "ci95": [
+     -3.3911230156543586,
+     20.552350202572345
+    ]
+   }
+  },
+  "eqtl|B other new bulk": {
+   "rows": 3281,
+   "positives": 1069,
+   "positive_gene_clusters": 145,
+   "share_of_training_rows_pct": 2.1233085042356157,
+   "observed_pct": 29.35859778028979,
+   "predicted_pct": 28.457815391967767,
+   "excess_pp": {
+    "est": 0.9007823883220235,
+    "ci95": [
+     -3.8044680379244995,
+     5.5781143003713085
+    ]
+   }
+  },
+  "eqtl|GTEx v10": {
+   "rows": 8284,
+   "positives": 3267,
+   "positive_gene_clusters": 214,
+   "share_of_training_rows_pct": 5.361014217948138,
+   "observed_pct": 36.33905687165583,
+   "predicted_pct": 29.87535769024229,
+   "excess_pp": {
+    "est": 6.463699181413542,
+    "ci95": [
+     2.8248121664739774,
+     9.896530623316774
+    ]
+   }
+  },
+  "eqtl|other bulk cohorts already in 25.12": {
+   "rows": 6102,
+   "positives": 2591,
+   "positive_gene_clusters": 203,
+   "share_of_training_rows_pct": 3.9489266969965637,
+   "observed_pct": 36.98329356540641,
+   "predicted_pct": 31.99523417009955,
+   "excess_pp": {
+    "est": 4.9880593953068555,
+    "ci95": [
+     -0.15446081298946,
+     10.14704459583039
+    ]
+   }
+  },
+  "sqtl|A INTERVAL": {
+   "rows": 1588,
+   "positives": 602,
+   "positive_gene_clusters": 98,
+   "share_of_training_rows_pct": 1.0276787274386336,
+   "observed_pct": 32.112038523815905,
+   "predicted_pct": 34.662044161496006,
+   "excess_pp": {
+    "est": -2.550005637680103,
+    "ci95": [
+     -10.486003327657842,
+     5.50940991048944
+    ]
+   }
+  },
+  "sqtl|B other new bulk": {
+   "rows": 2107,
+   "positives": 921,
+   "positive_gene_clusters": 118,
+   "share_of_training_rows_pct": 1.363551057124182,
+   "observed_pct": 38.370572090854004,
+   "predicted_pct": 37.661212318104425,
+   "excess_pp": {
+    "est": 0.7093597727495833,
+    "ci95": [
+     -5.809574992727896,
+     7.319815040742895
+    ]
+   }
+  },
+  "sqtl|GTEx v10": {
+   "rows": 5182,
+   "positives": 2215,
+   "positive_gene_clusters": 164,
+   "share_of_training_rows_pct": 3.353546074047229,
+   "observed_pct": 37.855062355972564,
+   "predicted_pct": 31.668977528678383,
+   "excess_pp": {
+    "est": 6.186084827294177,
+    "ci95": [
+     -0.2266676966293659,
+     11.437345472558425
+    ]
+   }
+  },
+  "sqtl|other bulk cohorts already in 25.12": {
+   "rows": 3198,
+   "positives": 1604,
+   "positive_gene_clusters": 156,
+   "share_of_training_rows_pct": 2.069594817599969,
+   "observed_pct": 44.59321695414569,
+   "predicted_pct": 37.833810255200696,
+   "excess_pp": {
+    "est": 6.759406698944995,
+    "ci95": [
+     -1.1077272785186782,
+     14.940011186228553
+    ]
+   }
+  }
+ },
+ "25.12": {
+  "eqtl|A GTEx": {
+   "rows": 4790,
+   "positives": 2048,
+   "positive_gene_clusters": 191,
+   "share_of_training_rows_pct": 4.769823645977516,
+   "observed_pct": 42.75574112734864,
+   "predicted_pct": 35.624044220343485,
+   "excess_pp": {
+    "est": 7.131696907005157,
+    "ci95": [
+     2.4406885749584264,
+     12.665880010768637
+    ]
+   }
+  },
+  "eqtl|B other cohorts": {
+   "rows": 4375,
+   "positives": 1574,
+   "positive_gene_clusters": 185,
+   "share_of_training_rows_pct": 4.356571701701801,
+   "observed_pct": 35.97714285714286,
+   "predicted_pct": 32.657715886158734,
+   "excess_pp": {
+    "est": 3.319426970984121,
+    "ci95": [
+     -1.061180551992927,
+     7.614860758326921
+    ]
+   }
+  },
+  "sqtl|A GTEx": {
+   "rows": 1185,
+   "positives": 589,
+   "positive_gene_clusters": 94,
+   "share_of_training_rows_pct": 1.1800085637752307,
+   "observed_pct": 49.70464135021097,
+   "predicted_pct": 43.33498473228093,
+   "excess_pp": {
+    "est": 6.3696566179300405,
+    "ci95": [
+     -1.27949909924538,
+     12.657838872395624
+    ]
+   }
+  },
+  "sqtl|B other cohorts": {
+   "rows": 1147,
+   "positives": 711,
+   "positive_gene_clusters": 89,
+   "share_of_training_rows_pct": 1.1421686267090208,
+   "observed_pct": 61.987794245858765,
+   "predicted_pct": 47.09143161369933,
+   "excess_pp": {
+    "est": 14.896362632159436,
+    "ci95": [
+     4.083404247535732,
+     24.97250589071413
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "benchmark": "FLAMES all_FLAMES.csv (native pipeline + PoPS integration)",
+  "metric": "FLAMES causal-call precision (Flames_scoring; FLAMES_raw>0.134 & FLAMES_scaled>0.248)",
+  "fidelity_shipped_model_in_sample": {
+    "causal_call_precision": 0.4496,
+    "recall": 0.2608,
+    "n_confident_calls": 685,
+    "n_correct": 308,
+    "n_loci_total": 1181
+  },
+  "audit": {
+    "LOLO": {
+      "causal_call_precision": 0.3957,
+      "recall": 0.2362,
+      "n_confident_calls": 705,
+      "n_correct": 279,
+      "n_loci_total": 1181,
+      "top1_precision": 0.2837,
+      "top1_correct_total": [
+        335,
+        1181
+      ]
+    },
+    "LOCO": {
+      "causal_call_precision": 0.3734,
+      "recall": 0.2286,
+      "n_confident_calls": 723,
+      "n_correct": 270,
+      "n_loci_total": 1181,
+      "top1_precision": 0.2777,
+      "top1_correct_total": [
+        328,
+        1181
+      ]
+    },
+    "LOGO": {
+      "causal_call_precision": 0.3828,
+      "recall": 0.2337,
+      "n_confident_calls": 721,
+      "n_correct": 276,
+      "n_loci_total": 1181,
+      "top1_precision": 0.2879,
+      "top1_correct_total": [
+        340,
+        1181
+      ]
+    }
+  },
+  "deltas_causal_call_pp": {
+    "LOLO_minus_LOGO": 1.29,
+    "LOLO_minus_LOCO": 2.23,
+    "LOCO_minus_LOGO": -0.94
+  }
+}

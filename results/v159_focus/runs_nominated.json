@@ -1,0 +1,2195 @@
+{
+ "mode": "nominated",
+ "database": "blood",
+ "tissue": "blood",
+ "assays": 311,
+ "assays_with_output": 301,
+ "assays_with_a_gene_in_the_credible_set": 300,
+ "nonzero_exit": 0,
+ "seconds_per_assay_median": 2.36,
+ "seconds_total_of_runs": 768.6300000000001,
+ "wall_seconds_this_call": 1,
+ "runs_without_output_by_last_message": {
+  "No GWAS SNPs with p-value < 5e-08 found at region R at F. Skipping.": 7,
+  "No overlapping weights at region R at data_cache/v159_focus/db/blood.db. Skipping": 3
+ },
+ "per_assay": {
+  "Sun_2018|AGRP.2813.11.2..1": {
+   "exit": 0,
+   "seconds": 2.89,
+   "output_rows": 35,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|AKR1C1.12618.50.3..1": {
+   "exit": 0,
+   "seconds": 3.2,
+   "output_rows": 17,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ALOX15B.12422.143.3..1": {
+   "exit": 0,
+   "seconds": 2.43,
+   "output_rows": 40,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "Sun_2018|APOA5.11318.20.3..1": {
+   "exit": 0,
+   "seconds": 2.35,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|APOF.12370.30.3..1": {
+   "exit": 0,
+   "seconds": 2.36,
+   "output_rows": 37,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|ARFIP1.13488.3.3..1": {
+   "exit": 0,
+   "seconds": 2.81,
+   "output_rows": 9,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ATP1B2.7218.87.3..1": {
+   "exit": 0,
+   "seconds": 3.11,
+   "output_rows": 40,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|B3GAT3.6897.38.3..1": {
+   "exit": 0,
+   "seconds": 2.17,
+   "output_rows": 25,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|B3GNT8.9297.12.3..1": {
+   "exit": 0,
+   "seconds": 2.09,
+   "output_rows": 33,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|BCAM.2816.50.2..1": {
+   "exit": 0,
+   "seconds": 2.3,
+   "output_rows": 28,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|BCAN.3461.58.1..1": {
+   "exit": 0,
+   "seconds": 2.83,
+   "output_rows": 24,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|C11orf68.8307.47.3..1": {
+   "exit": 0,
+   "seconds": 3.78,
+   "output_rows": 48,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "Sun_2018|CARS.14098.28.3..1": {
+   "exit": 0,
+   "seconds": 2.88,
+   "output_rows": 23,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CCBL2.12682.5.3..1": {
+   "exit": 0,
+   "seconds": 3.36,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|CCNH.9848.22.3..1": {
+   "exit": 0,
+   "seconds": 2.29,
+   "output_rows": 2,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|CD209.3029.52.2..1": {
+   "exit": 0,
+   "seconds": 3.3,
+   "output_rows": 40,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "Sun_2018|CDNF.4962.52.1..1": {
+   "exit": 0,
+   "seconds": 2.41,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CFHR5.3666.17.4..1": {
+   "exit": 0,
+   "seconds": 2.0,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No overlapping weights at region 1:196176201-1:197311514 at data_cache/v159_focus/db/blood.db. Skipping"
+  },
+  "Sun_2018|CFHR5.7885.17.3..1": {
+   "exit": 0,
+   "seconds": 2.38,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No overlapping weights at region 1:196176201-1:197311514 at data_cache/v159_focus/db/blood.db. Skipping"
+  },
+  "Sun_2018|CGA.LHB.2953.31.2..2": {
+   "exit": 0,
+   "seconds": 2.54,
+   "output_rows": 46,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|CHI3L2.9383.24.3..1": {
+   "exit": 0,
+   "seconds": 2.95,
+   "output_rows": 17,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "Sun_2018|CLN5.8874.53.3..1": {
+   "exit": 0,
+   "seconds": 2.51,
+   "output_rows": 4,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|CNP.6609.22.3..1": {
+   "exit": 0,
+   "seconds": 2.51,
+   "output_rows": 30,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|COL18A1.2201.17.6..1": {
+   "exit": 0,
+   "seconds": 2.41,
+   "output_rows": 28,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "Sun_2018|COLGALT1.5638.23.3..1": {
+   "exit": 0,
+   "seconds": 3.14,
+   "output_rows": 47,
+   "credible_set_genes": 8,
+   "last_warning": ""
+  },
+  "Sun_2018|CPNE1.5346.24.3..1": {
+   "exit": 0,
+   "seconds": 2.15,
+   "output_rows": 25,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CPXM1.6255.74.3..1": {
+   "exit": 0,
+   "seconds": 2.56,
+   "output_rows": 21,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CREB3L4.11308.8.3..1": {
+   "exit": 0,
+   "seconds": 3.05,
+   "output_rows": 34,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|CST6.14711.27.3..1": {
+   "exit": 0,
+   "seconds": 2.59,
+   "output_rows": 47,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|CST6.3303.23.2..1": {
+   "exit": 0,
+   "seconds": 2.68,
+   "output_rows": 47,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|CTSF.9212.22.3..1": {
+   "exit": 0,
+   "seconds": 2.39,
+   "output_rows": 44,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|CTSS.3181.50.2..1": {
+   "exit": 0,
+   "seconds": 3.35,
+   "output_rows": 40,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CX3CL1.2827.23.2..1": {
+   "exit": 0,
+   "seconds": 2.65,
+   "output_rows": 25,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|CXCL1.2985.35.1..1": {
+   "exit": 0,
+   "seconds": 2.96,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|CXCL11.3038.9.2..1": {
+   "exit": 0,
+   "seconds": 3.08,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|CXCL16.2436.49.4..1": {
+   "exit": 0,
+   "seconds": 2.66,
+   "output_rows": 36,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|CXCL5.2979.8.2..1": {
+   "exit": 0,
+   "seconds": 2.71,
+   "output_rows": 9,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|CXCL8.3447.64.2..1": {
+   "exit": 0,
+   "seconds": 2.68,
+   "output_rows": 8,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|DLK2.9359.9.3..1": {
+   "exit": 0,
+   "seconds": 2.8,
+   "output_rows": 26,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "Sun_2018|DNAJC30.7866.11.3..1": {
+   "exit": 0,
+   "seconds": 2.43,
+   "output_rows": 17,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|DSG2.9484.75.3..1": {
+   "exit": 0,
+   "seconds": 2.81,
+   "output_rows": 5,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|DUSP13.6525.17.3..1": {
+   "exit": 0,
+   "seconds": 2.69,
+   "output_rows": 13,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|EIF1AD.13545.97.3..1": {
+   "exit": 0,
+   "seconds": 2.79,
+   "output_rows": 47,
+   "credible_set_genes": 15,
+   "last_warning": ""
+  },
+  "Sun_2018|ENO2.10339.48.3..1": {
+   "exit": 0,
+   "seconds": 1.67,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 12:6419753-12:6998269 at data_cache/v159_focus/gwas/Sun_2018/ENO2.10339.48.3..1.tsv.gz. Skipping."
+  },
+  "Sun_2018|ERLEC1.8957.72.3..1": {
+   "exit": 0,
+   "seconds": 3.36,
+   "output_rows": 10,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ERO1LB.7994.41.3..1": {
+   "exit": 0,
+   "seconds": 3.48,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ESAM.2981.9.3..1": {
+   "exit": 0,
+   "seconds": 2.44,
+   "output_rows": 10,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ESAM.7841.84.3..1": {
+   "exit": 0,
+   "seconds": 2.71,
+   "output_rows": 10,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|FAIM3.6574.11.3..1": {
+   "exit": 0,
+   "seconds": 3.41,
+   "output_rows": 14,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|FHIT.9826.135.3..1": {
+   "exit": 0,
+   "seconds": 3.55,
+   "output_rows": 3,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|FKBP7.9288.7.3..1": {
+   "exit": 0,
+   "seconds": 3.49,
+   "output_rows": 11,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|FSTL1.13112.179.3..1": {
+   "exit": 0,
+   "seconds": 3.46,
+   "output_rows": 13,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|FSTL1.9304.27.3..1": {
+   "exit": 0,
+   "seconds": 1.89,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 3:119169978-3:120523055 at data_cache/v159_focus/gwas/Sun_2018/FSTL1.9304.27.3..1.tsv.gz. Skipping."
+  },
+  "Sun_2018|GABARAPL2.12494.99.3..1": {
+   "exit": 0,
+   "seconds": 2.59,
+   "output_rows": 14,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|GNMT.14006.36.3..1": {
+   "exit": 0,
+   "seconds": 3.28,
+   "output_rows": 30,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|GNPTG.10666.7.3..1": {
+   "exit": 0,
+   "seconds": 3.16,
+   "output_rows": 46,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|GP1BA.4990.87.1..1": {
+   "exit": 0,
+   "seconds": 2.73,
+   "output_rows": 33,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|GSTM1.7239.9.3..1": {
+   "exit": 0,
+   "seconds": 3.36,
+   "output_rows": 27,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|GZMA.3440.7.2..1": {
+   "exit": 0,
+   "seconds": 1.63,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 5:53703044-5:55398248 at data_cache/v159_focus/gwas/Sun_2018/GZMA.3440.7.2..1.tsv.gz. Skipping."
+  },
+  "Sun_2018|GZMK.9545.156.3..1": {
+   "exit": 0,
+   "seconds": 3.42,
+   "output_rows": 6,
+   "credible_set_genes": 0,
+   "last_warning": ""
+  },
+  "Sun_2018|HGF.2681.23.2..1": {
+   "exit": 0,
+   "seconds": 2.71,
+   "output_rows": 3,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|HTATIP2.10630.5.3..1": {
+   "exit": 0,
+   "seconds": 3.19,
+   "output_rows": 3,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|ICAM5.5124.62.3..1": {
+   "exit": 0,
+   "seconds": 3.1,
+   "output_rows": 46,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|ICAM5.8245.27.3..1": {
+   "exit": 0,
+   "seconds": 3.79,
+   "output_rows": 46,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|IDO1.9759.13.3..1": {
+   "exit": 0,
+   "seconds": 3.2,
+   "output_rows": 6,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|IGSF8.6984.6.3..1": {
+   "exit": 0,
+   "seconds": 1.85,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 1:159913048-1:161068240 at data_cache/v159_focus/gwas/Sun_2018/IGSF8.6984.6.3..1.tsv.gz. Skipping."
+  },
+  "Sun_2018|IL1RL2.2994.71.2..1": {
+   "exit": 0,
+   "seconds": 3.51,
+   "output_rows": 10,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|IL7R.5089.11.3..1": {
+   "exit": 0,
+   "seconds": 2.96,
+   "output_rows": 5,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|ISG15.14151.4.3..1": {
+   "exit": 0,
+   "seconds": 3.38,
+   "output_rows": 38,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|KIR2DL4.9245.1.3..1": {
+   "exit": 0,
+   "seconds": 3.61,
+   "output_rows": 50,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "Sun_2018|LCT.9017.58.3..1": {
+   "exit": 0,
+   "seconds": 3.03,
+   "output_rows": 10,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|LGALS4.2982.82.2..1": {
+   "exit": 0,
+   "seconds": 2.86,
+   "output_rows": 37,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|LGALS9.9197.4.3..1": {
+   "exit": 0,
+   "seconds": 2.38,
+   "output_rows": 18,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|LHB.8376.25.4..1": {
+   "exit": 0,
+   "seconds": 2.93,
+   "output_rows": 46,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|LILRA6.7059.14.3..1": {
+   "exit": 0,
+   "seconds": 3.71,
+   "output_rows": 50,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|LMAN2.9468.8.3..1": {
+   "exit": 0,
+   "seconds": 3.04,
+   "output_rows": 29,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|LMAN2L.8013.9.3..1": {
+   "exit": 0,
+   "seconds": 3.03,
+   "output_rows": 17,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|LRRTM2.6904.14.3..1": {
+   "exit": 0,
+   "seconds": 1.81,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 5:137213036-5:139253738 at data_cache/v159_focus/gwas/Sun_2018/LRRTM2.6904.14.3..1.tsv.gz. Skipping."
+  },
+  "Sun_2018|MANSC1.9557.5.3..1": {
+   "exit": 0,
+   "seconds": 2.39,
+   "output_rows": 12,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|MAPK3.2855.49.2..1": {
+   "exit": 0,
+   "seconds": 3.46,
+   "output_rows": 65,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|MCL1.10358.33.3..1": {
+   "exit": 0,
+   "seconds": 3.48,
+   "output_rows": 40,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|MDH1.3853.56.1..1": {
+   "exit": 0,
+   "seconds": 3.52,
+   "output_rows": 15,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|MFAP2.9294.45.3..1": {
+   "exit": 0,
+   "seconds": 3.1,
+   "output_rows": 15,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|MGAT2.6909.40.3..1": {
+   "exit": 0,
+   "seconds": 3.07,
+   "output_rows": 9,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|MLN.5631.83.3..1": {
+   "exit": 0,
+   "seconds": 3.36,
+   "output_rows": 33,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "Sun_2018|MPO.2580.83.2..1": {
+   "exit": 0,
+   "seconds": 2.65,
+   "output_rows": 23,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|NEO1.8900.28.3..1": {
+   "exit": 0,
+   "seconds": 2.45,
+   "output_rows": 7,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|NID1.3213.65.2..1": {
+   "exit": 0,
+   "seconds": 3.33,
+   "output_rows": 12,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|NISCH.12738.43.3..1": {
+   "exit": 0,
+   "seconds": 3.6,
+   "output_rows": 28,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|NMB.9321.400.3..1": {
+   "exit": 0,
+   "seconds": 2.52,
+   "output_rows": 12,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|NME2.4249.64.2..1": {
+   "exit": 0,
+   "seconds": 2.5,
+   "output_rows": 18,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|NOV.2737.22.2..1": {
+   "exit": 0,
+   "seconds": 2.86,
+   "output_rows": 6,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|NTNG1.5637.81.3..1": {
+   "exit": 0,
+   "seconds": 3.26,
+   "output_rows": 5,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|NUDT12.13947.371.3..1": {
+   "exit": 0,
+   "seconds": 2.82,
+   "output_rows": 7,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|NUDT9.9482.110.3..1": {
+   "exit": 0,
+   "seconds": 3.3,
+   "output_rows": 15,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|OAF.6414.8.3..1": {
+   "exit": 0,
+   "seconds": 2.62,
+   "output_rows": 11,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|OAS1.10361.25.3..1": {
+   "exit": 0,
+   "seconds": 2.09,
+   "output_rows": 11,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|OLA1.12659.13.3..1": {
+   "exit": 0,
+   "seconds": 3.57,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|PCOLCE.11237.49.3..1": {
+   "exit": 0,
+   "seconds": 2.61,
+   "output_rows": 25,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|PDIA5.5593.11.3..1": {
+   "exit": 0,
+   "seconds": 3.02,
+   "output_rows": 20,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|PF4V1.5663.18.3..1": {
+   "exit": 0,
+   "seconds": 3.54,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|PGLYRP1.3329.14.2..1": {
+   "exit": 0,
+   "seconds": 2.42,
+   "output_rows": 28,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|PLAUR.2652.15.1..1": {
+   "exit": 0,
+   "seconds": 2.05,
+   "output_rows": 19,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|POGLUT1.6467.65.3..1": {
+   "exit": 0,
+   "seconds": 3.15,
+   "output_rows": 13,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|POMGNT2.6359.50.3..1": {
+   "exit": 0,
+   "seconds": 4.01,
+   "output_rows": 16,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|PRDX1.3855.56.1..1": {
+   "exit": 0,
+   "seconds": 3.09,
+   "output_rows": 28,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|PRKCB.5475.10.3..1": {
+   "exit": 0,
+   "seconds": 2.49,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|PRTN3.13720.95.3..1": {
+   "exit": 0,
+   "seconds": 2.57,
+   "output_rows": 39,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|PRTN3.3514.49.2..1": {
+   "exit": 0,
+   "seconds": 3.65,
+   "output_rows": 39,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|PTGDS.10514.5.3..1": {
+   "exit": 0,
+   "seconds": 2.7,
+   "output_rows": 47,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|QPCT.7849.3.3..1": {
+   "exit": 0,
+   "seconds": 3.45,
+   "output_rows": 23,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|QPCTL.8866.53.3..1": {
+   "exit": 0,
+   "seconds": 2.32,
+   "output_rows": 28,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|RBP7.14208.3.3..1": {
+   "exit": 0,
+   "seconds": 2.7,
+   "output_rows": 17,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|RELT.14112.40.3..1": {
+   "exit": 0,
+   "seconds": 3.23,
+   "output_rows": 24,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "Sun_2018|RNASE6.5646.20.3..1": {
+   "exit": 0,
+   "seconds": 2.67,
+   "output_rows": 21,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|RPIA.12333.87.3..1": {
+   "exit": 0,
+   "seconds": 2.61,
+   "output_rows": 12,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|SAA1.4336.2.1..1": {
+   "exit": 0,
+   "seconds": 2.96,
+   "output_rows": 12,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|SAT2.12524.18.3..1": {
+   "exit": 0,
+   "seconds": 2.61,
+   "output_rows": 40,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|SECTM1.13093.6.3..1": {
+   "exit": 0,
+   "seconds": 2.72,
+   "output_rows": 31,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|SIGLEC14.5125.6.3..1": {
+   "exit": 0,
+   "seconds": 3.1,
+   "output_rows": 38,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|SIGLEC7.2742.68.2..1": {
+   "exit": 0,
+   "seconds": 2.58,
+   "output_rows": 35,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|SPATA20.11117.2.3..1": {
+   "exit": 0,
+   "seconds": 3.21,
+   "output_rows": 23,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|SPINT3.7926.13.3..1": {
+   "exit": 0,
+   "seconds": 2.84,
+   "output_rows": 28,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|STX7.8274.64.3..1": {
+   "exit": 0,
+   "seconds": 2.89,
+   "output_rows": 11,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|STX8.10903.50.3..1": {
+   "exit": 0,
+   "seconds": 2.46,
+   "output_rows": 15,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|SYT11.7089.42.3..1": {
+   "exit": 0,
+   "seconds": 2.39,
+   "output_rows": 36,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "Sun_2018|TIE1.2844.53.2..1": {
+   "exit": 0,
+   "seconds": 2.24,
+   "output_rows": 13,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|TMEM190.10442.1.3..1": {
+   "exit": 0,
+   "seconds": 3.36,
+   "output_rows": 24,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|TNFRSF1B.8368.102.3..1": {
+   "exit": 0,
+   "seconds": 2.42,
+   "output_rows": 18,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "Sun_2018|TNFRSF6B.5070.76.3..1": {
+   "exit": 0,
+   "seconds": 1.85,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|TNFSF12.5939.42.3..1": {
+   "exit": 0,
+   "seconds": 2.55,
+   "output_rows": 40,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|TNFSF14.5355.69.3..1": {
+   "exit": 0,
+   "seconds": 1.95,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "Sun_2018|TPI1.4309.59.3..1": {
+   "exit": 0,
+   "seconds": 2.09,
+   "output_rows": 25,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|TPSB2.3403.1.2..1": {
+   "exit": 0,
+   "seconds": 2.69,
+   "output_rows": 44,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|TPST1.7928.183.3..1": {
+   "exit": 0,
+   "seconds": 2.36,
+   "output_rows": 25,
+   "credible_set_genes": 9,
+   "last_warning": ""
+  },
+  "Sun_2018|TXNRD1.13967.14.3..1": {
+   "exit": 0,
+   "seconds": 2.61,
+   "output_rows": 9,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|UXS1.8258.22.3..1": {
+   "exit": 0,
+   "seconds": 3.9,
+   "output_rows": 6,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "Sun_2018|VEGFA.14032.2.3..1": {
+   "exit": 0,
+   "seconds": 2.25,
+   "output_rows": 10,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "Sun_2018|VTN.13125.45.3..1": {
+   "exit": 0,
+   "seconds": 2.0,
+   "output_rows": 21,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|WFIKKN1.3191.50.2..1": {
+   "exit": 0,
+   "seconds": 2.98,
+   "output_rows": 53,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|WISP1.13692.154.3..1": {
+   "exit": 0,
+   "seconds": 2.43,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "Sun_2018|YWHAB.YWHAE.YWHAG.YWHAH.YWHAQ.YWHAZ.SFN.4707.50.2..7": {
+   "exit": 0,
+   "seconds": 2.01,
+   "output_rows": 15,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xache_30585": {
+   "exit": 0,
+   "seconds": 1.99,
+   "output_rows": 25,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xadam15_20109": {
+   "exit": 0,
+   "seconds": 2.1,
+   "output_rows": 22,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xadam22_21001": {
+   "exit": 0,
+   "seconds": 1.87,
+   "output_rows": 7,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xadamts13_20249": {
+   "exit": 0,
+   "seconds": 2.2,
+   "output_rows": 14,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xagrn_20786": {
+   "exit": 0,
+   "seconds": 2.65,
+   "output_rows": 33,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xangptl7_21412": {
+   "exit": 0,
+   "seconds": 2.31,
+   "output_rows": 20,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xapobr_30246": {
+   "exit": 0,
+   "seconds": 2.09,
+   "output_rows": 24,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xarfip1_31024": {
+   "exit": 0,
+   "seconds": 2.23,
+   "output_rows": 6,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xarhgef5_30871": {
+   "exit": 0,
+   "seconds": 2.04,
+   "output_rows": 13,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xaspn_30315": {
+   "exit": 0,
+   "seconds": 2.13,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xatraid_31451": {
+   "exit": 0,
+   "seconds": 2.23,
+   "output_rows": 22,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xb4galt1_20780": {
+   "exit": 0,
+   "seconds": 2.08,
+   "output_rows": 11,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xb4gat1_21127": {
+   "exit": 0,
+   "seconds": 2.11,
+   "output_rows": 32,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcapg_21431": {
+   "exit": 0,
+   "seconds": 3.33,
+   "output_rows": 27,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcasp7_31135": {
+   "exit": 0,
+   "seconds": 1.79,
+   "output_rows": 4,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd14_20378": {
+   "exit": 0,
+   "seconds": 2.01,
+   "output_rows": 22,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd160_20647": {
+   "exit": 0,
+   "seconds": 1.88,
+   "output_rows": 10,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd164_21080": {
+   "exit": 0,
+   "seconds": 2.21,
+   "output_rows": 14,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd164l2_30922": {
+   "exit": 0,
+   "seconds": 2.43,
+   "output_rows": 19,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd209_20262": {
+   "exit": 0,
+   "seconds": 2.16,
+   "output_rows": 32,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd226_30556": {
+   "exit": 0,
+   "seconds": 1.75,
+   "output_rows": 2,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd22_20637": {
+   "exit": 0,
+   "seconds": 2.26,
+   "output_rows": 39,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd244_20628": {
+   "exit": 0,
+   "seconds": 2.91,
+   "output_rows": 42,
+   "credible_set_genes": 13,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd300a_30576": {
+   "exit": 0,
+   "seconds": 1.83,
+   "output_rows": 22,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd300lf_21469": {
+   "exit": 0,
+   "seconds": 1.76,
+   "output_rows": 34,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd5l_30775": {
+   "exit": 0,
+   "seconds": 2.07,
+   "output_rows": 11,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcd7_30543": {
+   "exit": 0,
+   "seconds": 2.55,
+   "output_rows": 31,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcdcp1_20940": {
+   "exit": 0,
+   "seconds": 2.07,
+   "output_rows": 14,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcdh17_20134": {
+   "exit": 0,
+   "seconds": 2.1,
+   "output_rows": 7,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcdhr1_20808": {
+   "exit": 0,
+   "seconds": 2.06,
+   "output_rows": 4,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcdsn_20667": {
+   "exit": 0,
+   "seconds": 4.94,
+   "output_rows": 54,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcelsr2_30593": {
+   "exit": 0,
+   "seconds": 1.57,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 1:109292652-1:110303931 at data_cache/v159_focus/gwas/EPIC/invn_Xcelsr2_30593.tsv.gz. Skipping."
+  },
+  "EPIC|invn_Xcfb_30755": {
+   "exit": 0,
+   "seconds": 3.02,
+   "output_rows": 54,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcgref1_20152": {
+   "exit": 0,
+   "seconds": 2.07,
+   "output_rows": 21,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xchi3l1_20399": {
+   "exit": 0,
+   "seconds": 2.74,
+   "output_rows": 12,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xclec11a_21112": {
+   "exit": 0,
+   "seconds": 1.87,
+   "output_rows": 32,
+   "credible_set_genes": 8,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xclec12a_30552": {
+   "exit": 0,
+   "seconds": 1.85,
+   "output_rows": 23,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xclec4m_30405": {
+   "exit": 0,
+   "seconds": 2.81,
+   "output_rows": 32,
+   "credible_set_genes": 9,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xclec5a_20165": {
+   "exit": 0,
+   "seconds": 2.06,
+   "output_rows": 33,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xclec7a_20636": {
+   "exit": 0,
+   "seconds": 1.83,
+   "output_rows": 23,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcomt_20086": {
+   "exit": 0,
+   "seconds": 1.49,
+   "output_rows": 19,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcpped1_21053": {
+   "exit": 0,
+   "seconds": 1.8,
+   "output_rows": 2,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcpq_30406": {
+   "exit": 0,
+   "seconds": 2.41,
+   "output_rows": 6,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcpxm1_21479": {
+   "exit": 0,
+   "seconds": 2.37,
+   "output_rows": 17,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcreld1_30619": {
+   "exit": 0,
+   "seconds": 2.23,
+   "output_rows": 23,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcrisp3_30715": {
+   "exit": 0,
+   "seconds": 2.16,
+   "output_rows": 5,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcsf2rb_30553": {
+   "exit": 0,
+   "seconds": 1.73,
+   "output_rows": 24,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcst6_20293": {
+   "exit": 0,
+   "seconds": 2.11,
+   "output_rows": 41,
+   "credible_set_genes": 18,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcstb_20294": {
+   "exit": 0,
+   "seconds": 1.81,
+   "output_rows": 21,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xctsb_20276": {
+   "exit": 0,
+   "seconds": 2.81,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xctsc_20679": {
+   "exit": 0,
+   "seconds": 2.08,
+   "output_rows": 3,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xctsd_20358": {
+   "exit": 0,
+   "seconds": 2.2,
+   "output_rows": 22,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xctse_30628": {
+   "exit": 0,
+   "seconds": 2.77,
+   "output_rows": 11,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xctss_21056": {
+   "exit": 0,
+   "seconds": 2.27,
+   "output_rows": 35,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcxcl16_20282": {
+   "exit": 0,
+   "seconds": 1.78,
+   "output_rows": 30,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcxcl1_20762": {
+   "exit": 0,
+   "seconds": 2.06,
+   "output_rows": 8,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xcxcl5_20207": {
+   "exit": 0,
+   "seconds": 1.99,
+   "output_rows": 8,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xdbi_21143": {
+   "exit": 0,
+   "seconds": 2.33,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xdxo_31080": {
+   "exit": 0,
+   "seconds": 4.44,
+   "output_rows": 54,
+   "credible_set_genes": 9,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xefna1_21125": {
+   "exit": 0,
+   "seconds": 2.05,
+   "output_rows": 22,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xenpp2_20288": {
+   "exit": 0,
+   "seconds": 2.11,
+   "output_rows": 5,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xentr1_30231": {
+   "exit": 0,
+   "seconds": 1.87,
+   "output_rows": 30,
+   "credible_set_genes": 14,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xeps8l2_21397": {
+   "exit": 0,
+   "seconds": 2.79,
+   "output_rows": 52,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xevi5_30519": {
+   "exit": 0,
+   "seconds": 2.08,
+   "output_rows": 11,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xf3_21440": {
+   "exit": 0,
+   "seconds": 2.24,
+   "output_rows": 7,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xf7_20372": {
+   "exit": 0,
+   "seconds": 2.09,
+   "output_rows": 16,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfcer2_21133": {
+   "exit": 0,
+   "seconds": 2.12,
+   "output_rows": 32,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfcrl1_20172": {
+   "exit": 0,
+   "seconds": 2.21,
+   "output_rows": 11,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfcrl6_20529": {
+   "exit": 0,
+   "seconds": 2.1,
+   "output_rows": 19,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfgf2_20503": {
+   "exit": 0,
+   "seconds": 2.21,
+   "output_rows": 3,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfgfr4_30646": {
+   "exit": 0,
+   "seconds": 2.5,
+   "output_rows": 26,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfis1_20722": {
+   "exit": 0,
+   "seconds": 2.08,
+   "output_rows": 19,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xfurin_21514": {
+   "exit": 0,
+   "seconds": 2.26,
+   "output_rows": 21,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xggh_20416": {
+   "exit": 0,
+   "seconds": 1.89,
+   "output_rows": 3,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xggt1_21075": {
+   "exit": 0,
+   "seconds": 1.46,
+   "output_rows": 10,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xgipc3_31507": {
+   "exit": 0,
+   "seconds": 1.98,
+   "output_rows": 28,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xglipr1_31517": {
+   "exit": 0,
+   "seconds": 1.28,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No GWAS SNPs with p-value < 5e-08 found at region 12:75374790-12:76397547 at data_cache/v159_focus/gwas/EPIC/invn_Xglipr1_31517.tsv.gz. Skipping."
+  },
+  "EPIC|invn_Xgpha2_31437": {
+   "exit": 0,
+   "seconds": 2.47,
+   "output_rows": 48,
+   "credible_set_genes": 16,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xgstp1_20876": {
+   "exit": 0,
+   "seconds": 2.04,
+   "output_rows": 23,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xhbz_30307": {
+   "exit": 0,
+   "seconds": 1.87,
+   "output_rows": 35,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xhddc2_31447": {
+   "exit": 0,
+   "seconds": 1.9,
+   "output_rows": 4,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xhsd17b14_31098": {
+   "exit": 0,
+   "seconds": 2.24,
+   "output_rows": 27,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xicam1_20411": {
+   "exit": 0,
+   "seconds": 1.94,
+   "output_rows": 34,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xido1_31050": {
+   "exit": 0,
+   "seconds": 1.96,
+   "output_rows": 2,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xifi30_31505": {
+   "exit": 0,
+   "seconds": 1.96,
+   "output_rows": 27,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xil10rb_20696": {
+   "exit": 0,
+   "seconds": 1.48,
+   "output_rows": 13,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xil12rb1_20486": {
+   "exit": 0,
+   "seconds": 2.12,
+   "output_rows": 28,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xil4r_20576": {
+   "exit": 0,
+   "seconds": 2.34,
+   "output_rows": 5,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Ximpa1_20907": {
+   "exit": 0,
+   "seconds": 1.85,
+   "output_rows": 6,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xitih1_30722": {
+   "exit": 0,
+   "seconds": 2.1,
+   "output_rows": 23,
+   "credible_set_genes": 8,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xitih3_20352": {
+   "exit": 0,
+   "seconds": 2.83,
+   "output_rows": 23,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xitih4_30762": {
+   "exit": 0,
+   "seconds": 2.11,
+   "output_rows": 23,
+   "credible_set_genes": 9,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xkhk_30241": {
+   "exit": 0,
+   "seconds": 2.19,
+   "output_rows": 21,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xklb_20888": {
+   "exit": 0,
+   "seconds": 2.32,
+   "output_rows": 17,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xklrd1_20632": {
+   "exit": 0,
+   "seconds": 1.89,
+   "output_rows": 23,
+   "credible_set_genes": 9,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xlgals3_20284": {
+   "exit": 0,
+   "seconds": 1.81,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xlgals9_20781": {
+   "exit": 0,
+   "seconds": 1.77,
+   "output_rows": 13,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xlilrb4_20429": {
+   "exit": 0,
+   "seconds": 3.69,
+   "output_rows": 50,
+   "credible_set_genes": 8,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xlta_20586": {
+   "exit": 0,
+   "seconds": 3.88,
+   "output_rows": 54,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xltbp3_21191": {
+   "exit": 0,
+   "seconds": 2.3,
+   "output_rows": 46,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xly9_20670": {
+   "exit": 0,
+   "seconds": 2.84,
+   "output_rows": 42,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xmatn2_20767": {
+   "exit": 0,
+   "seconds": 2.7,
+   "output_rows": 6,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xmegf9_20285": {
+   "exit": 0,
+   "seconds": 1.76,
+   "output_rows": 13,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xmfge8_21134": {
+   "exit": 0,
+   "seconds": 2.39,
+   "output_rows": 12,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xmmp1_20672": {
+   "exit": 0,
+   "seconds": 1.92,
+   "output_rows": 5,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xnagk_30271": {
+   "exit": 0,
+   "seconds": 2.46,
+   "output_rows": 12,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xnaprt_31114": {
+   "exit": 0,
+   "seconds": 2.36,
+   "output_rows": 39,
+   "credible_set_genes": 8,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xnid1_20362": {
+   "exit": 0,
+   "seconds": 2.54,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xninj1_21167": {
+   "exit": 0,
+   "seconds": 1.92,
+   "output_rows": 18,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xnudt2_21308": {
+   "exit": 0,
+   "seconds": 1.72,
+   "output_rows": 13,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xobp2b_20980": {
+   "exit": 0,
+   "seconds": 2.17,
+   "output_rows": 15,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xolfm4_30665": {
+   "exit": 0,
+   "seconds": 1.76,
+   "output_rows": 7,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xoscar_20776": {
+   "exit": 0,
+   "seconds": 1.75,
+   "output_rows": 30,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpaxx_30591": {
+   "exit": 0,
+   "seconds": 2.29,
+   "output_rows": 43,
+   "credible_set_genes": 11,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpcdh12_31045": {
+   "exit": 0,
+   "seconds": 2.17,
+   "output_rows": 11,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpde5a_30584": {
+   "exit": 0,
+   "seconds": 2.56,
+   "output_rows": 8,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpdgfrb_20268": {
+   "exit": 0,
+   "seconds": 2.12,
+   "output_rows": 11,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpglyrp1_20338": {
+   "exit": 0,
+   "seconds": 1.82,
+   "output_rows": 25,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpilrb_20197": {
+   "exit": 0,
+   "seconds": 2.58,
+   "output_rows": 36,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpla2g15_21473": {
+   "exit": 0,
+   "seconds": 1.69,
+   "output_rows": 22,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xplxnb2_20317": {
+   "exit": 0,
+   "seconds": 2.27,
+   "output_rows": 36,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpodxl2_21487": {
+   "exit": 0,
+   "seconds": 2.15,
+   "output_rows": 10,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpon3_20777": {
+   "exit": 0,
+   "seconds": 2.03,
+   "output_rows": 6,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpvalb_21420": {
+   "exit": 0,
+   "seconds": 2.35,
+   "output_rows": 24,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xpydc1_30202": {
+   "exit": 0,
+   "seconds": 1.66,
+   "output_rows": 32,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xqdpr_20174": {
+   "exit": 0,
+   "seconds": 1.99,
+   "output_rows": 5,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xrelt_21142": {
+   "exit": 0,
+   "seconds": 1.86,
+   "output_rows": 16,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xrida_30635": {
+   "exit": 0,
+   "seconds": 2.72,
+   "output_rows": 6,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xrnase6_30689": {
+   "exit": 0,
+   "seconds": 1.95,
+   "output_rows": 21,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xrnf149_30235": {
+   "exit": 0,
+   "seconds": 2.05,
+   "output_rows": 6,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xscn4b_30277": {
+   "exit": 0,
+   "seconds": 1.9,
+   "output_rows": 20,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsdc4_20216": {
+   "exit": 0,
+   "seconds": 1.8,
+   "output_rows": 21,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsdk2_30662": {
+   "exit": 0,
+   "seconds": 2.22,
+   "output_rows": 18,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsell_30752": {
+   "exit": 0,
+   "seconds": 2.39,
+   "output_rows": 13,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xserpinb8_20630": {
+   "exit": 0,
+   "seconds": 1.79,
+   "output_rows": 4,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xserpine1_20342": {
+   "exit": 0,
+   "seconds": 2.29,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xserpinf1_30757": {
+   "exit": 0,
+   "seconds": 1.84,
+   "output_rows": 21,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsetmar_20948": {
+   "exit": 0,
+   "seconds": 2.28,
+   "output_rows": 4,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsh3glb2_31145": {
+   "exit": 0,
+   "seconds": 1.74,
+   "output_rows": 19,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsiglec5_21082": {
+   "exit": 0,
+   "seconds": 2.16,
+   "output_rows": 34,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsiglec7_20190": {
+   "exit": 0,
+   "seconds": 1.85,
+   "output_rows": 27,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsncg_20971": {
+   "exit": 0,
+   "seconds": 2.24,
+   "output_rows": 10,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsnx15_30644": {
+   "exit": 0,
+   "seconds": 2.65,
+   "output_rows": 48,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xspag1_30979": {
+   "exit": 0,
+   "seconds": 1.89,
+   "output_rows": 5,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xspink8_30153": {
+   "exit": 0,
+   "seconds": 2.11,
+   "output_rows": 27,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xspint2_20720": {
+   "exit": 0,
+   "seconds": 1.91,
+   "output_rows": 25,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xspon2_20221": {
+   "exit": 0,
+   "seconds": 2.33,
+   "output_rows": 25,
+   "credible_set_genes": 9,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsult1a1_21031": {
+   "exit": 0,
+   "seconds": 2.08,
+   "output_rows": 25,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xsusd2_21098": {
+   "exit": 0,
+   "seconds": 2.27,
+   "output_rows": 32,
+   "credible_set_genes": 10,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtcl1a_20987": {
+   "exit": 0,
+   "seconds": 1.9,
+   "output_rows": 8,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtcn1_30687": {
+   "exit": 0,
+   "seconds": 2.93,
+   "output_rows": 12,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtdrkh_20875": {
+   "exit": 0,
+   "seconds": 2.15,
+   "output_rows": 13,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtfpi_20388": {
+   "exit": 0,
+   "seconds": 2.41,
+   "output_rows": 5,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtgfb1_20621": {
+   "exit": 0,
+   "seconds": 2.03,
+   "output_rows": 32,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtgfb2_31417": {
+   "exit": 0,
+   "seconds": 2.47,
+   "output_rows": 0,
+   "credible_set_genes": 0,
+   "last_warning": "No overlapping weights at region 1:218019634-1:218705513 at data_cache/v159_focus/db/blood.db. Skipping"
+  },
+  "EPIC|invn_Xthop1_20194": {
+   "exit": 0,
+   "seconds": 1.82,
+   "output_rows": 26,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xthtpa_31375": {
+   "exit": 0,
+   "seconds": 2.12,
+   "output_rows": 33,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtie1_20303": {
+   "exit": 0,
+   "seconds": 1.98,
+   "output_rows": 10,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtimp3_20684": {
+   "exit": 0,
+   "seconds": 3.01,
+   "output_rows": 4,
+   "credible_set_genes": 1,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtnfrsf10c_20265": {
+   "exit": 0,
+   "seconds": 2.04,
+   "output_rows": 17,
+   "credible_set_genes": 7,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtnfrsf13c_20480": {
+   "exit": 0,
+   "seconds": 1.63,
+   "output_rows": 29,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtnfrsf6b_20964": {
+   "exit": 0,
+   "seconds": 2.54,
+   "output_rows": 19,
+   "credible_set_genes": 6,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtnfsf12_20624": {
+   "exit": 0,
+   "seconds": 1.91,
+   "output_rows": 37,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtnfsf13_20733": {
+   "exit": 0,
+   "seconds": 1.88,
+   "output_rows": 37,
+   "credible_set_genes": 8,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtp53i3_30632": {
+   "exit": 0,
+   "seconds": 2.4,
+   "output_rows": 14,
+   "credible_set_genes": 2,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xtxndc15_21495": {
+   "exit": 0,
+   "seconds": 2.39,
+   "output_rows": 9,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xvnn2_21310": {
+   "exit": 0,
+   "seconds": 2.19,
+   "output_rows": 10,
+   "credible_set_genes": 3,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xwars_21084": {
+   "exit": 0,
+   "seconds": 1.9,
+   "output_rows": 11,
+   "credible_set_genes": 4,
+   "last_warning": ""
+  },
+  "EPIC|invn_Xzfyve19_31452": {
+   "exit": 0,
+   "seconds": 2.03,
+   "output_rows": 16,
+   "credible_set_genes": 5,
+   "last_warning": ""
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "v112_loci": 155713,
+ "other_cohort_loci": 101290,
+ "near_same_trait": 28648,
+ "shares_variant": 51232,
+ "removed_either": 53568,
+ "disease_column": "ancestors",
+ "untouched": {
+  "loci": 47722,
+  "credible_sets": 46975,
+  "traits": 4139,
+  "studies": 6762,
+  "biobank": {
+   "none": 38433,
+   "known": 6244,
+   "possible": 3045
+  },
+  "protein_trait": 28627,
+  "metabolite_trait": 4200
+ },
+ "v125_sets": {
+  "protein": 569,
+  "metabolite_ext": 296,
+  "metabolite": 180
+ },
+ "protein_metabolite_kept_of": [
+  714,
+  749
+ ],
+ "labels": {
+  "strict_clean": {
+   "burden": {
+    "rows": 68,
+    "genes": 51,
+    "clusters": 50,
+    "eff": 39.2,
+    "not_candidate": 0
+   },
+   "coding_ind": {
+    "rows": 157,
+    "genes": 129,
+    "clusters": 120,
+    "eff": 83.0,
+    "not_candidate": 0
+   },
+   "crispri": {
+    "rows": 46,
+    "genes": 38,
+    "clusters": 37,
+    "eff": 32.1,
+    "not_candidate": 0
+   },
+   "eqtl_coloc": {
+    "rows": 1568,
+    "genes": 1135,
+    "clusters": 963,
+    "eff": 613.4,
+    "not_candidate": 0
+   },
+   "eqtl_gtex": {
+    "rows": 1197,
+    "genes": 836,
+    "clusters": 725,
+    "eff": 442.9,
+    "not_candidate": 0
+   },
+   "metabolite": {
+    "rows": 65,
+    "genes": 51,
+    "clusters": 51,
+    "eff": 39.5,
+    "not_candidate": 0
+   },
+   "pqtl_coloc": {
+    "rows": 215,
+    "genes": 141,
+    "clusters": 136,
+    "eff": 54.4,
+    "not_candidate": 0
+   },
+   "protein": {
+    "rows": 410,
+    "genes": 404,
+    "clusters": 371,
+    "eff": 336.2,
+    "not_candidate": 0
+   },
+   "sqtl_coloc": {
+    "rows": 1267,
+    "genes": 862,
+    "clusters": 742,
+    "eff": 447.0,
+    "not_candidate": 0
+   }
+  },
+  "strict": {
+   "burden": {
+    "rows": 108,
+    "genes": 78,
+    "clusters": 77,
+    "eff": 60.1,
+    "not_candidate": 0
+   },
+   "coding_ind": {
+    "rows": 177,
+    "genes": 144,
+    "clusters": 133,
+    "eff": 91.3,
+    "not_candidate": 0
+   },
+   "crispri": {
+    "rows": 63,
+    "genes": 49,
+    "clusters": 48,
+    "eff": 38.5,
+    "not_candidate": 0
+   },
+   "eqtl_coloc": {
+    "rows": 2255,
+    "genes": 1580,
+    "clusters": 1271,
+    "eff": 803.4,
+    "not_candidate": 0
+   },
+   "eqtl_gtex": {
+    "rows": 1697,
+    "genes": 1168,
+    "clusters": 969,
+    "eff": 595.6,
+    "not_candidate": 0
+   },
+   "metabolite": {
+    "rows": 68,
+    "genes": 53,
+    "clusters": 53,
+    "eff": 41.3,
+    "not_candidate": 0
+   },
+   "pqtl_coloc": {
+    "rows": 273,
+    "genes": 187,
+    "clusters": 178,
+    "eff": 78.2,
+    "not_candidate": 0
+   },
+   "protein": {
+    "rows": 410,
+    "genes": 404,
+    "clusters": 371,
+    "eff": 336.2,
+    "not_candidate": 0
+   },
+   "sqtl_coloc": {
+    "rows": 1758,
+    "genes": 1195,
+    "clusters": 986,
+    "eff": 601.3,
+    "not_candidate": 0
+   }
+  },
+  "wide_clean": {
+   "burden": {
+    "rows": 359,
+    "genes": 208,
+    "clusters": 182,
+    "eff": 113.2,
+    "not_candidate": 0
+   },
+   "coding_ind": {
+    "rows": 485,
+    "genes": 294,
+    "clusters": 256,
+    "eff": 105.6,
+    "not_candidate": 0
+   },
+   "crispri": {
+    "rows": 224,
+    "genes": 109,
+    "clusters": 103,
+    "eff": 61.3,
+    "not_candidate": 0
+   },
+   "eqtl_coloc": {
+    "rows": 5976,
+    "genes": 2577,
+    "clusters": 1800,
+    "eff": 647.0,
+    "not_candidate": 0
+   },
+   "eqtl_gtex": {
+    "rows": 4993,
+    "genes": 2173,
+    "clusters": 1558,
+    "eff": 579.8,
+    "not_candidate": 0
+   },
+   "metabolite": {
+    "rows": 128,
+    "genes": 91,
+    "clusters": 89,
+    "eff": 69.4,
+    "not_candidate": 0
+   },
+   "pqtl_coloc": {
+    "rows": 1105,
+    "genes": 400,
+    "clusters": 341,
+    "eff": 104.1,
+    "not_candidate": 0
+   },
+   "protein": {
+    "rows": 569,
+    "genes": 560,
+    "clusters": 493,
+    "eff": 419.9,
+    "not_candidate": 0
+   },
+   "sqtl_coloc": {
+    "rows": 4794,
+    "genes": 2134,
+    "clusters": 1494,
+    "eff": 574.3,
+    "not_candidate": 0
+   }
+  },
+  "wide": {
+   "burden": {
+    "rows": 1766,
+    "genes": 542,
+    "clusters": 434,
+    "eff": 70.6,
+    "not_candidate": 0
+   },
+   "coding_ind": {
+    "rows": 1148,
+    "genes": 594,
+    "clusters": 453,
+    "eff": 153.6,
+    "not_candidate": 0
+   },
+   "crispri": {
+    "rows": 474,
+    "genes": 157,
+    "clusters": 146,
+    "eff": 73.6,
+    "not_candidate": 0
+   },
+   "eqtl_coloc": {
+    "rows": 13269,
+    "genes": 4073,
+    "clusters": 2511,
+    "eff": 907.8,
+    "not_candidate": 0
+   },
+   "eqtl_gtex": {
+    "rows": 11012,
+    "genes": 3552,
+    "clusters": 2251,
+    "eff": 809.2,
+    "not_candidate": 0
+   },
+   "metabolite": {
+    "rows": 145,
+    "genes": 101,
+    "clusters": 98,
+    "eff": 76.5,
+    "not_candidate": 0
+   },
+   "pqtl_coloc": {
+    "rows": 2222,
+    "genes": 636,
+    "clusters": 534,
+    "eff": 174.7,
+    "not_candidate": 0
+   },
+   "protein": {
+    "rows": 569,
+    "genes": 560,
+    "clusters": 493,
+    "eff": 419.9,
+    "not_candidate": 0
+   },
+   "sqtl_coloc": {
+    "rows": 10468,
+    "genes": 3444,
+    "clusters": 2124,
+    "eff": 806.4,
+    "not_candidate": 0
+   }
+  }
+ },
+ "rows_dropped_two_crispri_screens_disagree": 0,
+ "both_label_types_strict_clean": 51,
+ "both_label_types_strict": 62,
+ "both_label_types_wide_clean": 248,
+ "both_label_types_wide": 581
+}

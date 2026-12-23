@@ -1,0 +1,151 @@
+{
+ "pairs": 151,
+ "pairs whose authors' positive is the nearest gene": 80,
+ "chromosome of S1 locus equals the authors' locus": 1.0,
+ "same all": {
+  "loci": 151,
+  "rows": 1595,
+  "candidates per locus mean": 10.562913907284768,
+  "median": 7.0,
+  "positive is the nearest gene": 0.5298013245033113,
+  "positive at distance 0 (within 1 bp)": 0.3708609271523179,
+  "negative at distance 0": 0.03393351800554017,
+  "negative log10(distance+1e3) mean": 4.996949532230632,
+  "positive coding > 0": 0.10596026490066225,
+  "negative coding > 0": 0.009695290858725761,
+  "positive PoPS mean": 0.8430454022879853,
+  "negative PoPS mean": 0.12067784799464726,
+  "prior feature mean": -1.118963131054734
+ },
+ "same near": {
+  "loci": 80,
+  "rows": 700,
+  "candidates per locus mean": 8.75,
+  "median": 6.0,
+  "positive is the nearest gene": 1.0,
+  "positive at distance 0 (within 1 bp)": 0.7,
+  "negative at distance 0": 0.0016129032258064516,
+  "negative log10(distance+1e3) mean": 5.04846662157854,
+  "positive coding > 0": 0.125,
+  "negative coding > 0": 0.004838709677419355,
+  "positive PoPS mean": 0.9438568797245989,
+  "negative PoPS mean": 0.0832636529902579,
+  "prior feature mean": -1.04537522711882
+ },
+ "naive all": {
+  "loci": 151,
+  "rows": 1746,
+  "candidates per locus mean": 11.562913907284768,
+  "median": 7.0,
+  "positive is the nearest gene": 1.0,
+  "positive at distance 0 (within 1 bp)": 1.0,
+  "negative at distance 0": 0.005642633228840125,
+  "negative log10(distance+1e3) mean": 5.012536464872878,
+  "positive coding > 0": 1.0,
+  "negative coding > 0": 0.0,
+  "positive PoPS mean": 0.8430454022879853,
+  "negative PoPS mean": 0.11020546065944517,
+  "prior feature mean": -1.1695795064496801
+ },
+ "naive near": {
+  "loci": 80,
+  "rows": 751,
+  "candidates per locus mean": 9.3875,
+  "median": 6.0,
+  "positive is the nearest gene": 1.0,
+  "positive at distance 0 (within 1 bp)": 1.0,
+  "negative at distance 0": 0.005961251862891207,
+  "negative log10(distance+1e3) mean": 5.019518462304897,
+  "positive coding > 0": 1.0,
+  "negative coding > 0": 0.0,
+  "positive PoPS mean": 0.9438568797245989,
+  "negative PoPS mean": 0.0712514505173589,
+  "prior feature mean": -1.0652869714547473
+ },
+ "samem all": {
+  "loci": 151,
+  "rows": 1524,
+  "candidates per locus mean": 10.092715231788079,
+  "median": 6.0,
+  "positive is the nearest gene": 0.5629139072847682,
+  "positive at distance 0 (within 1 bp)": 0.3708609271523179,
+  "negative at distance 0": 0.029133284777858703,
+  "negative log10(distance+1e3) mean": 5.0040710551930445,
+  "positive coding > 0": 0.10596026490066225,
+  "negative coding > 0": 0.009468317552804079,
+  "positive PoPS mean": 0.8430454022879853,
+  "negative PoPS mean": 0.12372718921010473,
+  "prior feature mean": -1.1244417314552917
+ },
+ "samem near": {
+  "loci": 80,
+  "rows": 672,
+  "candidates per locus mean": 8.4,
+  "median": 5.0,
+  "positive is the nearest gene": 1.0,
+  "positive at distance 0 (within 1 bp)": 0.7,
+  "negative at distance 0": 0.0016891891891891893,
+  "negative log10(distance+1e3) mean": 5.040934517303427,
+  "positive coding > 0": 0.125,
+  "negative coding > 0": 0.005067567567567568,
+  "positive PoPS mean": 0.9438568797245989,
+  "negative PoPS mean": 0.08796068280118939,
+  "prior feature mean": -1.0469454052340847
+ },
+ "naivem all": {
+  "loci": 151,
+  "rows": 1524,
+  "candidates per locus mean": 10.092715231788079,
+  "median": 6.0,
+  "positive is the nearest gene": 1.0,
+  "positive at distance 0 (within 1 bp)": 1.0,
+  "negative at distance 0": 0.004369992716678805,
+  "negative log10(distance+1e3) mean": 5.019748423620158,
+  "positive coding > 0": 1.0,
+  "negative coding > 0": 0.0,
+  "positive PoPS mean": 0.8430454022879853,
+  "negative PoPS mean": 0.1178972876274803,
+  "prior feature mean": -1.1556772321390512
+ },
+ "naivem near": {
+  "loci": 80,
+  "rows": 672,
+  "candidates per locus mean": 8.4,
+  "median": 5.0,
+  "positive is the nearest gene": 1.0,
+  "positive at distance 0 (within 1 bp)": 1.0,
+  "negative at distance 0": 0.0016891891891891893,
+  "negative log10(distance+1e3) mean": 5.024077773456556,
+  "positive coding > 0": 1.0,
+  "negative coding > 0": 0.0,
+  "positive PoPS mean": 0.9438568797245989,
+  "negative PoPS mean": 0.0800195272597524,
+  "prior feature mean": -1.0702888492456308
+ },
+ "slopes on all 151 pairs, ridge 1 (PoPS, distance feature, coding, number of genes)": {
+  "same": [
+   1.7194,
+   1.136,
+   6.6046,
+   2.2424
+  ],
+  "naive": [
+   0.5236,
+   2.3129,
+   10.3184,
+   1.1659
+  ],
+  "samem": [
+   1.6795,
+   1.2012,
+   5.9809,
+   2.2601
+  ],
+  "naivem": [
+   0.4863,
+   2.4047,
+   9.6781,
+   1.1282
+  ]
+ }
+}

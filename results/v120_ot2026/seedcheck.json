@@ -1,0 +1,83 @@
+{
+ "heldout|pairs": {
+  "TSS": {
+   "words": {
+    "published claim holds": 10
+   },
+   "N_lower_bound_range": [
+    0.72,
+    0.83
+   ]
+  },
+  "body": {
+   "words": {
+    "holds as published, better naming not shown": 10
+   },
+   "N_lower_bound_range": [
+    -0.15,
+    -0.11
+   ]
+  }
+ },
+ "heldout|gene_once": {
+  "TSS": {
+   "words": {
+    "published claim holds": 10
+   },
+   "N_lower_bound_range": [
+    2.48,
+    2.65
+   ]
+  },
+  "body": {
+   "words": {
+    "published claim holds": 10
+   },
+   "N_lower_bound_range": [
+    0.26,
+    0.29
+   ]
+  }
+ },
+ "indep:paper|pairs": {
+  "TSS": {
+   "words": {
+    "published claim holds": 10
+   },
+   "N_lower_bound_range": [
+    1.71,
+    1.92
+   ]
+  },
+  "body": {
+   "words": {
+    "holds as published, better naming not shown": 10
+   },
+   "N_lower_bound_range": [
+    -2.09,
+    -1.93
+   ]
+  }
+ },
+ "indep:paper|gene_once": {
+  "TSS": {
+   "words": {
+    "published claim holds": 10
+   },
+   "N_lower_bound_range": [
+    3.48,
+    3.74
+   ]
+  },
+  "body": {
+   "words": {
+    "holds as published, better naming not shown": 9,
+    "published claim holds": 1
+   },
+   "N_lower_bound_range": [
+    -0.09,
+    0.02
+   ]
+  }
+ }
+}

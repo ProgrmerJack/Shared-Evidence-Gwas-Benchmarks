@@ -1,0 +1,164 @@
+{
+ "result": "VERIFIED",
+ "differences": [],
+ "values": {
+  "top-1 accuracy | earlier loci | L2G 25.12 | O": [
+   3.98,
+   1.31,
+   6.98
+  ],
+  "top-1 accuracy | earlier loci | L2G 26.12 | O": [
+   2.53,
+   -0.28,
+   5.67
+  ],
+  "top-1 accuracy | earlier loci | L2G 25.12 minus 26.12, O": [
+   1.45,
+   -1.95,
+   4.73
+  ],
+  "top-1 accuracy | earlier loci | L2G 25.12 minus 26.12, gain on the call-built label": [
+   1.79,
+   -0.9,
+   4.56
+  ],
+  "top-1 accuracy | earlier loci | L2G 25.12 minus 26.12, gain by the little-shared label": [
+   0.33,
+   -2.32,
+   3.0
+  ],
+  "reciprocal rank x 100 | earlier loci | L2G 25.12 | O": [
+   3.38,
+   1.54,
+   5.53
+  ],
+  "reciprocal rank x 100 | earlier loci | L2G 26.12 | O": [
+   1.79,
+   0.13,
+   3.66
+  ],
+  "reciprocal rank x 100 | earlier loci | L2G 25.12 minus 26.12, O": [
+   1.59,
+   -0.31,
+   3.43
+  ],
+  "reciprocal rank x 100 | earlier loci | L2G 25.12 minus 26.12, gain on the call-built label": [
+   1.92,
+   0.43,
+   3.39
+  ],
+  "reciprocal rank x 100 | earlier loci | L2G 25.12 minus 26.12, gain by the little-shared label": [
+   0.33,
+   -1.04,
+   1.68
+  ],
+  "earlier loci | L2G 25.12 | pick changes when QTL features are added, % of loci": 10.1,
+  "earlier loci | L2G 25.12 | changes to / away from the called gene, % of loci": [
+   9.0,
+   0.3
+  ],
+  "earlier loci | L2G 26.12 | pick changes when QTL features are added, % of loci": 12.9,
+  "earlier loci | L2G 26.12 | changes to / away from the called gene, % of loci": [
+   7.2,
+   1.2
+  ],
+  "top-1 accuracy | new loci | L2G 25.12 | O": [
+   3.34,
+   0.52,
+   7.15
+  ],
+  "top-1 accuracy | new loci | L2G 26.12 | O": [
+   -1.75,
+   -7.9,
+   2.61
+  ],
+  "top-1 accuracy | new loci | L2G 25.12 minus 26.12, O": [
+   5.09,
+   -0.4,
+   11.7
+  ],
+  "top-1 accuracy | new loci | L2G 25.12 minus 26.12, gain on the call-built label": [
+   5.07,
+   -0.93,
+   11.3
+  ],
+  "top-1 accuracy | new loci | L2G 25.12 minus 26.12, gain by the little-shared label": [
+   -0.02,
+   -4.62,
+   5.06
+  ],
+  "reciprocal rank x 100 | new loci | L2G 25.12 | O": [
+   3.2,
+   1.33,
+   5.5
+  ],
+  "reciprocal rank x 100 | new loci | L2G 26.12 | O": [
+   -0.4,
+   -3.97,
+   2.18
+  ],
+  "reciprocal rank x 100 | new loci | L2G 25.12 minus 26.12, O": [
+   3.6,
+   0.64,
+   6.99
+  ],
+  "reciprocal rank x 100 | new loci | L2G 25.12 minus 26.12, gain on the call-built label": [
+   3.44,
+   0.43,
+   6.41
+  ],
+  "reciprocal rank x 100 | new loci | L2G 25.12 minus 26.12, gain by the little-shared label": [
+   -0.16,
+   -2.56,
+   2.46
+  ],
+  "new loci | L2G 25.12 | pick changes when QTL features are added, % of loci": 5.6,
+  "new loci | L2G 25.12 | changes to / away from the called gene, % of loci": [
+   5.3,
+   0.2
+  ],
+  "new loci | L2G 26.12 | pick changes when QTL features are added, % of loci": 10.8,
+  "new loci | L2G 26.12 | changes to / away from the called gene, % of loci": [
+   4.0,
+   6.3
+  ],
+  "top-1 accuracy | new loci whose gene did not carry F63 | L2G 25.12 | O": [
+   3.23,
+   0.0,
+   7.95
+  ],
+  "top-1 accuracy | new loci of studies without UK Biobank | L2G 25.12 | O": [
+   2.04,
+   0.08,
+   5.25
+  ],
+  "top-1 accuracy | new loci | L2G 25.12 | genes that raise / lower O": [
+   6,
+   0
+  ],
+  "top-1 accuracy | new loci | L2G 25.12 | O without the 5 most favourable genes": [
+   0.09,
+   0.0,
+   0.34
+  ],
+  "reciprocal rank x 100 | new loci whose gene did not carry F63 | L2G 25.12 | O": [
+   3.26,
+   0.76,
+   6.29
+  ],
+  "reciprocal rank x 100 | new loci of studies without UK Biobank | L2G 25.12 | O": [
+   2.59,
+   0.8,
+   4.89
+  ],
+  "reciprocal rank x 100 | new loci | L2G 25.12 | genes that raise / lower O": [
+   24,
+   5
+  ],
+  "reciprocal rank x 100 | new loci | L2G 25.12 | O without the 5 most favourable genes": [
+   1.24,
+   0.27,
+   2.4
+  ]
+ }
+}

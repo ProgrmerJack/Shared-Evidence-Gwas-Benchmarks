@@ -1,0 +1,36 @@
+{
+ "E1_validation": [
+  127,
+  484,
+  1392,
+  12538
+ ],
+ "E1_r1_gene_agreement": 1.0,
+ "E1_r1_counts_indep": [
+  80,
+  314,
+  1439,
+  12708
+ ],
+ "E1_r1_counts_pipeline": [
+  80.0,
+  314.0,
+  1439.0,
+  12708.0
+ ],
+ "E1_a_r1_indep": 0.5833,
+ "E1_a_r1_pipeline": 0.5834,
+ "E1_a_r1_per_source_indep": {
+  "pqtl_coloc": 0.5542,
+  "coding_ind": 0.5127,
+  "coding_own": 0.697,
+  "burden": 0.4736,
+  "crispri": 0.6862
+ },
+ "E1_rs_true_r1_indep": 3.1429,
+ "E1_rs_true_r1_pipeline": 3.1426,
+ "E2_dist_le5kb_indep": 0.7013,
+ "E2_dist_le5kb_pipeline": 0.7011,
+ "failures": [],
+ "all_pass": true
+}

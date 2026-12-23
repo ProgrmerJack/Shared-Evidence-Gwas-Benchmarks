@@ -1,0 +1,18 @@
+{
+ "rules": "v158 shared definitions: a resource table of every wrong single GTEx call at the known-truth protein signals, and its overlap with GWAS credible sets of Open Targets 25.12.\nRows: the wrong single GTEx calls of the first set (v136 new genes, all signals; 578) and of the replication set (v138 corrected primary; 626), with the error class of v155 (results/v155_error_classes/classes.parquet).\nLead variant: v136 loci.variantId; v138 loci.lead, else the highest-PIP variant of the set with an Open Targets id. pQTL credible-set variants: v136 var.parquet; v138 var.parquet (Open Targets ids only).\nOther cohorts naming a gene: coloc.parquet rows of kind eqtl or sceqtl, project other than GTEx, cis, h4 >= 0.8, gene among the signal's candidates.\nGWAS overlap (v158_02): Open Targets 25.12 credible sets of studyType gwas (credible-set table under the external root) whose 'locus' contains an error-map lead variant (primary) or any variant of its pQTL credible set (secondary);\nL2G top gene of a GWAS credible set = highest L2G 25.12 score (ties to the gene id string).\nNAMED EXAMPLES (rules fixed in v158_01 before any GWAS set was read): a GWAS credible set containing the lead variant of a wrong call, whose GWAS study maps to a disease that shares a therapeutic area with a disease for which the\nENCODING gene has non-QTL genetic evidence in Open Targets 26.12 (Data/ot_26_12_evidence: gene_burden, clingen, gene2phenotype, orphanet, genomics_england, uniprot_variants); generic areas do not count (measurement, phenotype,\nbiological process, 'genetic, familial or congenital disease', medical procedure, non-human animal disease). Evidence with score below 0.5, or ClinGen classifications 'Refuted', 'Disputed', 'No Known Disease Relationship' or\n'Limited', does not count. Go/no-go: at least 3 distinct GWAS loci (distinct error-map signal and trait) -> named examples with their evidence rows; fewer -> table only.\n",
+ "rows (wrong single GTEx calls)": {
+  "first protein set (UKB-PPP, Sun 2018)": 578,
+  "replication (ARIC, MESA, EPIC)": 626
+ },
+ "signals": 1204,
+ "encoding genes": 678,
+ "called genes": 772,
+ "distinct (encoding, called) pairs": 851,
+ "lead variants (distinct)": 1090,
+ "lead variant missing": 0,
+ "pQTL credible-set variants (distinct)": 12246,
+ "rows where another cohort names the called gene": 555,
+ "rows where the other bulk cohorts name the same wrong gene alone": 305,
+ "decidability": "not a test: a resource table and counts; no interval is estimated. The named-example go/no-go (at least 3 distinct GWAS loci meeting the rules in 'rules') is the only gate.",
+ "go/no-go for named examples": "at least 3 distinct (error-map signal, GWAS trait) loci meeting the rules"
+}

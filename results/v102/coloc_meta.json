@@ -1,0 +1,20 @@
+{
+ "ukbppp_cis_credible_sets": 12408,
+ "h4_threshold": 0.8,
+ "UKB": {
+  "gwas_ukbppp_coloc_pairs_h4_ge_0.8": 6018,
+  "credible_sets_with_call": 5199,
+  "credible_sets_single_call": 4842,
+  "loci_with_call": 5286,
+  "loci_single_call": 4926,
+  "note": "a credible set can be the lead of several loci (one per EFO trait); Amendment 7 D5"
+ },
+ "FinnGen": {
+  "gwas_ukbppp_coloc_pairs_h4_ge_0.8": 839,
+  "credible_sets_with_call": 698,
+  "credible_sets_single_call": 638,
+  "loci_with_call": 760,
+  "loci_single_call": 696,
+  "note": "a credible set can be the lead of several loci (one per EFO trait); Amendment 7 D5"
+ }
+}

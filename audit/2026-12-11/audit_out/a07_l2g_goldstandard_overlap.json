@@ -1,0 +1,51 @@
+{
+ "gs_191108_genes": 526,
+ "gs_191108_blood_lipid_trait_genes": 50,
+ "gs_230511_genes": 617,
+ "n_positive_genes": 170,
+ "n_negative_genes": 515,
+ "gs191108_any_trait": {
+  "pos_in_GS": 9,
+  "pos_frac": 0.053,
+  "neg_in_GS": 7,
+  "neg_frac": 0.014,
+  "fisher_OR": 4.06,
+  "fisher_p": 0.006477342804173858,
+  "loci_with_a_GS_positive": 33,
+  "n_loci": 381
+ },
+ "gs191108_blood_lipid": {
+  "pos_in_GS": 2,
+  "pos_frac": 0.012,
+  "neg_in_GS": 1,
+  "neg_frac": 0.002,
+  "fisher_OR": 6.12,
+  "fisher_p": 0.15378912007337706,
+  "loci_with_a_GS_positive": 12,
+  "n_loci": 381
+ },
+ "gs230511_any": {
+  "pos_in_GS": 3,
+  "pos_frac": 0.018,
+  "neg_in_GS": 11,
+  "neg_frac": 0.021,
+  "fisher_OR": 0.82,
+  "fisher_p": 1.0,
+  "loci_with_a_GS_positive": 16,
+  "n_loci": 381
+ },
+ "union": {
+  "pos_in_GS": 9,
+  "pos_frac": 0.053,
+  "neg_in_GS": 14,
+  "neg_frac": 0.027,
+  "fisher_OR": 2.0,
+  "fisher_p": 0.1374563074562662,
+  "loci_with_a_GS_positive": 33,
+  "n_loci": 381
+ },
+ "median_l2gmax_pos_in_GS_vs_not": [
+  0.9218443036079408,
+  0.8426522016525269
+ ]
+}

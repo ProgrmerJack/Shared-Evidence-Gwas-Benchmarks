@@ -1,0 +1,336 @@
+{
+ "metabolite_labels_v121": {
+  "main": 180,
+  "own": 184,
+  "same": 180,
+  "only_in_own": [
+   "Urine argininate* levels in chronic kidney disease",
+   "Cerebrospinal fluid gulonate* levels",
+   "Plasma alpha-ketoglutaramate* levels in chronic kidney disease",
+   "Cerebrospinal fluid alpha-ketoglutaramate* levels"
+  ]
+ },
+ "metabolite_ext_labels_wrong": 0,
+ "pooled": {
+  "ALL": {
+   "est": 2.59,
+   "ci95": [
+    1.23,
+    4.07
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.02,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "EQTL": {
+   "est": 0.8,
+   "ci95": [
+    -0.09,
+    1.72
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.04,
+   "word": "no material gain",
+   "same_word": true
+  },
+  "SQTL": {
+   "est": 0.82,
+   "ci95": [
+    -0.13,
+    1.84
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.02,
+   "word": "no material gain",
+   "same_word": true
+  },
+  "PQTL": {
+   "est": 3.25,
+   "ci95": [
+    1.77,
+    4.73
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.01,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "ALL_with_pQTL": {
+   "est": 5.35,
+   "ci95": [
+    3.58,
+    7.21
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.04,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "L2G - body": {
+   "est": 5.35,
+   "ci95": [
+    3.39,
+    7.48
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.09
+  },
+  "no QTL - body": {
+   "est": 2.76,
+   "ci95": [
+    0.88,
+    4.6
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.01
+  },
+  "GEOMVEP - body": {
+   "est": 2.69,
+   "ci95": [
+    0.79,
+    4.51
+   ],
+   "diff_est": 0.06,
+   "diff_ci": 0.1
+  },
+  "L2G - GEOMVEP": {
+   "est": 2.66,
+   "ci95": [
+    1.31,
+    4.14
+   ],
+   "diff_est": 0.06,
+   "diff_ci": 0.1
+  },
+  "loci_clusters": [
+   749,
+   648
+  ],
+  "same_size": false
+ },
+ "metabolite": {
+  "ALL": {
+   "est": 2.56,
+   "ci95": [
+    -0.23,
+    5.85
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.06,
+   "word": "undecided",
+   "same_word": true
+  },
+  "EQTL": {
+   "est": 0.56,
+   "ci95": [
+    -0.55,
+    1.73
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.02,
+   "word": "no material gain",
+   "same_word": true
+  },
+  "SQTL": {
+   "est": 1.78,
+   "ci95": [
+    -0.57,
+    4.68
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.04,
+   "word": "undecided",
+   "same_word": true
+  },
+  "PQTL": {
+   "est": 2.03,
+   "ci95": [
+    0.05,
+    4.48
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.04,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "ALL_with_pQTL": {
+   "est": 2.56,
+   "ci95": [
+    -0.23,
+    5.85
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.06,
+   "word": "undecided",
+   "same_word": true
+  },
+  "L2G - body": {
+   "est": 6.33,
+   "ci95": [
+    1.82,
+    11.01
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.12
+  },
+  "no QTL - body": {
+   "est": 3.78,
+   "ci95": [
+    0.09,
+    7.68
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.14
+  },
+  "GEOMVEP - body": {
+   "est": 3.78,
+   "ci95": [
+    0.11,
+    7.7
+   ],
+   "diff_est": 0.16,
+   "diff_ci": 0.16
+  },
+  "L2G - GEOMVEP": {
+   "est": 2.56,
+   "ci95": [
+    -0.16,
+    5.76
+   ],
+   "diff_est": 0.17,
+   "diff_ci": 0.27
+  },
+  "loci_clusters": [
+   180,
+   118
+  ],
+  "same_size": true
+ },
+ "protein": {
+  "ALL": {
+   "est": 2.6,
+   "ci95": [
+    0.99,
+    4.25
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.07,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "EQTL": {
+   "est": 0.87,
+   "ci95": [
+    -0.24,
+    2.01
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.03,
+   "word": "undecided",
+   "same_word": true
+  },
+  "SQTL": {
+   "est": 0.52,
+   "ci95": [
+    -0.42,
+    1.5
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.03,
+   "word": "no material gain",
+   "same_word": true
+  },
+  "PQTL": {
+   "est": 3.64,
+   "ci95": [
+    1.82,
+    5.57
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.07,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "ALL_with_pQTL": {
+   "est": 6.24,
+   "ci95": [
+    4.18,
+    8.41
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.02,
+   "word": "QTL features add",
+   "same_word": true
+  },
+  "L2G - body": {
+   "est": 5.04,
+   "ci95": [
+    2.83,
+    7.29
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.04
+  },
+  "no QTL - body": {
+   "est": 2.44,
+   "ci95": [
+    0.36,
+    4.59
+   ],
+   "diff_est": 0.0,
+   "diff_ci": 0.11
+  },
+  "GEOMVEP - body": {
+   "est": 2.35,
+   "ci95": [
+    0.24,
+    4.46
+   ],
+   "diff_est": 0.02,
+   "diff_ci": 0.03
+  },
+  "L2G - GEOMVEP": {
+   "est": 2.7,
+   "ci95": [
+    1.05,
+    4.36
+   ],
+   "diff_est": 0.03,
+   "diff_ci": 0.09
+  },
+  "loci_clusters": [
+   569,
+   542
+  ],
+  "same_size": false
+ },
+ "v121_primary": {
+  "which_everywhere_L2G": {
+   "own": 5.35,
+   "v121": 5.35,
+   "diff": 0.002
+  },
+  "which_everywhere_GEOMVEP": {
+   "own": 2.61,
+   "v121": 3.01,
+   "diff": 0.399
+  },
+  "which_L2G": {
+   "own": 3.43,
+   "v121": 3.43,
+   "diff": 0.002
+  },
+  "which_GEOMVEP": {
+   "own": 2.43,
+   "v121": 2.54,
+   "diff": 0.111
+  },
+  "where_L2G_minus_GEOMVEP": {
+   "own": -0.24,
+   "v121": -0.12,
+   "diff": 0.12
+  }
+ },
+ "all_match": false
+}

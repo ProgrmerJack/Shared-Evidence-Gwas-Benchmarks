@@ -1,0 +1,27 @@
+{
+  "benchmark": "ENCODE-rE2G UKBB (published community benchmark)",
+  "metric": "top-1 precision per credible set",
+  "results": {
+    "LOLO": {
+      "top1": 0.6679,
+      "n": 554
+    },
+    "LOGO": {
+      "top1": 0.5884,
+      "n": 554
+    },
+    "LOCO": {
+      "top1": 0.5903,
+      "n": 554
+    },
+    "distance_baseline": {
+      "top1": 0.5379,
+      "col": "GeneBodyDistanceToBestSNP"
+    }
+  },
+  "deltas_pp": {
+    "LOLO_minus_LOGO": 7.95,
+    "LOLO_minus_LOCO": 7.76,
+    "LOCO_minus_LOGO": 0.19
+  }
+}

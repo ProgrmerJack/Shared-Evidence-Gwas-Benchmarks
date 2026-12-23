@@ -1,0 +1,45 @@
+{
+ "dist_bin": {
+  "25-100kb": 23235,
+  "5-25kb": 20886,
+  "100-250kb": 11125,
+  "<=5kb": 10823,
+  ">250kb": 4600
+ },
+ "ncand_bin": {
+  "T1_few": 24203,
+  "T2": 23733,
+  "T3_many": 22733
+ },
+ "loeuf_bin": {
+  ">=0.35": 51284,
+  "<0.35": 16686,
+  "missing": 2699
+ },
+ "tau_bin": {
+  "T1_broad": 22733,
+  "T3_specific": 22731,
+  "T2": 22729,
+  "low": 1330,
+  "missing": 1146
+ },
+ "coding_in_cs": {
+  "0": 59272,
+  "1": 11397
+ },
+ "trait_class": {
+  "measurement": 63760,
+  "other": 3414,
+  "phenotype": 2440,
+  "cardiovascular disease": 1055
+ },
+ "ncand_tertile_edges": [
+  5.0,
+  12.0
+ ],
+ "tau_tertile_edges": [
+  0.35551425760763816,
+  0.6182603990228343
+ ],
+ "n_cs_variants": 591404
+}

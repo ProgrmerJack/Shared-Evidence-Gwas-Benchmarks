@@ -1,0 +1,74 @@
+{
+ "model": "finngen__L2G_int",
+ "locus_reuse_definition": "max over positive genes of #positive-bearing loci",
+ "bins": {
+  "1": {
+   "n_loci": 39,
+   "n_components": 39,
+   "LOLO": 0.5149,
+   "LOGO": 0.53,
+   "inflation": {
+    "est_pp": -1.51,
+    "ci95_pp": [
+     -4.15,
+     1.11
+    ]
+   }
+  },
+  "2": {
+   "n_loci": 28,
+   "n_components": 14,
+   "LOLO": 0.5364,
+   "LOGO": 0.3805,
+   "inflation": {
+    "est_pp": 15.6,
+    "ci95_pp": [
+     7.67,
+     25.04
+    ]
+   }
+  },
+  "3-4": {
+   "n_loci": 97,
+   "n_components": 30,
+   "LOLO": 0.5873,
+   "LOGO": 0.387,
+   "inflation": {
+    "est_pp": 20.03,
+    "ci95_pp": [
+     12.61,
+     27.47
+    ]
+   }
+  },
+  ">=5": {
+   "n_loci": 177,
+   "n_components": 25,
+   "LOLO": 0.7107,
+   "LOGO": 0.3834,
+   "inflation": {
+    "est_pp": 32.73,
+    "ci95_pp": [
+     22.64,
+     43.4
+    ]
+   }
+  }
+ },
+ "spearman_rho": {
+  "est": 0.433,
+  "ci95_cluster_bootstrap": [
+   0.2579,
+   0.5794
+  ]
+ },
+ "ols_slope_per_log2_reuse_pp": {
+  "est_pp": 11.03,
+  "ci95_pp_cluster_robust": [
+   6.24,
+   15.83
+  ],
+  "p_cluster_robust": 6.5559246688700505e-06,
+  "n_clusters": 105
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "rescued_genes": [
+    "CDK6",
+    "LARP1",
+    "MEIS1",
+    "ALDH2",
+    "FLI1",
+    "NFE2",
+    "NFE2L2",
+    "SH2B3",
+    "KLF1",
+    "GATA2",
+    "HMBS",
+    "ZFP36L2",
+    "ATP2B4",
+    "FGFR3",
+    "EEF2",
+    "EED",
+    "JAK2",
+    "PRKAA1",
+    "RUNX1",
+    "CTR9",
+    "IKZF1",
+    "NCOR1",
+    "CBFB",
+    "SMAD5",
+    "ARNT"
+  ],
+  "n_rescued_with_loeuf": 25,
+  "matched_control_n": 25000,
+  "enrichment": {
+    "rescued_drug_targets": 13,
+    "rescued_total": 25,
+    "rescued_rate": 0.52,
+    "control_drug_targets": 4242,
+    "control_total": 25000,
+    "control_rate": 0.16968,
+    "odds_ratio": 5.301233694798051,
+    "ci_low": 2.41721703317678,
+    "ci_high": 11.626212417479238,
+    "p_value": 6.584223763843207e-05
+  },
+  "previous_claim": {
+    "or": 49.4,
+    "p_value": 0.00014,
+    "comparison": "distance_matched"
+  },
+  "interpretation": "moderately_weaker"
+}

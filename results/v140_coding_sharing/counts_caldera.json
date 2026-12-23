@@ -1,0 +1,338 @@
+{
+ "NONCODING": {
+  "genes": 191,
+  "effective": 140.9,
+  "published against the same without the coding feature": {
+   "differ_pct": 2.7,
+   "half_width_worst": 2.7
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 17.2,
+   "half_width_worst": 6.8
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.6,
+   "half_width_worst": 2.1
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 17.3,
+   "half_width_worst": 6.9
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  }
+ },
+ "NONCODING with burden": {
+  "genes": 438,
+  "effective": 249.1,
+  "published against the same without the coding feature": {
+   "differ_pct": 2.9,
+   "half_width_worst": 2.1
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 17.8,
+   "half_width_worst": 5.2
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.3,
+   "half_width_worst": 1.4
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 17.4,
+   "half_width_worst": 5.2
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.5,
+   "half_width_worst": 0.8
+  }
+ },
+ "NONCODING, authors' definition (PIP up to 0.5)": {
+  "genes": 242,
+  "effective": 133.1,
+  "published against the same without the coding feature": {
+   "differ_pct": 5.1,
+   "half_width_worst": 3.8
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 19.6,
+   "half_width_worst": 7.5
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.5,
+   "half_width_worst": 2.1
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 18.9,
+   "half_width_worst": 7.4
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.8,
+   "half_width_worst": 1.5
+  }
+ },
+ "SUBTHRESHOLD": {
+  "genes": 51,
+  "effective": 44.1,
+  "published against the same without the coding feature": {
+   "differ_pct": 14.3,
+   "half_width_worst": 11.2
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 28.4,
+   "half_width_worst": 15.7
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.1,
+   "half_width_worst": 3.2
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 25.1,
+   "half_width_worst": 14.8
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 3.8,
+   "half_width_worst": 5.7
+  }
+ },
+ "CODING": {
+  "genes": 24,
+  "effective": 20.6,
+  "published against the same without the coding feature": {
+   "differ_pct": 14.4,
+   "half_width_worst": 16.4
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 8.3,
+   "half_width_worst": 12.5
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.8,
+   "half_width_worst": 3.9
+  }
+ },
+ "burden, noncoding": {
+  "genes": 247,
+  "effective": 188.9,
+  "published against the same without the coding feature": {
+   "differ_pct": 3.0,
+   "half_width_worst": 2.5
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 18.3,
+   "half_width_worst": 6.1
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.0,
+   "half_width_worst": 1.4
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 17.5,
+   "half_width_worst": 6.0
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.8,
+   "half_width_worst": 1.3
+  }
+ },
+ "burden, subthreshold": {
+  "genes": 84,
+  "effective": 78.4,
+  "published against the same without the coding feature": {
+   "differ_pct": 5.1,
+   "half_width_worst": 5.0
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 19.6,
+   "half_width_worst": 9.8
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 2.4,
+   "half_width_worst": 3.4
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 14.7,
+   "half_width_worst": 8.5
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 7.1,
+   "half_width_worst": 5.9
+  }
+ },
+ "burden, coding": {
+  "genes": 99,
+  "effective": 88.3,
+  "published against the same without the coding feature": {
+   "differ_pct": 4.0,
+   "half_width_worst": 4.2
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 6.1,
+   "half_width_worst": 5.1
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  }
+ },
+ "CRISPRI, noncoding": {
+  "genes": 165,
+  "effective": 129.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 2.5,
+   "half_width_worst": 2.7
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 15.9,
+   "half_width_worst": 6.9
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.9,
+   "half_width_worst": 2.4
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 15.8,
+   "half_width_worst": 6.8
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  }
+ },
+ "MENDEL, noncoding": {
+  "genes": 24,
+  "effective": 24.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 4.2,
+   "half_width_worst": 8.2
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 27.4,
+   "half_width_worst": 21.0
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 29.2,
+   "half_width_worst": 21.6
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.0,
+   "half_width_worst": 0.0
+  }
+ },
+ "ALL LOCI": {
+  "genes": 266,
+  "effective": 122.0,
+  "published against the same without the coding feature": {
+   "differ_pct": 6.0,
+   "half_width_worst": 4.3
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "differ_pct": 18.5,
+   "half_width_worst": 7.6
+  },
+  "published against the version with gene covariates": {
+   "differ_pct": 1.4,
+   "half_width_worst": 2.1
+  },
+  "REMEDY: naive training (coding signal itself) against the authors' design": {
+   "differ_pct": 17.2,
+   "half_width_worst": 7.4
+  },
+  "naive: part due to the coding feature": {
+   "differ_pct": 0.8,
+   "half_width_worst": 1.6
+  }
+ },
+ "tied_pct": {
+  "PUB": 0.1,
+  "PUB_noC": 0.1,
+  "COV": 0.05,
+  "SAME": 0.1,
+  "SAME_noC": 0.1,
+  "NAIVE": 0.1,
+  "NAIVE_noC": 0.1,
+  "QTLs": 0.1,
+  "QTLs_noC": 0.1
+ },
+ "coefficients": {
+  "PUB": [
+   3.962335743420878,
+   1.6751520005927345,
+   0.9858034462650646,
+   8.033700855828354,
+   2.417564147975277
+  ],
+  "PUB_noC": [
+   4.427942149290048,
+   1.6587603799107165,
+   1.09077481796973,
+   2.3322748300487466
+  ],
+  "COV": [
+   -1.801479654435221,
+   1.7235443383964966,
+   0.9190396309982238,
+   8.670506784845392,
+   2.3684393532865347
+  ],
+  "SAME": [
+   4.509956427091847,
+   1.7195324045443372,
+   1.1347556464676964,
+   6.779650605158108,
+   2.2415636903555125
+  ],
+  "SAME_noC": [
+   4.876140721598074,
+   1.703247341277632,
+   1.2144081869050227,
+   2.187211510490501
+  ],
+  "NAIVE": [
+   4.577184360301967,
+   0.5256598089191448,
+   2.2747213290381936,
+   10.04475214710625,
+   1.1513315437275722
+  ],
+  "NAIVE_noC": [
+   21.939108192617088,
+   1.3619070508182467,
+   6.207111074897344,
+   1.749241230214466
+  ],
+  "QTLs": [
+   7.389317086073118,
+   0.6962316238140753,
+   1.6881429287192002,
+   0.7890491352052231,
+   2.176217612721888
+  ],
+  "QTLs_noC": [
+   7.290978819263097,
+   0.5952962197211726,
+   1.6832012440866304,
+   2.0452544477144623
+  ]
+ }
+}

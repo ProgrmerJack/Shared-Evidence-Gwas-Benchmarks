@@ -1,0 +1,198 @@
+{
+ "released_tops_equal_published": 1.0,
+ "loci_without_feature_rows": 283,
+ "all_loci": {
+  "loci": 155430,
+  "changed": 10306,
+  "changed_pct": 6.630637586051599,
+  "changed_in_every_refit": 6598,
+  "changed_in_every_refit_pct": 4.2449977481824615,
+  "seed_noise_pct_full_model": 2.218233288296983,
+  "seed_noise_pct_without_QTL": 2.554976516759956
+ },
+ "score_at_least_0.5": {
+  "loci": 112681,
+  "changed": 2366,
+  "changed_pct": 2.0997328742201433,
+  "changed_in_every_refit": 1703,
+  "changed_in_every_refit_pct": 1.5113461896859275,
+  "seed_noise_pct_full_model": 0.45171768088675107,
+  "seed_noise_pct_without_QTL": 0.6624009371588823
+ },
+ "a_candidate_has_a_QTL_colocalisation": {
+  "loci": 68223,
+  "changed": 7326,
+  "changed_pct": 10.73831405830878,
+  "changed_in_every_refit": 5335,
+  "changed_in_every_refit_pct": 7.819943420840479,
+  "seed_noise_pct_full_model": 3.2335136244375065,
+  "seed_noise_pct_without_QTL": 3.331720973865119
+ },
+ "by_lead_study_cohort": {
+  "UKB": {
+   "loci": 42906,
+   "changed": 3439,
+   "changed_pct": 8.015196009882068,
+   "changed_in_every_refit": 2276,
+   "changed_in_every_refit_pct": 5.30461940055004,
+   "seed_noise_pct_full_model": 2.650445159185195,
+   "seed_noise_pct_without_QTL": 2.866265790332355
+  },
+  "FinnGen": {
+   "loci": 11444,
+   "changed": 1025,
+   "changed_pct": 8.956658511010136,
+   "changed_in_every_refit": 622,
+   "changed_in_every_refit_pct": 5.435162530583712,
+   "seed_noise_pct_full_model": 3.025166025865082,
+   "seed_noise_pct_without_QTL": 3.6368402656413847
+  },
+  "other": {
+   "loci": 101080,
+   "changed": 5842,
+   "changed_pct": 5.779580530273051,
+   "changed_in_every_refit": 3700,
+   "changed_in_every_refit_pct": 3.6604669568658488,
+   "seed_noise_pct_full_model": 1.9434111594776415,
+   "seed_noise_pct_without_QTL": 2.300356153541749
+  }
+ },
+ "by_therapeutic_area": {
+  "measurement": {
+   "loci": 123575,
+   "changed": 7922,
+   "changed_pct": 6.410681772203115,
+   "changed_in_every_refit": 5110,
+   "changed_in_every_refit_pct": 4.135140602872749,
+   "seed_noise_pct_full_model": 2.1496257333603075,
+   "seed_noise_pct_without_QTL": 2.465870928585879
+  },
+  "phenotype": {
+   "loci": 5185,
+   "changed": 412,
+   "changed_pct": 7.945998071359692,
+   "changed_in_every_refit": 262,
+   "changed_in_every_refit_pct": 5.053037608486018,
+   "seed_noise_pct_full_model": 2.8543876567020248,
+   "seed_noise_pct_without_QTL": 3.085824493731919
+  },
+  "cardiovascular disease": {
+   "loci": 4260,
+   "changed": 331,
+   "changed_pct": 7.769953051643193,
+   "changed_in_every_refit": 222,
+   "changed_in_every_refit_pct": 5.211267605633803,
+   "seed_noise_pct_full_model": 2.5492957746478875,
+   "seed_noise_pct_without_QTL": 2.596244131455399
+  },
+  "musculoskeletal or connective tissue disease": {
+   "loci": 2227,
+   "changed": 186,
+   "changed_pct": 8.352043107319265,
+   "changed_in_every_refit": 116,
+   "changed_in_every_refit_pct": 5.208801077682981,
+   "seed_noise_pct_full_model": 2.8378985181859004,
+   "seed_noise_pct_without_QTL": 3.4306241580601706
+  },
+  "integumentary system disease": {
+   "loci": 1934,
+   "changed": 170,
+   "changed_pct": 8.790072388831438,
+   "changed_in_every_refit": 109,
+   "changed_in_every_refit_pct": 5.635987590486039,
+   "seed_noise_pct_full_model": 2.637021716649431,
+   "seed_noise_pct_without_QTL": 3.0403309203722855
+  },
+  "endocrine system disease": {
+   "loci": 1922,
+   "changed": 112,
+   "changed_pct": 5.82726326742976,
+   "changed_in_every_refit": 57,
+   "changed_in_every_refit_pct": 2.9656607700312176,
+   "seed_noise_pct_full_model": 1.9771071800208115,
+   "seed_noise_pct_without_QTL": 2.924037460978148
+  },
+  "nutritional or metabolic disease": {
+   "loci": 1912,
+   "changed": 132,
+   "changed_pct": 6.903765690376569,
+   "changed_in_every_refit": 84,
+   "changed_in_every_refit_pct": 4.393305439330543,
+   "seed_noise_pct_full_model": 2.269874476987448,
+   "seed_noise_pct_without_QTL": 3.096234309623431
+  },
+  "reproductive system or breast disease": {
+   "loci": 1715,
+   "changed": 78,
+   "changed_pct": 4.548104956268221,
+   "changed_in_every_refit": 44,
+   "changed_in_every_refit_pct": 2.565597667638484,
+   "seed_noise_pct_full_model": 1.772594752186589,
+   "seed_noise_pct_without_QTL": 1.959183673469388
+  },
+  "biological_process": {
+   "loci": 1671,
+   "changed": 123,
+   "changed_pct": 7.360861759425494,
+   "changed_in_every_refit": 78,
+   "changed_in_every_refit_pct": 4.66786355475763,
+   "seed_noise_pct_full_model": 2.39377618192699,
+   "seed_noise_pct_without_QTL": 2.7049670855774988
+  },
+  "cancer or benign tumor": {
+   "loci": 1462,
+   "changed": 86,
+   "changed_pct": 5.88235294117647,
+   "changed_in_every_refit": 58,
+   "changed_in_every_refit_pct": 3.9671682626538987,
+   "seed_noise_pct_full_model": 1.9425444596443229,
+   "seed_noise_pct_without_QTL": 2.188782489740082
+  },
+  "nervous system disease": {
+   "loci": 1359,
+   "changed": 119,
+   "changed_pct": 8.75643855776306,
+   "changed_in_every_refit": 71,
+   "changed_in_every_refit_pct": 5.224429727740986,
+   "seed_noise_pct_full_model": 3.340691685062546,
+   "seed_noise_pct_without_QTL": 3.502575423105224
+  },
+  "respiratory or thoracic disease": {
+   "loci": 1279,
+   "changed": 115,
+   "changed_pct": 8.991399530883502,
+   "changed_in_every_refit": 61,
+   "changed_in_every_refit_pct": 4.769351055512119,
+   "seed_noise_pct_full_model": 2.5645035183737295,
+   "seed_noise_pct_without_QTL": 3.8467552775605944
+  },
+  "immune system disease": {
+   "loci": 1270,
+   "changed": 101,
+   "changed_pct": 7.952755905511812,
+   "changed_in_every_refit": 61,
+   "changed_in_every_refit_pct": 4.803149606299213,
+   "seed_noise_pct_full_model": 2.5511811023622046,
+   "seed_noise_pct_without_QTL": 2.9921259842519685
+  },
+  "disorder of visual system": {
+   "loci": 1005,
+   "changed": 66,
+   "changed_pct": 6.567164179104477,
+   "changed_in_every_refit": 45,
+   "changed_in_every_refit_pct": 4.477611940298507,
+   "seed_noise_pct_full_model": 2.3681592039800994,
+   "seed_noise_pct_without_QTL": 2.427860696517413
+  },
+  "gastrointestinal disease": {
+   "loci": 922,
+   "changed": 66,
+   "changed_pct": 7.158351409978309,
+   "changed_in_every_refit": 40,
+   "changed_in_every_refit_pct": 4.3383947939262475,
+   "seed_noise_pct_full_model": 2.4295010845986984,
+   "seed_noise_pct_without_QTL": 2.3644251626898045
+  }
+ },
+ "share_with_QTL": 43.893070835745995
+}

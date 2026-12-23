@@ -1,0 +1,147 @@
+{
+  "source_tsv": "C:\\Users\\Jack0\\Flames-Analysis\\results\\revision_v3\\ot_gold_standard_benchmark.tsv",
+  "per_locus": {
+    "n": 145,
+    "ensemble_correct": 28,
+    "distance_correct": 43,
+    "ensemble_prec": 0.19310344827586207,
+    "distance_prec": 0.296551724137931,
+    "ensemble_ci95": [
+      0.13711669408250832,
+      0.26493162830583744
+    ],
+    "distance_ci95": [
+      0.22823916681493728,
+      0.3753659008357638
+    ],
+    "mcnemar": {
+      "b10": 15,
+      "b01": 30,
+      "p_twosided": 0.035697803555194696
+    }
+  },
+  "gene_collapsed_any": {
+    "n_unique_genes": 8,
+    "ensemble_any_correct_genes": 4,
+    "distance_any_correct_genes": 6,
+    "ensemble_prec_any": 0.5,
+    "distance_prec_any": 0.75,
+    "mcnemar": {
+      "b10": 1,
+      "b01": 3,
+      "p_twosided": 0.625
+    }
+  },
+  "gene_collapsed_rate_weighted": {
+    "n_unique_genes": 8,
+    "ensemble_mean_rate": 0.2993259803921569,
+    "distance_mean_rate": 0.31370029072234956,
+    "diff_pp": -1.437431033019268,
+    "wilcoxon_p_twosided": 1.0,
+    "n_genes_ensemble_higher": 3,
+    "n_genes_distance_higher": 3,
+    "n_genes_tied": 2
+  },
+  "trait_collapsed": {
+    "n_unique_traits": 60,
+    "ensemble_mean_rate_across_traits": 0.1986111111111111,
+    "distance_mean_rate_across_traits": 0.2930555555555555,
+    "diff_pp": -9.444444444444446,
+    "wilcoxon_p_twosided": 0.05747818357699322,
+    "n_traits_ensemble_higher": 11,
+    "n_traits_distance_higher": 17,
+    "n_traits_tied": 32
+  },
+  "exclude_genes_recurring_gt3": {
+    "n_loci_retained": 0,
+    "n_genes_excluded": 8,
+    "loci_excluded": 145,
+    "ensemble_prec": null,
+    "distance_prec": null,
+    "ensemble_ci95": null,
+    "distance_ci95": null,
+    "mcnemar": null
+  },
+  "per_gene_full": [
+    {
+      "ot_gene1": "ISYNA1",
+      "n_loci": 36,
+      "ens_sum": 0,
+      "dist_sum": 7,
+      "ens_any": 0,
+      "dist_any": 1,
+      "ens_rate": 0.0,
+      "dist_rate": 0.19444444444444445
+    },
+    {
+      "ot_gene1": "TFR2",
+      "n_loci": 24,
+      "ens_sum": 1,
+      "dist_sum": 1,
+      "ens_any": 1,
+      "dist_any": 1,
+      "ens_rate": 0.041666666666666664,
+      "dist_rate": 0.041666666666666664
+    },
+    {
+      "ot_gene1": "FADS1",
+      "n_loci": 22,
+      "ens_sum": 0,
+      "dist_sum": 13,
+      "ens_any": 0,
+      "dist_any": 1,
+      "ens_rate": 0.0,
+      "dist_rate": 0.5909090909090909
+    },
+    {
+      "ot_gene1": "GATA2",
+      "n_loci": 17,
+      "ens_sum": 6,
+      "dist_sum": 2,
+      "ens_any": 1,
+      "dist_any": 1,
+      "ens_rate": 0.35294117647058826,
+      "dist_rate": 0.11764705882352941
+    },
+    {
+      "ot_gene1": "STARD3",
+      "n_loci": 14,
+      "ens_sum": 0,
+      "dist_sum": 0,
+      "ens_any": 0,
+      "dist_any": 0,
+      "ens_rate": 0.0,
+      "dist_rate": 0.0
+    },
+    {
+      "ot_gene1": "SCARB1",
+      "n_loci": 14,
+      "ens_sum": 14,
+      "dist_sum": 13,
+      "ens_any": 1,
+      "dist_any": 1,
+      "ens_rate": 1.0,
+      "dist_rate": 0.9285714285714286
+    },
+    {
+      "ot_gene1": "GMPR",
+      "n_loci": 11,
+      "ens_sum": 0,
+      "dist_sum": 7,
+      "ens_any": 0,
+      "dist_any": 1,
+      "ens_rate": 0.0,
+      "dist_rate": 0.6363636363636364
+    },
+    {
+      "ot_gene1": "THEM4",
+      "n_loci": 7,
+      "ens_sum": 7,
+      "dist_sum": 0,
+      "ens_any": 1,
+      "dist_any": 0,
+      "ens_rate": 1.0,
+      "dist_rate": 0.0
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "assay_tissue_runs": 35525,
+ "with_output": 14889,
+ "without_output": 20636,
+ "messages_without_output_examples": [
+  "0 SNPs are included after allele check. | Checking the consistency of allele frequency of each SNP between pairwise data sets (including the GWAS summary data and the eQTL summary data). | Error: No SNP passed Allele Frequency check. please check the frequecny colomn in your GWAS summmay data and your .esi file.",
+  "Checking the consistency of allele frequency of each SNP between pairwise data sets (including the GWAS summary data and the eQTL summary data). | 0 SNPs (0.00% <= 5.00%) with allele frequency differences > 0.20 between any pair of the data sets are excluded from the analysis. | ERROR: no data are included in the analysis.",
+  "Checking the consistency of allele frequency of each SNP between pairwise data sets (including the GWAS summary data and the eQTL summary data). | 0 SNPs (0.00% <= 5.00%) with allele frequency differences > 0.20 between any pair of the data sets are excluded from the analysis. | Error: No probe is retained for analysis.",
+  "GWAS summary data of 10289 SNPs to be included from [data_cache/v149_mr_protocol/ma/Sun_2018/RNASE6.5646.20.3..1.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 10373 SNPs to be included from [data_cache/v149_mr_protocol/ma/Sun_2018/RNASE1.7211.2.3..1.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 10551 SNPs to be included from [data_cache/v149_mr_protocol/ma/Sun_2018/CDNF.4962.52.1..1.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 10554 SNPs to be included from [data_cache/v149_mr_protocol/ma/Sun_2018/SEMA6A.7945.10.3..1.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 10679 SNPs to be included from [data_cache/v149_mr_protocol/ma/Sun_2018/DEFB1.6629.3.3..1.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 10913 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xcntn5_21006.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 1683 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xca4_20241.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 1934 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xctse_30628.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2068 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xefna1_21125.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2133 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xadam15_20109.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2214 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xca13_20225.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2238 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xcfhr5_30716.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2287 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xatraid_31451.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2389 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xkhk_30241.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2411 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xcgref1_20152.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2457 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xdusp13_31394.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common.",
+  "GWAS summary data of 2546 SNPs to be included from [data_cache/v149_mr_protocol/ma/EPIC/invn_Xtxndc15_21495.ma]. | WARNING: frequency is \"NA\" in one or more rows. | Error: no SNPs in common."
+ ],
+ "rows": 12902,
+ "tissues": 49,
+ "runtime_s": 2316
+}

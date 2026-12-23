@@ -1,0 +1,11 @@
+Analysis	Value
+Independent K562 validation (heldout screens)	1918 pairs
+Heldout K562 screens used	Ray 2025, Xie 2019, Morris 2023, Klann 2021, Reilly 2021
+Heldout K562 sig genes	171 (142 unique genes)
+Heldout K562 sig genes overlapping training	0
+Cross-cell-type pilot (GM12878)	68 pairs
+GM12878 sig genes	['BLK', 'CD83', 'ETS1', 'ICOSLG', 'ITGAL', 'MYC', 'PPIF', 'PTGER4']
+GM12878 genes in K562 benchmark	0
+STING-seq validated genes	15 genes (Morris et al. Science 2023)
+STING-seq genes in benchmark	5
+STING-seq concordant (both positive)	5

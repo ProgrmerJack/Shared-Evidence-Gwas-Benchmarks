@@ -1,0 +1,32 @@
+{
+ "minikel_2209": {
+  "gate": {
+   "OTG association rows (years 2005-2022 or none)": 448966,
+   "groups": 244640,
+   "group study equals v105": true,
+   "groups placed": 242283,
+   "rows with share >= 0.5": 173904,
+   "of these placed with 22.09 scores": 172203,
+   "Minikel gene = 22.09 top gene, %": 99.72,
+   "22.09 share of the top gene >= 0.5, %": 99.08
+  },
+  "supported T-I pairs (sim >= 0.8; OTG share >= 0.5; no intOGen)": 1258,
+  "Minikel stats: T-I with sim >= 0.8 (all) / meeting default criteria": [
+   2166,
+   749
+  ],
+  "pairs with OTG support": 894,
+  "pairs supported by OTG alone": 639,
+  "OTG-alone pairs, every OTG row placed": 630,
+  "OTG-alone pairs resting ONLY on QTL-dependent picks (every OTG row placed and QTL-dependent)": 2,
+  "pairs with at least one QTL-dependent OTG row": 6
+ },
+ "ot_2612": {
+  "GWAS credible sets with released top >= 0.5 and a disease": 859922,
+  "target-disease pairs": 302482,
+  "QTL-dependent credible sets, %": 4.45,
+  "pairs resting ONLY on QTL-dependent picks": 10287,
+  "of these, every pick pQTL-driven": 6854,
+  "pairs with at least one QTL-dependent pick": 17724
+ }
+}

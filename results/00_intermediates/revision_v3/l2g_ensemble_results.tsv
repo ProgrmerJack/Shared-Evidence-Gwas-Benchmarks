@@ -1,0 +1,14 @@
+cohort	cv_type	method	precision	ci_lo	ci_hi	n_loci
+FinnGen	LOLO	4-feat+L2G	73.5	69.0	78.0	381
+FinnGen	LOLO	3-feat	56.4	51.7	61.4	381
+FinnGen	LOLO	L2G	50.4	45.3	55.0	381
+FinnGen	LOLO	Distance	34.6	30.2	39.4	381
+FinnGen	gene-indep	4-feat+L2G	42.5	37.5	47.1	381
+FinnGen	gene-indep	3-feat	35.2	29.9	40.3	381
+UKBB	cross-pop	4-feat+L2G	62.1	60.1	64.2	2147
+UKBB	cross-pop	3-feat	46.5	44.5	48.6	2147
+UKBB	cross-pop	L2G	51.9	49.9	54.0	2147
+UKBB	cross-pop	Distance	34.7	32.6	36.8	2147
+UKBB	cross-pop	ABC	43.0	41.1	45.1	2147
+UKBB-blood	cross-pop	4-feat+L2G	63.1	0.0	0.0	523
+UKBB-nonblood	cross-pop	4-feat+L2G	61.8	0.0	0.0	1624

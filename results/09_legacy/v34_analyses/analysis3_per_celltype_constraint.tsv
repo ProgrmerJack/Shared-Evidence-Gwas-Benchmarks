@@ -1,0 +1,7 @@
+cell_type	n_sig_connections	n_distal_genes	n_proximal_genes	n_distal_with_loeuf	n_proximal_with_loeuf	median_distal_loeuf	median_proximal_loeuf	mannwhitney_U	mannwhitney_p	rank_biserial_r
+GM12878	21	0	8	0	8		0.6655			
+HCT116	40	0	5	0	5		0.419			
+Jurkat	7	1	4	1	4	0.412	0.7225			
+K562	171	42	106	39	100	1.034	0.841	2266.0	0.9310705128673563	-0.16205128205128205
+WTC11	35	11	12	11	12	0.686	0.751	62.0	0.4146407034941257	0.06060606060606055
+K562_training	546	83	292	81	287	0.66	0.746	10689.5	0.1347740162767238	0.08035445433819421

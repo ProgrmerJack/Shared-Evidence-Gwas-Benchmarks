@@ -1,0 +1,13 @@
+{
+ "registration": "Amendment 43",
+ "sha256": {
+  "results/v135_remedy/picks_l2g.npz": "ff07ef15411c90757def8fdb5c24df7e4d5829fe70ce6ef8969d1657c698a244",
+  "results/v135_remedy/picks_cs2g.npz": "832b36c525ef56a3b057fffb9e1f5c0fedea26954e1b0d553f5d08e673e9a49e",
+  "results/v135_remedy/loci_l2g.parquet": "3da55674f6536a25d83bf4cb69484b60376ecb853c9bfe5de2e1f4026ce5b918",
+  "results/v135_remedy/loci_cs2g.parquet": "b5c83859bb68c7dc17b486ed80c18bbe147933f385a792b38ed43a5effd9ef59",
+  "results/v132_training_cost/rows.parquet": "34747c99666beeb917be2d5c6763379069accc463105ff9b6cd7bf86d3cc5442",
+  "results/v131_false_evidence/labels.parquet": "c0cf16356919a735d449303d9cb3ff39b364b45dab12bcb7597f17491f2dea24",
+  "results/v131_false_evidence/master.parquet": "c1187d5d5e23402086ff1b249073093c9b46c9b3902401c05ea749727456516c",
+  "results/v132_training_cost/master.parquet": "e43c3fd28c7566ad744a50c2e27548c00e9840c345ff9b2b2987e7ebfb7949e3"
+ }
+}

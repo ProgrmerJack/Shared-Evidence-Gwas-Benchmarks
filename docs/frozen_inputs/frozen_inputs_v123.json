@@ -1,0 +1,60 @@
+{
+ "registration": "analysis notes, Amendment 30",
+ "primary_modality": "sqtl",
+ "sha256": {
+  "results/v123_swap_2612/coloc_max.parquet": "92568e8920c787d9b04fb8f7c3e410bf21e235f173c71af7aabbb01ccf57d7f7",
+  "results/v123_swap_2612/map.parquet": "8a181810bbefd62ce3f2855cb90cea31ed37500e92236a7848f9c23c84814ff4",
+  "results/v123_swap_2612/gate.json": "8edd32d7301766b74e7387fa8fb1bd2758088404c91acc0b9196ab0cb80dcbe4",
+  "Data/ot_l2g_model_26_12/train.parquet": "831c9fb352a856a108cf5f8faf76eca4fa70e00748778b4962522198eb2b3cad",
+  "results/v102/loci_UKB.parquet": "e1074860ea7825937c1c41e323bbc38e1d540844a7607dd982d1bade50a77a76",
+  "results/v102/loci_FinnGen.parquet": "13ac20a071f46058d4b87cf55f5c56ff65f1694de95294f3a1fd5aaf17e88ef7",
+  "results/v117_swap/rows_sqtl.parquet": "50313d6cd6eeaf82473c05ee67672a7eb203d2c0439f83cbfde9621e7c49ad0d",
+  "results/v117_swap/rows_eqtl.parquet": "d7ed22094f196635780bcb0d00dba275346122dfe3b8bbe3044a52e50b0ab753"
+ },
+ "rows": {
+  "eqtl": {
+   "UKB|B|own_only": 8493,
+   "UKB|A|same": 3563,
+   "UKB|B|same": 3563,
+   "UKB|A|own_only": 3456,
+   "UKB|A|mixed": 2797,
+   "FinnGen|B|own_only": 1538,
+   "UKB|R|burden": 1173,
+   "UKB|A|different": 1066,
+   "UKB|B|different": 1066,
+   "UKB|B|mixed": 767,
+   "FinnGen|A|own_only": 670,
+   "FinnGen|A|same": 514,
+   "FinnGen|B|same": 514,
+   "FinnGen|A|mixed": 502,
+   "UKB|R|crispri": 153,
+   "FinnGen|B|mixed": 116,
+   "FinnGen|A|different": 101,
+   "FinnGen|B|different": 101,
+   "FinnGen|R|burden": 56,
+   "FinnGen|R|crispri": 30
+  },
+  "sqtl": {
+   "UKB|B|own_only": 5041,
+   "UKB|B|same": 4720,
+   "UKB|A|same": 4720,
+   "UKB|A|own_only": 3785,
+   "UKB|A|mixed": 1552,
+   "UKB|R|burden": 1173,
+   "FinnGen|B|own_only": 938,
+   "UKB|B|mixed": 776,
+   "FinnGen|B|same": 734,
+   "FinnGen|A|same": 734,
+   "UKB|A|different": 626,
+   "UKB|B|different": 626,
+   "FinnGen|A|own_only": 608,
+   "FinnGen|A|mixed": 252,
+   "FinnGen|B|mixed": 156,
+   "UKB|R|crispri": 153,
+   "FinnGen|A|different": 112,
+   "FinnGen|B|different": 112,
+   "FinnGen|R|burden": 56,
+   "FinnGen|R|crispri": 30
+  }
+ }
+}

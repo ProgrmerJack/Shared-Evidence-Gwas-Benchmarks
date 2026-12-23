@@ -1,0 +1,111 @@
+{
+ "pairs": {
+  "burden": {
+   "old": 2463,
+   "new": 2344
+  },
+  "chembl": {
+   "old": 8833,
+   "new": 2977
+  }
+ },
+ "burden_phenotypes_dropped": {
+  "anthropometric measurement <- Arm predicted mass (left)": 25,
+  "anthropometric measurement <- Arm predicted mass (right)": 23,
+  "anthropometric measurement <- Leg predicted mass (left)": 24,
+  "anthropometric measurement <- Leg predicted mass (right)": 27,
+  "mean corpuscular hemoglobin concentration <- Haemoglobin concentration": 28,
+  "lipoprotein measurement <- Apolipoprotein A": 29,
+  "triglycerides:total lipids ratio <- Triglycerides": 25
+ },
+ "write": true,
+ "UKB": {
+  "burden": {
+   "single_old": 1205,
+   "single_new": 1173,
+   "loci_changed": 42,
+   "single_lost": 34,
+   "single_gained": 2
+  },
+  "chembl": {
+   "single_old": 184,
+   "single_new": 116,
+   "loci_changed": 110,
+   "single_lost": 80,
+   "single_gained": 12
+  },
+  "coding_ind": {
+   "single_registered": 2279,
+   "single_same_study": 1717,
+   "equal_to_v112_on_shared_loci": [
+    1.0,
+    42803
+   ]
+  },
+  "crispri": {
+   "single_registered": 153,
+   "single_blood_traits": 74,
+   "blood_traits": [
+    "Red cell distribution width",
+    "basophil count",
+    "eosinophil count",
+    "eosinophil percentage of leukocytes",
+    "erythrocyte count",
+    "erythrocyte volume",
+    "hematocrit",
+    "hemoglobin measurement",
+    "leukocyte quantity",
+    "lymphocyte amount",
+    "lymphocyte count",
+    "lymphocyte percentage of leukocytes",
+    "mean corpuscular hemoglobin",
+    "mean corpuscular hemoglobin concentration",
+    "mean reticulocyte volume",
+    "monocyte count",
+    "monocyte percentage of leukocytes",
+    "neutrophil count",
+    "neutrophil measurement",
+    "neutrophil percentage of leukocytes",
+    "platelet component distribution width",
+    "platelet count",
+    "platelet crit",
+    "platelet volume",
+    "red blood cell density",
+    "reticulocyte amount",
+    "reticulocyte count"
+   ]
+  }
+ },
+ "FinnGen": {
+  "burden": {
+   "single_old": 56,
+   "single_new": 56,
+   "loci_changed": 0,
+   "single_lost": 0,
+   "single_gained": 0
+  },
+  "chembl": {
+   "single_old": 360,
+   "single_new": 226,
+   "loci_changed": 206,
+   "single_lost": 149,
+   "single_gained": 15
+  },
+  "coding_ind": {
+   "single_registered": 130,
+   "single_same_study": 126,
+   "equal_to_v112_on_shared_loci": [
+    1.0,
+    11444
+   ]
+  },
+  "crispri": {
+   "single_registered": 30,
+   "single_blood_traits": 2,
+   "blood_traits": [
+    "myeloproliferative disorder",
+    "polycythemia vera"
+   ]
+  }
+ }
+}

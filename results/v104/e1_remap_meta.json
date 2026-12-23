@@ -1,0 +1,25 @@
+{
+ "otg_rows_after_year_filter": 448966,
+ "otg_loci": 244640,
+ "loci_in_25_12_studies": 151205,
+ "match": {
+  "study_absent": 95779,
+  "no_p_match": 25837,
+  "af_mismatch": 49620,
+  "ambiguous": 7021,
+  "matched": 66383
+ },
+ "matched_loci_with_pick": {
+  "r0": 49086,
+  "r1": 65262,
+  "r2": 65262,
+  "r3": 65065,
+  "r4": 54825
+ },
+ "matched_loci_confidence": {
+  "PICS fine-mapped credible set based on reported top hit": 39583,
+  "SuSiE fine-mapped credible set with out-of-sample LD": 21000,
+  "PICS fine-mapped credible set extracted from summary statistics": 5800
+ },
+ "lead_af_available_25_12": 66070
+}

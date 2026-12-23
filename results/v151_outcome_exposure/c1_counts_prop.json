@@ -1,0 +1,32 @@
+{
+ "propagated": [
+  {
+   "arm": "U_none",
+   "TD": 73397,
+   "trial_rows": 553273,
+   "TD_with_stopped": 24122,
+   "reason_rows": 57427
+  },
+  {
+   "arm": "X_only_QTLdep",
+   "TD": 8,
+   "trial_rows": 24,
+   "TD_with_stopped": 4,
+   "reason_rows": 6
+  },
+  {
+   "arm": "Y_indep",
+   "TD": 747,
+   "trial_rows": 18776,
+   "TD_with_stopped": 296,
+   "reason_rows": 1168
+  },
+  {
+   "arm": "Z_mixed",
+   "TD": 35,
+   "trial_rows": 1030,
+   "TD_with_stopped": 14,
+   "reason_rows": 59
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "run_utc": "2026-12-12T05:47:14Z",
+ "date_filter": "FIRST_PDATE:[2023-12-01 TO 2026-12-12]",
+ "queries": {
+  "E1": {
+   "query": "(\"genetic support\" OR \"genetic evidence\" OR \"genetically supported\") AND (\"drug development\" OR \"clinical success\" OR \"drug approval\" OR \"relative success\") AND (\"locus-to-gene\" OR \"L2G\" OR \"gene mapping\" OR \"causal gene\" OR \"effector gene\" OR \"nearest gene\" OR misassign* OR \"variant-to-gene\")",
+   "hit_count": 183
+  },
+  "E2": {
+   "query": "(\"relative success\" OR \"probability of success\") AND (\"genetic support\" OR \"genetic evidence\") AND (GWAS OR \"genome-wide association\")",
+   "hit_count": 38
+  },
+  "E3": {
+   "query": "(\"Minikel\" OR \"Nelson 2015\" OR \"King 2019\") AND (\"genetic support\" OR \"genetic evidence\") AND (drug OR target)",
+   "hit_count": 32
+  },
+  "E4": {
+   "query": "(\"genetic support\" OR \"genetic evidence\") AND (drug OR target) AND (misclassification OR \"measurement error\" OR attenuat* OR \"gene assignment\" OR \"mapping accuracy\" OR \"false positive gene\")",
+   "hit_count": 4332
+  },
+  "arxiv": {
+   "query": "all:\"genetic support\" AND all:drug",
+   "hit_count": 1
+  }
+ }
+}

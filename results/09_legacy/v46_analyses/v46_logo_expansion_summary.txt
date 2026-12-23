@@ -1,0 +1,10 @@
+V46 EXPANDED LOGO (UKBB loci with CRISPRi ground truth)
+=========================================================
+Eligible loci (top-FLAMES gene was CRISPRi-tested):  8
+  Precision: 2/8 = 25.0%  95% CI [5.6%, 59.2%]
+
+All loci with any CRISPRi-positive gene:              11
+  Precision: 2/11 = 18.2%  95% CI [4.0%, 46.7%]
+
+Prior N=45 FinnGen gene-independent LOGO: 42.5% [30.3%, 53.6%].
+Sample-size increase: 8-fold / 11-fold over prior LOGO.

@@ -1,0 +1,137 @@
+{
+ "tables/crispr_ground_truth_k562.tsv": {
+  "dep_shape": [
+   10356,
+   13
+  ],
+  "new_shape": [
+   10356,
+   13
+  ],
+  "same_columns": true,
+  "identical_after_sort": true
+ },
+ "tables/finngen_r12_loci_primary.tsv": {
+  "dep_shape": [
+   2455,
+   20
+  ],
+  "new_shape": [
+   2455,
+   20
+  ],
+  "same_columns": true,
+  "keys_only_dep": 0,
+  "keys_only_new": 0,
+  "column_diffs": {}
+ },
+ "tables/benchmark_locus_gene_pairs.tsv": {
+  "dep_shape": [
+   35208,
+   21
+  ],
+  "new_shape": [
+   35208,
+   21
+  ],
+  "same_columns": true,
+  "keys_only_dep": 0,
+  "keys_only_new": 0,
+  "column_diffs": {},
+  "label_counts_dep": {
+   "unlabeled": 30284,
+   "negative": 4187,
+   "positive": 737
+  },
+  "label_counts_new": {
+   "unlabeled": 30284,
+   "negative": 4187,
+   "positive": 737
+  },
+  "pos_loci_dep_new": [
+   508,
+   508
+  ],
+  "pos_genes_dep_new": [
+   224,
+   224
+  ]
+ },
+ "tables/benchmark_filtered.tsv": {
+  "dep_shape": [
+   9758,
+   22
+  ],
+  "new_shape": [
+   9758,
+   22
+  ],
+  "same_columns": true,
+  "keys_only_dep": 0,
+  "keys_only_new": 0,
+  "column_diffs": {},
+  "label_counts_dep": {
+   "unlabeled": 7364,
+   "negative": 1818,
+   "positive": 576
+  },
+  "label_counts_new": {
+   "unlabeled": 7364,
+   "negative": 1818,
+   "positive": 576
+  },
+  "pos_loci_dep_new": [
+   381,
+   381
+  ],
+  "pos_genes_dep_new": [
+   170,
+   170
+  ]
+ },
+ "tables/benchmark_scored.tsv": {
+  "dep_shape": [
+   9758,
+   29
+  ],
+  "new_shape": [
+   9758,
+   29
+  ],
+  "same_columns": true,
+  "keys_only_dep": 0,
+  "keys_only_new": 0,
+  "column_diffs": {
+   "XGB_score_max": {
+    "max_abs_diff": 1.500000000598245e-08,
+    "nan_mismatch": 0
+   },
+   "XGB_score_mean": {
+    "max_abs_diff": 7.000000003254403e-09,
+    "nan_mismatch": 0
+   },
+   "FLAMES_composite": {
+    "max_abs_diff": 2.9802322387695312e-08,
+    "nan_mismatch": 0
+   }
+  },
+  "label_counts_dep": {
+   "unlabeled": 7364,
+   "negative": 1818,
+   "positive": 576
+  },
+  "label_counts_new": {
+   "unlabeled": 7364,
+   "negative": 1818,
+   "positive": 576
+  },
+  "pos_loci_dep_new": [
+   381,
+   381
+  ],
+  "pos_genes_dep_new": [
+   170,
+   170
+  ]
+ }
+}

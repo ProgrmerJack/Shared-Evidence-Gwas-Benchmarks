@@ -1,0 +1,33 @@
+{
+ "Aragam: eQTL names one gene": 61,
+ "Aragam: ... and a consensus gene exists": 58,
+ "F Aragam with vote": [
+  51,
+  58
+ ],
+ "F Aragam without vote": [
+  41,
+  51
+ ],
+ "Chen: colocalisation names one gene": 502,
+ "F Chen": [
+  51,
+  51
+ ],
+ "Schlosser: colocalisation (E) names one gene": 257,
+ "F Schlosser": [
+  188,
+  257
+ ],
+ "equal": {
+  "Aragam: eQTL names one gene": true,
+  "Aragam: ... and a consensus gene exists": true,
+  "Chen: colocalisation names one gene": true,
+  "Schlosser: colocalisation (E) names one gene": true,
+  "F Aragam with vote": true,
+  "F Aragam without vote": true,
+  "F Chen": true,
+  "F Schlosser": true
+ },
+ "all_match": true
+}

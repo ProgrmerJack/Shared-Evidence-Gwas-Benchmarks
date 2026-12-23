@@ -1,0 +1,111 @@
+{
+ "largest_signed_bias": {
+  "additive | L2G evidence p": 0.9018648018648018,
+  "additive | L2G evidence e": 2.189901477832512,
+  "additive | L2G evidence s": 0.8102278010227799,
+  "additive | L2G evidence c": 0.22519801315612833,
+  "additive | cS2G GTEx": -2.311405660905436,
+  "additive | cS2G Exon": 0.13575642924157197,
+  "trees l2g | p": -0.34906759906759904,
+  "trees l2g | e": 0.29941502463054187,
+  "trees l2g | s": 0.7677824267782427,
+  "trees l2g | c": -0.48596248811621334,
+  "trees flames | e": -2.5395114942528734,
+  "trees flames | s": 1.2108510402833113
+ },
+ "first_code": {
+  "additive | L2G evidence c": 0.24496584246719244,
+  "additive | L2G evidence e": 1.8398399014778324,
+  "additive | L2G evidence p": 1.2726107226107226,
+  "additive | L2G evidence s": 0.9555788005578802,
+  "additive | cS2G Exon": 0.14001545444113414,
+  "additive | cS2G GTEx": 1.8805609226394933,
+  "trees flames | e": 2.327338485929449,
+  "trees flames | s": 1.4286741921204071,
+  "trees l2g | c": 0.3104798859651389,
+  "trees l2g | e": 0.07177750410509028,
+  "trees l2g | p": 0.15967365967365976,
+  "trees l2g | s": 0.6157136215713623
+ },
+ "stored_swaps": {
+  "l2g p": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 56.27624825011666,
+   "nearest_decoy_pct": 55.69995333644424
+  },
+  "l2g e": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 68.8141923436041,
+   "nearest_decoy_pct": 68.38298955946014
+  },
+  "l2g s": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 64.54865870373997,
+   "nearest_decoy_pct": 64.27011944390053
+  },
+  "l2g c": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 96.37421665174574,
+   "nearest_decoy_pct": 96.3495971351835
+  },
+  "cs2g A": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 76.02409638554218,
+   "nearest_decoy_pct": 75.51686746987951
+  },
+  "cs2g c": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 96.37421665174574,
+   "nearest_decoy_pct": 96.2376902417189
+  },
+  "flames e": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 68.89584519066591,
+   "nearest_decoy_pct": 68.42771770062606
+  },
+  "flames s": {
+   "own_inverse": true,
+   "inside_locus": true,
+   "nearest_real_pct": 66.00063431652394,
+   "nearest_decoy_pct": 66.12749762131304
+  }
+ },
+ "same_decision": {
+  "additive | L2G evidence c": true,
+  "additive | L2G evidence e": false,
+  "additive | L2G evidence p": true,
+  "additive | L2G evidence s": true,
+  "additive | cS2G Exon": true,
+  "additive | cS2G GTEx": false,
+  "trees flames | e": true,
+  "trees flames | s": true,
+  "trees l2g | c": true,
+  "trees l2g | e": true,
+  "trees l2g | p": true,
+  "trees l2g | s": true
+ },
+ "gap": {
+  "additive | L2G evidence c": 0.019767829311064106,
+  "additive | L2G evidence e": 0.3500615763546797,
+  "additive | L2G evidence p": 0.37074592074592083,
+  "additive | L2G evidence s": 0.14535099953510033,
+  "additive | cS2G Exon": 0.004259025199562172,
+  "additive | cS2G GTEx": 0.4308447382659426,
+  "trees flames | e": 0.21217300832342456,
+  "trees flames | s": 0.21782315183709589,
+  "trees l2g | c": 0.17548260215107442,
+  "trees l2g | e": 0.2276375205254516,
+  "trees l2g | p": 0.18939393939393928,
+  "trees l2g | s": 0.15206880520688038
+ },
+ "swaps_ok": true,
+ "kinds_missing": [],
+ "all_match": false
+}

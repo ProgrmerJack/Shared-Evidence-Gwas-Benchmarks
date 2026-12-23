@@ -1,0 +1,28 @@
+{
+  "N_rows": 14016,
+  "N_cs_with_truth": 560,
+  "N_traits": 31,
+  "N_traits_evaluable": 31,
+  "N_cs_evaluated": 569,
+  "lolo_top1": 0.6571428571428571,
+  "lolo_ci": [
+    0.6202876537653765,
+    0.6919398907103824
+  ],
+  "logo_top1": 0.575,
+  "logo_ci": [
+    0.5405782549571487,
+    0.6112956810631229
+  ],
+  "leakage_pp": 8.214285714285719,
+  "meta_re_precision": 0.607638425372482,
+  "meta_re_ci": [
+    0.5344533613726319,
+    0.6808234893723322
+  ],
+  "meta_tau2": 0.02948599403152526,
+  "meta_I2": 0.735222787346181,
+  "ensemble_vs_distance_wilcox_p": 0.020120010522168396,
+  "ensemble_mean_per_trait": 0.5994071969115378,
+  "distance_mean_per_trait": 0.5521265036988908
+}

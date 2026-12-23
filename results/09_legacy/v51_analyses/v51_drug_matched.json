@@ -1,0 +1,18 @@
+{
+  "status": "not_computed",
+  "reason": "missing_constraint_data",
+  "missing_data": [
+    "gnomAD constraint (LOEUF, pLI)",
+    "Lambert 2018 TF list",
+    "Kinase annotations",
+    "Drug-target annotations"
+  ],
+  "existing_claim": {
+    "or": 49.4,
+    "p_value": 0.00014,
+    "rescued_drug_targets": 4,
+    "rescued_total": 25,
+    "rescued_rate": 0.16
+  },
+  "recommendation": "Soften 49-fold claim until LOEUF+TF/kinase matched analysis completed. Current enrichment likely confounded by constraint and gene family."
+}

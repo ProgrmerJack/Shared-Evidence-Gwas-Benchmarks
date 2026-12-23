@@ -1,0 +1,399 @@
+{
+ "GWAS-locus secreted share": 0.13723459347488348,
+ "first protein set (UKB-PPP, Sun 2018)": {
+  "error rate, %": {
+   "rows (secreted, not secreted)": [
+    611,
+    955
+   ],
+   "secreted": {
+    "est": 47.01368523949169,
+    "ci95": [
+     42.110811467444115,
+     51.84340507726269
+    ]
+   },
+   "not secreted": {
+    "est": 32.51154033041788,
+    "ci95": [
+     28.96809112357198,
+     36.086274896164944
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -14.502144909073813,
+    "ci95": [
+     -20.185606083569425,
+     -8.90950819386627
+    ]
+   },
+   "word for the difference": "the strata differ",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 34.50173629152847,
+    "ci95": [
+     31.219066686642677,
+     37.756561129295335
+    ]
+   },
+   "all signals": {
+    "est": 37.9015616999488,
+    "ci95": [
+     34.73730746926287,
+     41.08506772578434
+    ]
+   }
+  },
+  "repeat rate where GTEx is wrong and the others name one gene, %": {
+   "rows (secreted, not secreted)": [
+    98,
+    130
+   ],
+   "secreted": {
+    "est": 74.88584474885845,
+    "ci95": [
+     65.40305397727273,
+     83.8709677419355
+    ]
+   },
+   "not secreted": {
+    "est": 69.29429429429429,
+    "ci95": [
+     60.320841756077336,
+     77.67322247095193
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -5.591550454564157,
+    "ci95": [
+     -18.58475652722148,
+     7.522478070175424
+    ]
+   },
+   "word for the difference": "undecided",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 70.06164844782069,
+    "ci95": [
+     62.39260946717282,
+     77.34384313744079
+    ]
+   },
+   "all signals": {
+    "est": 71.51268115942028,
+    "ci95": [
+     65.12677232554242,
+     77.61524822695036
+    ]
+   }
+  },
+  "cS2G overstatement, points": {
+   "rows (secreted, not secreted)": [
+    611,
+    955
+   ],
+   "secreted": {
+    "est": 6.055718475073314,
+    "ci95": [
+     2.6414942523345495,
+     9.58465126568575
+    ]
+   },
+   "not secreted": {
+    "est": 1.5164399092970522,
+    "ci95": [
+     0.430056893504198,
+     2.658054882682626
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -4.539278565776262,
+    "ci95": [
+     -8.229972365818966,
+     -0.9205718397846092
+    ]
+   },
+   "word for the difference": "the strata differ",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 2.1393859579406094,
+    "ci95": [
+     1.0833632583510915,
+     3.25430599967696
+    ]
+   },
+   "all signals": {
+    "est": 3.1792114695340503,
+    "ci95": [
+     1.7081813921132951,
+     4.658733683893799
+    ]
+   },
+   "word, secreted": "the overstatement holds in this stratum",
+   "word, not secreted": "the overstatement holds in this stratum"
+  }
+ },
+ "replication (ARIC, MESA, EPIC)": {
+  "error rate, %": {
+   "rows (secreted, not secreted)": [
+    963,
+    1256
+   ],
+   "secreted": {
+    "est": 39.36871440688234,
+    "ci95": [
+     34.38156519768554,
+     44.084628101348905
+    ]
+   },
+   "not secreted": {
+    "est": 28.885576377058495,
+    "ci95": [
+     25.357137386204485,
+     32.34537245993656
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -10.483138029823845,
+    "ci95": [
+     -16.72504920094969,
+     -4.123068928312748
+    ]
+   },
+   "word for the difference": "the strata differ",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 30.32422556292246,
+    "ci95": [
+     27.194364180647245,
+     33.378571417780776
+    ]
+   },
+   "all signals": {
+    "est": 33.157735061404786,
+    "ci95": [
+     30.285812180971988,
+     35.83105131276962
+    ]
+   }
+  },
+  "repeat rate where GTEx is wrong and the others name one gene, %": {
+   "rows (secreted, not secreted)": [
+    97,
+    122
+   ],
+   "secreted": {
+    "est": 64.35185185185185,
+    "ci95": [
+     53.96825396825398,
+     75.0
+    ]
+   },
+   "not secreted": {
+    "est": 62.04710144927536,
+    "ci95": [
+     52.67241995425958,
+     71.4584046803653
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -2.304750402576488,
+    "ci95": [
+     -15.313311176900028,
+     10.908523485198298
+    ]
+   },
+   "word for the difference": "undecided",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 62.363392933834014,
+    "ci95": [
+     53.92143896651379,
+     70.80477459781511
+    ]
+   },
+   "all signals": {
+    "est": 63.05894308943089,
+    "ci95": [
+     55.66229423868313,
+     70.43329611391053
+    ]
+   }
+  },
+  "cS2G overstatement, points": {
+   "rows (secreted, not secreted)": [
+    963,
+    1256
+   ],
+   "secreted": {
+    "est": 5.604628619895796,
+    "ci95": [
+     2.32003730853064,
+     8.975539877381905
+    ]
+   },
+   "not secreted": {
+    "est": 2.0461858792352827,
+    "ci95": [
+     0.06634672140607746,
+     4.048679297811241
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -3.5584427406605132,
+    "ci95": [
+     -7.596908712566295,
+     0.25910594208793575
+    ]
+   },
+   "word for the difference": "undecided",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 2.5345273221534783,
+    "ci95": [
+     0.7710912136668021,
+     4.295292009881646
+    ]
+   },
+   "all signals": {
+    "est": 3.4696535766872163,
+    "ci95": [
+     1.704980001386232,
+     5.27843327080047
+    ]
+   },
+   "word, secreted": "the overstatement holds in this stratum",
+   "word, not secreted": "the overstatement holds in this stratum"
+  }
+ },
+ "pooled": {
+  "error rate, %": {
+   "rows (secreted, not secreted)": [
+    1574,
+    2211
+   ],
+   "secreted": {
+    "est": 42.920397041650446,
+    "ci95": [
+     38.95898803529924,
+     46.861910023435726
+    ]
+   },
+   "not secreted": {
+    "est": 30.70010131712259,
+    "ci95": [
+     27.79686704541531,
+     33.71714290539957
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -12.220295724527855,
+    "ci95": [
+     -17.0701238445402,
+     -7.293534525217537
+    ]
+   },
+   "word for the difference": "the strata differ",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 32.37714863302102,
+    "ci95": [
+     29.75882378790362,
+     35.00145265852614
+    ]
+   },
+   "all signals": {
+    "est": 35.46634771124567,
+    "ci95": [
+     33.042645660371036,
+     37.91245382405321
+    ]
+   }
+  },
+  "repeat rate where GTEx is wrong and the others name one gene, %": {
+   "rows (secreted, not secreted)": [
+    195,
+    252
+   ],
+   "secreted": {
+    "est": 69.65517241379311,
+    "ci95": [
+     61.87360103858896,
+     77.27272727272728
+    ]
+   },
+   "not secreted": {
+    "est": 66.00985221674877,
+    "ci95": [
+     58.876183170376535,
+     72.97740757085417
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -3.6453201970443416,
+    "ci95": [
+     -13.892809564928285,
+     6.5203075063918154
+    ]
+   },
+   "word for the difference": "undecided",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 66.51011625207593,
+    "ci95": [
+     60.31434582665046,
+     72.57767420941855
+    ]
+   },
+   "all signals": {
+    "est": 67.52873563218391,
+    "ci95": [
+     62.23930027173913,
+     72.85735171261487
+    ]
+   }
+  },
+  "cS2G overstatement, points": {
+   "rows (secreted, not secreted)": [
+    1574,
+    2211
+   ],
+   "secreted": {
+    "est": 5.81419488776437,
+    "ci95": [
+     3.541827174421177,
+     8.102334026783817
+    ]
+   },
+   "not secreted": {
+    "est": 1.7810874704491726,
+    "ci95": [
+     0.5908634014049715,
+     3.0110699556528937
+    ]
+   },
+   "difference (not secreted - secreted)": {
+    "est": -4.033107417315198,
+    "ci95": [
+     -6.700108060488781,
+     -1.388130226139203
+    ]
+   },
+   "word for the difference": "the strata differ",
+   "reweighted to the GWAS-locus gene mix": {
+    "est": 2.334569327304961,
+    "ci95": [
+     1.2553289176454265,
+     3.3910213912885743
+    ]
+   },
+   "all signals": {
+    "est": 3.3283081242264916,
+    "ci95": [
+     2.1744238185831293,
+     4.447989052922907
+    ]
+   },
+   "word, secreted": "the overstatement holds in this stratum",
+   "word, not secreted": "the overstatement holds in this stratum"
+  }
+ },
+ "decision": {
+  "overstatement, not secreted": "the overstatement holds in this stratum",
+  "overstatement, secreted": "the overstatement holds in this stratum",
+  "difference": "the strata differ",
+  "error rate difference": "the strata differ"
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "heldout": {
+  "loci": 1134,
+  "confident_loci": 840,
+  "clusters": 54,
+  "effective_clusters": 6.3,
+  "largest_cluster_share": 0.26,
+  "labelled_genes": 54,
+  "meta": {},
+  "clusters_when_picks_are_linked": 54,
+  "share_of_largest_gene": 0.26,
+  "share_of_top5_genes": 0.744,
+  "confident": {
+   "loci": 840,
+   "confident_loci": 840,
+   "clusters": 43,
+   "effective_clusters": 5.7,
+   "largest_cluster_share": 0.323
+  },
+  "pairs_selected": {
+   "L2G05": 827,
+   "TSS": 1090,
+   "body": 1097,
+   "L2Gtop": 1114,
+   "combined": 1117,
+   "inbody": 774
+  },
+  "loci_with_a_labelled_pick": {
+   "L2G05": 822,
+   "TSS": 1090,
+   "body": 1093,
+   "L2Gtop": 1114,
+   "combined": 1112,
+   "inbody": 770
+  },
+  "different_gene_TSS": {
+   "confident": 0.124,
+   "all": 0.149,
+   "worst_case_half_width_N_pp": 28.9,
+   "at_nominal_clusters_pp": 10.5
+  },
+  "different_gene_body": {
+   "confident": 0.06,
+   "all": 0.102,
+   "worst_case_half_width_N_pp": 20.0,
+   "at_nominal_clusters_pp": 7.3
+  }
+ },
+ "indep:paper": {
+  "loci": 583,
+  "confident_loci": 353,
+  "clusters": 266,
+  "effective_clusters": 92.3,
+  "largest_cluster_share": 0.062,
+  "labelled_genes": 285,
+  "meta": {
+   "rows": 1061,
+   "called_gene_is_positive_in_paper_set": 0,
+   "called_gene_in_paper_set_as_negative": 394,
+   "rows_with_paper_score": 583,
+   "rows_without_a_scored_candidate": 0
+  },
+  "clusters_when_picks_are_linked": 266,
+  "share_of_largest_gene": 0.06,
+  "share_of_top5_genes": 0.158,
+  "confident": {
+   "loci": 353,
+   "confident_loci": 353,
+   "clusters": 195,
+   "effective_clusters": 96.8,
+   "largest_cluster_share": 0.051
+  },
+  "pairs_selected": {
+   "L2G05": 370,
+   "TSS": 583,
+   "body": 623,
+   "L2Gtop": 583,
+   "combined": 593,
+   "inbody": 421
+  },
+  "loci_with_a_labelled_pick": {
+   "L2G05": 353,
+   "TSS": 583,
+   "body": 583,
+   "L2Gtop": 583,
+   "combined": 576,
+   "inbody": 383
+  },
+  "different_gene_TSS": {
+   "confident": 0.266,
+   "all": 0.322,
+   "worst_case_half_width_N_pp": 10.3,
+   "at_nominal_clusters_pp": 7.2
+  },
+  "different_gene_body": {
+   "confident": 0.071,
+   "all": 0.16,
+   "worst_case_half_width_N_pp": 5.3,
+   "at_nominal_clusters_pp": 3.7
+  }
+ },
+ "indep:25.12": {
+  "loci": 1061,
+  "confident_loci": 702,
+  "clusters": 406,
+  "effective_clusters": 160.5,
+  "largest_cluster_share": 0.034,
+  "labelled_genes": 454,
+  "meta": {
+   "rows": 1061,
+   "called_gene_is_positive_in_paper_set": 0,
+   "called_gene_in_paper_set_as_negative": 394,
+   "rows_with_paper_score": 583,
+   "rows_without_a_scored_candidate": 0
+  },
+  "clusters_when_picks_are_linked": 406,
+  "share_of_largest_gene": 0.033,
+  "share_of_top5_genes": 0.101,
+  "confident": {
+   "loci": 702,
+   "confident_loci": 702,
+   "clusters": 313,
+   "effective_clusters": 152.6,
+   "largest_cluster_share": 0.036
+  },
+  "pairs_selected": {
+   "L2G05": 738,
+   "TSS": 1062,
+   "body": 1130,
+   "L2Gtop": 1061,
+   "combined": 1074,
+   "inbody": 804
+  },
+  "loci_with_a_labelled_pick": {
+   "L2G05": 702,
+   "TSS": 1061,
+   "body": 1061,
+   "L2Gtop": 1061,
+   "combined": 1038,
+   "inbody": 739
+  },
+  "different_gene_TSS": {
+   "confident": 0.275,
+   "all": 0.348,
+   "worst_case_half_width_N_pp": 8.3,
+   "at_nominal_clusters_pp": 5.8
+  },
+  "different_gene_body": {
+   "confident": 0.063,
+   "all": 0.163,
+   "worst_case_half_width_N_pp": 4.0,
+   "at_nominal_clusters_pp": 2.8
+  }
+ },
+ "indep:25.12_same": {
+  "loci": 583,
+  "confident_loci": 366,
+  "clusters": 266,
+  "effective_clusters": 92.3,
+  "largest_cluster_share": 0.062,
+  "labelled_genes": 285,
+  "meta": {
+   "rows": 1061,
+   "called_gene_is_positive_in_paper_set": 0,
+   "called_gene_in_paper_set_as_negative": 394,
+   "rows_with_paper_score": 583,
+   "rows_without_a_scored_candidate": 0
+  },
+  "clusters_when_picks_are_linked": 266,
+  "share_of_largest_gene": 0.06,
+  "share_of_top5_genes": 0.158,
+  "confident": {
+   "loci": 366,
+   "confident_loci": 366,
+   "clusters": 200,
+   "effective_clusters": 102.3,
+   "largest_cluster_share": 0.052
+  },
+  "pairs_selected": {
+   "L2G05": 384,
+   "TSS": 583,
+   "body": 623,
+   "L2Gtop": 583,
+   "combined": 587,
+   "inbody": 421
+  },
+  "loci_with_a_labelled_pick": {
+   "L2G05": 366,
+   "TSS": 583,
+   "body": 583,
+   "L2Gtop": 583,
+   "combined": 569,
+   "inbody": 383
+  },
+  "different_gene_TSS": {
+   "confident": 0.254,
+   "all": 0.329,
+   "worst_case_half_width_N_pp": 9.8,
+   "at_nominal_clusters_pp": 7.0
+  },
+  "different_gene_body": {
+   "confident": 0.071,
+   "all": 0.165,
+   "worst_case_half_width_N_pp": 5.2,
+   "at_nominal_clusters_pp": 3.7
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "validation": {
+  "traits": {
+   "Height": {
+    "efo": "OBA_VT0001253",
+    "n_genes": 577,
+    "pearson_r": 0.7193,
+    "spearman_r": 0.7601
+   },
+   "HbA1c": {
+    "efo": "EFO_0004541",
+    "n_genes": 409,
+    "pearson_r": 0.7293,
+    "spearman_r": 0.7296
+   },
+   "Plt": {
+    "efo": "EFO_0004309",
+    "n_genes": 481,
+    "pearson_r": 0.7577,
+    "spearman_r": 0.7732
+   },
+   "ALP": {
+    "efo": "EFO_0004533",
+    "n_genes": 289,
+    "pearson_r": 0.6578,
+    "spearman_r": 0.6314
+   },
+   "MCH": {
+    "efo": "EFO_0004527",
+    "n_genes": 380,
+    "pearson_r": 0.6437,
+    "spearman_r": 0.6801
+   },
+   "Neutro": {
+    "efo": "EFO_0004833",
+    "n_genes": 284,
+    "pearson_r": 0.6054,
+    "spearman_r": 0.6719
+   },
+   "Mono": {
+    "efo": "EFO_0005091",
+    "n_genes": 376,
+    "pearson_r": 0.6082,
+    "spearman_r": 0.7311
+   },
+   "RBC": {
+    "efo": "EFO_0004305",
+    "n_genes": 249,
+    "pearson_r": 0.6349,
+    "spearman_r": 0.6715
+   },
+   "MCV": {
+    "efo": "OBA_0003460",
+    "n_genes": 266,
+    "pearson_r": 0.7352,
+    "spearman_r": 0.7955
+   },
+   "HDLC": {
+    "efo": "EFO_0004612",
+    "n_genes": 213,
+    "pearson_r": 0.8247,
+    "spearman_r": 0.7904
+   },
+   "Lym": {
+    "efo": "EFO_0004587",
+    "n_genes": 206,
+    "pearson_r": 0.7827,
+    "spearman_r": 0.6996
+   }
+  },
+  "n_traits": 11,
+  "median_r": 0.7193,
+  "passes": false
+ },
+ "coverage": {
+  "efos_with_pops": 11,
+  "labelled_loci": 10072,
+  "labelled_with_pops": 1214,
+  "share": 0.1205,
+  "per_source": {
+   "pqtl_coloc": 0.0869,
+   "coding_ind": 0.1808,
+   "coding_own": 0.0921,
+   "burden": 0.2268,
+   "crispri": 0.1765,
+   "clingen": 0.0,
+   "chembl": 0.0
+  }
+ },
+ "note": "validation gate not passed: A/C not computed"
+}

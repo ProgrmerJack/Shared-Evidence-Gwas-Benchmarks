@@ -1,0 +1,38 @@
+{
+  "A_lambert_tf": {
+    "n_tf": 10,
+    "n_rescued": 25,
+    "pct": 0.4,
+    "baseline": 0.08195,
+    "OR": 4.881025015253203,
+    "P": 1.3799921536724723e-05,
+    "tfs": [
+      "ARNT",
+      "FLI1",
+      "GATA2",
+      "IKZF1",
+      "KLF1",
+      "MEIS1",
+      "NFE2",
+      "NFE2L2",
+      "RUNX1",
+      "SMAD5"
+    ]
+  },
+  "B_ccre_types": {
+    "types": {},
+    "total": 2348854
+  },
+  "D_trans_eqtl": {
+    "rescued_with_trans": 0,
+    "genes": []
+  },
+  "E_chembl36": {
+    "drug_target_pairs": 80,
+    "active_pairs": 48,
+    "approved_pairs": 32,
+    "active_unique_drugs": 48,
+    "approved_unique_drugs": 32,
+    "genes_with_drugs": 7
+  }
+}

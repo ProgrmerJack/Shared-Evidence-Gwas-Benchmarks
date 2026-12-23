@@ -1,0 +1,38 @@
+{
+  "note": "CORRECTED v51b egene with proper qval<0.05 GTEx significance filter (prior v51b counted all tested genes)",
+  "method": "GTEx v8 Whole_Blood.v8.egenes.txt.gz qval<0.05",
+  "rescued_n": 25,
+  "rescued_egene_n": 16,
+  "rescued_egene_rate": 0.64,
+  "rescued_non_egenes": [
+    "CDK6",
+    "FLI1",
+    "KLF1",
+    "GATA2",
+    "ZFP36L2",
+    "ATP2B4",
+    "PRKAA1",
+    "RUNX1",
+    "CTR9"
+  ],
+  "background_egene_rate_all_loeuf_defined": 0.63105,
+  "fisher_one_sided": {
+    "OR": 1.039,
+    "P": 0.55266
+  },
+  "fisher_two_sided": {
+    "OR": 1.039,
+    "P": 1.0
+  },
+  "loeuf_matched_null": {
+    "mean": 0.594,
+    "CI95": [
+      0.4,
+      0.76
+    ],
+    "P": 0.4018,
+    "n_iter": 10000,
+    "seed": 42
+  },
+  "interpretation": "NOT statistically significant at LOEUF-matched null (P=0.40, mean null 59.4%); not enriched vs the GTEx-tested background either (Fisher one-sided P=0.55, OR=1.04). The previous '100% (25/25), null 82.6%, P=0.010' claim was inflated by a script bug treating all GTEx-tested genes as eGenes; once the qval<0.05 filter is applied AND the appropriate constraint-matched null is used, no class-level eGene enrichment remains. The rescued class is therefore best described as eGene-rich at the same rate as constraint-matched controls (16/25 = 64% vs LOEUF-matched 59.4%), not as eGene-enriched."
+}

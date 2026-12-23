@@ -1,0 +1,98 @@
+[
+  {
+    "name": "LICENSE",
+    "path": "LICENSE",
+    "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "size": 35149,
+    "url": "https://api.github.com/repos/FinucaneLab/pops/contents/LICENSE?ref=master",
+    "html_url": "https://github.com/FinucaneLab/pops/blob/master/LICENSE",
+    "git_url": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+    "download_url": "https://raw.githubusercontent.com/FinucaneLab/pops/master/LICENSE",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/FinucaneLab/pops/contents/LICENSE?ref=master",
+      "git": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "html": "https://github.com/FinucaneLab/pops/blob/master/LICENSE"
+    }
+  },
+  {
+    "name": "README.md",
+    "path": "README.md",
+    "sha": "018ae2c3b6648d46424b1a42bb89b855df70db07",
+    "size": 5465,
+    "url": "https://api.github.com/repos/FinucaneLab/pops/contents/README.md?ref=master",
+    "html_url": "https://github.com/FinucaneLab/pops/blob/master/README.md",
+    "git_url": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/018ae2c3b6648d46424b1a42bb89b855df70db07",
+    "download_url": "https://raw.githubusercontent.com/FinucaneLab/pops/master/README.md",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/FinucaneLab/pops/contents/README.md?ref=master",
+      "git": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/018ae2c3b6648d46424b1a42bb89b855df70db07",
+      "html": "https://github.com/FinucaneLab/pops/blob/master/README.md"
+    }
+  },
+  {
+    "name": "example",
+    "path": "example",
+    "sha": "09d6b1a638eb86ab98d1f925648a7fa4f8a07a4a",
+    "size": 0,
+    "url": "https://api.github.com/repos/FinucaneLab/pops/contents/example?ref=master",
+    "html_url": "https://github.com/FinucaneLab/pops/tree/master/example",
+    "git_url": "https://api.github.com/repos/FinucaneLab/pops/git/trees/09d6b1a638eb86ab98d1f925648a7fa4f8a07a4a",
+    "download_url": null,
+    "type": "dir",
+    "_links": {
+      "self": "https://api.github.com/repos/FinucaneLab/pops/contents/example?ref=master",
+      "git": "https://api.github.com/repos/FinucaneLab/pops/git/trees/09d6b1a638eb86ab98d1f925648a7fa4f8a07a4a",
+      "html": "https://github.com/FinucaneLab/pops/tree/master/example"
+    }
+  },
+  {
+    "name": "munge_feature_directory.py",
+    "path": "munge_feature_directory.py",
+    "sha": "c1508b964d5c75c20f308c0c3a14c5efcacd6b33",
+    "size": 3943,
+    "url": "https://api.github.com/repos/FinucaneLab/pops/contents/munge_feature_directory.py?ref=master",
+    "html_url": "https://github.com/FinucaneLab/pops/blob/master/munge_feature_directory.py",
+    "git_url": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/c1508b964d5c75c20f308c0c3a14c5efcacd6b33",
+    "download_url": "https://raw.githubusercontent.com/FinucaneLab/pops/master/munge_feature_directory.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/FinucaneLab/pops/contents/munge_feature_directory.py?ref=master",
+      "git": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/c1508b964d5c75c20f308c0c3a14c5efcacd6b33",
+      "html": "https://github.com/FinucaneLab/pops/blob/master/munge_feature_directory.py"
+    }
+  },
+  {
+    "name": "pops.py",
+    "path": "pops.py",
+    "sha": "ae028a55ae4458f5033d96aeb34e7508a043881b",
+    "size": 53076,
+    "url": "https://api.github.com/repos/FinucaneLab/pops/contents/pops.py?ref=master",
+    "html_url": "https://github.com/FinucaneLab/pops/blob/master/pops.py",
+    "git_url": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/ae028a55ae4458f5033d96aeb34e7508a043881b",
+    "download_url": "https://raw.githubusercontent.com/FinucaneLab/pops/master/pops.py",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/FinucaneLab/pops/contents/pops.py?ref=master",
+      "git": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/ae028a55ae4458f5033d96aeb34e7508a043881b",
+      "html": "https://github.com/FinucaneLab/pops/blob/master/pops.py"
+    }
+  },
+  {
+    "name": "requirements.txt",
+    "path": "requirements.txt",
+    "sha": "e23ebc84aac3183ba46e2993f6eaf313350bc91c",
+    "size": 62,
+    "url": "https://api.github.com/repos/FinucaneLab/pops/contents/requirements.txt?ref=master",
+    "html_url": "https://github.com/FinucaneLab/pops/blob/master/requirements.txt",
+    "git_url": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/e23ebc84aac3183ba46e2993f6eaf313350bc91c",
+    "download_url": "https://raw.githubusercontent.com/FinucaneLab/pops/master/requirements.txt",
+    "type": "file",
+    "_links": {
+      "self": "https://api.github.com/repos/FinucaneLab/pops/contents/requirements.txt?ref=master",
+      "git": "https://api.github.com/repos/FinucaneLab/pops/git/blobs/e23ebc84aac3183ba46e2993f6eaf313350bc91c",
+      "html": "https://github.com/FinucaneLab/pops/blob/master/requirements.txt"
+    }
+  }
+]

@@ -1,0 +1,325 @@
+{
+ "training overlap share by group (dep)": [
+  {
+   "dep": false,
+   "gene_pos_train_locus": 0.35,
+   "pick_pos_train_locus": 0.331,
+   "gene_training_positive": 0.35
+  },
+  {
+   "dep": true,
+   "gene_pos_train_locus": 0.258,
+   "pick_pos_train_locus": 0.271,
+   "gene_training_positive": 0.258
+  }
+ ],
+ "QTL primary, rows whose labelled gene is NOT a training positive within 1 Mb": {
+  "flagged loci/genes": [
+   164,
+   78
+  ],
+  "prec flagged": 47.4,
+  "prec others": 75.6,
+  "Delta raw": [
+   -28.2,
+   [
+    -39.5,
+    -16.9
+   ]
+  ],
+  "Delta standardised": [
+   -4.4,
+   [
+    -19.0,
+    8.1
+   ]
+  ],
+  "coverage of flagged weight": 0.99
+ },
+ "QTL primary, rows whose labelled gene IS a training positive within 1 Mb": {
+  "flagged loci/genes": [
+   57,
+   12
+  ],
+  "prec flagged": 91.7,
+  "prec others": 78.2,
+  "Delta raw": [
+   13.5,
+   [
+    -1.9,
+    25.1
+   ]
+  ],
+  "Delta standardised": [
+   6.0,
+   [
+    -21.5,
+    41.9
+   ]
+  ],
+  "coverage of flagged weight": 0.78
+ },
+ "B mean coincidental share D/I": {
+  "false": 0.064,
+  "true": 0.055
+ },
+ "pooled, B limited to traits with coincidental share <= 0.0": {
+  "flagged loci/genes": [
+   115,
+   64
+  ],
+  "prec flagged": 53.1,
+  "prec others": 76.4,
+  "Delta raw": [
+   -23.3,
+   [
+    -35.5,
+    -10.7
+   ]
+  ],
+  "Delta standardised": [
+   -4.5,
+   [
+    -19.8,
+    9.8
+   ]
+  ],
+  "coverage of flagged weight": 0.98
+ },
+ "pooled, B limited to traits with coincidental share <= 0.05": {
+  "flagged loci/genes": [
+   150,
+   80
+  ],
+  "prec flagged": 52.5,
+  "prec others": 77.2,
+  "Delta raw": [
+   -24.7,
+   [
+    -35.3,
+    -14.5
+   ]
+  ],
+  "Delta standardised": [
+   -5.8,
+   [
+    -19.7,
+    7.6
+   ]
+  ],
+  "coverage of flagged weight": 0.97
+ },
+ "pooled, B limited to traits with coincidental share <= 0.1": {
+  "flagged loci/genes": [
+   204,
+   83
+  ],
+  "prec flagged": 53.0,
+  "prec others": 76.8,
+  "Delta raw": [
+   -23.8,
+   [
+    -34.1,
+    -13.5
+   ]
+  ],
+  "Delta standardised": [
+   -4.4,
+   [
+    -18.4,
+    8.4
+   ]
+  ],
+  "coverage of flagged weight": 0.98
+ },
+ "SPLIT A metabolite: pQTL-driven vs independent": {
+  "flagged loci/genes": [
+   49,
+   21
+  ],
+  "prec flagged": 33.3,
+  "prec others": 61.8,
+  "Delta raw": [
+   -28.4,
+   [
+    -47.9,
+    -9.2
+   ]
+  ],
+  "Delta standardised": [
+   -0.3,
+   [
+    -48.3,
+    21.8
+   ]
+  ],
+  "coverage of flagged weight": 0.91
+ },
+ "SPLIT A metabolite: eQTL/sQTL-only dependent vs independent": {
+  "flagged loci/genes": [
+   13,
+   9
+  ],
+  "prec flagged": 33.3,
+  "prec others": 61.8,
+  "Delta raw": [
+   -28.4,
+   [
+    -61.8,
+    6.1
+   ]
+  ],
+  "Delta standardised": [
+   -10.3,
+   [
+    -63.1,
+    33.1
+   ]
+  ],
+  "coverage of flagged weight": 0.96
+ },
+ "SPLIT B: pQTL-driven vs independent": {
+  "flagged loci/genes": [
+   116,
+   27
+  ],
+  "prec flagged": 40.7,
+  "prec others": 76.2,
+  "Delta raw": [
+   -35.4,
+   [
+    -52.2,
+    -17.6
+   ]
+  ],
+  "Delta standardised": [
+   -13.8,
+   [
+    -37.1,
+    20.1
+   ]
+  ],
+  "coverage of flagged weight": 0.79
+ },
+ "SPLIT B: eQTL/sQTL-only dependent vs independent": {
+  "flagged loci/genes": [
+   19,
+   16
+  ],
+  "prec flagged": 62.5,
+  "prec others": 76.2,
+  "Delta raw": [
+   -13.7,
+   [
+    -39.1,
+    9.9
+   ]
+  ],
+  "Delta standardised": [
+   -2.7,
+   [
+    -29.7,
+    30.8
+   ]
+  ],
+  "coverage of flagged weight": 0.94
+ },
+ "SPLIT pooled: pQTL-driven vs independent": {
+  "flagged loci/genes": [
+   165,
+   48
+  ],
+  "prec flagged": 37.5,
+  "prec others": 75.9,
+  "Delta raw": [
+   -38.4,
+   [
+    -51.7,
+    -24.7
+   ]
+  ],
+  "Delta standardised": [
+   -12.4,
+   [
+    -30.3,
+    6.1
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "SPLIT pooled: eQTL/sQTL-only dependent vs independent": {
+  "flagged loci/genes": [
+   56,
+   48
+  ],
+  "prec flagged": 66.7,
+  "prec others": 75.9,
+  "Delta raw": [
+   -9.3,
+   [
+    -23.6,
+    4.5
+   ]
+  ],
+  "Delta standardised": [
+   6.4,
+   [
+    -10.7,
+    21.8
+   ]
+  ],
+  "coverage of flagged weight": 0.98
+ },
+ "calibration: nearest": {
+  "loci": 5115,
+  "genes": 1232,
+  "precision": 77.0,
+  "stated": 74.6,
+  "O = stated - precision": [
+   -2.4,
+   [
+    -4.7,
+    -0.2
+   ]
+  ]
+ },
+ "calibration: not nearest": {
+  "loci": 494,
+  "genes": 180,
+  "precision": 50.9,
+  "stated": 68.6,
+  "O = stated - precision": [
+   17.7,
+   [
+    10.5,
+    24.8
+   ]
+  ]
+ },
+ "calibration: not nearest, QTL-independent": {
+  "loci": 302,
+  "genes": 131,
+  "precision": 54.4,
+  "stated": 68.5,
+  "O = stated - precision": [
+   14.1,
+   [
+    6.3,
+    21.8
+   ]
+  ]
+ },
+ "calibration: not nearest, QTL-dependent": {
+  "loci": 192,
+  "genes": 67,
+  "precision": 44.8,
+  "stated": 68.6,
+  "O = stated - precision": [
+   23.8,
+   [
+    11.4,
+    34.9
+   ]
+  ]
+ }
+}

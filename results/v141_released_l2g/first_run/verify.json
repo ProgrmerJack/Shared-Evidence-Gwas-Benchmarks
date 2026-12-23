@@ -1,0 +1,114 @@
+{
+ "refit": {
+  "QTL features removed": [
+   "eQtlColocClppMaximum",
+   "pQtlColocClppMaximum",
+   "sQtlColocClppMaximum",
+   "eQtlColocH4Maximum",
+   "pQtlColocH4Maximum",
+   "sQtlColocH4Maximum",
+   "eQtlColocClppMaximumNeighbourhood",
+   "pQtlColocClppMaximumNeighbourhood",
+   "sQtlColocClppMaximumNeighbourhood",
+   "eQtlColocH4MaximumNeighbourhood",
+   "pQtlColocH4MaximumNeighbourhood",
+   "sQtlColocH4MaximumNeighbourhood",
+   "transPQtlColocH4Maximum",
+   "transPQtlColocH4MaximumNeighbourhood"
+  ],
+  "panel credible sets without released predictions (left out of every analysis)": 5,
+  "panel credible sets": 8756,
+  "own noQ top = tops_2612 gene_noQ": 8756,
+  "differ": 0
+ },
+ "PRIMARY (26.12): A + B pooled": {
+  "own": {
+   "precision D": 51.5625,
+   "precision I": 76.09551427974866,
+   "stated D": 67.53859461076283,
+   "stated I": 74.56731658290347,
+   "Delta": -24.533014279748656,
+   "ci95": [
+    -35.09338330006644,
+    -14.317875621017846
+   ],
+   "word": "QTL-dependent picks are less often right",
+   "genes D, I": [
+    96,
+    1257
+   ]
+  },
+  "main": {
+   "precision D": 51.56,
+   "precision I": 76.1,
+   "Delta": {
+    "est": -24.54,
+    "ci95": [
+     -34.75,
+     -14.49
+    ]
+   },
+   "word": "QTL-dependent picks are less often right"
+  },
+  "match": true
+ },
+ "A: protein + metabolite (known truth)": {
+  "own": {
+   "precision D": 55.34591194968554,
+   "precision I": 76.87082597450534,
+   "stated D": 67.53162611812559,
+   "stated I": 74.99854972793113,
+   "Delta": -21.5249140248198,
+   "ci95": [
+    -34.63716524045796,
+    -9.039574810236887
+   ],
+   "word": "QTL-dependent picks are less often right",
+   "genes D, I": [
+    53,
+    835
+   ]
+  },
+  "main": {
+   "precision D": 55.35,
+   "precision I": 76.87,
+   "Delta": {
+    "est": -21.52,
+    "ci95": [
+     -34.71,
+     -7.98
+    ]
+   },
+   "word": "QTL-dependent picks are less often right"
+  },
+  "match": true
+ },
+ "PART 2": {
+  "A": {
+   "breaks, fixes (own)": [
+    91,
+    155
+   ],
+   "main": [
+    91,
+    155
+   ]
+  },
+  "B": {
+   "breaks, fixes (own)": [
+    93,
+    85
+   ],
+   "main": [
+    93,
+    85
+   ]
+  }
+ },
+ "ot_2612 pairs resting only on QTL-dependent picks": {
+  "own": 10287,
+  "main": 10287,
+  "pairs own": 302482
+ },
+ "all_match": true
+}

@@ -1,0 +1,113 @@
+{
+ "m": 227941,
+ "rows": {
+  "base (F88)": {
+   "loci": [
+    862,
+    862
+   ],
+   "W pick": [
+    48.98,
+    41.11,
+    56.66
+   ],
+   "W nearest": [
+    37.27,
+    30.42,
+    44.06
+   ],
+   "difference": [
+    11.7,
+    2.91,
+    20.54
+   ]
+  },
+  "coloc": {
+   "loci": [
+    375,
+    375
+   ],
+   "W pick": [
+    41.44,
+    32.65,
+    50.79
+   ],
+   "W nearest": [
+    39.69,
+    31.43,
+    48.31
+   ],
+   "difference": [
+    1.75,
+    -7.35,
+    11.03
+   ]
+  },
+  "coloc, labelled gene tested": {
+   "loci": [
+    271,
+    271
+   ],
+   "W pick": [
+    35.31,
+    26.43,
+    44.79
+   ],
+   "W nearest": [
+    36.23,
+    27.71,
+    44.68
+   ],
+   "difference": [
+    -0.92,
+    -9.89,
+    8.33
+   ]
+  },
+  "base at the loci the step drops": {
+   "loci": [
+    487,
+    487
+   ],
+   "W pick": [
+    59.45,
+    48.18,
+    69.58
+   ],
+   "W nearest": [
+    37.32,
+    27.29,
+    47.57
+   ],
+   "difference": [
+    22.12,
+    6.72,
+    36.39
+   ]
+  },
+  "base at the loci the step keeps": {
+   "loci": [
+    375,
+    375
+   ],
+   "W pick": [
+    39.83,
+    30.91,
+    49.11
+   ],
+   "W nearest": [
+    39.69,
+    31.43,
+    48.31
+   ],
+   "difference": [
+    0.14,
+    -9.25,
+    9.78
+   ]
+  }
+ },
+ "largest difference in an estimate": 0.0,
+ "largest difference in an interval end": 0.61,
+ "VERIFIED": true
+}

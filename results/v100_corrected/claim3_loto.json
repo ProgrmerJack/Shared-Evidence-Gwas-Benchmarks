@@ -1,0 +1,378 @@
+{
+ "FinnGen_secondary": {
+  "benchmark": "FinnGen (4 traits; secondary)",
+  "n_loci": 381,
+  "n_cross_trait_recurrent": 309,
+  "n_not_cross_trait_recurrent": 72,
+  "n_loci_in_2plus_traits": 0,
+  "LOTO_vs_distance_all": {
+   "n": 381,
+   "est_pp": 28.35,
+   "ci95_pp": [
+    18.44,
+    37.48
+   ],
+   "mcnemar_seed0": {
+    "b10": 143,
+    "b01": 35,
+    "b10_expected": 143.0,
+    "b01_expected": 35.0,
+    "p": 1.0758722094411622e-16
+   }
+  },
+  "LOTO_vs_distance_cross_trait_recurrent": {
+   "n": 309,
+   "est_pp": 33.82,
+   "ci95_pp": [
+    22.78,
+    43.73
+   ],
+   "mcnemar_seed0": {
+    "b10": 124,
+    "b01": 20,
+    "b10_expected": 124.5,
+    "b01_expected": 20.0,
+    "p": 1.6138980108815925e-19
+   }
+  },
+  "LOTO_vs_distance_not_cross_trait_recurrent": {
+   "n": 72,
+   "est_pp": 4.86,
+   "ci95_pp": [
+    -13.51,
+    21.52
+   ],
+   "mcnemar_seed0": {
+    "b10": 18,
+    "b01": 15,
+    "b10_expected": 18.5,
+    "b01_expected": 15.0,
+    "p": 0.7283324808813632
+   }
+  },
+  "LOTO_stratum_difference_pp": {
+   "est_pp": 28.96,
+   "ci95_pp": [
+    8.43,
+    49.13
+   ]
+  },
+  "LOGO_vs_distance_all": {
+   "n": 381,
+   "est_pp": 5.63,
+   "ci95_pp": [
+    -1.78,
+    12.11
+   ],
+   "mcnemar_seed0": {
+    "b10": 60,
+    "b01": 54,
+    "b10_expected": 60.5,
+    "b01_expected": 54.5,
+    "p": 0.6397693686429508
+   }
+  },
+  "LOGO_vs_distance_cross_trait_recurrent": {
+   "n": 309,
+   "est_pp": 6.04,
+   "ci95_pp": [
+    -2.25,
+    13.7
+   ],
+   "mcnemar_seed0": {
+    "b10": 47,
+    "b01": 42,
+    "b10_expected": 47.0,
+    "b01_expected": 41.5,
+    "p": 0.6718086491746103
+   }
+  },
+  "LOGO_vs_distance_not_cross_trait_recurrent": {
+   "n": 72,
+   "est_pp": 3.84,
+   "ci95_pp": [
+    -10.25,
+    16.73
+   ],
+   "mcnemar_seed0": {
+    "b10": 14,
+    "b01": 13,
+    "b10_expected": 13.5,
+    "b01_expected": 13.0,
+    "p": 1.0
+   }
+  },
+  "LOGO_stratum_difference_pp": {
+   "est_pp": 2.2,
+   "ci95_pp": [
+    -12.8,
+    18.01
+   ]
+  },
+  "LOLO_vs_distance_all": {
+   "n": 381,
+   "est_pp": 28.92,
+   "ci95_pp": [
+    18.64,
+    38.24
+   ],
+   "mcnemar_seed0": {
+    "b10": 150,
+    "b01": 35,
+    "b10_expected": 150.5,
+    "b01_expected": 35.0,
+    "p": 3.695697583110019e-18
+   }
+  },
+  "LOLO_vs_distance_cross_trait_recurrent": {
+   "n": 309,
+   "est_pp": 33.69,
+   "ci95_pp": [
+    21.98,
+    44.19
+   ],
+   "mcnemar_seed0": {
+    "b10": 132,
+    "b01": 23,
+    "b10_expected": 131.5,
+    "b01_expected": 23.0,
+    "p": 8.752471259021748e-20
+   }
+  },
+  "LOLO_vs_distance_not_cross_trait_recurrent": {
+   "n": 72,
+   "est_pp": 8.45,
+   "ci95_pp": [
+    -7.97,
+    24.13
+   ],
+   "mcnemar_seed0": {
+    "b10": 19,
+    "b01": 12,
+    "b10_expected": 19.0,
+    "b01_expected": 12.0,
+    "p": 0.28104151505976915
+   }
+  },
+  "LOLO_stratum_difference_pp": {
+   "est_pp": 25.24,
+   "ci95_pp": [
+    6.03,
+    44.55
+   ]
+  },
+  "LOTO_minus_LOGO": {
+   "est_pp": 22.72,
+   "ci95_pp": [
+    16.02,
+    29.09
+   ]
+  },
+  "sensitivity_excluding_loci_in_2plus_traits": {
+   "n": 381,
+   "LOTO_minus_LOGO": {
+    "est_pp": 22.72,
+    "ci95_pp": [
+     16.02,
+     29.09
+    ]
+   },
+   "LOTO_vs_distance": {
+    "est_pp": 28.35,
+    "ci95_pp": [
+     18.44,
+     37.48
+    ]
+   }
+  },
+  "LOTO_identical_across_seeds": true
+ },
+ "E2G": {
+  "benchmark": "ENCODE-rE2G",
+  "n_loci": 555,
+  "n_cross_trait_recurrent": 209,
+  "n_not_cross_trait_recurrent": 346,
+  "n_loci_in_2plus_traits": 9,
+  "LOTO_vs_distance_all": {
+   "n": 555,
+   "est_pp": 6.85,
+   "ci95_pp": [
+    1.67,
+    12.1
+   ],
+   "mcnemar_seed0": {
+    "b10": 68,
+    "b01": 30,
+    "b10_expected": 68.0,
+    "b01_expected": 30.0,
+    "p": 0.00015615831700632914
+   }
+  },
+  "LOTO_vs_distance_cross_trait_recurrent": {
+   "n": 209,
+   "est_pp": 14.35,
+   "ci95_pp": [
+    5.55,
+    24.17
+   ],
+   "mcnemar_seed0": {
+    "b10": 34,
+    "b01": 4,
+    "b10_expected": 34.0,
+    "b01_expected": 4.0,
+    "p": 6.038535502739251e-07
+   }
+  },
+  "LOTO_vs_distance_not_cross_trait_recurrent": {
+   "n": 346,
+   "est_pp": 2.31,
+   "ci95_pp": [
+    -3.48,
+    7.8
+   ],
+   "mcnemar_seed0": {
+    "b10": 34,
+    "b01": 26,
+    "b10_expected": 34.0,
+    "b01_expected": 26.0,
+    "p": 0.36629400670329104
+   }
+  },
+  "LOTO_stratum_difference_pp": {
+   "est_pp": 12.04,
+   "ci95_pp": [
+    1.16,
+    23.15
+   ]
+  },
+  "LOGO_vs_distance_all": {
+   "n": 555,
+   "est_pp": 4.58,
+   "ci95_pp": [
+    0.73,
+    8.31
+   ],
+   "mcnemar_seed0": {
+    "b10": 56,
+    "b01": 45,
+    "b10_expected": 56.0,
+    "b01_expected": 45.0,
+    "p": 0.3197273207002652
+   }
+  },
+  "LOGO_vs_distance_cross_trait_recurrent": {
+   "n": 209,
+   "est_pp": 6.99,
+   "ci95_pp": [
+    -0.41,
+    13.61
+   ],
+   "mcnemar_seed0": {
+    "b10": 23,
+    "b01": 10,
+    "b10_expected": 23.0,
+    "b01_expected": 10.0,
+    "p": 0.03508203336969018
+   }
+  },
+  "LOGO_vs_distance_not_cross_trait_recurrent": {
+   "n": 346,
+   "est_pp": 3.12,
+   "ci95_pp": [
+    -1.27,
+    7.72
+   ],
+   "mcnemar_seed0": {
+    "b10": 33,
+    "b01": 35,
+    "b10_expected": 33.0,
+    "b01_expected": 35.0,
+    "p": 0.9035973456835127
+   }
+  },
+  "LOGO_stratum_difference_pp": {
+   "est_pp": 3.86,
+   "ci95_pp": [
+    -4.9,
+    11.98
+   ]
+  },
+  "LOLO_vs_distance_all": {
+   "n": 555,
+   "est_pp": 13.07,
+   "ci95_pp": [
+    8.58,
+    17.47
+   ],
+   "mcnemar_seed0": {
+    "b10": 85,
+    "b01": 13,
+    "b10_expected": 85.0,
+    "b01_expected": 13.0,
+    "p": 3.9846743192350404e-14
+   }
+  },
+  "LOLO_vs_distance_cross_trait_recurrent": {
+   "n": 209,
+   "est_pp": 19.27,
+   "ci95_pp": [
+    9.85,
+    28.47
+   ],
+   "mcnemar_seed0": {
+    "b10": 43,
+    "b01": 3,
+    "b10_expected": 43.0,
+    "b01_expected": 3.0,
+    "p": 4.6219383875722997e-10
+   }
+  },
+  "LOLO_vs_distance_not_cross_trait_recurrent": {
+   "n": 346,
+   "est_pp": 9.32,
+   "ci95_pp": [
+    5.32,
+    13.67
+   ],
+   "mcnemar_seed0": {
+    "b10": 42,
+    "b01": 10,
+    "b10_expected": 42.0,
+    "b01_expected": 10.0,
+    "p": 9.063271916964766e-06
+   }
+  },
+  "LOLO_stratum_difference_pp": {
+   "est_pp": 9.95,
+   "ci95_pp": [
+    -0.28,
+    20.29
+   ]
+  },
+  "LOTO_minus_LOGO": {
+   "est_pp": 2.27,
+   "ci95_pp": [
+    -0.3,
+    5.51
+   ]
+  },
+  "sensitivity_excluding_loci_in_2plus_traits": {
+   "n": 546,
+   "LOTO_minus_LOGO": {
+    "est_pp": 2.37,
+    "ci95_pp": [
+     -0.21,
+     5.68
+    ]
+   },
+   "LOTO_vs_distance": {
+    "est_pp": 7.14,
+    "ci95_pp": [
+     1.87,
+     12.42
+    ]
+   }
+  },
+  "LOTO_identical_across_seeds": true
+ }
+}

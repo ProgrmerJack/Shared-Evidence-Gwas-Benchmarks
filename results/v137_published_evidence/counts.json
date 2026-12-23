@@ -1,0 +1,35 @@
+{
+ "new_leads_in_22.09": 636,
+ "with_label_scored": 636,
+ "genes": 326,
+ "by_type": {
+  "burden": {
+   "leads": 187,
+   "genes": 131,
+   "mean_coincidental_share": 0.102
+  },
+  "crispri": {
+   "leads": 378,
+   "genes": 138,
+   "mean_coincidental_share": 0.0
+  },
+  "mendelian": {
+   "leads": 52,
+   "genes": 48,
+   "mean_coincidental_share": 0.093
+  },
+  "metabolite": {
+   "leads": 19,
+   "genes": 19,
+   "mean_coincidental_share": 0.049
+  }
+ },
+ "candidates_per_locus": 16.6,
+ "same_study": 147,
+ "unfiltered_leads": 1625,
+ "published_loci": 429,
+ "published_genes": 369,
+ "aragam_eqtl_and_consensus": 97,
+ "aragam_units": 215,
+ "genes_per_locus_S24": 8.0
+}

@@ -1,0 +1,2183 @@
+{
+ "words_compared": 487,
+ "words_changed": [
+  {
+   "file": "v102/B_FinnGen.json",
+   "key": "pooled_random_candidate/convergent",
+   "old": true,
+   "new": false
+  },
+  {
+   "file": "v107/matched.json",
+   "key": "FinnGen/sensitivity_no_exclusions/chembl/ranking",
+   "old": [
+    "L2G",
+    "cS2G",
+    "body",
+    "TSS"
+   ],
+   "new": [
+    "L2G",
+    "body",
+    "cS2G",
+    "TSS"
+   ]
+  },
+  {
+   "file": "v107/matched.json",
+   "key": "FinnGen/sensitivity_no_exclusions/chembl/ranking_ties",
+   "old": [],
+   "new": [
+    "body",
+    "cS2G"
+   ]
+  },
+  {
+   "file": "v107/matched.json",
+   "key": "UKB/sensitivity_no_exclusions/chembl/ranking",
+   "old": [
+    "L2G",
+    "TSS",
+    "body",
+    "cS2G"
+   ],
+   "new": [
+    "L2G",
+    "TSS",
+    "cS2G",
+    "body"
+   ]
+  },
+  {
+   "file": "v112/analysis.json",
+   "key": "sets/posthoc:burden, called gene in no L2G training row/L2G-body/word",
+   "old": "real gain",
+   "new": "undecided"
+  },
+  {
+   "file": "v112/analysis.json",
+   "key": "sets/sens:CRISPRi alone, blood-cell traits/L2G-body/word",
+   "old": null,
+   "new": "undecided"
+  },
+  {
+   "file": "v112/analysis.json",
+   "key": "sets/sens:CRISPRi alone, blood-cell traits/cS2G-body/word",
+   "old": null,
+   "new": "undecided"
+  },
+  {
+   "file": "v112/analysis.json",
+   "key": "sets/sens:CRISPRi at blood-cell traits only (with burden)/L2G-body/word",
+   "old": null,
+   "new": "undecided"
+  },
+  {
+   "file": "v112/analysis.json",
+   "key": "sets/sens:CRISPRi at blood-cell traits only (with burden)/cS2G-body/word",
+   "old": null,
+   "new": "undecided"
+  },
+  {
+   "file": "v112/analysis.json",
+   "key": "sets/source:burden/L2G-body/word",
+   "old": "real gain",
+   "new": "undecided"
+  }
+ ],
+ "rows": [
+  {
+   "block": "B",
+   "quantity": "UKB burden single-call loci",
+   "file": "v102/B_UKB.json",
+   "old": 1205,
+   "new": 1173
+  },
+  {
+   "block": "B",
+   "quantity": "UKB burden raw",
+   "file": "v102/B_UKB.json",
+   "old": 0.427,
+   "new": 0.4216
+  },
+  {
+   "block": "B",
+   "quantity": "UKB burden IPW",
+   "file": "v102/B_UKB.json",
+   "old": 0.4798,
+   "new": 0.4748
+  },
+  {
+   "block": "B",
+   "quantity": "UKB burden IPW 95% CI",
+   "file": "v102/B_UKB.json",
+   "old": [
+    0.4165,
+    0.5353
+   ],
+   "new": [
+    0.4106,
+    0.5258
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "UKB pooled IPW",
+   "file": "v102/B_UKB.json",
+   "old": 0.5346,
+   "new": 0.5349
+  },
+  {
+   "block": "B",
+   "quantity": "UKB pooled IPW 95% CI",
+   "file": "v102/B_UKB.json",
+   "old": [
+    0.4923,
+    0.5694
+   ],
+   "new": [
+    0.496,
+    0.5716
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "UKB pooled raw",
+   "file": "v102/B_UKB.json",
+   "old": 0.4897,
+   "new": 0.4872
+  },
+  {
+   "block": "B",
+   "quantity": "UKB heterogeneity P (IPW)",
+   "file": "v102/B_UKB.json",
+   "old": 0.001841575863520856,
+   "new": 0.001233845832347391
+  },
+  {
+   "block": "B",
+   "quantity": "UKB max deviation",
+   "file": "v102/B_UKB.json",
+   "old": 0.1625,
+   "new": 0.1622
+  },
+  {
+   "block": "B",
+   "quantity": "UKB gene-body pooled IPW",
+   "file": "v102/B_UKB.json",
+   "old": 0.6679,
+   "new": 0.6832
+  },
+  {
+   "block": "B",
+   "quantity": "UKB post hoc (b) pooled IPW",
+   "file": "v102/B_UKB.json",
+   "old": 0.5425,
+   "new": 0.5407
+  },
+  {
+   "block": "B",
+   "quantity": "UKB post hoc (b) P (IPW)",
+   "file": "v102/B_UKB.json",
+   "old": 0.0009146936546652098,
+   "new": 0.0005741857829903984
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top burden n",
+   "file": "v102/A.json",
+   "old": 631,
+   "new": 626
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top burden diff_pp",
+   "file": "v102/A.json",
+   "old": 8.48,
+   "new": 8.55
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top burden ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    4.26,
+    12.95
+   ],
+   "new": [
+    4.3,
+    13.17
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top POOLED n",
+   "file": "v102/A.json",
+   "old": 6684,
+   "new": 6679
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top POOLED diff_pp",
+   "file": "v102/A.json",
+   "old": 23.45,
+   "new": 23.47
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top POOLED ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    18.92,
+    27.96
+   ],
+   "new": [
+    19.09,
+    28.18
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top POOLED_POSTHOC_excl_coding n",
+   "file": "v102/A.json",
+   "old": 3707,
+   "new": 3702
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top POOLED_POSTHOC_excl_coding diff_pp",
+   "file": "v102/A.json",
+   "old": 20.89,
+   "new": 20.92
+  },
+  {
+   "block": "A",
+   "quantity": "UKB l2g_top POOLED_POSTHOC_excl_coding ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    15.92,
+    26.6
+   ],
+   "new": [
+    16.02,
+    26.6
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top burden n",
+   "file": "v102/A.json",
+   "old": 950,
+   "new": 925
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top burden diff_pp",
+   "file": "v102/A.json",
+   "old": 9.58,
+   "new": 10.38
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top burden ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    5.22,
+    13.75
+   ],
+   "new": [
+    6.22,
+    14.81
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top POOLED n",
+   "file": "v102/A.json",
+   "old": 11331,
+   "new": 11251
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top POOLED diff_pp",
+   "file": "v102/A.json",
+   "old": 11.71,
+   "new": 11.86
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top POOLED ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    6.28,
+    17.08
+   ],
+   "new": [
+    6.55,
+    16.97
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top POOLED_POSTHOC_excl_coding n",
+   "file": "v102/A.json",
+   "old": 5998,
+   "new": 5918
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top POOLED_POSTHOC_excl_coding diff_pp",
+   "file": "v102/A.json",
+   "old": 8.13,
+   "new": 8.36
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top POOLED_POSTHOC_excl_coding ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    1.15,
+    14.38
+   ],
+   "new": [
+    1.51,
+    14.8
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen burden single-call loci",
+   "file": "v102/B_FinnGen.json",
+   "old": 56,
+   "new": 56
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen burden raw",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.5714,
+   "new": 0.5714
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen burden IPW",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.6495,
+   "new": 0.6495
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen burden IPW 95% CI",
+   "file": "v102/B_FinnGen.json",
+   "old": [
+    0.4173,
+    0.799
+   ],
+   "new": [
+    0.452,
+    0.8044
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen pooled IPW",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.4738,
+   "new": 0.4806
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen pooled IPW 95% CI",
+   "file": "v102/B_FinnGen.json",
+   "old": [
+    0.4323,
+    0.5182
+   ],
+   "new": [
+    0.4411,
+    0.5343
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen pooled raw",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.4513,
+   "new": 0.4685
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen heterogeneity P (IPW)",
+   "file": "v102/B_FinnGen.json",
+   "old": 1.0107566129530941e-07,
+   "new": 1.407509200793201e-07
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen max deviation",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.2072,
+   "new": 0.214
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen gene-body pooled IPW",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.8465,
+   "new": 0.845
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen post hoc (b) pooled IPW",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.5876,
+   "new": 0.5876
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen post hoc (b) P (IPW)",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.24456244752454567,
+   "new": 0.24335790708696048
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top burden n",
+   "file": "v102/A.json",
+   "old": 8,
+   "new": 8
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top burden diff_pp",
+   "file": "v102/A.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top burden ci95_pp",
+   "file": "v102/A.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top POOLED n",
+   "file": "v102/A.json",
+   "old": 751,
+   "new": 751
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top POOLED diff_pp",
+   "file": "v102/A.json",
+   "old": 29.83,
+   "new": 29.83
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top POOLED ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    24.25,
+    36.23
+   ],
+   "new": [
+    24.25,
+    36.23
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top POOLED_POSTHOC_excl_coding n",
+   "file": "v102/A.json",
+   "old": 434,
+   "new": 434
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top POOLED_POSTHOC_excl_coding diff_pp",
+   "file": "v102/A.json",
+   "old": 28.11,
+   "new": 28.11
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen l2g_top POOLED_POSTHOC_excl_coding ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    21.34,
+    35.14
+   ],
+   "new": [
+    21.34,
+    35.14
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top burden n",
+   "file": "v102/A.json",
+   "old": 43,
+   "new": 43
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top burden diff_pp",
+   "file": "v102/A.json",
+   "old": 0.0,
+   "new": 0.0
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top burden ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    -12.82,
+    13.04
+   ],
+   "new": [
+    -12.82,
+    13.04
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top POOLED n",
+   "file": "v102/A.json",
+   "old": 1637,
+   "new": 1529
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top POOLED diff_pp",
+   "file": "v102/A.json",
+   "old": 12.28,
+   "new": 13.54
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top POOLED ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    6.92,
+    18.58
+   ],
+   "new": [
+    7.59,
+    20.25
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top POOLED_POSTHOC_excl_coding n",
+   "file": "v102/A.json",
+   "old": 1141,
+   "new": 1033
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top POOLED_POSTHOC_excl_coding diff_pp",
+   "file": "v102/A.json",
+   "old": 7.71,
+   "new": 9.1
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top POOLED_POSTHOC_excl_coding ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    2.48,
+    13.17
+   ],
+   "new": [
+    3.41,
+    15.49
+   ]
+  },
+  {
+   "block": "E1",
+   "quantity": "a (r1)",
+   "file": "v104/e1_accuracy.json",
+   "old": 0.5836,
+   "new": 0.5834
+  },
+  {
+   "block": "E1",
+   "quantity": "RS_true (r1)",
+   "file": "v104/e1.json",
+   "old": 3.1418,
+   "new": 3.1426
+  },
+  {
+   "block": "E1",
+   "quantity": "a (r2)",
+   "file": "v104/e1_accuracy.json",
+   "old": 0.6892,
+   "new": 0.6899
+  },
+  {
+   "block": "E1",
+   "quantity": "RS_true (r2)",
+   "file": "v104/e1.json",
+   "old": 3.385,
+   "new": 3.3826
+  },
+  {
+   "block": "E1",
+   "quantity": "a (r3)",
+   "file": "v104/e1_accuracy.json",
+   "old": 0.7883,
+   "new": 0.7888
+  },
+  {
+   "block": "E1",
+   "quantity": "RS_true (r3)",
+   "file": "v104/e1.json",
+   "old": 2.7695,
+   "new": 2.7684
+  },
+  {
+   "block": "E1",
+   "quantity": "a (r4)",
+   "file": "v104/e1_accuracy.json",
+   "old": 0.7152,
+   "new": 0.7159
+  },
+  {
+   "block": "E1",
+   "quantity": "RS_true (r4)",
+   "file": "v104/e1.json",
+   "old": 3.0718,
+   "new": 3.0698
+  },
+  {
+   "block": "E1",
+   "quantity": "consistency Wald P",
+   "file": "v104/e1.json",
+   "old": 0.0001426255730422313,
+   "new": 0.00015576796965770397
+  },
+  {
+   "block": "E1",
+   "quantity": "S1 burden-only Wald P",
+   "file": "v104/e1.json",
+   "old": 0.027199797716223557,
+   "new": 0.033465223606175945
+  },
+  {
+   "block": "E2",
+   "quantity": "conditional Wald P (registered)",
+   "file": "v104/e2.json",
+   "old": 0.00022483198618789831,
+   "new": 7.682617414808159e-05
+  },
+  {
+   "block": "E2",
+   "quantity": "unconditional Wald P",
+   "file": "v104/e2.json",
+   "old": 0.010254213092822565,
+   "new": 0.004648062227558411
+  },
+  {
+   "block": "E2",
+   "quantity": "burden coefficient",
+   "file": "v104/e2.json",
+   "old": -0.3068,
+   "new": -0.3182
+  },
+  {
+   "block": "P2",
+   "quantity": "L2G vs TSS a_L_disc (registered pool)",
+   "file": "v105/p2.json",
+   "old": 0.3821,
+   "new": 0.3845
+  },
+  {
+   "block": "P2",
+   "quantity": "L2G vs TSS a_other_disc (registered pool)",
+   "file": "v105/p2.json",
+   "old": 0.1432,
+   "new": 0.14
+  },
+  {
+   "block": "P2",
+   "quantity": "L2G vs TSS a_conc (registered pool)",
+   "file": "v105/p2.json",
+   "old": 0.6377,
+   "new": 0.6366
+  },
+  {
+   "block": "P2",
+   "quantity": "L2G vs TSS D_pred (registered pool)",
+   "file": "v105/p2.json",
+   "old": 0.0294,
+   "new": 0.0301
+  },
+  {
+   "block": "P2",
+   "quantity": "L2G vs TSS D_pred_ci95 (registered pool)",
+   "file": "v105/p2.json",
+   "old": [
+    0.01,
+    0.0554
+   ],
+   "new": [
+    0.0089,
+    0.0545
+   ]
+  },
+  {
+   "block": "P2",
+   "quantity": "D_obs (label-independent)",
+   "file": "v105/p2.json",
+   "old": 0.1364,
+   "new": 0.1364
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB theta",
+   "file": "v106/p3.json",
+   "old": 0.6971,
+   "new": 0.6971
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|coding_ind n",
+   "file": "v106/p3.json",
+   "old": 244,
+   "new": 244
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|coding_ind agree",
+   "file": "v106/p3.json",
+   "old": 0.5615,
+   "new": 0.5615
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|coding_ind ci95",
+   "file": "v106/p3.json",
+   "old": [
+    0.462,
+    0.6709
+   ],
+   "new": [
+    0.4534,
+    0.6741
+   ]
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|coding_ind pred_single_causal",
+   "file": "v106/p3.json",
+   "old": 0.5895,
+   "new": 0.5895
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|burden n",
+   "file": "v106/p3.json",
+   "old": 119,
+   "new": 115
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|burden agree",
+   "file": "v106/p3.json",
+   "old": 0.605,
+   "new": 0.6
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|burden ci95",
+   "file": "v106/p3.json",
+   "old": [
+    0.4516,
+    0.7342
+   ],
+   "new": [
+    0.4504,
+    0.7383
+   ]
+  },
+  {
+   "block": "P3",
+   "quantity": "UKB pqtl_coloc|burden pred_single_causal",
+   "file": "v106/p3.json",
+   "old": 0.5541,
+   "new": 0.5487
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED n",
+   "file": "v107/matched.json",
+   "old": 6151,
+   "new": 6146
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED L2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 11.8,
+   "new": 11.81
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED L2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    9.08,
+    15.11
+   ],
+   "new": [
+    8.96,
+    15.04
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED cS2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 1.7,
+   "new": 1.72
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED cS2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    -0.89,
+    4.49
+   ],
+   "new": [
+    -0.97,
+    4.42
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED L2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 23.99,
+   "new": 24.01
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED L2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    19.68,
+    28.86
+   ],
+   "new": [
+    19.57,
+    28.71
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED cS2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 13.89,
+   "new": 13.92
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED cS2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    10.15,
+    17.83
+   ],
+   "new": [
+    10.18,
+    17.9
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED body-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 12.19,
+   "new": 12.2
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED body-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    8.74,
+    16.33
+   ],
+   "new": [
+    8.69,
+    16.26
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden n",
+   "file": "v107/matched.json",
+   "old": 510,
+   "new": 505
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden L2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 2.01,
+   "new": 2.03
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden L2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    -0.13,
+    4.27
+   ],
+   "new": [
+    -0.1,
+    4.3
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden cS2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": -0.93,
+   "new": -0.74
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden cS2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    -4.46,
+    2.55
+   ],
+   "new": [
+    -4.26,
+    2.88
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden L2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 9.71,
+   "new": 9.8
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden L2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    5.3,
+    14.27
+   ],
+   "new": [
+    5.4,
+    14.39
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden cS2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 6.76,
+   "new": 7.03
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden cS2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    1.25,
+    12.33
+   ],
+   "new": [
+    1.62,
+    12.84
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden body-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 7.7,
+   "new": 7.77
+  },
+  {
+   "block": "M",
+   "quantity": "UKB burden body-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    3.7,
+    11.81
+   ],
+   "new": [
+    3.65,
+    11.81
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding n",
+   "file": "v107/matched.json",
+   "old": 3508,
+   "new": 3503
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding L2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 17.46,
+   "new": 17.49
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding L2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    12.84,
+    22.62
+   ],
+   "new": [
+    12.86,
+    22.69
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding cS2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 3.98,
+   "new": 4.01
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding cS2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    0.28,
+    8.32
+   ],
+   "new": [
+    0.14,
+    8.54
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding L2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 21.68,
+   "new": 21.71
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding L2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    16.33,
+    27.59
+   ],
+   "new": [
+    16.36,
+    27.77
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding cS2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 8.2,
+   "new": 8.24
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding cS2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    4.43,
+    12.53
+   ],
+   "new": [
+    4.39,
+    12.73
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding body-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 4.22,
+   "new": 4.22
+  },
+  {
+   "block": "M",
+   "quantity": "UKB POOLED_POSTHOC_excl_coding body-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    1.85,
+    6.88
+   ],
+   "new": [
+    1.86,
+    6.98
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED n",
+   "file": "v107/matched.json",
+   "old": 604,
+   "new": 604
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED L2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 16.23,
+   "new": 16.23
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED L2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    11.69,
+    21.01
+   ],
+   "new": [
+    11.69,
+    21.01
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED cS2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 0.0,
+   "new": 0.0
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED cS2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    -6.0,
+    5.55
+   ],
+   "new": [
+    -6.0,
+    5.55
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED L2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 27.48,
+   "new": 27.48
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED L2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    21.34,
+    34.43
+   ],
+   "new": [
+    21.34,
+    34.43
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED cS2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 11.26,
+   "new": 11.26
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED cS2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    3.62,
+    18.98
+   ],
+   "new": [
+    3.62,
+    18.98
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED body-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 11.26,
+   "new": 11.26
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED body-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    6.23,
+    16.78
+   ],
+   "new": [
+    6.23,
+    16.78
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden n",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden L2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden L2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden cS2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden cS2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden L2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden L2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden cS2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden cS2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden body-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen burden body-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": null,
+   "new": null
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding n",
+   "file": "v107/matched.json",
+   "old": 393,
+   "new": 393
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding L2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 22.01,
+   "new": 22.01
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding L2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    16.14,
+    28.11
+   ],
+   "new": [
+    16.14,
+    28.11
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding cS2G-body diff_pp",
+   "file": "v107/matched.json",
+   "old": 0.38,
+   "new": 0.38
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding cS2G-body ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    -8.69,
+    8.15
+   ],
+   "new": [
+    -8.69,
+    8.15
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding L2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 29.01,
+   "new": 29.01
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding L2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    21.51,
+    36.59
+   ],
+   "new": [
+    21.51,
+    36.59
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding cS2G-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 7.38,
+   "new": 7.38
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding cS2G-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    -2.7,
+    16.85
+   ],
+   "new": [
+    -2.7,
+    16.85
+   ]
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding body-TSS diff_pp",
+   "file": "v107/matched.json",
+   "old": 7.0,
+   "new": 7.0
+  },
+  {
+   "block": "M",
+   "quantity": "FinnGen POOLED_POSTHOC_excl_coding body-TSS ci95_pp",
+   "file": "v107/matched.json",
+   "old": [
+    1.42,
+    13.23
+   ],
+   "new": [
+    1.42,
+    13.23
+   ]
+  },
+  {
+   "block": "gamma",
+   "quantity": "UKB burden G_at_point",
+   "file": "v107/gamma.json",
+   "old": 1.845,
+   "new": 1.808
+  },
+  {
+   "block": "gamma",
+   "quantity": "UKB burden G_at_lower",
+   "file": "v107/gamma.json",
+   "old": 1.428,
+   "new": 1.393
+  },
+  {
+   "block": "gamma",
+   "quantity": "UKB burden G_at_upper",
+   "file": "v107/gamma.json",
+   "old": 2.304,
+   "new": 2.218
+  },
+  {
+   "block": "gamma",
+   "quantity": "UKB POOLED_inverse_variance G_at_point",
+   "file": "v107/gamma.json",
+   "old": 2.297,
+   "new": 2.3
+  },
+  {
+   "block": "gamma",
+   "quantity": "UKB POOLED_inverse_variance G_at_lower",
+   "file": "v107/gamma.json",
+   "old": 1.939,
+   "new": 1.968
+  },
+  {
+   "block": "gamma",
+   "quantity": "UKB POOLED_inverse_variance G_at_upper",
+   "file": "v107/gamma.json",
+   "old": 2.645,
+   "new": 2.669
+  },
+  {
+   "block": "gamma",
+   "quantity": "FinnGen burden G_at_point",
+   "file": "v107/gamma.json",
+   "old": 3.706,
+   "new": 3.706
+  },
+  {
+   "block": "gamma",
+   "quantity": "FinnGen burden G_at_lower",
+   "file": "v107/gamma.json",
+   "old": 1.432,
+   "new": 1.65
+  },
+  {
+   "block": "gamma",
+   "quantity": "FinnGen burden G_at_upper",
+   "file": "v107/gamma.json",
+   "old": 7.95,
+   "new": 8.225
+  },
+  {
+   "block": "gamma",
+   "quantity": "FinnGen POOLED_inverse_variance G_at_point",
+   "file": "v107/gamma.json",
+   "old": 1.801,
+   "new": 1.851
+  },
+  {
+   "block": "gamma",
+   "quantity": "FinnGen POOLED_inverse_variance G_at_lower",
+   "file": "v107/gamma.json",
+   "old": 1.523,
+   "new": 1.578
+  },
+  {
+   "block": "gamma",
+   "quantity": "FinnGen POOLED_inverse_variance G_at_upper",
+   "file": "v107/gamma.json",
+   "old": 2.151,
+   "new": 2.295
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB L2G D_pp",
+   "file": "v108/analyses.json",
+   "old": 9.78,
+   "new": 9.84
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB L2G ci95_pp",
+   "file": "v108/analyses.json",
+   "old": [
+    5.13,
+    16.6
+   ],
+   "new": [
+    5.16,
+    17.38
+   ]
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB L2G minus_body_vs_pqtl_label_pp",
+   "file": "v108/analyses.json",
+   "old": 16.03,
+   "new": 16.13
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB L2G minus_body_vs_independent_label_pp",
+   "file": "v108/analyses.json",
+   "old": 6.25,
+   "new": 6.29
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB cS2G D_pp",
+   "file": "v108/analyses.json",
+   "old": -4.65,
+   "new": -4.84
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB cS2G ci95_pp",
+   "file": "v108/analyses.json",
+   "old": [
+    -14.21,
+    4.36
+   ],
+   "new": [
+    -14.56,
+    4.49
+   ]
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB cS2G minus_body_vs_pqtl_label_pp",
+   "file": "v108/analyses.json",
+   "old": -3.21,
+   "new": -3.23
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB cS2G minus_body_vs_independent_label_pp",
+   "file": "v108/analyses.json",
+   "old": 1.44,
+   "new": 1.61
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB loci (>= 2 labels)",
+   "file": "v108/analyses.json",
+   "old": 1992,
+   "new": 1979
+  },
+  {
+   "block": "P0b",
+   "quantity": "UKB loci (pQTL + independent)",
+   "file": "v108/analyses.json",
+   "old": 312,
+   "new": 310
+  },
+  {
+   "block": "P1a",
+   "quantity": "rows",
+   "file": "v108/analyses.json",
+   "old": 6151,
+   "new": 6146
+  },
+  {
+   "block": "P1a",
+   "quantity": "gap_pp",
+   "file": "v108/analyses.json",
+   "old": 12.19,
+   "new": 12.2
+  },
+  {
+   "block": "P1a",
+   "quantity": "coding_in_cs n",
+   "file": "v108/analyses.json",
+   "old": 3389,
+   "new": 3388
+  },
+  {
+   "block": "P1a",
+   "quantity": "coding_in_cs body_minus_TSS_pp",
+   "file": "v108/analyses.json",
+   "old": 20.43,
+   "new": 20.44
+  },
+  {
+   "block": "P1a",
+   "quantity": "coding_in_cs ci95_pp",
+   "file": "v108/analyses.json",
+   "old": [
+    14.19,
+    27.61
+   ],
+   "new": [
+    14.2,
+    27.61
+   ]
+  },
+  {
+   "block": "P1a",
+   "quantity": "coding_in_cs contribution_pp",
+   "file": "v108/analyses.json",
+   "old": 11.26,
+   "new": 11.27
+  },
+  {
+   "block": "P1a",
+   "quantity": "intragenic_noncoding n",
+   "file": "v108/analyses.json",
+   "old": 1724,
+   "new": 1720
+  },
+  {
+   "block": "P1a",
+   "quantity": "intragenic_noncoding body_minus_TSS_pp",
+   "file": "v108/analyses.json",
+   "old": 1.82,
+   "new": 1.82
+  },
+  {
+   "block": "P1a",
+   "quantity": "intragenic_noncoding ci95_pp",
+   "file": "v108/analyses.json",
+   "old": [
+    -1.15,
+    4.75
+   ],
+   "new": [
+    -1.2,
+    4.67
+   ]
+  },
+  {
+   "block": "P1a",
+   "quantity": "intragenic_noncoding contribution_pp",
+   "file": "v108/analyses.json",
+   "old": 0.51,
+   "new": 0.51
+  },
+  {
+   "block": "P1a",
+   "quantity": "intergenic n",
+   "file": "v108/analyses.json",
+   "old": 1038,
+   "new": 1038
+  },
+  {
+   "block": "P1a",
+   "quantity": "intergenic body_minus_TSS_pp",
+   "file": "v108/analyses.json",
+   "old": 2.5,
+   "new": 2.5
+  },
+  {
+   "block": "P1a",
+   "quantity": "intergenic ci95_pp",
+   "file": "v108/analyses.json",
+   "old": [
+    0.1,
+    5.3
+   ],
+   "new": [
+    0.1,
+    5.3
+   ]
+  },
+  {
+   "block": "P1a",
+   "quantity": "intergenic contribution_pp",
+   "file": "v108/analyses.json",
+   "old": 0.42,
+   "new": 0.42
+  },
+  {
+   "block": "v112",
+   "quantity": "PRIMARY rows",
+   "file": "v112/analysis.json",
+   "old": 1073,
+   "new": 1061
+  },
+  {
+   "block": "v112",
+   "quantity": "PRIMARY clusters",
+   "file": "v112/analysis.json",
+   "old": 405,
+   "new": 403
+  },
+  {
+   "block": "v112",
+   "quantity": "PRIMARY L2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": 0.85,
+   "new": 0.67
+  },
+  {
+   "block": "v112",
+   "quantity": "PRIMARY L2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -1.46,
+    3.05
+   ],
+   "new": [
+    -1.65,
+    2.81
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "PRIMARY cS2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -2.37,
+   "new": -2.58
+  },
+  {
+   "block": "v112",
+   "quantity": "PRIMARY cS2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -5.61,
+    0.89
+   ],
+   "new": [
+    -5.66,
+    0.93
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "source:burden rows",
+   "file": "v112/analysis.json",
+   "old": 890,
+   "new": 878
+  },
+  {
+   "block": "v112",
+   "quantity": "source:burden clusters",
+   "file": "v112/analysis.json",
+   "old": 368,
+   "new": 366
+  },
+  {
+   "block": "v112",
+   "quantity": "source:burden L2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": 1.88,
+   "new": 1.68
+  },
+  {
+   "block": "v112",
+   "quantity": "source:burden L2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    0.23,
+    3.68
+   ],
+   "new": [
+    -0.12,
+    3.69
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "source:burden cS2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -1.99,
+   "new": -2.25
+  },
+  {
+   "block": "v112",
+   "quantity": "source:burden cS2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -5.03,
+    1.08
+   ],
+   "new": [
+    -5.37,
+    0.85
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "source:crispri rows",
+   "file": "v112/analysis.json",
+   "old": 183,
+   "new": 183
+  },
+  {
+   "block": "v112",
+   "quantity": "source:crispri clusters",
+   "file": "v112/analysis.json",
+   "old": 47,
+   "new": 47
+  },
+  {
+   "block": "v112",
+   "quantity": "source:crispri L2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -4.19,
+   "new": -4.19
+  },
+  {
+   "block": "v112",
+   "quantity": "source:crispri L2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -15.19,
+    4.43
+   ],
+   "new": [
+    -15.19,
+    4.43
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "source:crispri cS2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -4.19,
+   "new": -4.19
+  },
+  {
+   "block": "v112",
+   "quantity": "source:crispri cS2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -16.84,
+    7.9
+   ],
+   "new": [
+    -16.84,
+    7.9
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "subset:loci not in v102 rows",
+   "file": "v112/analysis.json",
+   "old": 595,
+   "new": 589
+  },
+  {
+   "block": "v112",
+   "quantity": "subset:loci not in v102 clusters",
+   "file": "v112/analysis.json",
+   "old": 276,
+   "new": 275
+  },
+  {
+   "block": "v112",
+   "quantity": "subset:loci not in v102 L2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": 1.64,
+   "new": 1.49
+  },
+  {
+   "block": "v112",
+   "quantity": "subset:loci not in v102 L2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -1.28,
+    4.52
+   ],
+   "new": [
+    -1.64,
+    4.47
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "subset:loci not in v102 cS2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -2.56,
+   "new": -2.76
+  },
+  {
+   "block": "v112",
+   "quantity": "subset:loci not in v102 cS2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -6.85,
+    1.77
+   ],
+   "new": [
+    -7.28,
+    1.64
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "separate:coding_ind rows",
+   "file": "v112/analysis.json",
+   "old": 893,
+   "new": 893
+  },
+  {
+   "block": "v112",
+   "quantity": "separate:coding_ind clusters",
+   "file": "v112/analysis.json",
+   "old": 397,
+   "new": 397
+  },
+  {
+   "block": "v112",
+   "quantity": "separate:coding_ind L2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": 3.01,
+   "new": 3.01
+  },
+  {
+   "block": "v112",
+   "quantity": "separate:coding_ind L2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    1.25,
+    4.95
+   ],
+   "new": [
+    1.25,
+    4.95
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "separate:coding_ind cS2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -1.8,
+   "new": -1.8
+  },
+  {
+   "block": "v112",
+   "quantity": "separate:coding_ind cS2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -4.87,
+    1.1
+   ],
+   "new": [
+    -4.87,
+    1.1
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "posthoc:called gene in no L2G training row rows",
+   "file": "v112/analysis.json",
+   "old": 676,
+   "new": 671
+  },
+  {
+   "block": "v112",
+   "quantity": "posthoc:called gene in no L2G training row clusters",
+   "file": "v112/analysis.json",
+   "old": 284,
+   "new": 283
+  },
+  {
+   "block": "v112",
+   "quantity": "posthoc:called gene in no L2G training row L2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": 0.41,
+   "new": 0.11
+  },
+  {
+   "block": "v112",
+   "quantity": "posthoc:called gene in no L2G training row L2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -2.71,
+    3.23
+   ],
+   "new": [
+    -3.14,
+    3.07
+   ]
+  },
+  {
+   "block": "v112",
+   "quantity": "posthoc:called gene in no L2G training row cS2G-body diff_pp",
+   "file": "v112/analysis.json",
+   "old": -4.25,
+   "new": -4.58
+  },
+  {
+   "block": "v112",
+   "quantity": "posthoc:called gene in no L2G training row cS2G-body ci95_pp",
+   "file": "v112/analysis.json",
+   "old": [
+    -8.71,
+    0.04
+   ],
+   "new": [
+    -8.86,
+    -0.3
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "UKB chembl single-call loci",
+   "file": "v102/B_UKB.json",
+   "old": 184,
+   "new": 116
+  },
+  {
+   "block": "B",
+   "quantity": "UKB chembl raw",
+   "file": "v102/B_UKB.json",
+   "old": 0.413,
+   "new": 0.5
+  },
+  {
+   "block": "B",
+   "quantity": "UKB chembl IPW",
+   "file": "v102/B_UKB.json",
+   "old": 0.5094,
+   "new": 0.5727
+  },
+  {
+   "block": "B",
+   "quantity": "UKB chembl IPW 95% CI",
+   "file": "v102/B_UKB.json",
+   "old": [
+    0.3592,
+    0.6683
+   ],
+   "new": [
+    0.4354,
+    0.8767
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top chembl n",
+   "file": "v102/A.json",
+   "old": 161,
+   "new": 106
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top chembl diff_pp",
+   "file": "v102/A.json",
+   "old": -2.17,
+   "new": -1.42
+  },
+  {
+   "block": "A",
+   "quantity": "UKB cs2g_top chembl ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    -9.57,
+    5.92
+   ],
+   "new": [
+    -11.43,
+    9.41
+   ]
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen chembl single-call loci",
+   "file": "v102/B_FinnGen.json",
+   "old": 360,
+   "new": 226
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen chembl raw",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.3556,
+   "new": 0.4381
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen chembl IPW",
+   "file": "v102/B_FinnGen.json",
+   "old": 0.4444,
+   "new": 0.4519
+  },
+  {
+   "block": "B",
+   "quantity": "FinnGen chembl IPW 95% CI",
+   "file": "v102/B_FinnGen.json",
+   "old": [
+    0.353,
+    0.5344
+   ],
+   "new": [
+    0.3602,
+    0.5887
+   ]
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top chembl n",
+   "file": "v102/A.json",
+   "old": 300,
+   "new": 192
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top chembl diff_pp",
+   "file": "v102/A.json",
+   "old": 0.67,
+   "new": 4.17
+  },
+  {
+   "block": "A",
+   "quantity": "FinnGen cs2g_top chembl ci95_pp",
+   "file": "v102/A.json",
+   "old": [
+    -6.25,
+    7.33
+   ],
+   "new": [
+    -5.32,
+    14.29
+   ]
+  },
+  {
+   "block": "E2",
+   "quantity": "chembl coefficient (S7_weighted_cond)",
+   "file": "v104/e2.json",
+   "old": -0.1381,
+   "new": 0.1973
+  },
+  {
+   "block": "E2",
+   "quantity": "chembl coefficient (S7_weighted_uncond)",
+   "file": "v104/e2.json",
+   "old": -0.1807,
+   "new": 0.0748
+  }
+ ],
+ "missing": [
+  "FinnGen l2g_top burden diff_pp",
+  "FinnGen l2g_top burden ci95_pp",
+  "FinnGen burden n",
+  "FinnGen burden L2G-body diff_pp",
+  "FinnGen burden L2G-body ci95_pp",
+  "FinnGen burden cS2G-body diff_pp",
+  "FinnGen burden cS2G-body ci95_pp",
+  "FinnGen burden L2G-TSS diff_pp",
+  "FinnGen burden L2G-TSS ci95_pp",
+  "FinnGen burden cS2G-TSS diff_pp",
+  "FinnGen burden cS2G-TSS ci95_pp",
+  "FinnGen burden body-TSS diff_pp",
+  "FinnGen burden body-TSS ci95_pp"
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "PART 1 primary": {
+  "own": {
+   "precision DES": 81.82234432234434,
+   "precision I": 83.51664779762575,
+   "Delta": -1.6943034752814157,
+   "ci95": [
+    -7.363676815832347,
+    3.6134069948653766
+   ],
+   "word": "as often right (within 10 points)",
+   "loci DES, I": [
+    219,
+    11066
+   ]
+  },
+  "main word": "as often right (within 10 points)",
+  "match": true
+ },
+ "PART 2 primary": {
+  "own |O| before, after": {
+   "DES": [
+    7.87584249453706,
+    16.141089906165963
+   ],
+   "I": [
+    1.1517389405554006,
+    10.395039187809159
+   ]
+  },
+  "own success": false,
+  "match": true
+ },
+ "all_match": true
+}

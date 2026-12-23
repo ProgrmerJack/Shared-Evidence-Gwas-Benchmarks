@@ -1,0 +1,95 @@
+{
+ "m_genomewide": 15693,
+ "assays_with_outcome_data": 1662,
+ "assays_tested": 1649,
+ "probes_tested_per_assay_median": 19.0,
+ "PRIMARY: P_SMR < 0.05/m genome-wide, P_HEIDI >= 0.01, protein-coding candidate": {
+  "nominated_pairs": 399,
+  "assays_with_a_nomination": 311,
+  "encoding_genes_with_a_nomination": 286,
+  "clusters": 178,
+  "by_study_pairs": {
+   "EPIC": 214,
+   "Sun_2018": 185
+  },
+  "pairs_per_assay_mean": 1.28,
+  "replicated_pairs": 312,
+  "replicated_pairs_strict": 297,
+  "encoding_genes_with_a_replicated_nomination": 238
+ },
+ "HEIDI not run counted as passed": {
+  "nominated_pairs": 399,
+  "assays_with_a_nomination": 311,
+  "encoding_genes_with_a_nomination": 286,
+  "clusters": 178,
+  "by_study_pairs": {
+   "EPIC": 214,
+   "Sun_2018": 185
+  },
+  "pairs_per_assay_mean": 1.28,
+  "replicated_pairs": 312,
+  "replicated_pairs_strict": 297,
+  "encoding_genes_with_a_replicated_nomination": 238
+ },
+ "Bonferroni over the probes tested for the assay": {
+  "nominated_pairs": 866,
+  "assays_with_a_nomination": 575,
+  "encoding_genes_with_a_nomination": 510,
+  "clusters": 275,
+  "by_study_pairs": {
+   "EPIC": 498,
+   "Sun_2018": 368
+  },
+  "pairs_per_assay_mean": 1.51,
+  "replicated_pairs": 633,
+  "replicated_pairs_strict": 513,
+  "encoding_genes_with_a_replicated_nomination": 426
+ },
+ "loose: P_SMR < 0.05, P_HEIDI > 0.05 (as in several drug-target papers)": {
+  "nominated_pairs": 1574,
+  "assays_with_a_nomination": 805,
+  "encoding_genes_with_a_nomination": 696,
+  "clusters": 334,
+  "by_study_pairs": {
+   "EPIC": 900,
+   "Sun_2018": 674
+  },
+  "pairs_per_assay_mean": 1.96,
+  "replicated_pairs": 0,
+  "replicated_pairs_strict": 0,
+  "encoding_genes_with_a_replicated_nomination": 0
+ },
+ "all eQTLGen probes, not only protein-coding candidates": {
+  "nominated_pairs": 536,
+  "assays_with_a_nomination": 369,
+  "encoding_genes_with_a_nomination": 334,
+  "clusters": 204,
+  "by_study_pairs": {
+   "EPIC": 299,
+   "Sun_2018": 237
+  },
+  "pairs_per_assay_mean": 1.45,
+  "replicated_pairs": 382,
+  "replicated_pairs_strict": 364,
+  "encoding_genes_with_a_replicated_nomination": 264
+ },
+ "forecast_half_widths_random_status": {
+  "P1 at 0.15": 4.1,
+  "P2 D at 0.15, nearest 0.25": 3.26,
+  "replication drop at 0.15": 1.91,
+  "P1 at 0.30": 4.8,
+  "P2 D at 0.30, nearest 0.25": 3.87,
+  "replication drop at 0.30": 2.76,
+  "P1 at 0.45": 4.8,
+  "P2 D at 0.45, nearest 0.25": 4.13,
+  "replication drop at 0.45": 2.74
+ },
+ "decidability": {
+  "P1: ratio 15 / half-width at 0.15": 3.66,
+  "P1: ratio 15 / half-width at 0.45": 3.12,
+  "P2: stored gap coloc vs nearest (F61 strongest 25.5 vs 23.6; all signals 37.9 vs 35.2) gives half-gap about 1 to 1.4 points; ratio half-gap / half-width of D": [
+   0.26,
+   0.36
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+metric	value
+precision_0.5	0.45714285714285713
+recall_0.5	0.48484848484848486
+f1_0.5	0.47058823529411764
+top1_precision_lolo	0.41379310344827586
+n_gi_loci	29.0
+n_rescued_in_bench	10.0
+n_rescued_recovered	5.0

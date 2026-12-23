@@ -1,0 +1,47 @@
+loci 749 clusters 648 genes 672
+pooled {'ALL': '+2.59 [+1.21, +4.10]', 'E': '+0.80 [-0.09, +1.75]', 'S': '+0.82 [-0.11, +1.84]', 'P': '+3.25 [+1.79, +4.75]', 'noise cols - no_Q': '+0.00 [-0.28, +0.29]', 'real - noise cols': '+2.59 [+1.23, +4.11]'}
+protein {'ALL': '+2.60 [+1.05, +4.29]', 'E': '+0.87 [-0.21, +2.04]', 'S': '+0.52 [-0.42, +1.54]', 'P': '+3.64 [+1.87, +5.49]', 'noise cols - no_Q': '-0.01 [-0.35, +0.34]', 'real - noise cols': '+2.61 [+1.05, +4.29]'}
+metabolite {'ALL': '+2.56 [-0.19, +5.69]', 'E': '+0.56 [-0.55, +1.76]', 'S': '+1.78 [-0.60, +4.73]', 'P': '+2.03 [-0.03, +4.45]', 'noise cols - no_Q': '+0.06 [-0.40, +0.59]', 'real - noise cols': '+2.50 [-0.25, +5.63]'}
+NEW seeds 301-320, ALL: ['+2.76 [+1.43, +4.22]', '+2.85 [+1.33, +4.50]', '+2.50 [-0.11, +5.49]']
+each gene once: ['+2.90 [+1.45, +4.46]', '+2.64 [+1.06, +4.36]', '+4.15 [+0.67, +8.08]']
+each gene-region once ( 690 ): ['+2.94 [+1.48, +4.51]', '+2.61 [+1.06, +4.30]', '+4.47 [+0.85, +8.54]']
+largest cluster contributions (points of the pooled +):
+      contrib  n            genes
+cl                               
+528  0.126836  1  ENSG00000130956
+253  0.126836  1  ENSG00000172009
+565  0.133511  1  ENSG00000126522
+21   0.133511  1  ENSG00000126088
+271  0.133511  1  ENSG00000105223
+541  0.133511  1  ENSG00000176919
+181  0.133511  1  ENSG00000119640
+636  0.133511  1  ENSG00000025708
+518  0.133511  1  ENSG00000132541
+626  0.133511  1  ENSG00000140263
+458  0.133511  1  ENSG00000196743
+348  0.200267  2  ENSG00000100979
+      contrib  n                                            genes
+cl                                                               
+418 -0.133511  1                                  ENSG00000134962
+595 -0.126836  2                                  ENSG00000106633
+502 -0.120160  1                                  ENSG00000214253
+269 -0.113485  1                                  ENSG00000171747
+264 -0.106809  1                                  ENSG00000006016
+554 -0.073431  5  ENSG00000164398,ENSG00000197208,ENSG00000197375
+315 -0.066756  2                  ENSG00000115602,ENSG00000115604
+620 -0.053405  1                                  ENSG00000138074
+total 2.59 clusters with positive / negative net: 39 17  share of total from top 5/10/20 clusters [0.28, 0.54, 1.0]
+without the 1 most favourable clusters (adversarial, biased down): +2.40 [+1.04, +3.82]
+without the 3 most favourable clusters (adversarial, biased down): +2.13 [+0.82, +3.47]
+without the 5 most favourable clusters (adversarial, biased down): +1.87 [+0.64, +3.21]
+without the 10 most favourable clusters (adversarial, biased down): +1.21 [+0.10, +2.44]
+without the 1 largest clusters by size (n=5): +2.61 [+1.24, +4.11]
+without the 3 largest clusters by size (n=15): +2.77 [+1.36, +4.28]
+without the 10 largest clusters by size (n=41): +2.88 [+1.47, +4.41]
+leave one chromosome out: min (np.float64(2.372764786795048), '8', 22) max (np.float64(2.8272980501392757), '7', 31)
+leave one pmid out: min (np.float64(1.8327402135231314), '40789849', 468) max (np.float64(2.917956656346749), '36349687', 103)
+only 40789849 466 +3.06 [+1.26, +5.03]
+only 36349687 103 +0.53 [-1.57, +3.14]
+loci with |d|>0.5 up/down 28 7
+per-seed ALL min/max 2.07 3.4
+acc {'FULL': np.float64(75.93457943925233), 'no_P': np.float64(72.68357810413886), 'no_Q': np.float64(70.5807743658211), 'GEOMVEP': np.float64(70.50734312416556)} body 67.88310339712208

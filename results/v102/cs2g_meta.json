@@ -1,0 +1,16 @@
+{
+ "UKB": {
+  "rsid_affx_ids_placed": 566942,
+  "old_rule_reproduced": 1.0,
+  "loci_with_pick_old": 50424,
+  "loci_with_pick_new": 55570,
+  "loci_pick_changed": 6631
+ },
+ "FinnGen": {
+  "rsid_affx_ids_placed": 294597,
+  "old_rule_reproduced": 1.0,
+  "loci_with_pick_old": 10489,
+  "loci_with_pick_new": 11150,
+  "loci_pick_changed": 975
+ }
+}

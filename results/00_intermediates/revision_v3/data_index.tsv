@@ -1,0 +1,12 @@
+dataset	file	description	n_loci	n_traits	population	status
+FinnGen R12 benchmark	results/revision_v3/benchmark_with_abc.tsv	Primary benchmark: 381 loci, 4 blood traits, 9758 gene-locus rows	381.0	4.0	Finnish	PRIMARY
+UKBB cross-population benchmark	results/revision_v3/ukbb_expanded_benchmark_scored.tsv	Cross-population: 2147 loci, 87 traits, 13897 gene-locus rows	2147.0	87.0	British	NEW V21
+Distance-decile analysis	results/revision_v3/distance_decile_labeled_only.tsv	Method accuracy across 10 distance deciles, 576 positive genes	381.0	4.0	Finnish	NEW V21
+Nested CV comparison	results/revision_v3/nested_cv_comparison.tsv	Nested 5-fold CV: accuracy 0.7598 vs non-nested 0.7590	381.0	4.0	Finnish	NEW V21
+Gasperini bias analysis	results/revision_v3/gasperini_bias_analysis.tsv	Five-part bias test: no gene famousness (P=0.795), 58kb distance bias	381.0	4.0	Finnish	NEW V21
+L2G 2025.12 benchmark	results/revision_v3/benchmark_with_l2g_2025.tsv	Benchmark with Open Targets L2G 2025.12 scores merged	381.0	4.0	Finnish	PRIMARY
+K562 CRISPRi training	Data/crispr/ep_benchmark/EPCrisprBenchmark_combined_data.training_K562.GRCh38.tsv.gz	10356 enhancer-gene pairs, 355 positive genes, 1758 negative				SOURCE
+Multi-cell CRISPRi heldout	Data/crispr/ep_benchmark/EPCrisprBenchmark_combined_data.heldout_5_cell_types.GRCh38.tsv.gz	5 cell types: K562=1918, WTC11=1921, HCT116=396, GM12878=68, Jurkat=75				SOURCE
+UKBB SuSiE fine-mapping	Data/E2G_benchmarking/resources/191010_UKBB_SuSiE_hg38_liftover/	95 GWAS traits with UKBB SuSiE fine-mapped variants (hg38)		95.0	British	SOURCE
+ABC K562 predictions	Data/crispr/ep_benchmark/ABC_K562_Fulco2019Genes_GRCh38.tsv.gz	55039 K562 ABC enhancer-gene predictions				SOURCE
+FinnGen lab fine-mapping	Data/gwas/finngen_r12/finemap_lab/	4 blood lab traits: PLT, WBC, RBC, LDL credible sets		4.0	Finnish	SOURCE

@@ -1,0 +1,79 @@
+{
+ "gate": {
+  "chembl": 25685,
+  "chembl_published": 25685,
+  "rare": 16371,
+  "rare_published": 16371,
+  "legacy": 812,
+  "legacy_published": 812,
+  "union": 42288,
+  "published": 42288,
+  "missing": 0,
+  "extra": 0,
+  "passes": true
+ },
+ "positives": 6499,
+ "loci": 6240,
+ "genes": 340,
+ "rows_by_class": {
+  "nondrug_only": 4272,
+  "drug_only": 1443,
+  "both": 784
+ },
+ "genes_by_class": {
+  "both": 73,
+  "drug_only": 193,
+  "nondrug_only": 116
+ },
+ "loci_by_class": {
+  "nondrug_only": 4246,
+  "drug_only": 1259,
+  "both": 693,
+  "both+drug_only": 29,
+  "both+nondrug_only": 11,
+  "drug_only+nondrug_only": 2
+ },
+ "rows_by_source": {
+  "chembl_p34": 1284,
+  "legacy_platform": 1681,
+  "legacy_chembl": 209,
+  "rare": 913,
+  "legacy_nondrug": 4204
+ },
+ "drug_only_rows_resting_on_legacy_platform_alone": 257,
+ "of_those_gene_without_any_chembl_drug": 169,
+ "top_drug_only_genes": {
+  "ENSG00000180210": 61,
+  "ENSG00000105397": 56,
+  "ENSG00000169194": 53,
+  "ENSG00000130203": 46,
+  "ENSG00000122194": 42,
+  "ENSG00000143921": 40,
+  "ENSG00000065989": 38,
+  "ENSG00000113525": 35,
+  "ENSG00000169174": 28,
+  "ENSG00000134242": 28,
+  "ENSG00000258947": 26,
+  "ENSG00000145777": 25,
+  "ENSG00000167207": 25,
+  "ENSG00000186010": 24,
+  "ENSG00000197891": 23
+ },
+ "top_nondrug_only_genes": {
+  "ENSG00000087237": 477,
+  "ENSG00000166035": 355,
+  "ENSG00000084674": 295,
+  "ENSG00000130164": 295,
+  "ENSG00000165029": 291,
+  "ENSG00000169174": 249,
+  "ENSG00000175445": 238,
+  "ENSG00000100979": 185,
+  "ENSG00000113161": 169,
+  "ENSG00000134243": 153,
+  "ENSG00000257017": 114,
+  "ENSG00000025434": 105,
+  "ENSG00000143641": 102,
+  "ENSG00000241635": 95,
+  "ENSG00000009950": 82
+ }
+}

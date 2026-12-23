@@ -1,0 +1,106 @@
+{
+ "gate": {
+  "calibration loci": {
+   "rows": 3426,
+   "identical_to_1e-6": 3426,
+   "max_abs_diff": 2.6588439894226212e-08
+  },
+  "three molecular traits": {
+   "rows": 1479,
+   "identical_to_1e-6": 1477,
+   "max_abs_diff": 0.10142794605209349
+  },
+  "passes": true
+ },
+ "loci": {
+  "calibration": 141,
+  "expert": 124,
+  "training": 1181
+ },
+ "top_gene_unchanged_pct": {
+  "CADD set to 0": {
+   "all": 93.56846473029046,
+   "training": 93.64944961896697,
+   "expert": 96.7741935483871,
+   "calibration": 90.0709219858156
+  },
+  "CADD predicted from VEP_sum": {
+   "all": 96.88796680497926,
+   "training": 97.20575783234547,
+   "expert": 96.7741935483871,
+   "calibration": 94.32624113475178
+  },
+  "MAGMA set to 0": {
+   "all": 68.04979253112033,
+   "training": 67.56985605419136,
+   "expert": 84.67741935483872,
+   "calibration": 57.446808510638306
+  },
+  "family removed: EQTL_GTEX": {
+   "all": 85.89211618257261,
+   "training": 85.9441151566469,
+   "expert": 85.48387096774194,
+   "calibration": 85.81560283687944
+  },
+  "family removed: EQTL_CATALOGUE": {
+   "all": 98.3402489626556,
+   "training": 98.81456392887384,
+   "expert": 97.58064516129032,
+   "calibration": 95.0354609929078
+  },
+  "family removed: RQTL_CATALOGUE": {
+   "all": 96.88796680497926,
+   "training": 96.95173581710415,
+   "expert": 95.96774193548387,
+   "calibration": 97.16312056737588
+  },
+  "family removed: EQTLGEN": {
+   "all": 99.37759336099586,
+   "training": 99.40728196443692,
+   "expert": 100.0,
+   "calibration": 98.58156028368793
+  },
+  "family removed: CODING": {
+   "all": 85.47717842323651,
+   "training": 85.85944115156647,
+   "expert": 83.06451612903226,
+   "calibration": 84.39716312056737
+  },
+  "family removed: REGULATORY": {
+   "all": 73.65145228215768,
+   "training": 72.56562235393734,
+   "expert": 75.80645161290323,
+   "calibration": 80.85106382978722
+  },
+  "family removed: DISTANCE": {
+   "all": 48.06362378976487,
+   "training": 48.9415749364945,
+   "expert": 43.54838709677419,
+   "calibration": 44.680851063829785
+  }
+ },
+ "cadd_fit": [
+  1.0675293500470446,
+  3.1334841434453984
+ ],
+ "loci_in_training_where_family_is_entirely_absent_pct": {
+  "EQTL_GTEX": 23.116003386960205,
+  "EQTL_CATALOGUE": 57.32430143945809,
+  "RQTL_CATALOGUE": 43.60711261642676,
+  "EQTLGEN": 66.97713801862828,
+  "CODING": 15.156646909398813,
+  "REGULATORY": 2.201524132091448,
+  "MAGMA": 1.0160880609652836,
+  "DISTANCE": 0.0
+ },
+ "gain_share_pct": {
+  "EQTL_GTEX": 7.890719719372897,
+  "EQTL_CATALOGUE": 0.4731753865392756,
+  "RQTL_CATALOGUE": 1.4493247250165726,
+  "EQTLGEN": 0.22980741903383411,
+  "CODING": 7.0093390807520155,
+  "REGULATORY": 29.34537009965646,
+  "MAGMA": 16.258899257566302,
+  "DISTANCE": 37.34336431206264
+ }
+}

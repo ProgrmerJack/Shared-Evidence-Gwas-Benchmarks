@@ -1,0 +1,49 @@
+{
+ "rule": "h4 >= 0.8, cis (<= 1 Mb), union over tissues and studies",
+ "types": {
+  "eqtl": [
+   "eqtl",
+   "sceqtl"
+  ],
+  "sqtl": [
+   "sqtl",
+   "tuqtl"
+  ],
+  "pqtl": [
+   "pqtl"
+  ]
+ },
+ "qtl_sets_without_gene": 0,
+ "UKB": {
+  "credible_sets": 69410,
+  "pqtl_selftest": true,
+  "eqtl": {
+   "any": 35480,
+   "single": 18498
+  },
+  "sqtl": {
+   "any": 23998,
+   "single": 14847
+  },
+  "pqtl": {
+   "any": 5199,
+   "single": 4842
+  }
+ },
+ "FinnGen": {
+  "credible_sets": 13398,
+  "pqtl_selftest": true,
+  "eqtl": {
+   "any": 6032,
+   "single": 3357
+  },
+  "sqtl": {
+   "any": 3864,
+   "single": 2480
+  },
+  "pqtl": {
+   "any": 698,
+   "single": 638
+  }
+ }
+}

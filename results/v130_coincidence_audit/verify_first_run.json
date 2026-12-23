@@ -1,0 +1,962 @@
+{
+ "shares": {
+  "v102_UKB|burden": {
+   "labels": 1173,
+   "closed": 0.501,
+   "random_places": 0.183,
+   "main_clump": 0.202
+  },
+  "v102_UKB|clingen": {
+   "labels": 79,
+   "closed": 0.612,
+   "random_places": 0.417,
+   "main_clump": 0.65
+  },
+  "v102_UKB|chembl": {
+   "labels": 116,
+   "closed": 0.413,
+   "random_places": 0.231,
+   "main_clump": 0.434
+  },
+  "v102_UKB|coding_ind": {
+   "labels": 2279,
+   "closed": 0.609,
+   "random_places": 0.048,
+   "main_clump": 0.076
+  },
+  "v102_FinnGen|burden": {
+   "labels": 56,
+   "closed": 0.187,
+   "random_places": 0.08,
+   "main_clump": 0.185
+  },
+  "v102_FinnGen|clingen": {
+   "labels": 164,
+   "closed": 0.424,
+   "random_places": 0.3,
+   "main_clump": 0.433
+  },
+  "v102_FinnGen|chembl": {
+   "labels": 226,
+   "closed": 0.334,
+   "random_places": 0.232,
+   "main_clump": 0.274
+  },
+  "v102_FinnGen|coding_ind": {
+   "labels": 130,
+   "closed": 0.435,
+   "random_places": 0.03,
+   "main_clump": 0.077
+  },
+  "v112|burden": {
+   "labels": 3339,
+   "closed": 0.353,
+   "random_places": 0.126,
+   "main_clump": 0.128
+  },
+  "v112|coding_ind": {
+   "labels": 2191,
+   "closed": 0.855,
+   "random_places": 0.092,
+   "main_clump": 0.106
+  },
+  "v112|mouse_mp": {
+   "labels": 4259,
+   "closed": 0.907,
+   "random_places": 0.681,
+   "main_clump": 0.935
+  },
+  "v112|mouse_impc": {
+   "labels": 840,
+   "closed": 0.693,
+   "random_places": 0.478,
+   "main_clump": 0.663
+  }
+ },
+ "trait_rows_that_differ": 0,
+ "results": {
+  "F7 | old | L2G-body": {
+   "est": 11.81,
+   "ci95": [
+    8.94,
+    14.92
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.12
+  },
+  "F7 | old | cS2G-body": {
+   "est": 1.72,
+   "ci95": [
+    -0.87,
+    4.44
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.1
+  },
+  "F6 matched panel | old | body-TSS": {
+   "est": 12.2,
+   "ci95": [
+    8.58,
+    16.52
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.26
+  },
+  "F3 | old | lead, full model": {
+   "est": 1.55,
+   "ci95": [
+    0.03,
+    3.16
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.06
+  },
+  "F3 | old | lead, no pQTL features": {
+   "est": 1.03,
+   "ci95": [
+    -0.36,
+    2.41
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.1
+  },
+  "F3 | old | loss": {
+   "est": 0.51,
+   "ci95": [
+    -0.19,
+    1.29
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.01
+  },
+  "F7 | filter_central | L2G-body": {
+   "est": 12.41,
+   "ci95": [
+    9.42,
+    15.86
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.03
+  },
+  "F7 | filter_central | cS2G-body": {
+   "est": 1.8,
+   "ci95": [
+    -0.94,
+    4.7
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.17
+  },
+  "F6 matched panel | filter_central | body-TSS": {
+   "est": 12.38,
+   "ci95": [
+    8.71,
+    16.73
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.07
+  },
+  "F3 | filter_central | lead, full model": {
+   "est": 1.92,
+   "ci95": [
+    0.13,
+    3.92
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.17
+  },
+  "F3 | filter_central | lead, no pQTL features": {
+   "est": 1.36,
+   "ci95": [
+    -0.23,
+    3.0
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.12
+  },
+  "F3 | filter_central | loss": {
+   "est": 0.56,
+   "ci95": [
+    -0.29,
+    1.48
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.02
+  },
+  "F7 | corrected_central | L2G-body": {
+   "est": 12.19,
+   "ci95": [
+    9.22,
+    15.43
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.08
+  },
+  "F7 | corrected_central | cS2G-body": {
+   "est": 1.78,
+   "ci95": [
+    -0.89,
+    4.58
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.11
+  },
+  "F6 matched panel | corrected_central | body-TSS": {
+   "est": 12.59,
+   "ci95": [
+    8.85,
+    17.07
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.31
+  },
+  "F3 | corrected_central | lead, full model": {
+   "est": 1.77,
+   "ci95": [
+    0.04,
+    3.6
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.07
+  },
+  "F3 | corrected_central | lead, no pQTL features": {
+   "est": 1.18,
+   "ci95": [
+    -0.41,
+    2.75
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.11
+  },
+  "F3 | corrected_central | loss": {
+   "est": 0.59,
+   "ci95": [
+    -0.22,
+    1.47
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.01
+  },
+  "F7 | corrected_upper | L2G-body": {
+   "est": 13.83,
+   "ci95": [
+    10.46,
+    17.61
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.02
+  },
+  "F7 | corrected_upper | cS2G-body": {
+   "est": 2.02,
+   "ci95": [
+    -1.02,
+    5.19
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.12
+  },
+  "F6 matched panel | corrected_upper | body-TSS": {
+   "est": 14.29,
+   "ci95": [
+    10.04,
+    19.4
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.27
+  },
+  "F3 | corrected_upper | lead, full model": {
+   "est": 3.68,
+   "ci95": [
+    0.08,
+    7.5
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.09
+  },
+  "F3 | corrected_upper | lead, no pQTL features": {
+   "est": 2.46,
+   "ci95": [
+    -0.83,
+    5.73
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.2
+  },
+  "F3 | corrected_upper | loss": {
+   "est": 1.22,
+   "ci95": [
+    -0.45,
+    3.06
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.01
+  },
+  "F7 | filter_strict | L2G-body": {
+   "est": 14.43,
+   "ci95": [
+    10.85,
+    18.56
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.31
+  },
+  "F7 | filter_strict | cS2G-body": {
+   "est": 2.59,
+   "ci95": [
+    -0.58,
+    6.2
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.22
+  },
+  "F6 matched panel | filter_strict | body-TSS": {
+   "est": 13.63,
+   "ci95": [
+    9.25,
+    18.77
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.04
+  },
+  "F3 | filter_strict | lead, full model": {
+   "est": -1.88,
+   "ci95": [
+    -6.46,
+    1.66
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.11
+  },
+  "F3 | filter_strict | lead, no pQTL features": {
+   "est": -1.46,
+   "ci95": [
+    -6.35,
+    2.51
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.22
+  },
+  "F3 | filter_strict | loss": {
+   "est": -0.42,
+   "ci95": [
+    -2.84,
+    1.6
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.07
+  },
+  "F2 | old | difference": {
+   "est": 9.84,
+   "ci95": [
+    5.03,
+    17.03
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.35
+  },
+  "F2 | filter_central | difference": {
+   "est": 9.86,
+   "ci95": [
+    4.83,
+    17.56
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.3
+  },
+  "F2 | corrected_central | difference": {
+   "est": 9.24,
+   "ci95": [
+    4.52,
+    16.15
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.4
+  },
+  "F2 | corrected_upper | difference": {
+   "est": 4.56,
+   "ci95": [
+    -2.27,
+    11.22
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.56
+  },
+  "F2 | filter_strict | difference": {
+   "est": 4.17,
+   "ci95": [
+    0.0,
+    16.67
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.0
+  },
+  "F5 | old | L2G-body": {
+   "est": 0.67,
+   "ci95": [
+    -1.75,
+    2.88
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.1
+  },
+  "F5 | old | cS2G-body": {
+   "est": -2.58,
+   "ci95": [
+    -6.03,
+    0.67
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.37
+  },
+  "F6 independent labels | old | body-TSS": {
+   "est": 6.97,
+   "ci95": [
+    3.52,
+    10.66
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.05
+  },
+  "F5 | filter_central | L2G-body": {
+   "est": 0.63,
+   "ci95": [
+    -2.65,
+    3.61
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.17
+  },
+  "F5 | filter_central | cS2G-body": {
+   "est": -3.47,
+   "ci95": [
+    -7.8,
+    0.74
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.07
+  },
+  "F6 independent labels | filter_central | body-TSS": {
+   "est": 7.01,
+   "ci95": [
+    3.39,
+    10.93
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.11
+  },
+  "F5 | corrected_central | L2G-body": {
+   "est": 0.8,
+   "ci95": [
+    -2.12,
+    3.43
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.18
+  },
+  "F5 | corrected_central | cS2G-body": {
+   "est": -3.08,
+   "ci95": [
+    -7.2,
+    0.79
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.43
+  },
+  "F6 independent labels | corrected_central | body-TSS": {
+   "est": 8.31,
+   "ci95": [
+    4.17,
+    12.78
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.11
+  },
+  "F5 | corrected_upper | L2G-body": {
+   "est": 1.18,
+   "ci95": [
+    -3.04,
+    5.11
+   ],
+   "diff": 0.003,
+   "diff_ci": 0.12
+  },
+  "F5 | corrected_upper | cS2G-body": {
+   "est": -4.55,
+   "ci95": [
+    -10.72,
+    1.17
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.58
+  },
+  "F6 independent labels | corrected_upper | body-TSS": {
+   "est": 12.28,
+   "ci95": [
+    6.15,
+    19.01
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.02
+  },
+  "F5 | filter_strict | L2G-body": {
+   "est": -2.98,
+   "ci95": [
+    -9.87,
+    2.55
+   ],
+   "diff": 0.004,
+   "diff_ci": 0.28
+  },
+  "F5 | filter_strict | cS2G-body": {
+   "est": -6.38,
+   "ci95": [
+    -15.0,
+    1.35
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.13
+  },
+  "F6 independent labels | filter_strict | body-TSS": {
+   "est": 8.23,
+   "ci95": [
+    2.9,
+    15.24
+   ],
+   "diff": 0.0,
+   "diff_ci": 0.36
+  },
+  "F36 | old | gap to TSS": {
+   "est": 17.6,
+   "diff": 0.002
+  },
+  "F36 | old | naming, TSS": {
+   "est": 8.84,
+   "diff": 0.002
+  },
+  "F36 | old | naming, gene body": {
+   "est": 2.49,
+   "diff": 0.003
+  },
+  "F36 | filter_central | gap to TSS": {
+   "est": 20.48,
+   "diff": 0.001
+  },
+  "F36 | filter_central | naming, TSS": {
+   "est": 10.3,
+   "diff": 0.002
+  },
+  "F36 | filter_central | naming, gene body": {
+   "est": 2.91,
+   "diff": 0.005
+  },
+  "F36 | corrected_central | gap to TSS": {
+   "est": 20.08,
+   "diff": 0.004
+  },
+  "F36 | corrected_central | naming, TSS": {
+   "est": 10.14,
+   "diff": 0.001
+  },
+  "F36 | corrected_central | naming, gene body": {
+   "est": 2.84,
+   "diff": 0.003
+  },
+  "F36 | corrected_upper | gap to TSS": {
+   "est": 26.65,
+   "diff": 0.005
+  },
+  "F36 | corrected_upper | naming, TSS": {
+   "est": 14.12,
+   "diff": 0.001
+  },
+  "F36 | corrected_upper | naming, gene body": {
+   "est": 3.25,
+   "diff": 0.004
+  },
+  "F36 | filter_strict | gap to TSS": {
+   "est": 22.97,
+   "diff": 0.005
+  },
+  "F36 | filter_strict | naming, TSS": {
+   "est": 10.94,
+   "diff": 0.004
+  },
+  "F36 | filter_strict | naming, gene body": {
+   "est": 2.39,
+   "diff": 0.005
+  },
+  "F35 | old | all 12": {
+   "est": 0.18,
+   "ci95": [
+    -0.99,
+    1.5
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.06
+  },
+  "F35 | filter_central | all 12": {
+   "est": -0.14,
+   "ci95": [
+    -1.36,
+    1.09
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.05
+  },
+  "F35 | corrected_central | all 12": {
+   "est": 0.23,
+   "ci95": [
+    -1.2,
+    1.83
+   ],
+   "diff": 0.005,
+   "diff_ci": 0.07
+  },
+  "F35 | corrected_upper | all 12": {
+   "est": 0.33,
+   "ci95": [
+    -1.8,
+    2.72
+   ],
+   "diff": 0.002,
+   "diff_ci": 0.09
+  },
+  "F35 | filter_strict | all 12": {
+   "est": -0.27,
+   "ci95": [
+    -2.5,
+    2.02
+   ],
+   "diff": 0.001,
+   "diff_ci": 0.04
+  },
+  "F41 | old | loss on burden labels": {
+   "est": 2.22,
+   "diff": 0.004
+  },
+  "F41 | old | extra loss on its own labels": {
+   "est": 7.62,
+   "diff": 0.004
+  },
+  "F41 | filter_central | loss on burden labels": {
+   "est": 2.01,
+   "diff": 0.004
+  },
+  "F41 | filter_central | extra loss on its own labels": {
+   "est": 7.71,
+   "diff": 0.001
+  },
+  "F41 | corrected_central | loss on burden labels": {
+   "est": 2.6,
+   "diff": 0.002
+  },
+  "F41 | corrected_central | extra loss on its own labels": {
+   "est": 7.48,
+   "diff": 0.003
+  },
+  "F41 | corrected_upper | loss on burden labels": {
+   "est": 3.85,
+   "diff": 0.002
+  },
+  "F41 | corrected_upper | extra loss on its own labels": {
+   "est": 6.5,
+   "diff": 0.004
+  },
+  "F41 | filter_strict | loss on burden labels": {
+   "est": 2.86,
+   "diff": 0.003
+  },
+  "F41 | filter_strict | extra loss on its own labels": {
+   "est": 6.64,
+   "diff": 0.002
+  }
+ },
+ "largest_difference": {
+  "estimate": 0.005,
+  "interval_end": 0.58
+ },
+ "f10": {
+  "UKB | old | burden": {
+   "est": 47.3,
+   "diff": 0.15
+  },
+  "UKB | filter_central | burden": {
+   "est": 47.1,
+   "diff": 0.12
+  },
+  "UKB | corrected_central | burden": {
+   "est": 54.1,
+   "diff": 0.11
+  },
+  "UKB | corrected_upper | burden": {
+   "est": 73.9,
+   "diff": 0.23
+  },
+  "UKB | filter_strict | burden": {
+   "est": 39.8,
+   "diff": 1.12
+  },
+  "UKB | old | clingen": {
+   "est": 43.6,
+   "diff": 0.02
+  },
+  "UKB | filter_central | clingen": {
+   "est": 69.9,
+   "diff": 8.89
+  },
+  "UKB | corrected_central | clingen": {
+   "est": 67.5,
+   "diff": 0.1
+  },
+  "UKB | corrected_upper | clingen": {
+   "est": 68.3,
+   "diff": 0.21
+  },
+  "UKB | filter_strict | clingen": {
+   "est": 75.6,
+   "diff": 5.85
+  },
+  "UKB | old | chembl": {
+   "est": 57.5,
+   "diff": 0.21
+  },
+  "UKB | filter_central | chembl": {
+   "est": 66.1,
+   "diff": 0.84
+  },
+  "UKB | corrected_central | chembl": {
+   "est": 75.9,
+   "diff": 0.2
+  },
+  "UKB | corrected_upper | chembl": {
+   "est": 80.6,
+   "diff": 0.32
+  },
+  "UKB | filter_strict | chembl": {
+   "est": 67.7,
+   "diff": 1.19
+  },
+  "UKB | old | coding_ind": {
+   "est": 51.3,
+   "diff": 0.07
+  },
+  "UKB | filter_central | coding_ind": {
+   "est": 52.6,
+   "diff": 0.03
+  },
+  "UKB | corrected_central | coding_ind": {
+   "est": 54.0,
+   "diff": 0.0
+  },
+  "UKB | corrected_upper | coding_ind": {
+   "est": 96.2,
+   "diff": 0.01
+  },
+  "UKB | filter_strict | coding_ind": {
+   "est": 69.7,
+   "diff": 0.0
+  },
+  "UKB | old | crispri": {
+   "est": 68.7,
+   "diff": 0.15
+  },
+  "UKB | filter_central | crispri": {
+   "est": 68.7,
+   "diff": 0.15
+  },
+  "UKB | corrected_central | crispri": {
+   "est": 68.7,
+   "diff": 0.15
+  },
+  "UKB | corrected_upper | crispri": {
+   "est": 68.7,
+   "diff": 0.15
+  },
+  "UKB | filter_strict | crispri": {
+   "est": 68.7,
+   "diff": 0.15
+  },
+  "UKB | old | pqtl_coloc": {
+   "est": 55.4,
+   "diff": 0.02
+  },
+  "UKB | filter_central | pqtl_coloc": {
+   "est": 55.4,
+   "diff": 0.02
+  },
+  "UKB | corrected_central | pqtl_coloc": {
+   "est": 55.4,
+   "diff": 0.02
+  },
+  "UKB | corrected_upper | pqtl_coloc": {
+   "est": 55.4,
+   "diff": 0.02
+  },
+  "UKB | filter_strict | pqtl_coloc": {
+   "est": 55.4,
+   "diff": 0.02
+  },
+  "UKB | old | coding_own": {
+   "est": 69.7,
+   "diff": 0.02
+  },
+  "UKB | filter_central | coding_own": {
+   "est": 69.7,
+   "diff": 0.02
+  },
+  "UKB | corrected_central | coding_own": {
+   "est": 69.7,
+   "diff": 0.02
+  },
+  "UKB | corrected_upper | coding_own": {
+   "est": 69.7,
+   "diff": 0.02
+  },
+  "UKB | filter_strict | coding_own": {
+   "est": 69.7,
+   "diff": 0.02
+  },
+  "FinnGen | old | burden": {
+   "est": 64.6,
+   "diff": 0.26
+  },
+  "FinnGen | filter_central | burden": {
+   "est": 60.6,
+   "diff": 0.71
+  },
+  "FinnGen | corrected_central | burden": {
+   "est": 72.3,
+   "diff": 0.12
+  },
+  "FinnGen | corrected_upper | burden": {
+   "est": 73.6,
+   "diff": 0.04
+  },
+  "FinnGen | filter_strict | burden": {
+   "est": 60.4,
+   "diff": 0.72
+  },
+  "FinnGen | old | clingen": {
+   "est": 26.7,
+   "diff": 0.01
+  },
+  "FinnGen | filter_central | clingen": {
+   "est": 30.6,
+   "diff": 0.15
+  },
+  "FinnGen | corrected_central | clingen": {
+   "est": 36.2,
+   "diff": 0.06
+  },
+  "FinnGen | corrected_upper | clingen": {
+   "est": 36.3,
+   "diff": 0.0
+  },
+  "FinnGen | filter_strict | clingen": {
+   "est": 52.5,
+   "diff": 1.04
+  },
+  "FinnGen | old | chembl": {
+   "est": 45.2,
+   "diff": 0.02
+  },
+  "FinnGen | filter_central | chembl": {
+   "est": 49.6,
+   "diff": 0.02
+  },
+  "FinnGen | corrected_central | chembl": {
+   "est": 54.4,
+   "diff": 0.07
+  },
+  "FinnGen | corrected_upper | chembl": {
+   "est": 56.9,
+   "diff": 0.01
+  },
+  "FinnGen | filter_strict | chembl": {
+   "est": 51.4,
+   "diff": 0.11
+  },
+  "FinnGen | old | coding_ind": {
+   "est": 43.3,
+   "diff": 0.21
+  },
+  "FinnGen | filter_central | coding_ind": {
+   "est": 43.3,
+   "diff": 0.21
+  },
+  "FinnGen | corrected_central | coding_ind": {
+   "est": 44.3,
+   "diff": 0.18
+  },
+  "FinnGen | corrected_upper | coding_ind": {
+   "est": 50.9,
+   "diff": 0.25
+  },
+  "FinnGen | filter_strict | coding_ind": {
+   "est": 45.6,
+   "diff": 0.31
+  },
+  "FinnGen | old | crispri": {
+   "est": 14.9,
+   "diff": 1.75
+  },
+  "FinnGen | filter_central | crispri": {
+   "est": 14.9,
+   "diff": 1.75
+  },
+  "FinnGen | corrected_central | crispri": {
+   "est": 14.9,
+   "diff": 1.75
+  },
+  "FinnGen | corrected_upper | crispri": {
+   "est": 14.9,
+   "diff": 1.75
+  },
+  "FinnGen | filter_strict | crispri": {
+   "est": 14.9,
+   "diff": 1.75
+  },
+  "FinnGen | old | pqtl_coloc": {
+   "est": 57.1,
+   "diff": 0.02
+  },
+  "FinnGen | filter_central | pqtl_coloc": {
+   "est": 57.1,
+   "diff": 0.02
+  },
+  "FinnGen | corrected_central | pqtl_coloc": {
+   "est": 57.1,
+   "diff": 0.02
+  },
+  "FinnGen | corrected_upper | pqtl_coloc": {
+   "est": 57.1,
+   "diff": 0.02
+  },
+  "FinnGen | filter_strict | pqtl_coloc": {
+   "est": 57.1,
+   "diff": 0.02
+  },
+  "FinnGen | old | coding_own": {
+   "est": 66.9,
+   "diff": 0.02
+  },
+  "FinnGen | filter_central | coding_own": {
+   "est": 66.9,
+   "diff": 0.02
+  },
+  "FinnGen | corrected_central | coding_own": {
+   "est": 66.9,
+   "diff": 0.02
+  },
+  "FinnGen | corrected_upper | coding_own": {
+   "est": 66.9,
+   "diff": 0.02
+  },
+  "FinnGen | filter_strict | coding_own": {
+   "est": 66.9,
+   "diff": 0.02
+  }
+ },
+ "f10_largest_difference": 8.89,
+ "all_match": false
+}

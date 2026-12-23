@@ -1,0 +1,134 @@
+{
+ "NC tests only": {
+  "genes": 191,
+  "accuracy": {
+   "PUB": 52.834892978183134,
+   "PUB_noC": 53.813659703023156,
+   "QTLs": 53.92190369870171
+  },
+  "published against the same without the coding feature": {
+   "est": 0.9787667248400189,
+   "ci95": [
+    -0.24728652625324443,
+    2.7254190169810224
+   ]
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "est": 1.0870107205185775,
+   "ci95": [
+    -1.9134396249502177,
+    4.624373433583957
+   ]
+  }
+ },
+ "NC with burden": {
+  "genes": 438,
+  "accuracy": {
+   "PUB": 58.82696082723119,
+   "PUB_noC": 59.21487136925132,
+   "QTLs": 57.37207470624919
+  },
+  "published against the same without the coding feature": {
+   "est": 0.3879105420201312,
+   "ci95": [
+    -0.3254744682054255,
+    1.1231721326804387
+   ]
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "est": -1.4548861209820019,
+   "ci95": [
+    -3.748930125955244,
+    1.229193817011608
+   ]
+  }
+ },
+ "SUB tests only": {
+  "genes": 51,
+  "accuracy": {
+   "PUB": 36.7483660130719,
+   "PUB_noC": 33.15359477124183,
+   "QTLs": 31.029411764705884
+  },
+  "published against the same without the coding feature": {
+   "est": -3.5947712418300695,
+   "ci95": [
+    -7.274242424242425,
+    -0.6717687074830028
+   ]
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "est": -5.718954248366015,
+   "ci95": [
+    -12.339743589743591,
+    -0.6849449685534663
+   ]
+  }
+ },
+ "SUB with burden": {
+  "genes": 135,
+  "accuracy": {
+   "PUB": 55.95679012345679,
+   "PUB_noC": 52.15432098765432,
+   "QTLs": 45.17901234567901
+  },
+  "published against the same without the coding feature": {
+   "est": -3.8024691358024665,
+   "ci95": [
+    -6.722054218046576,
+    -1.4735711802969285
+   ]
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "est": -10.77777777777778,
+   "ci95": [
+    -15.558234126984129,
+    -6.290509928667814
+   ]
+  }
+ },
+ "COD tests only": {
+  "genes": 24,
+  "accuracy": {
+   "PUB": 41.66666666666667,
+   "PUB_noC": 41.66666666666667,
+   "QTLs": 40.27777777777777
+  },
+  "published against the same without the coding feature": {
+   "est": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "est": -1.388888888888895,
+   "ci95": [
+    -12.0,
+    8.0
+   ]
+  }
+ },
+ "COD with burden": {
+  "genes": 123,
+  "accuracy": {
+   "PUB": 83.73983739837398,
+   "PUB_noC": 81.30081300813008,
+   "QTLs": 76.76151761517615
+  },
+  "published against the same without the coding feature": {
+   "est": -2.4390243902439046,
+   "ci95": [
+    -5.263157894736835,
+    0.0
+   ]
+  },
+  "published against QTL-built labels, equal size (caldera)": {
+   "est": -6.97831978319784,
+   "ci95": [
+    -12.686587238261032,
+    -1.3428114571746392
+   ]
+  }
+ }
+}

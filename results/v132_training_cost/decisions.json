@@ -1,0 +1,38 @@
+{
+ "primary": "cost shown",
+ "due to shared evidence": "shared evidence shown",
+ "same loci": "cost shown",
+ "matched": "cost shown",
+ "family": "in most",
+ "holm": {
+  "xgb": 0.006091921895994193,
+  "logit": 0.0007042142185719682,
+  "forest": 0.0499006756043965,
+  "mlp": 2.9027693416999645e-08,
+  "flames": 0.009414374766491098,
+  "cs2gfit": 0.6695738629236854
+ },
+ "positive": [
+  "xgb",
+  "logit",
+  "forest",
+  "mlp",
+  "flames"
+ ],
+ "false evidence": {
+  "choosing, cS2G": "rewards false evidence, at a cost",
+  "choosing, L2G": "rewards false evidence, at a cost",
+  "training, xgb": "rewards false evidence, at a cost"
+ },
+ "false holm": {
+  "choosing, cS2G": 0.0030832276125413796,
+  "choosing, L2G": 0.020752051784642046,
+  "training, xgb": 2.7338298777255253e-14
+ },
+ "false claim": "in all three",
+ "little-shared labels": {
+  "choosing, cS2G": "undecided",
+  "choosing, L2G": "notice",
+  "training, xgb": "notice"
+ }
+}

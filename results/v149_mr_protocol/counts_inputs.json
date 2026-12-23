@@ -1,0 +1,17 @@
+{
+ "signals_sun": 1543,
+ "signals_epic": 1496,
+ "epic_signals_several_gene_assays_left_out": 13,
+ "clusters": 571,
+ "assays_sun": 781,
+ "assays_epic": 888,
+ "genes": 1325,
+ "genes_in_both_studies": 285,
+ "ma_rows_dropped_repeated_rsid_Sun_2018": 250870,
+ "ma_rows_Sun_2018": 6510635,
+ "assays_without_ma_Sun_2018": 0,
+ "epic_rows_read": 5895865,
+ "ma_rows_dropped_repeated_rsid_EPIC": 0,
+ "ma_rows_EPIC": 3532323,
+ "assays_without_ma_EPIC": 7
+}

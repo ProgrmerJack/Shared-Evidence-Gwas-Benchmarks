@@ -1,0 +1,54 @@
+{
+ "strict_clean": {
+  "L2G": {
+   "draws": 200,
+   "mean": -0.0033073513283037137,
+   "overstatement_pct": 5.0,
+   "opposite_pct": 4.5
+  },
+  "raw": {
+   "draws": 200,
+   "mean": 1.2958896151293107,
+   "overstatement_pct": 59.5,
+   "opposite_pct": 0.0
+  },
+  "minus_random_label_expectation": {
+   "draws": 200,
+   "mean": 0.0018922884160144093,
+   "overstatement_pct": 4.0,
+   "opposite_pct": 4.5
+  },
+  "both_versions_answer": {
+   "draws": 200,
+   "mean": 0.007039246851470393,
+   "overstatement_pct": 1.0,
+   "opposite_pct": 2.5
+  }
+ },
+ "wide_clean": {
+  "L2G": {
+   "draws": 200,
+   "mean": -0.04065878220604896,
+   "overstatement_pct": 2.5,
+   "opposite_pct": 2.5
+  },
+  "raw": {
+   "draws": 200,
+   "mean": 0.9736070578966032,
+   "overstatement_pct": 36.5,
+   "opposite_pct": 0.0
+  },
+  "minus_random_label_expectation": {
+   "draws": 200,
+   "mean": -0.008741314992107703,
+   "overstatement_pct": 3.0,
+   "opposite_pct": 1.0
+  },
+  "both_versions_answer": {
+   "draws": 200,
+   "mean": 0.0022403181968767426,
+   "overstatement_pct": 3.0,
+   "opposite_pct": 2.5
+  }
+ }
+}

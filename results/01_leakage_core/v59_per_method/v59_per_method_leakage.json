@@ -1,0 +1,91 @@
+{
+  "n_positive_bearing_loci": 381,
+  "n_unique_gene_loci": 48,
+  "methods": [
+    {
+      "method": "distance",
+      "LOLO_precision": 0.3465,
+      "LOLO_ci_lo": 0.3004,
+      "LOLO_ci_hi": 0.3956,
+      "LOLO_wins": 132,
+      "LOLO_n": 381,
+      "LOGO_precision": 0.5,
+      "LOGO_ci_lo": 0.3639,
+      "LOGO_ci_hi": 0.6361,
+      "LOGO_wins": 24,
+      "LOGO_n": 48,
+      "gap_pp": -15.35
+    },
+    {
+      "method": "ABC",
+      "LOLO_precision": 0.2835,
+      "LOLO_ci_lo": 0.2405,
+      "LOLO_ci_hi": 0.3307,
+      "LOLO_wins": 108,
+      "LOLO_n": 381,
+      "LOGO_precision": 0.3542,
+      "LOGO_ci_lo": 0.2343,
+      "LOGO_ci_hi": 0.4956,
+      "LOGO_wins": 17,
+      "LOGO_n": 48,
+      "gap_pp": -7.07
+    },
+    {
+      "method": "PoPS",
+      "LOLO_precision": 0.2891,
+      "LOLO_ci_lo": 0.2403,
+      "LOLO_ci_hi": 0.3434,
+      "LOLO_wins": 85,
+      "LOLO_n": 294,
+      "LOGO_precision": 0.4412,
+      "LOGO_ci_lo": 0.2888,
+      "LOGO_ci_hi": 0.6055,
+      "LOGO_wins": 15,
+      "LOGO_n": 34,
+      "gap_pp": -15.21
+    },
+    {
+      "method": "MAGMA",
+      "LOLO_precision": 0.2687,
+      "LOLO_ci_lo": 0.2213,
+      "LOLO_ci_hi": 0.3221,
+      "LOLO_wins": 79,
+      "LOLO_n": 294,
+      "LOGO_precision": 0.5,
+      "LOGO_ci_lo": 0.3407,
+      "LOGO_ci_hi": 0.6593,
+      "LOGO_wins": 17,
+      "LOGO_n": 34,
+      "gap_pp": -23.13
+    },
+    {
+      "method": "L2G_2025",
+      "LOLO_precision": 0.4173,
+      "LOLO_ci_lo": 0.3689,
+      "LOLO_ci_hi": 0.4674,
+      "LOLO_wins": 159,
+      "LOLO_n": 381,
+      "LOGO_precision": 0.5,
+      "LOGO_ci_lo": 0.3639,
+      "LOGO_ci_hi": 0.6361,
+      "LOGO_wins": 24,
+      "LOGO_n": 48,
+      "gap_pp": -8.27
+    },
+    {
+      "method": "XGBoost_ensemble_4feat",
+      "LOLO_precision": 0.735,
+      "LOLO_ci_lo": 0.69,
+      "LOLO_ci_hi": 0.78,
+      "LOLO_wins": null,
+      "LOLO_n": null,
+      "LOGO_precision": 0.422,
+      "LOGO_ci_lo": 0.303,
+      "LOGO_ci_hi": 0.536,
+      "LOGO_wins": 19,
+      "LOGO_n": 45,
+      "gap_pp": 31.3
+    }
+  ],
+  "interpretation": "Per-method LOLO vs LOGO precision on the same FinnGen/Gasperini benchmark. LOLO is computed on all positive-bearing loci (gene reuse permitted); LOGO on the gene-independent subset (positive gene appears at exactly one locus). The gap_pp column is the leakage-attributable inflation per method."
+}

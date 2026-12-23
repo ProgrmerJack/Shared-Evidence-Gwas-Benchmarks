@@ -1,0 +1,8 @@
+gene_symbol	n_drugs	max_phase	any_approved	any_phase3	any_active_phase12
+JAK2	29	4	1	1	1
+FGFR3	24	4	1	1	1
+CDK6	12	4	1	1	1
+EEF2	11	4	1	1	1
+NFE2L2	2	4	1	1	0
+ALDH2	1	4	1	0	0
+PRKAA1	1	3	0	1	0

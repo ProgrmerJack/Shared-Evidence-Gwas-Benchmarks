@@ -1,0 +1,812 @@
+{
+ "label source": "bulk eQTL projects other than GTEx, without Lepik_2017, Kasela_2017 (Estonian Biobank; EGCUT samples are part of eQTLGen, an input of cS2G)",
+ "gate: published overstatement reproduced": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "signals": 1568,
+   "overstatement, this code": {
+    "est": 3.1792114695340503,
+    "ci95": [
+     1.7081813921132951,
+     4.658733683893799
+    ]
+   },
+   "stored point estimate": 3.1792114695340494,
+   "equal": true
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "signals": 2221,
+   "overstatement, this code": {
+    "est": 3.4696535766872163,
+    "ci95": [
+     1.704980001386232,
+     5.27843327080047
+    ]
+   },
+   "stored point estimate": 3.4696535766872154,
+   "equal": true
+  }
+ },
+ "PRIMARY: silence filled by the nearest gene": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "signals": 751,
+   "genes": 550,
+   "labels differ": 96,
+   "labels differ and the pick changes": 9,
+   "gain judged by the GTEx label": {
+    "est": 4.090909090909091,
+    "ci95": [
+     2.118618246418575,
+     6.181506158122249
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 3.5454545454545454,
+    "ci95": [
+     1.6506087426244496,
+     5.565476190476191
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 0.24242424242424243,
+    "ci95": [
+     -1.6992102692140683,
+     2.19242785035083
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 3.3030303030303028,
+    "ci95": [
+     1.3575628132041706,
+     5.5155981975985044
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 3.848484848484848,
+    "ci95": [
+     1.7811470531726952,
+     6.145593232457637
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.5454545454545454,
+    "ci95": [
+     -0.18518518518518517,
+     1.3113038277511946
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.14173228346456693,
+    "ci95": [
+     -0.05504587155963301,
+     0.3789886095836601
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.0
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 3.977272727272727,
+     "ci95": [
+      -1.0416666666666667,
+      9.043762088974841
+     ]
+    },
+    {
+     "est": -3.977272727272727,
+     "ci95": [
+      -8.235455720749837,
+      -0.5745493730407547
+     ]
+    },
+    {
+     "est": -6.25,
+     "ci95": [
+      -11.364198919891988,
+      -1.9995049504950566
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "signals": 1091,
+   "genes": 570,
+   "labels differ": 105,
+   "labels differ and the pick changes": 21,
+   "gain judged by the GTEx label": {
+    "est": 4.542060278902384,
+    "ci95": [
+     2.1813928704655465,
+     6.862443883168681
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 3.8841655420602788,
+    "ci95": [
+     1.6092548327645195,
+     6.0927804178968685
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 1.6063877642825013,
+    "ci95": [
+     -0.4343504964588923,
+     3.7447159724803956
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.277777777777778,
+    "ci95": [
+     0.325786056049214,
+     4.206356822959511
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 2.935672514619883,
+    "ci95": [
+     0.3366270572627613,
+     5.331793048973143
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.6578947368421053,
+    "ci95": [
+     -1.2736038168103916,
+     2.5135203182918224
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.22410358565737054,
+    "ci95": [
+     -1.1468863893427172,
+     0.9116644746919348
+    ],
+    "replicates with Delta_GTEx <= 0, %": 1.46
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 3.7037037037037033,
+     "ci95": [
+      -4.313725490196079,
+      10.980705047976631
+     ]
+    },
+    {
+     "est": 1.2962962962962963,
+     "ci95": [
+      -5.319331724793448,
+      8.230573710965867
+     ]
+    },
+    {
+     "est": 0.37037037037037,
+     "ci95": [
+      -6.250515676567656,
+      7.7785285285285175
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  },
+  "pooled": {
+   "signals": 1842,
+   "genes": 1120,
+   "labels differ": 201,
+   "labels differ and the pick changes": 30,
+   "gain judged by the GTEx label": {
+    "est": 4.32051282051282,
+    "ci95": [
+     2.749369062266622,
+     6.0098818837325085
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 3.7178342490842486,
+    "ci95": [
+     2.1681743404385987,
+     5.317187751093322
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 0.936584249084249,
+    "ci95": [
+     -0.5396016985507021,
+     2.38369442601726
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.78125,
+    "ci95": [
+     1.3874648385187587,
+     4.2629677363261305
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 3.3839285714285716,
+    "ci95": [
+     1.6961024758992653,
+     5.148514076369901
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.6026785714285714,
+    "ci95": [
+     -0.5343917725763692,
+     1.8536856496405179
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.17810026385224273,
+    "ci95": [
+     -0.2456820636488976,
+     0.4748200331517877
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.02
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 3.8389513108614226,
+     "ci95": [
+      -0.981288857006217,
+      9.024219734418915
+     ]
+    },
+    {
+     "est": -1.3108614232209737,
+     "ci95": [
+      -6.050985066837465,
+      3.5294117647058822
+     ]
+    },
+    {
+     "est": -2.902621722846442,
+     "ci95": [
+      -7.899526998299319,
+      1.935597656027762
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  }
+ },
+ "silence earns nothing": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "signals": 751,
+   "genes": 550,
+   "labels differ": 96,
+   "labels differ and the pick changes": 9,
+   "gain judged by the GTEx label": {
+    "est": 8.484848484848484,
+    "ci95": [
+     6.207410887877224,
+     10.959396887091774
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 8.03030303030303,
+    "ci95": [
+     5.782635559596628,
+     10.47292291906714
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 4.424242424242424,
+    "ci95": [
+     2.39353755191998,
+     6.557388785608323
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 3.606060606060606,
+    "ci95": [
+     1.8446958681691505,
+     5.625393034371975
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 4.06060606060606,
+    "ci95": [
+     2.201229428958113,
+     6.11113595706619
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.45454545454545453,
+    "ci95": [
+     -0.19420320084951462,
+     1.1570567025112475
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.1119402985074627,
+    "ci95": [
+     -0.06251092657342656,
+     0.3
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.0
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 3.977272727272727,
+     "ci95": [
+      -1.0416666666666667,
+      9.043762088974841
+     ]
+    },
+    {
+     "est": -3.409090909090909,
+     "ci95": [
+      -7.608695652173913,
+      0.0
+     ]
+    },
+    {
+     "est": -4.545454545454546,
+     "ci95": [
+      -9.30232558139535,
+      -1.0526315789473684
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "signals": 1091,
+   "genes": 570,
+   "labels differ": 105,
+   "labels differ and the pick changes": 21,
+   "gain judged by the GTEx label": {
+    "est": 10.776492513334619,
+    "ci95": [
+     8.310524161661593,
+     13.295159986527283
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 10.074738127369708,
+    "ci95": [
+     7.5678084337028055,
+     12.62847772657593
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 7.796960349591926,
+    "ci95": [
+     5.374417244369343,
+     10.338970566674089
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.277777777777778,
+    "ci95": [
+     0.4105574383037886,
+     4.1196447684844095
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 2.9795321637426904,
+    "ci95": [
+     0.7044534558501042,
+     5.078902244441583
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.7017543859649122,
+    "ci95": [
+     -1.039818274690989,
+     2.3646140863253
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.23552502453385668,
+    "ci95": [
+     -0.7801307218213323,
+     0.7826884142329289
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.48
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 8.148148148148147,
+     "ci95": [
+      0.0,
+      15.686974789915952
+     ]
+    },
+    {
+     "est": 4.074074074074074,
+     "ci95": [
+      -2.8370956581906244,
+      11.350901253918492
+     ]
+    },
+    {
+     "est": 5.37037037037037,
+     "ci95": [
+      -1.4230374158580295,
+      12.857142857142854
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  },
+  "pooled": {
+   "signals": 1842,
+   "genes": 1120,
+   "labels differ": 201,
+   "labels differ and the pick changes": 30,
+   "gain judged by the GTEx label": {
+    "est": 9.65113160648875,
+    "ci95": [
+     7.762903469019759,
+     11.533325523005194
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 9.070774463631606,
+    "ci95": [
+     7.20150493710499,
+     10.986951908578051
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 6.1407149398220815,
+    "ci95": [
+     4.466666399126523,
+     7.84441818388244
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.9300595238095237,
+    "ci95": [
+     1.6320251328259785,
+     4.330274003009338
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 3.5104166666666665,
+    "ci95": [
+     1.997103383952439,
+     5.098638276577269
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.5803571428571429,
+    "ci95": [
+     -0.4526850447733999,
+     1.6426829310838058
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.1653242899533701,
+    "ci95": [
+     -0.1811924785782291,
+     0.4220652814223745
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.0
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 6.086142322097378,
+     "ci95": [
+      1.0703159495658148,
+      11.458471119929452
+     ]
+    },
+    {
+     "est": 0.37453183520599254,
+     "ci95": [
+      -3.968253968253968,
+      4.938271604938271
+     ]
+    },
+    {
+     "est": 0.4681647940074906,
+     "ci95": [
+      -3.8463718820861676,
+      4.962655331497877
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  }
+ },
+ "label source with the Estonian Biobank cohorts kept (v136/v138 definition)": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "signals": 762,
+   "genes": 547,
+   "labels differ": 100,
+   "labels differ and the pick changes": 9,
+   "gain judged by the GTEx label": {
+    "est": 4.021937842778794,
+    "ci95": [
+     2.0286719303573233,
+     5.976744888678106
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 3.473491773308958,
+    "ci95": [
+     1.4357594192871697,
+     5.47994971752934
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 0.5636806825106643,
+    "ci95": [
+     -1.3526219800444275,
+     2.5082247710752323
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.9098110907982933,
+    "ci95": [
+     1.112050261373046,
+     4.876922810421287
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 3.458257160268129,
+    "ci95": [
+     1.601375104450561,
+     5.478830645161286
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.5484460694698354,
+    "ci95": [
+     -0.1841620626151013,
+     1.346162477558348
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.15859030837004404,
+    "ci95": [
+     -0.06228914359861591,
+     0.41671511627906915
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.0
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 3.888888888888889,
+     "ci95": [
+      -0.864555702917771,
+      8.75
+     ]
+    },
+    {
+     "est": -3.888888888888889,
+     "ci95": [
+      -7.89553915275995,
+      -0.602409638554217
+     ]
+    },
+    {
+     "est": -6.111111111111111,
+     "ci95": [
+      -11.170369211514396,
+      -1.7647058823529411
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "signals": 1089,
+   "genes": 568,
+   "labels differ": 111,
+   "labels differ and the pick changes": 22,
+   "gain judged by the GTEx label": {
+    "est": 4.875793220863643,
+    "ci95": [
+     2.342773916211517,
+     7.318483890623808
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 4.039525615229841,
+    "ci95": [
+     1.7149703466152921,
+     6.305067177468331
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 1.7683988546664604,
+    "ci95": [
+     -0.34024339599708303,
+     3.8939685100465926
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.2711267605633805,
+    "ci95": [
+     0.22332428529648282,
+     4.262557471264367
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 3.107394366197183,
+    "ci95": [
+     0.40883527318791396,
+     5.62052483751409
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.8362676056338029,
+    "ci95": [
+     -1.1451236983342954,
+     2.6854928017718716
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.2691218130311615,
+    "ci95": [
+     -0.9138645075273596,
+     0.9032440313468193
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.98
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 4.659498207885305,
+     "ci95": [
+      -3.1010335917312664,
+      12.319088743299579
+     ]
+    },
+    {
+     "est": 1.2544802867383513,
+     "ci95": [
+      -5.159391534391535,
+      7.79220779220779
+     ]
+    },
+    {
+     "est": 0.3584229390681004,
+     "ci95": [
+      -6.185795091688717,
+      7.344840478564304
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  },
+  "pooled": {
+   "signals": 1851,
+   "genes": 1115,
+   "labels differ": 211,
+   "labels differ and the pick changes": 31,
+   "gain judged by the GTEx label": {
+    "est": 4.456906322377174,
+    "ci95": [
+     2.7782589273292184,
+     6.189871941924541
+    ]
+   },
+   "gain judged by the other-cohort label": {
+    "est": 3.7618390578031833,
+    "ci95": [
+     2.17655106167979,
+     5.410677328601748
+    ]
+   },
+   "gain judged by the encoding gene": {
+    "est": 1.177384648236666,
+    "ci95": [
+     -0.3392399633321962,
+     2.7005036453300937
+    ]
+   },
+   "Delta_external (other-cohort label - encoding gene)": {
+    "est": 2.584454409566517,
+    "ci95": [
+     1.2264270719240602,
+     3.975282370483639
+    ]
+   },
+   "Delta_GTEx (GTEx label - encoding gene)": {
+    "est": 3.279521674140508,
+    "ci95": [
+     1.621858345620534,
+     5.009017123796748
+    ]
+   },
+   "GTEx label - other-cohort label": {
+    "est": 0.695067264573991,
+    "ci95": [
+     -0.46831082706250204,
+     1.8925782072333792
+    ]
+   },
+   "share of the GTEx-label inflation removed": {
+    "est": 0.21194165907019144,
+    "ci95": [
+     -0.21637774099057283,
+     0.5084010363615785
+    ],
+    "replicates with Delta_GTEx <= 0, %": 0.04
+   },
+   "where the labels differ: gain by the GTEx label / other-cohort label / encoding gene": [
+    {
+     "est": 4.280510018214936,
+     "ci95": [
+      -0.3509236053095703,
+      9.144986795162852
+     ]
+    },
+    {
+     "est": -1.275045537340619,
+     "ci95": [
+      -5.930513673702818,
+      3.3713471932539343
+     ]
+    },
+    {
+     "est": -2.823315118397086,
+     "ci95": [
+      -7.567772317772317,
+      1.902238612836438
+     ]
+    }
+   ],
+   "word": "second-source labels still overstate"
+  }
+ },
+ "random-label null": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "draws": 200,
+   "mean estimate": 0.04446969696969697,
+   "word frequency, %": {
+    "second-source labels still overstate": 3.5,
+    "second-source labels do not overstate": 0.5,
+    "undecided": 96.0
+   },
+   "interval excludes 0 above or below, %": 5.5
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "draws": 200,
+   "mean estimate": 0.025330366514577048,
+   "word frequency, %": {
+    "second-source labels still overstate": 2.5,
+    "second-source labels do not overstate": 1.5,
+    "undecided": 96.0
+   },
+   "interval excludes 0 above or below, %": 3.5
+  },
+  "pooled": {
+   "draws": 200,
+   "mean estimate": 0.03472914486307344,
+   "word frequency, %": {
+    "second-source labels still overstate": 3.0,
+    "second-source labels do not overstate": 16.0,
+    "undecided": 81.0
+   },
+   "interval excludes 0 above or below, %": 5.5
+  }
+ },
+ "decision": {
+  "word": "second-source labels still overstate",
+  "Delta_external": {
+   "est": 2.78125,
+   "ci95": [
+    1.3874648385187587,
+    4.2629677363261305
+   ]
+  },
+  "Delta_GTEx": {
+   "est": 3.3839285714285716,
+   "ci95": [
+    1.6961024758992653,
+    5.148514076369901
+   ]
+  },
+  "share removed": {
+   "est": 0.17810026385224273,
+   "ci95": [
+    -0.2456820636488976,
+    0.4748200331517877
+   ],
+   "replicates with Delta_GTEx <= 0, %": 0.02
+  }
+ }
+}

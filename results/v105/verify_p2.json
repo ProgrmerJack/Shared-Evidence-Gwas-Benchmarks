@@ -1,0 +1,32 @@
+{
+ "placement_sample_agreement": 1.0,
+ "r0_mesh_rederived_agreement": 1.0,
+ "fingerprint_sample_agreement": 1.0,
+ "nearest_tss_agreement": 1.0,
+ "counts_indep": {
+  "L_only": 44,
+  "N_only": 33,
+  "C_only": 249,
+  "U": 12416
+ },
+ "counts_pipeline": {
+  "L_only": 44,
+  "N_only": 33,
+  "C_only": 249,
+  "U": 12416
+ },
+ "D_obs_indep": 0.1364,
+ "D_obs_pipeline": 0.1364,
+ "D_obs_ci95_indep_bootstrap": [
+  -0.0476,
+  0.3273
+ ],
+ "D_obs_ci95_pipeline": [
+  -0.0563,
+  0.3333
+ ],
+ "D_pred_indep": 0.0301,
+ "D_pred_pipeline": 0.0301,
+ "failures": [],
+ "all_pass": true
+}

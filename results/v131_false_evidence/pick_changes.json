@@ -1,0 +1,214 @@
+{
+ "changes": {
+  "L2G 25.12, pQTL | own labels": {
+   "rows": 4926,
+   "clusters": 667,
+   "pick_changes_with_true_E_pct": 15.18,
+   "pick_changes_with_false_E_pct": 18.38
+  },
+  "L2G 25.12, pQTL | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 5.58,
+   "pick_changes_with_false_E_pct": 6.78
+  },
+  "L2G 25.12, eQTL | own labels": {
+   "rows": 18831,
+   "clusters": 3102,
+   "pick_changes_with_true_E_pct": 3.0,
+   "pick_changes_with_false_E_pct": 2.83
+  },
+  "L2G 25.12, eQTL | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 3.79,
+   "pick_changes_with_false_E_pct": 3.82
+  },
+  "L2G 25.12, sQTL | own labels": {
+   "rows": 15071,
+   "clusters": 2782,
+   "pick_changes_with_true_E_pct": 4.84,
+   "pick_changes_with_false_E_pct": 4.19
+  },
+  "L2G 25.12, sQTL | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 3.96,
+   "pick_changes_with_false_E_pct": 3.62
+  },
+  "L2G 26.12, pQTL | own labels": {
+   "rows": 4924,
+   "clusters": 667,
+   "pick_changes_with_true_E_pct": 19.06,
+   "pick_changes_with_false_E_pct": 20.27
+  },
+  "L2G 26.12, pQTL | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 9.69,
+   "pick_changes_with_false_E_pct": 9.49
+  },
+  "L2G 26.12, eQTL | own labels": {
+   "rows": 19382,
+   "clusters": 3245,
+   "pick_changes_with_true_E_pct": 3.48,
+   "pick_changes_with_false_E_pct": 3.96
+  },
+  "L2G 26.12, eQTL | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 6.09,
+   "pick_changes_with_false_E_pct": 7.34
+  },
+  "L2G 26.12, sQTL | own labels": {
+   "rows": 18019,
+   "clusters": 3046,
+   "pick_changes_with_true_E_pct": 3.86,
+   "pick_changes_with_false_E_pct": 3.84
+  },
+  "L2G 26.12, sQTL | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 6.82,
+   "pick_changes_with_false_E_pct": 6.34
+  },
+  "cS2G, GTEx | own labels": {
+   "rows": 16441,
+   "clusters": 2930,
+   "pick_changes_with_true_E_pct": 13.7,
+   "pick_changes_with_false_E_pct": 32.63
+  },
+  "cS2G, GTEx | reference": {
+   "rows": 1022,
+   "clusters": 261,
+   "pick_changes_with_true_E_pct": 7.93,
+   "pick_changes_with_false_E_pct": 24.8
+  },
+  "FLAMES, GTEx | own labels": {
+   "rows": 2216,
+   "clusters": 1298,
+   "pick_changes_with_true_E_pct": 10.29,
+   "pick_changes_with_false_E_pct": 10.85
+  },
+  "FLAMES, GTEx | reference": {
+   "rows": 249,
+   "clusters": 170,
+   "pick_changes_with_true_E_pct": 10.84,
+   "pick_changes_with_false_E_pct": 9.14
+  }
+ },
+ "ties": {
+  "L2G 25.12, pQTL": {
+   "true E": {
+    "tied_pct": 0.0,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.02,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.0,
+    "silent_pct": 0.0
+   }
+  },
+  "L2G 25.12, eQTL": {
+   "true E": {
+    "tied_pct": 0.01,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.06,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.06,
+    "silent_pct": 0.0
+   }
+  },
+  "L2G 25.12, sQTL": {
+   "true E": {
+    "tied_pct": 0.02,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.02,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.03,
+    "silent_pct": 0.0
+   }
+  },
+  "L2G 26.12, pQTL": {
+   "true E": {
+    "tied_pct": 0.0,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.91,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.0,
+    "silent_pct": 0.0
+   }
+  },
+  "L2G 26.12, eQTL": {
+   "true E": {
+    "tied_pct": 0.0,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.01,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.01,
+    "silent_pct": 0.0
+   }
+  },
+  "L2G 26.12, sQTL": {
+   "true E": {
+    "tied_pct": 0.01,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.01,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.01,
+    "silent_pct": 0.0
+   }
+  },
+  "cS2G, GTEx": {
+   "true E": {
+    "tied_pct": 0.09,
+    "silent_pct": 5.35
+   },
+   "no E": {
+    "tied_pct": 0.15,
+    "silent_pct": 9.63
+   },
+   "false E": {
+    "tied_pct": 0.1,
+    "silent_pct": 5.35
+   }
+  },
+  "FLAMES, GTEx": {
+   "true E": {
+    "tied_pct": 0.05,
+    "silent_pct": 0.0
+   },
+   "no E": {
+    "tied_pct": 0.09,
+    "silent_pct": 0.0
+   },
+   "false E": {
+    "tied_pct": 0.09,
+    "silent_pct": 0.0
+   }
+  }
+ }
+}

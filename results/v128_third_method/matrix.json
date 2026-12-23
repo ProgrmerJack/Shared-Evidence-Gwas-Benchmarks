@@ -1,0 +1,6954 @@
+{
+ "dry": false,
+ "script_sha256": "26d3aa1abb5de46af66a26d526e9362b0a4cc105f21f5ce3a71abb7bdb29bb45",
+ "classes": {
+  "EQTL_GTEX|eqtl_gtex": "SHARED",
+  "EQTL_GTEX|eqtl_other": "PARTLY",
+  "EQTL_GTEX|sqtl_coloc": "PARTLY",
+  "EQTL_GTEX|pqtl_coloc": "PARTLY",
+  "EQTL_GTEX|coding_own": "DISJOINT",
+  "EQTL_GTEX|coding_ind": "DISJOINT",
+  "EQTL_GTEX|burden": "DISJOINT",
+  "EQTL_GTEX|crispri": "DISJOINT",
+  "EQTL_GTEX|metabolite": "DISJOINT",
+  "EQTL_EQTLGEN|eqtl_gtex": "PARTLY",
+  "EQTL_EQTLGEN|eqtl_other": "PARTLY",
+  "EQTL_EQTLGEN|sqtl_coloc": "PARTLY",
+  "EQTL_EQTLGEN|pqtl_coloc": "PARTLY",
+  "EQTL_EQTLGEN|coding_own": "DISJOINT",
+  "EQTL_EQTLGEN|coding_ind": "DISJOINT",
+  "EQTL_EQTLGEN|burden": "DISJOINT",
+  "EQTL_EQTLGEN|crispri": "DISJOINT",
+  "EQTL_EQTLGEN|metabolite": "DISJOINT",
+  "EQTL_CATALOGUE|eqtl_gtex": "PARTLY",
+  "EQTL_CATALOGUE|eqtl_other": "PARTLY",
+  "EQTL_CATALOGUE|sqtl_coloc": "PARTLY",
+  "EQTL_CATALOGUE|pqtl_coloc": "PARTLY",
+  "EQTL_CATALOGUE|coding_own": "DISJOINT",
+  "EQTL_CATALOGUE|coding_ind": "DISJOINT",
+  "EQTL_CATALOGUE|burden": "DISJOINT",
+  "EQTL_CATALOGUE|crispri": "DISJOINT",
+  "EQTL_CATALOGUE|metabolite": "DISJOINT",
+  "RQTL_CATALOGUE|eqtl_gtex": "PARTLY",
+  "RQTL_CATALOGUE|eqtl_other": "PARTLY",
+  "RQTL_CATALOGUE|sqtl_coloc": "PARTLY",
+  "RQTL_CATALOGUE|pqtl_coloc": "PARTLY",
+  "RQTL_CATALOGUE|coding_own": "DISJOINT",
+  "RQTL_CATALOGUE|coding_ind": "DISJOINT",
+  "RQTL_CATALOGUE|burden": "DISJOINT",
+  "RQTL_CATALOGUE|crispri": "DISJOINT",
+  "RQTL_CATALOGUE|metabolite": "DISJOINT",
+  "CODING|eqtl_gtex": "DISJOINT",
+  "CODING|eqtl_other": "DISJOINT",
+  "CODING|sqtl_coloc": "DISJOINT",
+  "CODING|pqtl_coloc": "DISJOINT",
+  "CODING|coding_own": "SHARED",
+  "CODING|coding_ind": "PARTLY",
+  "CODING|burden": "PARTLY",
+  "CODING|crispri": "DISJOINT",
+  "CODING|metabolite": "DISJOINT",
+  "REGULATORY|eqtl_gtex": "DISJOINT",
+  "REGULATORY|eqtl_other": "DISJOINT",
+  "REGULATORY|sqtl_coloc": "DISJOINT",
+  "REGULATORY|pqtl_coloc": "DISJOINT",
+  "REGULATORY|coding_own": "DISJOINT",
+  "REGULATORY|coding_ind": "DISJOINT",
+  "REGULATORY|burden": "DISJOINT",
+  "REGULATORY|crispri": "PARTLY",
+  "REGULATORY|metabolite": "DISJOINT",
+  "MAGMA|eqtl_gtex": "DISJOINT",
+  "MAGMA|eqtl_other": "DISJOINT",
+  "MAGMA|sqtl_coloc": "DISJOINT",
+  "MAGMA|pqtl_coloc": "DISJOINT",
+  "MAGMA|coding_own": "DISJOINT",
+  "MAGMA|coding_ind": "DISJOINT",
+  "MAGMA|burden": "DISJOINT",
+  "MAGMA|crispri": "DISJOINT",
+  "MAGMA|metabolite": "DISJOINT",
+  "DISTANCE|eqtl_gtex": "DISJOINT",
+  "DISTANCE|eqtl_other": "DISJOINT",
+  "DISTANCE|sqtl_coloc": "DISJOINT",
+  "DISTANCE|pqtl_coloc": "DISJOINT",
+  "DISTANCE|coding_own": "PARTLY",
+  "DISTANCE|coding_ind": "DISJOINT",
+  "DISTANCE|burden": "DISJOINT",
+  "DISTANCE|crispri": "DISJOINT",
+  "DISTANCE|metabolite": "DISJOINT"
+ },
+ "UKB": {
+  "n": {
+   "eqtl_gtex": 2216,
+   "eqtl_other": 2466,
+   "sqtl_coloc": 2229,
+   "pqtl_coloc": 547,
+   "coding_own": 429,
+   "coding_ind": 487,
+   "burden": 334,
+   "crispri": 88
+  },
+  "clusters": {
+   "eqtl_gtex": 1201,
+   "eqtl_other": 1285,
+   "sqtl_coloc": 1215,
+   "pqtl_coloc": 280,
+   "coding_own": 250,
+   "coding_ind": 285,
+   "burden": 212,
+   "crispri": 60
+  },
+  "n_clusters": 2081,
+  "acc": {
+   "eqtl_gtex": {
+    "FULL": 62.1841155234657,
+    "body": 68.20848375451264,
+    "EQTL_GTEX": 61.777978339350184,
+    "EQTL_EQTLGEN": 63.04151624548736,
+    "EQTL_CATALOGUE": 63.85379061371841,
+    "RQTL_CATALOGUE": 63.56046931407943,
+    "CODING": 67.32851985559567,
+    "REGULATORY": 70.98375451263537,
+    "MAGMA": 58.77707581227437,
+    "DISTANCE": 58.26940433212996
+   },
+   "eqtl_other": {
+    "FULL": 63.625304136253035,
+    "body": 70.85022979183562,
+    "EQTL_GTEX": 63.625304136253035,
+    "EQTL_EQTLGEN": 64.15247364152474,
+    "EQTL_CATALOGUE": 64.72019464720195,
+    "RQTL_CATALOGUE": 64.27412814274128,
+    "CODING": 68.89699918896999,
+    "REGULATORY": 71.73560421735604,
+    "MAGMA": 60.88807785888078,
+    "DISTANCE": 57.0154095701541
+   },
+   "sqtl_coloc": {
+    "FULL": 58.05293853746074,
+    "body": 66.97323164348738,
+    "EQTL_GTEX": 58.950201884253026,
+    "EQTL_EQTLGEN": 58.68102288021534,
+    "EQTL_CATALOGUE": 58.99506505159265,
+    "RQTL_CATALOGUE": 59.39883355764917,
+    "CODING": 63.66083445491252,
+    "REGULATORY": 66.4423508299686,
+    "MAGMA": 54.37415881561238,
+    "DISTANCE": 48.17182593091072
+   },
+   "pqtl_coloc": {
+    "FULL": 53.93053016453382,
+    "body": 57.31261425959781,
+    "EQTL_GTEX": 53.93053016453382,
+    "EQTL_EQTLGEN": 55.575868372943326,
+    "EQTL_CATALOGUE": 54.47897623400365,
+    "RQTL_CATALOGUE": 54.6617915904936,
+    "CODING": 54.844606946983546,
+    "REGULATORY": 59.04936014625228,
+    "MAGMA": 54.47897623400365,
+    "DISTANCE": 38.57404021937843
+   },
+   "coding_own": {
+    "FULL": 95.1048951048951,
+    "body": 95.86247086247086,
+    "EQTL_GTEX": 95.1048951048951,
+    "EQTL_EQTLGEN": 95.1048951048951,
+    "EQTL_CATALOGUE": 94.63869463869464,
+    "RQTL_CATALOGUE": 95.33799533799534,
+    "CODING": 77.27272727272727,
+    "REGULATORY": 95.8041958041958,
+    "MAGMA": 94.4055944055944,
+    "DISTANCE": 37.93706293706294
+   },
+   "coding_ind": {
+    "FULL": 41.68377823408625,
+    "body": 42.19712525667351,
+    "EQTL_GTEX": 42.09445585215606,
+    "EQTL_EQTLGEN": 42.299794661190965,
+    "EQTL_CATALOGUE": 42.09445585215606,
+    "RQTL_CATALOGUE": 42.299794661190965,
+    "CODING": 41.067761806981515,
+    "REGULATORY": 41.68377823408625,
+    "MAGMA": 38.398357289527716,
+    "DISTANCE": 27.92607802874743
+   },
+   "burden": {
+    "FULL": 48.20359281437126,
+    "body": 47.08083832335329,
+    "EQTL_GTEX": 48.50299401197605,
+    "EQTL_EQTLGEN": 48.80239520958084,
+    "EQTL_CATALOGUE": 48.50299401197605,
+    "RQTL_CATALOGUE": 48.80239520958084,
+    "CODING": 43.26347305389221,
+    "REGULATORY": 47.30538922155689,
+    "MAGMA": 44.91017964071856,
+    "DISTANCE": 29.89021956087824
+   },
+   "crispri": {
+    "FULL": 53.40909090909091,
+    "body": 56.81818181818182,
+    "EQTL_GTEX": 51.13636363636363,
+    "EQTL_EQTLGEN": 52.27272727272727,
+    "EQTL_CATALOGUE": 53.40909090909091,
+    "RQTL_CATALOGUE": 54.54545454545454,
+    "CODING": 56.81818181818182,
+    "REGULATORY": 59.09090909090909,
+    "MAGMA": 56.81818181818182,
+    "DISTANCE": 50.0
+   }
+  },
+  "vs_body": {
+   "eqtl_gtex": {
+    "FULL": {
+     "est": -6.024368231046939,
+     "ci95": [
+      -8.337241607721685,
+      -3.6749220055818004
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -6.430505415162463,
+     "ci95": [
+      -8.588426497288902,
+      -4.325862516212708
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -5.166967509025279,
+     "ci95": [
+      -7.431295297622454,
+      -2.898602068356424
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -4.3546931407942315,
+     "ci95": [
+      -6.686881655446351,
+      -2.0200612277998475
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -4.64801444043322,
+     "ci95": [
+      -6.967863636956135,
+      -2.3775189426784684
+     ]
+    },
+    "CODING": {
+     "est": -0.8799638989169751,
+     "ci95": [
+      -2.98612459573109,
+      1.1880156416536434
+     ]
+    },
+    "REGULATORY": {
+     "est": 2.775270758122736,
+     "ci95": [
+      0.7841174494149501,
+      4.765209139895878
+     ]
+    },
+    "MAGMA": {
+     "est": -9.431407942238275,
+     "ci95": [
+      -11.909446316355577,
+      -6.979400260461955
+     ]
+    },
+    "DISTANCE": {
+     "est": -9.93907942238268,
+     "ci95": [
+      -13.12418108758718,
+      -6.755704739867981
+     ]
+    }
+   },
+   "eqtl_other": {
+    "FULL": {
+     "est": -7.224925655582581,
+     "ci95": [
+      -9.373849698246806,
+      -5.193669084123664
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -7.224925655582581,
+     "ci95": [
+      -9.253994428057206,
+      -5.278347045736052
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -6.6977561503108864,
+     "ci95": [
+      -8.865893877618484,
+      -4.625522693524659
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -6.130035144633676,
+     "ci95": [
+      -8.227531992240024,
+      -4.136468080829021
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -6.576101649094341,
+     "ci95": [
+      -8.737600974103103,
+      -4.518684882979533
+     ]
+    },
+    "CODING": {
+     "est": -1.9532306028656305,
+     "ci95": [
+      -3.876834414434613,
+      -0.12188358182733025
+     ]
+    },
+    "REGULATORY": {
+     "est": 0.8853744255204188,
+     "ci95": [
+      -0.9548769759202255,
+      2.7055891581852043
+     ]
+    },
+    "MAGMA": {
+     "est": -9.962151932954843,
+     "ci95": [
+      -12.319086464751651,
+      -7.740247465546851
+     ]
+    },
+    "DISTANCE": {
+     "est": -13.834820221681527,
+     "ci95": [
+      -16.78653687979251,
+      -11.11325162382968
+     ]
+    }
+   },
+   "sqtl_coloc": {
+    "FULL": {
+     "est": -8.920293106026634,
+     "ci95": [
+      -11.085118496044993,
+      -6.806372329276942
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -8.02302975923435,
+     "ci95": [
+      -9.955161214846315,
+      -6.0749866571784406
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -8.292208763272036,
+     "ci95": [
+      -10.406009056331412,
+      -6.154635517745871
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -7.978166591894735,
+     "ci95": [
+      -10.094567568641017,
+      -5.856818680053308
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -7.574398085838208,
+     "ci95": [
+      -9.685091189419012,
+      -5.470430529128699
+     ]
+    },
+    "CODING": {
+     "est": -3.312397188574861,
+     "ci95": [
+      -5.276132724567616,
+      -1.3558984455794318
+     ]
+    },
+    "REGULATORY": {
+     "est": -0.5308808135187817,
+     "ci95": [
+      -2.3637857026501568,
+      1.2833092930671324
+     ]
+    },
+    "MAGMA": {
+     "est": -12.599072827874997,
+     "ci95": [
+      -14.956368336150195,
+      -10.21092264387222
+     ]
+    },
+    "DISTANCE": {
+     "est": -18.801405712576656,
+     "ci95": [
+      -21.83583801405089,
+      -15.765119175481976
+     ]
+    }
+   },
+   "pqtl_coloc": {
+    "FULL": {
+     "est": -3.3820840950639863,
+     "ci95": [
+      -7.418142857142864,
+      0.4327163238949284
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -3.3820840950639863,
+     "ci95": [
+      -7.1033336357953765,
+      0.0021367521367672473
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -1.73674588665448,
+     "ci95": [
+      -5.605113556757369,
+      1.9532292593416332
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -2.833638025594151,
+     "ci95": [
+      -6.9704700557315595,
+      1.0727001026912915
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -2.6508226691042056,
+     "ci95": [
+      -6.616257088846879,
+      1.1317455771923124
+     ]
+    },
+    "CODING": {
+     "est": -2.4680073126142608,
+     "ci95": [
+      -6.486572953209153,
+      1.6214477258480187
+     ]
+    },
+    "REGULATORY": {
+     "est": 1.7367458866544783,
+     "ci95": [
+      -2.264698616600791,
+      5.724599232332355
+     ]
+    },
+    "MAGMA": {
+     "est": -2.833638025594151,
+     "ci95": [
+      -7.088846880907377,
+      1.4995956772272605
+     ]
+    },
+    "DISTANCE": {
+     "est": -18.73857404021938,
+     "ci95": [
+      -24.906751119445826,
+      -12.677124041105806
+     ]
+    }
+   },
+   "coding_own": {
+    "FULL": {
+     "est": -0.7575757575757569,
+     "ci95": [
+      -3.8600277117973043,
+      2.22122680796628
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -0.7575757575757569,
+     "ci95": [
+      -3.896848499125048,
+      2.3289017535592866
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -0.7575757575757569,
+     "ci95": [
+      -3.8600277117973043,
+      2.22122680796628
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -1.223776223776223,
+     "ci95": [
+      -4.411764705882351,
+      1.768937564997781
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -0.5244755244755238,
+     "ci95": [
+      -3.5269396359218956,
+      2.4642541273584886
+     ]
+    },
+    "CODING": {
+     "est": -18.58974358974359,
+     "ci95": [
+      -24.556099033816427,
+      -13.0
+     ]
+    },
+    "REGULATORY": {
+     "est": -0.058275058275057606,
+     "ci95": [
+      -3.19264395243311,
+      2.9269240868245916
+     ]
+    },
+    "MAGMA": {
+     "est": -1.456876456876456,
+     "ci95": [
+      -5.378060569754309,
+      2.3387458544460697
+     ]
+    },
+    "DISTANCE": {
+     "est": -57.925407925407924,
+     "ci95": [
+      -65.82342054701628,
+      -49.82259867406722
+     ]
+    }
+   },
+   "coding_ind": {
+    "FULL": {
+     "est": -0.5133470225872683,
+     "ci95": [
+      -3.808952346893863,
+      2.413127413127414
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -0.10266940451745307,
+     "ci95": [
+      -3.124999999999999,
+      2.6165233535274544
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": 0.10266940451745454,
+     "ci95": [
+      -3.1461758929387003,
+      3.0526315789473655
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -0.10266940451745307,
+     "ci95": [
+      -3.348350391986066,
+      2.903225806451612
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": 0.10266940451745454,
+     "ci95": [
+      -3.1672740028814226,
+      2.995917541189587
+     ]
+    },
+    "CODING": {
+     "est": -1.129363449691991,
+     "ci95": [
+      -4.485088941444606,
+      2.008118681623045
+     ]
+    },
+    "REGULATORY": {
+     "est": -0.5133470225872683,
+     "ci95": [
+      -3.441656246447653,
+      2.319394437281847
+     ]
+    },
+    "MAGMA": {
+     "est": -3.79876796714579,
+     "ci95": [
+      -7.302288625113732,
+      -0.4443465491923663
+     ]
+    },
+    "DISTANCE": {
+     "est": -14.27104722792608,
+     "ci95": [
+      -19.978238305544526,
+      -8.869148224072292
+     ]
+    }
+   },
+   "burden": {
+    "FULL": {
+     "est": 1.1227544910179688,
+     "ci95": [
+      -2.631578947368418,
+      4.641699211156132
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": 1.422155688622759,
+     "ci95": [
+      -2.1673509220621954,
+      4.776524724619712
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": 1.7215568862275494,
+     "ci95": [
+      -1.8696353446085212,
+      5.124278124781911
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": 1.422155688622759,
+     "ci95": [
+      -2.3134673852957457,
+      4.9422206590277336
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": 1.7215568862275494,
+     "ci95": [
+      -2.0249747410962367,
+      5.242059936280369
+     ]
+    },
+    "CODING": {
+     "est": -3.817365269461073,
+     "ci95": [
+      -7.943597955486549,
+      0.30581039755351536
+     ]
+    },
+    "REGULATORY": {
+     "est": 0.22455089820359753,
+     "ci95": [
+      -3.3381331500583897,
+      3.6219401341731934
+     ]
+    },
+    "MAGMA": {
+     "est": -2.170658682634726,
+     "ci95": [
+      -6.0943913246268675,
+      1.839329848738913
+     ]
+    },
+    "DISTANCE": {
+     "est": -17.190618762475044,
+     "ci95": [
+      -24.190964030872287,
+      -10.033513032789555
+     ]
+    }
+   },
+   "crispri": {
+    "FULL": {
+     "est": -3.409090909090917,
+     "ci95": [
+      -13.335820895522394,
+      6.666666666666665
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -5.68181818181819,
+     "ci95": [
+      -15.05413168360584,
+      3.4482758620689626
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -4.545454545454554,
+     "ci95": [
+      -14.66666666666666,
+      5.496031746031754
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -3.409090909090917,
+     "ci95": [
+      -12.659232469359054,
+      6.061529933481158
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -2.272727272727281,
+     "ci95": [
+      -11.956521739130432,
+      7.59493670886076
+     ]
+    },
+    "CODING": {
+     "est": -8.326672684688674e-15,
+     "ci95": [
+      -7.89473684210526,
+      7.694444444444454
+     ]
+    },
+    "REGULATORY": {
+     "est": 2.2727272727272645,
+     "ci95": [
+      -5.405405405405409,
+      10.227272727272728
+     ]
+    },
+    "MAGMA": {
+     "est": -8.326672684688674e-15,
+     "ci95": [
+      -9.803921568627446,
+      9.783141517476558
+     ]
+    },
+    "DISTANCE": {
+     "est": -6.818181818181826,
+     "ci95": [
+      -19.23076923076923,
+      5.377070619006106
+     ]
+    }
+   }
+  },
+  "pct_abstain": {
+   "EQTL_GTEX": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "EQTL_EQTLGEN": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "EQTL_CATALOGUE": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "RQTL_CATALOGUE": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "CODING": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "REGULATORY": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "MAGMA": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   },
+   "DISTANCE": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0,
+    "burden": 0.0,
+    "crispri": 0.0
+   }
+  },
+  "pct_pick_changed_but_answered": {
+   "EQTL_GTEX": {
+    "eqtl_gtex": 10.288808664259928,
+    "eqtl_other": 9.651257096512571,
+    "sqtl_coloc": 12.382234185733513,
+    "pqtl_coloc": 10.603290676416819,
+    "coding_own": 0.4662004662004662,
+    "coding_ind": 9.856262833675565,
+    "burden": 9.880239520958083,
+    "crispri": 13.636363636363635
+   },
+   "EQTL_EQTLGEN": {
+    "eqtl_gtex": 1.263537906137184,
+    "eqtl_other": 0.7299270072992701,
+    "sqtl_coloc": 1.3458950201884252,
+    "pqtl_coloc": 2.1937842778793417,
+    "coding_own": 0.0,
+    "coding_ind": 1.4373716632443532,
+    "burden": 0.8982035928143712,
+    "crispri": 2.272727272727273
+   },
+   "EQTL_CATALOGUE": {
+    "eqtl_gtex": 2.707581227436823,
+    "eqtl_other": 2.068126520681265,
+    "sqtl_coloc": 2.826379542395693,
+    "pqtl_coloc": 3.2906764168190126,
+    "coding_own": 0.4662004662004662,
+    "coding_ind": 2.0533880903490758,
+    "burden": 2.694610778443114,
+    "crispri": 2.272727272727273
+   },
+   "RQTL_CATALOGUE": {
+    "eqtl_gtex": 3.203971119133574,
+    "eqtl_other": 2.2303325223033252,
+    "sqtl_coloc": 3.4993270524899054,
+    "pqtl_coloc": 3.8391224862888484,
+    "coding_own": 0.2331002331002331,
+    "coding_ind": 2.0533880903490758,
+    "burden": 2.3952095808383236,
+    "crispri": 1.1363636363636365
+   },
+   "CODING": {
+    "eqtl_gtex": 12.319494584837546,
+    "eqtl_other": 10.827250608272507,
+    "sqtl_coloc": 14.759982054733065,
+    "pqtl_coloc": 15.904936014625228,
+    "coding_own": 18.181818181818183,
+    "coding_ind": 11.90965092402464,
+    "burden": 16.766467065868262,
+    "crispri": 17.045454545454543
+   },
+   "REGULATORY": {
+    "eqtl_gtex": 16.967509025270758,
+    "eqtl_other": 15.369018653690187,
+    "sqtl_coloc": 18.528488111260653,
+    "pqtl_coloc": 17.915904936014627,
+    "coding_own": 1.8648018648018647,
+    "coding_ind": 13.141683778234087,
+    "burden": 16.16766467065868,
+    "crispri": 25.0
+   },
+   "MAGMA": {
+    "eqtl_gtex": 27.662454873646208,
+    "eqtl_other": 25.020275750202757,
+    "sqtl_coloc": 29.51996410946613,
+    "pqtl_coloc": 28.519195612431442,
+    "coding_own": 5.594405594405594,
+    "coding_ind": 23.81930184804928,
+    "burden": 24.550898203592812,
+    "crispri": 31.818181818181817
+   },
+   "DISTANCE": {
+    "eqtl_gtex": 37.00361010830325,
+    "eqtl_other": 36.2124898621249,
+    "sqtl_coloc": 41.184387617765815,
+    "pqtl_coloc": 48.62888482632541,
+    "coding_own": 61.3053613053613,
+    "coding_ind": 48.25462012320328,
+    "burden": 57.784431137724546,
+    "crispri": 42.04545454545455
+   }
+  },
+  "total": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.8845437616387336,
+      1.6666666666666667
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      -1.1133644172400878,
+      1.136596116649309
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.8972633467922835,
+     "ci95": [
+      -2.1432225861227963,
+      0.35418232172141817
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      -2.2914039298645292,
+      2.1699819168173597
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -0.6696428571428571,
+      0.6667037861915369
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.41067761806981523,
+     "ci95": [
+      -2.0,
+      1.1062560092616214
+     ]
+    },
+    "EQTL_GTEX|burden": {
+     "class": "DISJOINT",
+     "est": -0.29940119760479045,
+     "ci95": [
+      -2.2794117647058822,
+      1.6182104434531621
+     ]
+    },
+    "EQTL_GTEX|crispri": {
+     "class": "DISJOINT",
+     "est": 2.272727272727273,
+     "ci95": [
+      -2.197802197802198,
+      7.2168053657930695
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -0.8574007220216607,
+     "ci95": [
+      -1.3693182517734317,
+      -0.4077841544138234
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.527169505271695,
+     "ci95": [
+      -0.8754196056408097,
+      -0.20893838762500577
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.6280843427545985,
+     "ci95": [
+      -1.0825953463524314,
+      -0.18787502522566504
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.6453382084095063,
+     "ci95": [
+      -2.908242148682333,
+      -0.5671077504725899
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.6160164271047228,
+     "ci95": [
+      -1.6263494602159136,
+      0.21142768839359305
+     ]
+    },
+    "EQTL_EQTLGEN|burden": {
+     "class": "DISJOINT",
+     "est": -0.5988023952095809,
+     "ci95": [
+      -1.607717041800643,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|crispri": {
+     "class": "DISJOINT",
+     "est": 1.1363636363636365,
+     "ci95": [
+      0.0,
+      3.8461538461538463
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.6696750902527078,
+     "ci95": [
+      -2.3193119879997153,
+      -1.0323159784560145
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -1.094890510948905,
+     "ci95": [
+      -1.662006259076408,
+      -0.5625088122754388
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.9421265141318977,
+     "ci95": [
+      -1.5652193357703974,
+      -0.3674655383850345
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.5484460694698354,
+     "ci95": [
+      -1.7544716282894735,
+      0.651735444485192
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.4662004662004662,
+     "ci95": [
+      0.0,
+      1.2195121951219512
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.41067761806981523,
+     "ci95": [
+      -1.2903225806451613,
+      0.3913894324853229
+     ]
+    },
+    "EQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": -0.29940119760479045,
+     "ci95": [
+      -1.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -3.278688524590164,
+      3.296703296703297
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.3763537906137184,
+     "ci95": [
+      -2.102068061172902,
+      -0.6726353451376372
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.6488240064882401,
+     "ci95": [
+      -1.1852230424111254,
+      -0.12340093775049686
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.3458950201884252,
+     "ci95": [
+      -2.1139948867478027,
+      -0.5821115560995953
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.7312614259597806,
+     "ci95": [
+      -2.213298239622235,
+      0.6152750764101158
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": -0.2331002331002331,
+     "ci95": [
+      -0.7653550550655044,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.6160164271047228,
+     "ci95": [
+      -1.3722211011334207,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": -0.5988023952095809,
+     "ci95": [
+      -1.6043640490396687,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": -1.1363636363636365,
+     "ci95": [
+      -3.9473684210526314,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -5.144404332129964,
+     "ci95": [
+      -6.511223358520171,
+      -3.805445284641498
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -5.271695052716951,
+     "ci95": [
+      -6.538704650745334,
+      -4.0656448313243185
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.607895917451772,
+     "ci95": [
+      -7.068944888210413,
+      -4.181302532939573
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.9140767824497258,
+     "ci95": [
+      -3.831618222302461,
+      1.974954147992199
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 17.832167832167833,
+     "ci95": [
+      13.058302308265079,
+      22.716627634660423
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.6160164271047228,
+     "ci95": [
+      -1.4675052410901468,
+      2.718628537404278
+     ]
+    },
+    "CODING|burden": {
+     "class": "PARTLY",
+     "est": 4.940119760479042,
+     "ci95": [
+      1.5145861601085484,
+      8.390440894721717
+     ]
+    },
+    "CODING|crispri": {
+     "class": "DISJOINT",
+     "est": -3.4090909090909087,
+     "ci95": [
+      -12.121212121212121,
+      4.287267080745347
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -8.799638989169676,
+     "ci95": [
+      -10.498226527290052,
+      -7.142857142857142
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -8.110300081103,
+     "ci95": [
+      -9.590660345609644,
+      -6.682952168965571
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -8.389412292507851,
+     "ci95": [
+      -9.991009714178965,
+      -6.760074567449895
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.118829981718465,
+     "ci95": [
+      -8.249166717476577,
+      -2.208143904249397
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": -0.6993006993006993,
+     "ci95": [
+      -1.7678307464892828,
+      0.24154589371980675
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -1.8292682926829267,
+      1.8181818181818181
+     ]
+    },
+    "REGULATORY|burden": {
+     "class": "DISJOINT",
+     "est": 0.8982035928143712,
+     "ci95": [
+      -1.897061850365339,
+      3.5610958033064866
+     ]
+    },
+    "REGULATORY|crispri": {
+     "class": "PARTLY",
+     "est": -5.681818181818182,
+     "ci95": [
+      -15.278186274509805,
+      2.9850746268656714
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 3.4070397111913358,
+     "ci95": [
+      1.222147495328024,
+      5.517883527003813
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 2.737226277372263,
+     "ci95": [
+      0.9774765950248894,
+      4.481497196542364
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 3.6787797218483624,
+     "ci95": [
+      1.7256276300379971,
+      5.66988488972354
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.5484460694698354,
+     "ci95": [
+      -3.9724605733474796,
+      2.788649420873147
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.6993006993006993,
+     "ci95": [
+      -1.4677374412865218,
+      3.2967730239303847
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 3.285420944558522,
+     "ci95": [
+      0.625,
+      5.821415585989578
+     ]
+    },
+    "MAGMA|burden": {
+     "class": "DISJOINT",
+     "est": 3.293413173652695,
+     "ci95": [
+      0.0,
+      6.907106574659767
+     ]
+    },
+    "MAGMA|crispri": {
+     "class": "DISJOINT",
+     "est": -3.4090909090909087,
+     "ci95": [
+      -14.049586776859504,
+      7.042964859866271
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 3.91471119133574,
+     "ci95": [
+      1.3271786705218929,
+      6.481523096129838
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 6.609894566098945,
+     "ci95": [
+      4.242690586106475,
+      9.0661698012886
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 9.881112606550023,
+     "ci95": [
+      7.368271365669574,
+      12.533284660750668
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 15.356489945155394,
+     "ci95": [
+      9.64264950166113,
+      21.454138557343022
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 57.16783216783217,
+     "ci95": [
+      50.38261832510782,
+      63.979403409090914
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 13.75770020533881,
+     "ci95": [
+      8.893044288582567,
+      18.826457018342523
+     ]
+    },
+    "DISTANCE|burden": {
+     "class": "DISJOINT",
+     "est": 18.313373253493012,
+     "ci95": [
+      11.7644078908159,
+      24.666666666666664
+     ]
+    },
+    "DISTANCE|crispri": {
+     "class": "DISJOINT",
+     "est": 3.4090909090909087,
+     "ci95": [
+      -8.603442928039703,
+      15.38690476190477
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 10.973095694390784,
+     "ci95": [
+      8.562297946768048,
+      13.54861835749098
+     ]
+    },
+    "excess_CODING": {
+     "est": 21.901600430935698,
+     "ci95": [
+      17.01589113329018,
+      27.05485086154683
+     ]
+    },
+    "dd_CODING": {
+     "est": 14.99635579411165,
+     "ci95": [
+      9.758721898085694,
+      20.47706829180583
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 20.928476911496297,
+     "ci95": [
+      15.997388202704139,
+      26.09659811862533
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.015475069852356582,
+     "ci95": [
+      -1.8621444458707435,
+      1.8674117609738807
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 8.881415023526591,
+     "ci95": [
+      6.416128901401391,
+      11.324773752323306
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 5.316101758209001,
+     "ci95": [
+      0.811694392886133,
+      9.401121936889322
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.11474563490203232,
+     "ci95": [
+      -2.3558355380001372,
+      2.0802944623130055
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.9532678608163144,
+      1.821437259930831
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 11.326719707211735,
+     "ci95": [
+      8.896205774728127,
+      13.863478210508795
+     ]
+    },
+    "excess_CODING": {
+     "est": 22.066685853354937,
+     "ci95": [
+      17.17224065895449,
+      27.064705858281105
+     ]
+    },
+    "dd_CODING": {
+     "est": 15.16144121653089,
+     "ci95": [
+      10.072156807105474,
+      20.463777717434713
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 15.16144121653089,
+     "ci95": [
+      10.072156807105474,
+      20.463777717434713
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.6428301226737253,
+     "ci95": [
+      -0.910790883981398,
+      2.258688857748318
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 9.50877007634796,
+     "ci95": [
+      7.25979967885438,
+      11.811736924922435
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 9.50877007634796,
+     "ci95": [
+      7.25979967885438,
+      11.811736924922435
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.7611765919528262,
+     "ci95": [
+      -1.0331038163323272,
+      2.6908216848444884
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.9532678608163144,
+      1.821437259930831
+     ]
+    }
+   }
+  },
+  "coverage": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|burden": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|crispri": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|burden": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "naming": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.8845437616387336,
+      1.6666666666666667
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      -1.1133644172400878,
+      1.136596116649309
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.8972633467922835,
+     "ci95": [
+      -2.1432225861227963,
+      0.35418232172141817
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      -2.2914039298645292,
+      2.1699819168173597
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -0.6696428571428571,
+      0.6667037861915369
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.41067761806981523,
+     "ci95": [
+      -2.0,
+      1.1062560092616214
+     ]
+    },
+    "EQTL_GTEX|burden": {
+     "class": "DISJOINT",
+     "est": -0.29940119760479045,
+     "ci95": [
+      -2.2794117647058822,
+      1.6182104434531621
+     ]
+    },
+    "EQTL_GTEX|crispri": {
+     "class": "DISJOINT",
+     "est": 2.272727272727273,
+     "ci95": [
+      -2.197802197802198,
+      7.2168053657930695
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -0.8574007220216607,
+     "ci95": [
+      -1.3693182517734317,
+      -0.4077841544138234
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.527169505271695,
+     "ci95": [
+      -0.8754196056408097,
+      -0.20893838762500577
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.6280843427545985,
+     "ci95": [
+      -1.0825953463524314,
+      -0.18787502522566504
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.6453382084095063,
+     "ci95": [
+      -2.908242148682333,
+      -0.5671077504725899
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.6160164271047228,
+     "ci95": [
+      -1.6263494602159136,
+      0.21142768839359305
+     ]
+    },
+    "EQTL_EQTLGEN|burden": {
+     "class": "DISJOINT",
+     "est": -0.5988023952095809,
+     "ci95": [
+      -1.607717041800643,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|crispri": {
+     "class": "DISJOINT",
+     "est": 1.1363636363636365,
+     "ci95": [
+      0.0,
+      3.8461538461538463
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.6696750902527078,
+     "ci95": [
+      -2.3193119879997153,
+      -1.0323159784560145
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -1.094890510948905,
+     "ci95": [
+      -1.662006259076408,
+      -0.5625088122754388
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.9421265141318977,
+     "ci95": [
+      -1.5652193357703974,
+      -0.3674655383850345
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.5484460694698354,
+     "ci95": [
+      -1.7544716282894735,
+      0.651735444485192
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.4662004662004662,
+     "ci95": [
+      0.0,
+      1.2195121951219512
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.41067761806981523,
+     "ci95": [
+      -1.2903225806451613,
+      0.3913894324853229
+     ]
+    },
+    "EQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": -0.29940119760479045,
+     "ci95": [
+      -1.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -3.278688524590164,
+      3.296703296703297
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.3763537906137184,
+     "ci95": [
+      -2.102068061172902,
+      -0.6726353451376372
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.6488240064882401,
+     "ci95": [
+      -1.1852230424111254,
+      -0.12340093775049686
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.3458950201884252,
+     "ci95": [
+      -2.1139948867478027,
+      -0.5821115560995953
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.7312614259597806,
+     "ci95": [
+      -2.213298239622235,
+      0.6152750764101158
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": -0.2331002331002331,
+     "ci95": [
+      -0.7653550550655044,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.6160164271047228,
+     "ci95": [
+      -1.3722211011334207,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": -0.5988023952095809,
+     "ci95": [
+      -1.6043640490396687,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": -1.1363636363636365,
+     "ci95": [
+      -3.9473684210526314,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -5.144404332129964,
+     "ci95": [
+      -6.511223358520171,
+      -3.805445284641498
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -5.271695052716951,
+     "ci95": [
+      -6.538704650745334,
+      -4.0656448313243185
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.607895917451772,
+     "ci95": [
+      -7.068944888210413,
+      -4.181302532939573
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.9140767824497258,
+     "ci95": [
+      -3.831618222302461,
+      1.974954147992199
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 17.832167832167833,
+     "ci95": [
+      13.058302308265079,
+      22.716627634660423
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.6160164271047228,
+     "ci95": [
+      -1.4675052410901468,
+      2.718628537404278
+     ]
+    },
+    "CODING|burden": {
+     "class": "PARTLY",
+     "est": 4.940119760479042,
+     "ci95": [
+      1.5145861601085484,
+      8.390440894721717
+     ]
+    },
+    "CODING|crispri": {
+     "class": "DISJOINT",
+     "est": -3.4090909090909087,
+     "ci95": [
+      -12.121212121212121,
+      4.287267080745347
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -8.799638989169676,
+     "ci95": [
+      -10.498226527290052,
+      -7.142857142857142
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -8.110300081103,
+     "ci95": [
+      -9.590660345609644,
+      -6.682952168965571
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -8.389412292507851,
+     "ci95": [
+      -9.991009714178965,
+      -6.760074567449895
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.118829981718465,
+     "ci95": [
+      -8.249166717476577,
+      -2.208143904249397
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": -0.6993006993006993,
+     "ci95": [
+      -1.7678307464892828,
+      0.24154589371980675
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -1.8292682926829267,
+      1.8181818181818181
+     ]
+    },
+    "REGULATORY|burden": {
+     "class": "DISJOINT",
+     "est": 0.8982035928143712,
+     "ci95": [
+      -1.897061850365339,
+      3.5610958033064866
+     ]
+    },
+    "REGULATORY|crispri": {
+     "class": "PARTLY",
+     "est": -5.681818181818182,
+     "ci95": [
+      -15.278186274509805,
+      2.9850746268656714
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 3.4070397111913358,
+     "ci95": [
+      1.222147495328024,
+      5.517883527003813
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 2.737226277372263,
+     "ci95": [
+      0.9774765950248894,
+      4.481497196542364
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 3.6787797218483624,
+     "ci95": [
+      1.7256276300379971,
+      5.66988488972354
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.5484460694698354,
+     "ci95": [
+      -3.9724605733474796,
+      2.788649420873147
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.6993006993006993,
+     "ci95": [
+      -1.4677374412865218,
+      3.2967730239303847
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 3.285420944558522,
+     "ci95": [
+      0.625,
+      5.821415585989578
+     ]
+    },
+    "MAGMA|burden": {
+     "class": "DISJOINT",
+     "est": 3.293413173652695,
+     "ci95": [
+      0.0,
+      6.907106574659767
+     ]
+    },
+    "MAGMA|crispri": {
+     "class": "DISJOINT",
+     "est": -3.4090909090909087,
+     "ci95": [
+      -14.049586776859504,
+      7.042964859866271
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 3.91471119133574,
+     "ci95": [
+      1.3271786705218929,
+      6.481523096129838
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 6.609894566098945,
+     "ci95": [
+      4.242690586106475,
+      9.0661698012886
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 9.881112606550023,
+     "ci95": [
+      7.368271365669574,
+      12.533284660750668
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 15.356489945155394,
+     "ci95": [
+      9.64264950166113,
+      21.454138557343022
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 57.16783216783217,
+     "ci95": [
+      50.38261832510782,
+      63.979403409090914
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 13.75770020533881,
+     "ci95": [
+      8.893044288582567,
+      18.826457018342523
+     ]
+    },
+    "DISTANCE|burden": {
+     "class": "DISJOINT",
+     "est": 18.313373253493012,
+     "ci95": [
+      11.7644078908159,
+      24.666666666666664
+     ]
+    },
+    "DISTANCE|crispri": {
+     "class": "DISJOINT",
+     "est": 3.4090909090909087,
+     "ci95": [
+      -8.603442928039703,
+      15.38690476190477
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 10.973095694390784,
+     "ci95": [
+      8.562297946768048,
+      13.54861835749098
+     ]
+    },
+    "excess_CODING": {
+     "est": 21.901600430935698,
+     "ci95": [
+      17.01589113329018,
+      27.05485086154683
+     ]
+    },
+    "dd_CODING": {
+     "est": 14.99635579411165,
+     "ci95": [
+      9.758721898085694,
+      20.47706829180583
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 20.928476911496297,
+     "ci95": [
+      15.997388202704139,
+      26.09659811862533
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.015475069852356582,
+     "ci95": [
+      -1.8621444458707435,
+      1.8674117609738807
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 8.881415023526591,
+     "ci95": [
+      6.416128901401391,
+      11.324773752323306
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 5.316101758209001,
+     "ci95": [
+      0.811694392886133,
+      9.401121936889322
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.11474563490203232,
+     "ci95": [
+      -2.3558355380001372,
+      2.0802944623130055
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.9532678608163144,
+      1.821437259930831
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 11.326719707211735,
+     "ci95": [
+      8.896205774728127,
+      13.863478210508795
+     ]
+    },
+    "excess_CODING": {
+     "est": 22.066685853354937,
+     "ci95": [
+      17.17224065895449,
+      27.064705858281105
+     ]
+    },
+    "dd_CODING": {
+     "est": 15.16144121653089,
+     "ci95": [
+      10.072156807105474,
+      20.463777717434713
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 15.16144121653089,
+     "ci95": [
+      10.072156807105474,
+      20.463777717434713
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.6428301226737253,
+     "ci95": [
+      -0.910790883981398,
+      2.258688857748318
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 9.50877007634796,
+     "ci95": [
+      7.25979967885438,
+      11.811736924922435
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 9.50877007634796,
+     "ci95": [
+      7.25979967885438,
+      11.811736924922435
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.7611765919528262,
+     "ci95": [
+      -1.0331038163323272,
+      2.6908216848444884
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.9532678608163144,
+      1.821437259930831
+     ]
+    }
+   }
+  },
+  "fallback": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.8845437616387336,
+      1.6666666666666667
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      -1.1133644172400878,
+      1.136596116649309
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.8972633467922835,
+     "ci95": [
+      -2.1432225861227963,
+      0.35418232172141817
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      -2.2914039298645292,
+      2.1699819168173597
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -0.6696428571428571,
+      0.6667037861915369
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.41067761806981523,
+     "ci95": [
+      -2.0,
+      1.1062560092616214
+     ]
+    },
+    "EQTL_GTEX|burden": {
+     "class": "DISJOINT",
+     "est": -0.29940119760479045,
+     "ci95": [
+      -2.2794117647058822,
+      1.6182104434531621
+     ]
+    },
+    "EQTL_GTEX|crispri": {
+     "class": "DISJOINT",
+     "est": 2.272727272727273,
+     "ci95": [
+      -2.197802197802198,
+      7.2168053657930695
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -0.8574007220216607,
+     "ci95": [
+      -1.3693182517734317,
+      -0.4077841544138234
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.527169505271695,
+     "ci95": [
+      -0.8754196056408097,
+      -0.20893838762500577
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.6280843427545985,
+     "ci95": [
+      -1.0825953463524314,
+      -0.18787502522566504
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.6453382084095063,
+     "ci95": [
+      -2.908242148682333,
+      -0.5671077504725899
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.6160164271047228,
+     "ci95": [
+      -1.6263494602159136,
+      0.21142768839359305
+     ]
+    },
+    "EQTL_EQTLGEN|burden": {
+     "class": "DISJOINT",
+     "est": -0.5988023952095809,
+     "ci95": [
+      -1.607717041800643,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|crispri": {
+     "class": "DISJOINT",
+     "est": 1.1363636363636365,
+     "ci95": [
+      0.0,
+      3.8461538461538463
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.6696750902527078,
+     "ci95": [
+      -2.3193119879997153,
+      -1.0323159784560145
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -1.094890510948905,
+     "ci95": [
+      -1.662006259076408,
+      -0.5625088122754388
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.9421265141318977,
+     "ci95": [
+      -1.5652193357703974,
+      -0.3674655383850345
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.5484460694698354,
+     "ci95": [
+      -1.7544716282894735,
+      0.651735444485192
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.4662004662004662,
+     "ci95": [
+      0.0,
+      1.2195121951219512
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.41067761806981523,
+     "ci95": [
+      -1.2903225806451613,
+      0.3913894324853229
+     ]
+    },
+    "EQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": -0.29940119760479045,
+     "ci95": [
+      -1.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -3.278688524590164,
+      3.296703296703297
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.3763537906137184,
+     "ci95": [
+      -2.102068061172902,
+      -0.6726353451376372
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.6488240064882401,
+     "ci95": [
+      -1.1852230424111254,
+      -0.12340093775049686
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.3458950201884252,
+     "ci95": [
+      -2.1139948867478027,
+      -0.5821115560995953
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -0.7312614259597806,
+     "ci95": [
+      -2.213298239622235,
+      0.6152750764101158
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": -0.2331002331002331,
+     "ci95": [
+      -0.7653550550655044,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": -0.6160164271047228,
+     "ci95": [
+      -1.3722211011334207,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|burden": {
+     "class": "DISJOINT",
+     "est": -0.5988023952095809,
+     "ci95": [
+      -1.6043640490396687,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|crispri": {
+     "class": "DISJOINT",
+     "est": -1.1363636363636365,
+     "ci95": [
+      -3.9473684210526314,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -5.144404332129964,
+     "ci95": [
+      -6.511223358520171,
+      -3.805445284641498
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -5.271695052716951,
+     "ci95": [
+      -6.538704650745334,
+      -4.0656448313243185
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.607895917451772,
+     "ci95": [
+      -7.068944888210413,
+      -4.181302532939573
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.9140767824497258,
+     "ci95": [
+      -3.831618222302461,
+      1.974954147992199
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 17.832167832167833,
+     "ci95": [
+      13.058302308265079,
+      22.716627634660423
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.6160164271047228,
+     "ci95": [
+      -1.4675052410901468,
+      2.718628537404278
+     ]
+    },
+    "CODING|burden": {
+     "class": "PARTLY",
+     "est": 4.940119760479042,
+     "ci95": [
+      1.5145861601085484,
+      8.390440894721717
+     ]
+    },
+    "CODING|crispri": {
+     "class": "DISJOINT",
+     "est": -3.4090909090909087,
+     "ci95": [
+      -12.121212121212121,
+      4.287267080745347
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -8.799638989169676,
+     "ci95": [
+      -10.498226527290052,
+      -7.142857142857142
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -8.110300081103,
+     "ci95": [
+      -9.590660345609644,
+      -6.682952168965571
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -8.389412292507851,
+     "ci95": [
+      -9.991009714178965,
+      -6.760074567449895
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.118829981718465,
+     "ci95": [
+      -8.249166717476577,
+      -2.208143904249397
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": -0.6993006993006993,
+     "ci95": [
+      -1.7678307464892828,
+      0.24154589371980675
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -1.8292682926829267,
+      1.8181818181818181
+     ]
+    },
+    "REGULATORY|burden": {
+     "class": "DISJOINT",
+     "est": 0.8982035928143712,
+     "ci95": [
+      -1.897061850365339,
+      3.5610958033064866
+     ]
+    },
+    "REGULATORY|crispri": {
+     "class": "PARTLY",
+     "est": -5.681818181818182,
+     "ci95": [
+      -15.278186274509805,
+      2.9850746268656714
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 3.4070397111913358,
+     "ci95": [
+      1.222147495328024,
+      5.517883527003813
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 2.737226277372263,
+     "ci95": [
+      0.9774765950248894,
+      4.481497196542364
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 3.6787797218483624,
+     "ci95": [
+      1.7256276300379971,
+      5.66988488972354
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.5484460694698354,
+     "ci95": [
+      -3.9724605733474796,
+      2.788649420873147
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.6993006993006993,
+     "ci95": [
+      -1.4677374412865218,
+      3.2967730239303847
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 3.285420944558522,
+     "ci95": [
+      0.625,
+      5.821415585989578
+     ]
+    },
+    "MAGMA|burden": {
+     "class": "DISJOINT",
+     "est": 3.293413173652695,
+     "ci95": [
+      0.0,
+      6.907106574659767
+     ]
+    },
+    "MAGMA|crispri": {
+     "class": "DISJOINT",
+     "est": -3.4090909090909087,
+     "ci95": [
+      -14.049586776859504,
+      7.042964859866271
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 3.91471119133574,
+     "ci95": [
+      1.3271786705218929,
+      6.481523096129838
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 6.609894566098945,
+     "ci95": [
+      4.242690586106475,
+      9.0661698012886
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 9.881112606550023,
+     "ci95": [
+      7.368271365669574,
+      12.533284660750668
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 15.356489945155394,
+     "ci95": [
+      9.64264950166113,
+      21.454138557343022
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 57.16783216783217,
+     "ci95": [
+      50.38261832510782,
+      63.979403409090914
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 13.75770020533881,
+     "ci95": [
+      8.893044288582567,
+      18.826457018342523
+     ]
+    },
+    "DISTANCE|burden": {
+     "class": "DISJOINT",
+     "est": 18.313373253493012,
+     "ci95": [
+      11.7644078908159,
+      24.666666666666664
+     ]
+    },
+    "DISTANCE|crispri": {
+     "class": "DISJOINT",
+     "est": 3.4090909090909087,
+     "ci95": [
+      -8.603442928039703,
+      15.38690476190477
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 10.973095694390784,
+     "ci95": [
+      8.562297946768048,
+      13.54861835749098
+     ]
+    },
+    "excess_CODING": {
+     "est": 21.901600430935698,
+     "ci95": [
+      17.01589113329018,
+      27.05485086154683
+     ]
+    },
+    "dd_CODING": {
+     "est": 14.99635579411165,
+     "ci95": [
+      9.758721898085694,
+      20.47706829180583
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 20.928476911496297,
+     "ci95": [
+      15.997388202704139,
+      26.09659811862533
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.015475069852356582,
+     "ci95": [
+      -1.8621444458707435,
+      1.8674117609738807
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 8.881415023526591,
+     "ci95": [
+      6.416128901401391,
+      11.324773752323306
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 5.316101758209001,
+     "ci95": [
+      0.811694392886133,
+      9.401121936889322
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.11474563490203232,
+     "ci95": [
+      -2.3558355380001372,
+      2.0802944623130055
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.9532678608163144,
+      1.821437259930831
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 11.326719707211735,
+     "ci95": [
+      8.896205774728127,
+      13.863478210508795
+     ]
+    },
+    "excess_CODING": {
+     "est": 22.066685853354937,
+     "ci95": [
+      17.17224065895449,
+      27.064705858281105
+     ]
+    },
+    "dd_CODING": {
+     "est": 15.16144121653089,
+     "ci95": [
+      10.072156807105474,
+      20.463777717434713
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 15.16144121653089,
+     "ci95": [
+      10.072156807105474,
+      20.463777717434713
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.6428301226737253,
+     "ci95": [
+      -0.910790883981398,
+      2.258688857748318
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 9.50877007634796,
+     "ci95": [
+      7.25979967885438,
+      11.811736924922435
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 9.50877007634796,
+     "ci95": [
+      7.25979967885438,
+      11.811736924922435
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.7611765919528262,
+     "ci95": [
+      -1.0331038163323272,
+      2.6908216848444884
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.4061371841155234,
+     "ci95": [
+      -0.9532678608163144,
+      1.821437259930831
+     ]
+    }
+   }
+  },
+  "decision": {
+   "word": "holds in part",
+   "families_that_pass": {
+    "CODING": "also changes the gene named"
+   }
+  },
+  "labels": [
+   "eqtl_gtex",
+   "eqtl_other",
+   "sqtl_coloc",
+   "pqtl_coloc",
+   "coding_own",
+   "coding_ind",
+   "burden",
+   "crispri"
+  ],
+  "advantage_over_body": {
+   "FULL": {
+    "on_eqtl_gtex": {
+     "est": -6.024368231046932,
+     "ci95": [
+      -8.471039633149477,
+      -3.6049831127191863
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": -0.9332278135534047,
+     "ci95": [
+      -4.77935081928573,
+      3.061684430109613
+     ]
+    },
+    "difference": {
+     "est": -5.091140417493527,
+     "ci95": [
+      -9.852473431960846,
+      -0.4281623015342543
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -6.024368231046932,
+      "ci95": [
+       -8.471039633149477,
+       -3.6049831127191863
+      ]
+     },
+     "eqtl_other": {
+      "est": -7.22492565558259,
+      "ci95": [
+       -9.321996215242622,
+       -5.235373170919234
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -8.920293106026618,
+      "ci95": [
+       -11.128144598782258,
+       -6.795742265204274
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -3.3820840950639854,
+      "ci95": [
+       -7.343428823480842,
+       0.6809462809643443
+      ]
+     },
+     "coding_own": {
+      "est": -0.7575757575757576,
+      "ci95": [
+       -3.820439821844316,
+       2.411412040288117
+      ]
+     },
+     "coding_ind": {
+      "est": -0.5133470225872689,
+      "ci95": [
+       -3.5942938319931312,
+       2.5411437618256953
+      ]
+     },
+     "burden": {
+      "est": 1.122754491017964,
+      "ci95": [
+       -2.452756815968841,
+       4.807912844036699
+      ]
+     },
+     "crispri": {
+      "est": -3.4090909090909087,
+      "ci95": [
+       -13.333333333333334,
+       6.41025641025641
+      ]
+     }
+    }
+   },
+   "NO_QTL": {
+    "on_eqtl_gtex": {
+     "est": -5.82129963898917,
+     "ci95": [
+      -7.975787285307133,
+      -3.68403292574702
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": -0.6965348749952027,
+     "ci95": [
+      -4.339725547927887,
+      2.9527154819513224
+     ]
+    },
+    "difference": {
+     "est": -5.1247647639939675,
+     "ci95": [
+      -9.28401211065586,
+      -0.9961973435255672
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -5.82129963898917,
+      "ci95": [
+       -7.975787285307133,
+       -3.68403292574702
+      ]
+     },
+     "eqtl_other": {
+      "est": -6.657204649905379,
+      "ci95": [
+       -8.58856729167324,
+       -4.7677689659313955
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -7.5295349184985785,
+      "ci95": [
+       -9.451342025754098,
+       -5.5704434287311075
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -2.1023765996343693,
+      "ci95": [
+       -5.842976867516137,
+       1.603849377608161
+      ]
+     },
+     "coding_own": {
+      "est": -0.5244755244755245,
+      "ci95": [
+       -3.546316964285714,
+       2.600533632132983
+      ]
+     },
+     "coding_ind": {
+      "est": -0.10266940451745381,
+      "ci95": [
+       -2.8827963318783763,
+       2.7307066894554435
+      ]
+     },
+     "burden": {
+      "est": 1.4221556886227544,
+      "ci95": [
+       -1.9169329073482428,
+       4.821988273684009
+      ]
+     },
+     "crispri": {
+      "est": -3.4090909090909087,
+      "ci95": [
+       -12.766575952498762,
+       6.02500912741877
+      ]
+     }
+    }
+   },
+   "EQTL_GTEX": {
+    "on_eqtl_gtex": {
+     "est": -6.430505415162455,
+     "ci95": [
+      -8.611999738184554,
+      -4.27545824159377
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": -1.4541106325709603,
+     "ci95": [
+      -5.110622443347423,
+      2.0873945018463878
+     ]
+    },
+    "difference": {
+     "est": -4.976394782591495,
+     "ci95": [
+      -9.189798741593039,
+      -0.897976561819993
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -6.430505415162455,
+      "ci95": [
+       -8.611999738184554,
+       -4.27545824159377
+      ]
+     },
+     "eqtl_other": {
+      "est": -7.22492565558259,
+      "ci95": [
+       -9.180799722420826,
+       -5.311579365845364
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -8.023029759234335,
+      "ci95": [
+       -10.010746964142621,
+       -6.076855461285637
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -3.3820840950639854,
+      "ci95": [
+       -7.000350701402806,
+       0.2804399576794218
+      ]
+     },
+     "coding_own": {
+      "est": -0.7575757575757576,
+      "ci95": [
+       -3.827765265265265,
+       2.417500380401705
+      ]
+     },
+     "coding_ind": {
+      "est": -0.10266940451745381,
+      "ci95": [
+       -2.8970708154506433,
+       2.760219970689364
+      ]
+     },
+     "burden": {
+      "est": 1.4221556886227544,
+      "ci95": [
+       -2.000287356321839,
+       4.902275012569132
+      ]
+     },
+     "crispri": {
+      "est": -5.681818181818182,
+      "ci95": [
+       -15.296380090497738,
+       3.5725043029259935
+      ]
+     }
+    }
+   },
+   "rE2G": {
+    "on_eqtl_gtex": {
+     "est": -6.385379061371841,
+     "ci95": [
+      -8.789634532762218,
+      -4.0415849517231
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": -3.7586624399139006,
+     "ci95": [
+      -7.480697102724902,
+      -0.11275836378251673
+     ]
+    },
+    "difference": {
+     "est": -2.626716621457941,
+     "ci95": [
+      -6.91617247802203,
+      1.720940911493245
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -6.385379061371841,
+      "ci95": [
+       -8.789634532762218,
+       -4.0415849517231
+      ]
+     },
+     "eqtl_other": {
+      "est": -7.569613409029468,
+      "ci95": [
+       -9.690807421235837,
+       -5.472412614065663
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -10.625093464931957,
+      "ci95": [
+       -12.994493294301918,
+       -8.24068609791326
+      ]
+     },
+     "pqtl_coloc": {
+      "est": 0.9140767824497258,
+      "ci95": [
+       -3.4315547780450473,
+       5.1887699564586365
+      ]
+     },
+     "coding_own": {
+      "est": -13.111888111888112,
+      "ci95": [
+       -19.18779514017997,
+       -7.458208360807838
+      ]
+     },
+     "coding_ind": {
+      "est": -2.4640657084188913,
+      "ci95": [
+       -5.988660462072451,
+       1.064706570025722
+      ]
+     },
+     "burden": {
+      "est": -4.266467065868264,
+      "ci95": [
+       -8.632001215827533,
+       0.06392206952418904
+      ]
+     },
+     "crispri": {
+      "est": -4.545454545454546,
+      "ci95": [
+       -13.48314606741573,
+       3.79746835443038
+      ]
+     }
+    }
+   },
+   "TSS": {
+    "on_eqtl_gtex": {
+     "est": -10.514440433212997,
+     "ci95": [
+      -12.999207534641048,
+      -7.995936169684853
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": -3.0145002136850065,
+     "ci95": [
+      -7.376651510323493,
+      1.3968942654060827
+     ]
+    },
+    "difference": {
+     "est": -7.499940219527989,
+     "ci95": [
+      -12.345135972520353,
+      -2.5486302759962935
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -10.514440433212997,
+      "ci95": [
+       -12.999207534641048,
+       -7.995936169684853
+      ]
+     },
+     "eqtl_other": {
+      "est": -9.718842930521763,
+      "ci95": [
+       -11.958076895300207,
+       -7.536851146798182
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -13.743083595035143,
+      "ci95": [
+       -16.290117385718986,
+       -11.300426289533444
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -5.393053016453382,
+      "ci95": [
+       -10.146999109177617,
+       -0.7433232694585354
+      ]
+     },
+     "coding_own": {
+      "est": -30.594405594405593,
+      "ci95": [
+       -38.21385332020028,
+       -22.853497685687422
+      ]
+     },
+     "coding_ind": {
+      "est": -5.852156057494867,
+      "ci95": [
+       -10.021792928644214,
+       -1.7201138519924088
+      ]
+     },
+     "burden": {
+      "est": -5.4640718562874255,
+      "ci95": [
+       -10.490547313889728,
+       -0.2652989259737587
+      ]
+     },
+     "crispri": {
+      "est": 2.272727272727273,
+      "ci95": [
+       -7.87453377538334,
+       12.5
+      ]
+     }
+    }
+   }
+  },
+  "labels_without_enough_rows": {
+   "metabolite": 0
+  },
+  "verdict": {
+   "word": "holds in part",
+   "families_that_pass": {
+    "CODING": "also changes the gene named"
+   },
+   "gtex_undecided": false
+  },
+  "control_rE2G": "control behaves as expected: no extra lead on eQTL labels"
+ },
+ "FinnGen": {
+  "n": {
+   "eqtl_gtex": 185,
+   "eqtl_other": 183,
+   "sqtl_coloc": 193,
+   "pqtl_coloc": 35,
+   "coding_own": 43,
+   "coding_ind": 31
+  },
+  "clusters": {
+   "eqtl_gtex": 185,
+   "eqtl_other": 183,
+   "sqtl_coloc": 193,
+   "pqtl_coloc": 35,
+   "coding_own": 43,
+   "coding_ind": 31
+  },
+  "n_clusters": 406,
+  "acc": {
+   "eqtl_gtex": {
+    "FULL": 57.83783783783784,
+    "body": 71.08108108108108,
+    "EQTL_GTEX": 58.37837837837838,
+    "EQTL_EQTLGEN": 58.91891891891892,
+    "EQTL_CATALOGUE": 58.37837837837838,
+    "RQTL_CATALOGUE": 60.54054054054055,
+    "CODING": 61.62162162162163,
+    "REGULATORY": 67.56756756756756,
+    "MAGMA": 58.37837837837838,
+    "DISTANCE": 53.51351351351351
+   },
+   "eqtl_other": {
+    "FULL": 55.19125683060109,
+    "body": 68.0327868852459,
+    "EQTL_GTEX": 55.73770491803278,
+    "EQTL_EQTLGEN": 55.73770491803278,
+    "EQTL_CATALOGUE": 54.644808743169406,
+    "RQTL_CATALOGUE": 56.830601092896174,
+    "CODING": 62.841530054644814,
+    "REGULATORY": 64.48087431693989,
+    "MAGMA": 53.551912568306015,
+    "DISTANCE": 48.08743169398907
+   },
+   "sqtl_coloc": {
+    "FULL": 53.8860103626943,
+    "body": 57.68566493955095,
+    "EQTL_GTEX": 54.92227979274611,
+    "EQTL_EQTLGEN": 53.8860103626943,
+    "EQTL_CATALOGUE": 53.36787564766839,
+    "RQTL_CATALOGUE": 54.92227979274611,
+    "CODING": 54.40414507772021,
+    "REGULATORY": 58.03108808290155,
+    "MAGMA": 48.704663212435236,
+    "DISTANCE": 40.15544041450777
+   },
+   "pqtl_coloc": {
+    "FULL": 40.0,
+    "body": 50.0,
+    "EQTL_GTEX": 45.714285714285715,
+    "EQTL_EQTLGEN": 42.857142857142854,
+    "EQTL_CATALOGUE": 40.0,
+    "RQTL_CATALOGUE": 48.57142857142857,
+    "CODING": 48.57142857142857,
+    "REGULATORY": 45.714285714285715,
+    "MAGMA": 40.0,
+    "DISTANCE": 22.857142857142858
+   },
+   "coding_own": {
+    "FULL": 90.69767441860465,
+    "body": 95.34883720930233,
+    "EQTL_GTEX": 90.69767441860465,
+    "EQTL_EQTLGEN": 90.69767441860465,
+    "EQTL_CATALOGUE": 90.69767441860465,
+    "RQTL_CATALOGUE": 90.69767441860465,
+    "CODING": 83.72093023255815,
+    "REGULATORY": 95.34883720930233,
+    "MAGMA": 90.69767441860465,
+    "DISTANCE": 32.55813953488372
+   },
+   "coding_ind": {
+    "FULL": 48.38709677419355,
+    "body": 45.16129032258064,
+    "EQTL_GTEX": 48.38709677419355,
+    "EQTL_EQTLGEN": 48.38709677419355,
+    "EQTL_CATALOGUE": 48.38709677419355,
+    "RQTL_CATALOGUE": 48.38709677419355,
+    "CODING": 48.38709677419355,
+    "REGULATORY": 48.38709677419355,
+    "MAGMA": 41.935483870967744,
+    "DISTANCE": 38.70967741935484
+   }
+  },
+  "vs_body": {
+   "eqtl_gtex": {
+    "FULL": {
+     "est": -13.243243243243242,
+     "ci95": [
+      -20.606373008434865,
+      -6.077148468687132
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -12.7027027027027,
+     "ci95": [
+      -19.845457959902607,
+      -5.714091614906838
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -12.16216216216216,
+     "ci95": [
+      -19.623902212464117,
+      -4.877065302911085
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -12.7027027027027,
+     "ci95": [
+      -19.950768520272835,
+      -5.486479321314941
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -10.540540540540539,
+     "ci95": [
+      -17.989682539682534,
+      -3.2085561497326234
+     ]
+    },
+    "CODING": {
+     "est": -9.459459459459458,
+     "ci95": [
+      -16.304770218517685,
+      -2.63119645042839
+     ]
+    },
+    "REGULATORY": {
+     "est": -3.513513513513511,
+     "ci95": [
+      -9.906637652454906,
+      2.9940119760479056
+     ]
+    },
+    "MAGMA": {
+     "est": -12.7027027027027,
+     "ci95": [
+      -19.58770422620125,
+      -5.932203389830511
+     ]
+    },
+    "DISTANCE": {
+     "est": -17.567567567567565,
+     "ci95": [
+      -25.396931499872675,
+      -9.289617486338797
+     ]
+    }
+   },
+   "eqtl_other": {
+    "FULL": {
+     "est": -12.841530054644812,
+     "ci95": [
+      -19.886586744407424,
+      -6.0109289617486406
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -12.295081967213118,
+     "ci95": [
+      -18.98395721925134,
+      -5.440273710295108
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -12.295081967213118,
+     "ci95": [
+      -19.33007489890072,
+      -5.336464185393253
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -13.387978142076506,
+     "ci95": [
+      -20.3610633829706,
+      -6.424581005586594
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -11.202185792349729,
+     "ci95": [
+      -18.259109149277688,
+      -4.054054054054057
+     ]
+    },
+    "CODING": {
+     "est": -5.1912568306010956,
+     "ci95": [
+      -11.932030189959292,
+      1.4208627220480687
+     ]
+    },
+    "REGULATORY": {
+     "est": -3.5519125683060135,
+     "ci95": [
+      -8.955528066190787,
+      2.2842639593908656
+     ]
+    },
+    "MAGMA": {
+     "est": -14.480874316939893,
+     "ci95": [
+      -21.38736051435814,
+      -7.820785029224655
+     ]
+    },
+    "DISTANCE": {
+     "est": -19.945355191256834,
+     "ci95": [
+      -27.469220594220587,
+      -12.356321839080461
+     ]
+    }
+   },
+   "sqtl_coloc": {
+    "FULL": {
+     "est": -3.799654576856648,
+     "ci95": [
+      -10.166924778761052,
+      2.8052512886597976
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -2.7633851468048345,
+     "ci95": [
+      -9.259485094850955,
+      3.783783783783784
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -3.799654576856648,
+     "ci95": [
+      -10.166924778761052,
+      2.8052512886597976
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -4.317789291882555,
+     "ci95": [
+      -10.811373873873874,
+      2.46913580246913
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -2.7633851468048345,
+     "ci95": [
+      -9.189412289648144,
+      4.191649466804276
+     ]
+    },
+    "CODING": {
+     "est": -3.2815198618307417,
+     "ci95": [
+      -9.290710382513659,
+      2.97060100746916
+     ]
+    },
+    "REGULATORY": {
+     "est": 0.345423143350606,
+     "ci95": [
+      -4.649475047722927,
+      5.470293209876545
+     ]
+    },
+    "MAGMA": {
+     "est": -8.981001727115714,
+     "ci95": [
+      -15.175475350387131,
+      -2.5983689899158637
+     ]
+    },
+    "DISTANCE": {
+     "est": -17.530224525043174,
+     "ci95": [
+      -25.490307995344264,
+      -9.736820392565573
+     ]
+    }
+   },
+   "pqtl_coloc": {
+    "FULL": {
+     "est": -9.999999999999998,
+     "ci95": [
+      -28.84868421052632,
+      9.377111486486495
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -4.285714285714284,
+     "ci95": [
+      -22.22587719298246,
+      14.0625
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -7.1428571428571415,
+     "ci95": [
+      -25.757575757575758,
+      11.999999999999998
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -9.999999999999998,
+     "ci95": [
+      -28.84868421052632,
+      9.377111486486495
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -1.4285714285714262,
+     "ci95": [
+      -18.519841269841272,
+      15.857317073170744
+     ]
+    },
+    "CODING": {
+     "est": -1.4285714285714262,
+     "ci95": [
+      -17.50168918918919,
+      15.38461538461538
+     ]
+    },
+    "REGULATORY": {
+     "est": -4.285714285714284,
+     "ci95": [
+      -17.64705882352941,
+      8.571428571428571
+     ]
+    },
+    "MAGMA": {
+     "est": -9.999999999999998,
+     "ci95": [
+      -23.21532392026579,
+      1.668103448275868
+     ]
+    },
+    "DISTANCE": {
+     "est": -27.142857142857142,
+     "ci95": [
+      -45.83614864864865,
+      -8.333333333333337
+     ]
+    }
+   },
+   "coding_own": {
+    "FULL": {
+     "est": -4.651162790697683,
+     "ci95": [
+      -15.384615384615385,
+      4.999999999999993
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": -4.651162790697683,
+     "ci95": [
+      -15.384615384615385,
+      4.999999999999993
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": -4.651162790697683,
+     "ci95": [
+      -15.384615384615385,
+      4.999999999999993
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": -4.651162790697683,
+     "ci95": [
+      -15.384615384615385,
+      4.999999999999993
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": -4.651162790697683,
+     "ci95": [
+      -15.384615384615385,
+      4.999999999999993
+     ]
+    },
+    "CODING": {
+     "est": -11.627906976744194,
+     "ci95": [
+      -24.46862787668259,
+      4.198030811863999e-15
+     ]
+    },
+    "REGULATORY": {
+     "est": -8.326672684688674e-15,
+     "ci95": [
+      -8.536585365853657,
+      7.448138297872355
+     ]
+    },
+    "MAGMA": {
+     "est": -4.651162790697683,
+     "ci95": [
+      -15.853658536585366,
+      5.208333333333333
+     ]
+    },
+    "DISTANCE": {
+     "est": -62.79069767441862,
+     "ci95": [
+      -76.56333111702128,
+      -48.38709677419356
+     ]
+    }
+   },
+   "coding_ind": {
+    "FULL": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "EQTL_GTEX": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "EQTL_EQTLGEN": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "EQTL_CATALOGUE": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "RQTL_CATALOGUE": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "CODING": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "REGULATORY": {
+     "est": 3.2258064516129057,
+     "ci95": [
+      0.0,
+      11.11111111111111
+     ]
+    },
+    "MAGMA": {
+     "est": -3.2258064516129004,
+     "ci95": [
+      -17.94871794871795,
+      11.119047619047652
+     ]
+    },
+    "DISTANCE": {
+     "est": -6.451612903225803,
+     "ci95": [
+      -25.0,
+      11.119047619047652
+     ]
+    }
+   }
+  },
+  "pct_abstain": {
+   "EQTL_GTEX": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "EQTL_EQTLGEN": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "EQTL_CATALOGUE": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "RQTL_CATALOGUE": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "CODING": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "REGULATORY": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "MAGMA": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "DISTANCE": {
+    "eqtl_gtex": 0.0,
+    "eqtl_other": 0.0,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 0.0,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   }
+  },
+  "pct_pick_changed_but_answered": {
+   "EQTL_GTEX": {
+    "eqtl_gtex": 10.27027027027027,
+    "eqtl_other": 11.475409836065573,
+    "sqtl_coloc": 10.362694300518134,
+    "pqtl_coloc": 17.142857142857142,
+    "coding_own": 0.0,
+    "coding_ind": 3.225806451612903
+   },
+   "EQTL_EQTLGEN": {
+    "eqtl_gtex": 1.0810810810810811,
+    "eqtl_other": 1.092896174863388,
+    "sqtl_coloc": 0.0,
+    "pqtl_coloc": 2.857142857142857,
+    "coding_own": 0.0,
+    "coding_ind": 0.0
+   },
+   "EQTL_CATALOGUE": {
+    "eqtl_gtex": 2.7027027027027026,
+    "eqtl_other": 2.185792349726776,
+    "sqtl_coloc": 0.5181347150259068,
+    "pqtl_coloc": 2.857142857142857,
+    "coding_own": 0.0,
+    "coding_ind": 3.225806451612903
+   },
+   "RQTL_CATALOGUE": {
+    "eqtl_gtex": 3.783783783783784,
+    "eqtl_other": 3.278688524590164,
+    "sqtl_coloc": 3.1088082901554404,
+    "pqtl_coloc": 11.428571428571429,
+    "coding_own": 0.0,
+    "coding_ind": 3.225806451612903
+   },
+   "CODING": {
+    "eqtl_gtex": 8.64864864864865,
+    "eqtl_other": 11.475409836065573,
+    "sqtl_coloc": 10.880829015544041,
+    "pqtl_coloc": 28.57142857142857,
+    "coding_own": 6.976744186046512,
+    "coding_ind": 3.225806451612903
+   },
+   "REGULATORY": {
+    "eqtl_gtex": 21.62162162162162,
+    "eqtl_other": 19.672131147540984,
+    "sqtl_coloc": 20.72538860103627,
+    "pqtl_coloc": 40.0,
+    "coding_own": 9.30232558139535,
+    "coding_ind": 16.129032258064516
+   },
+   "MAGMA": {
+    "eqtl_gtex": 34.5945945945946,
+    "eqtl_other": 32.240437158469945,
+    "sqtl_coloc": 34.715025906735754,
+    "pqtl_coloc": 45.714285714285715,
+    "coding_own": 9.30232558139535,
+    "coding_ind": 32.25806451612903
+   },
+   "DISTANCE": {
+    "eqtl_gtex": 36.75675675675676,
+    "eqtl_other": 36.0655737704918,
+    "sqtl_coloc": 40.41450777202073,
+    "pqtl_coloc": 60.0,
+    "coding_own": 62.7906976744186,
+    "coding_ind": 51.61290322580645
+   }
+  },
+  "total": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.546448087431694,
+     "ci95": [
+      -4.787874047104335,
+      3.5932001975430596
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.0362694300518136,
+     "ci95": [
+      -4.444719471947195,
+      2.1739130434782608
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -5.714285714285714,
+     "ci95": [
+      -17.647058823529413,
+      5.0
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.0810810810810811,
+     "ci95": [
+      -2.7624309392265194,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.546448087431694,
+     "ci95": [
+      -1.744186046511628,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -2.857142857142857,
+     "ci95": [
+      -9.679386309992132,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -2.5478519433251012,
+      1.1299435028248588
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.546448087431694,
+     "ci95": [
+      -1.1764705882352942,
+      2.551347462061749
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.5181347150259068,
+     "ci95": [
+      0.0,
+      1.639569446946497
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -2.7027027027027026,
+     "ci95": [
+      -5.181871274970798,
+      -0.555478821362799
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -1.639344262295082,
+     "ci95": [
+      -4.14561744386874,
+      0.5617977528089888
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.0362694300518136,
+     "ci95": [
+      -2.73224043715847,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -8.571428571428571,
+     "ci95": [
+      -19.047619047619047,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -3.783783783783784,
+     "ci95": [
+      -7.567772317772318,
+      0.0
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -7.650273224043716,
+     "ci95": [
+      -12.429378531073446,
+      -3.2707740755790318
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.5181347150259068,
+     "ci95": [
+      -4.477611940298507,
+      3.314917127071823
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -8.571428571428571,
+     "ci95": [
+      -21.428571428571427,
+      3.336206896551735
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 6.976744186046512,
+     "ci95": [
+      0.0,
+      15.555555555555555
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -9.72972972972973,
+     "ci95": [
+      -15.730337078651685,
+      -3.867403314917127
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -9.289617486338798,
+     "ci95": [
+      -14.796390778533636,
+      -3.8887540453074427
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -4.145077720207254,
+     "ci95": [
+      -9.411896597203905,
+      1.0418030104712046
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.714285714285714,
+     "ci95": [
+      -20.0,
+      8.002702702702713
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": -4.651162790697675,
+     "ci95": [
+      -11.627906976744185,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -7.569635208979472,
+      6.5869908534579205
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 1.639344262295082,
+     "ci95": [
+      -4.546760710553814,
+      8.046440489432705
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 5.181347150259067,
+     "ci95": [
+      -1.0529115341545352,
+      11.36419891989199
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -13.88888888888889,
+      14.634146341463413
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -6.822145877378434,
+      6.666666666666667
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 6.451612903225806,
+     "ci95": [
+      -5.88235294117647,
+      20.0
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 4.324324324324325,
+     "ci95": [
+      -2.551347462061748,
+      10.857991513437062
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 7.103825136612022,
+     "ci95": [
+      1.0101010101010102,
+      13.333333333333334
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 13.730569948186528,
+     "ci95": [
+      7.142857142857142,
+      20.792547497993045
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 17.142857142857142,
+     "ci95": [
+      0.0,
+      36.36363636363637
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 58.139534883720934,
+     "ci95": [
+      43.75,
+      72.72727272727273
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 9.67741935483871,
+     "ci95": [
+      -6.896551724137931,
+      26.925675675675684
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 6.221073696949716,
+     "ci95": [
+      1.9619274633026904,
+      11.048391919203034
+     ]
+    },
+    "excess_CODING": {
+     "est": 12.107649259617006,
+     "ci95": [
+      4.338088080026679,
+      21.631902000794774
+     ]
+    },
+    "dd_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.00590754689115347,
+     "ci95": [
+      -3.4869130683924894,
+      3.488372093023256
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 6.221073696949716,
+     "ci95": [
+      1.9619274633026904,
+      11.048391919203034
+     ]
+    },
+    "excess_CODING": {
+     "est": 12.107649259617006,
+     "ci95": [
+      4.338088080026679,
+      21.631902000794774
+     ]
+    },
+    "dd_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.00590754689115347,
+     "ci95": [
+      -3.4869130683924894,
+      3.488372093023256
+     ]
+    }
+   }
+  },
+  "coverage": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    }
+   }
+  },
+  "naming": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.546448087431694,
+     "ci95": [
+      -4.787874047104335,
+      3.5932001975430596
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.0362694300518136,
+     "ci95": [
+      -4.444719471947195,
+      2.1739130434782608
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -5.714285714285714,
+     "ci95": [
+      -17.647058823529413,
+      5.0
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.0810810810810811,
+     "ci95": [
+      -2.7624309392265194,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.546448087431694,
+     "ci95": [
+      -1.744186046511628,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -2.857142857142857,
+     "ci95": [
+      -9.679386309992132,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -2.5478519433251012,
+      1.1299435028248588
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.546448087431694,
+     "ci95": [
+      -1.1764705882352942,
+      2.551347462061749
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.5181347150259068,
+     "ci95": [
+      0.0,
+      1.639569446946497
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -2.7027027027027026,
+     "ci95": [
+      -5.181871274970798,
+      -0.555478821362799
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -1.639344262295082,
+     "ci95": [
+      -4.14561744386874,
+      0.5617977528089888
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.0362694300518136,
+     "ci95": [
+      -2.73224043715847,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -8.571428571428571,
+     "ci95": [
+      -19.047619047619047,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -3.783783783783784,
+     "ci95": [
+      -7.567772317772318,
+      0.0
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -7.650273224043716,
+     "ci95": [
+      -12.429378531073446,
+      -3.2707740755790318
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.5181347150259068,
+     "ci95": [
+      -4.477611940298507,
+      3.314917127071823
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -8.571428571428571,
+     "ci95": [
+      -21.428571428571427,
+      3.336206896551735
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 6.976744186046512,
+     "ci95": [
+      0.0,
+      15.555555555555555
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -9.72972972972973,
+     "ci95": [
+      -15.730337078651685,
+      -3.867403314917127
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -9.289617486338798,
+     "ci95": [
+      -14.796390778533636,
+      -3.8887540453074427
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -4.145077720207254,
+     "ci95": [
+      -9.411896597203905,
+      1.0418030104712046
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.714285714285714,
+     "ci95": [
+      -20.0,
+      8.002702702702713
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": -4.651162790697675,
+     "ci95": [
+      -11.627906976744185,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -7.569635208979472,
+      6.5869908534579205
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 1.639344262295082,
+     "ci95": [
+      -4.546760710553814,
+      8.046440489432705
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 5.181347150259067,
+     "ci95": [
+      -1.0529115341545352,
+      11.36419891989199
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -13.88888888888889,
+      14.634146341463413
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -6.822145877378434,
+      6.666666666666667
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 6.451612903225806,
+     "ci95": [
+      -5.88235294117647,
+      20.0
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 4.324324324324325,
+     "ci95": [
+      -2.551347462061748,
+      10.857991513437062
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 7.103825136612022,
+     "ci95": [
+      1.0101010101010102,
+      13.333333333333334
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 13.730569948186528,
+     "ci95": [
+      7.142857142857142,
+      20.792547497993045
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 17.142857142857142,
+     "ci95": [
+      0.0,
+      36.36363636363637
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 58.139534883720934,
+     "ci95": [
+      43.75,
+      72.72727272727273
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 9.67741935483871,
+     "ci95": [
+      -6.896551724137931,
+      26.925675675675684
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 6.221073696949716,
+     "ci95": [
+      1.9619274633026904,
+      11.048391919203034
+     ]
+    },
+    "excess_CODING": {
+     "est": 12.107649259617006,
+     "ci95": [
+      4.338088080026679,
+      21.631902000794774
+     ]
+    },
+    "dd_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.00590754689115347,
+     "ci95": [
+      -3.4869130683924894,
+      3.488372093023256
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 6.221073696949716,
+     "ci95": [
+      1.9619274633026904,
+      11.048391919203034
+     ]
+    },
+    "excess_CODING": {
+     "est": 12.107649259617006,
+     "ci95": [
+      4.338088080026679,
+      21.631902000794774
+     ]
+    },
+    "dd_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.00590754689115347,
+     "ci95": [
+      -3.4869130683924894,
+      3.488372093023256
+     ]
+    }
+   }
+  },
+  "fallback": {
+   "cells": {
+    "EQTL_GTEX|eqtl_gtex": {
+     "class": "SHARED",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "EQTL_GTEX|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.546448087431694,
+     "ci95": [
+      -4.787874047104335,
+      3.5932001975430596
+     ]
+    },
+    "EQTL_GTEX|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.0362694300518136,
+     "ci95": [
+      -4.444719471947195,
+      2.1739130434782608
+     ]
+    },
+    "EQTL_GTEX|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -5.714285714285714,
+     "ci95": [
+      -17.647058823529413,
+      5.0
+     ]
+    },
+    "EQTL_GTEX|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_GTEX|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -1.0810810810810811,
+     "ci95": [
+      -2.7624309392265194,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|eqtl_other": {
+     "class": "PARTLY",
+     "est": -0.546448087431694,
+     "ci95": [
+      -1.744186046511628,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -2.857142857142857,
+     "ci95": [
+      -9.679386309992132,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_EQTLGEN|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -2.5478519433251012,
+      1.1299435028248588
+     ]
+    },
+    "EQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": 0.546448087431694,
+     "ci95": [
+      -1.1764705882352942,
+      2.551347462061749
+     ]
+    },
+    "EQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.5181347150259068,
+     "ci95": [
+      0.0,
+      1.639569446946497
+     ]
+    },
+    "EQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "EQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_gtex": {
+     "class": "PARTLY",
+     "est": -2.7027027027027026,
+     "ci95": [
+      -5.181871274970798,
+      -0.555478821362799
+     ]
+    },
+    "RQTL_CATALOGUE|eqtl_other": {
+     "class": "PARTLY",
+     "est": -1.639344262295082,
+     "ci95": [
+      -4.14561744386874,
+      0.5617977528089888
+     ]
+    },
+    "RQTL_CATALOGUE|sqtl_coloc": {
+     "class": "PARTLY",
+     "est": -1.0362694300518136,
+     "ci95": [
+      -2.73224043715847,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|pqtl_coloc": {
+     "class": "PARTLY",
+     "est": -8.571428571428571,
+     "ci95": [
+      -19.047619047619047,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "RQTL_CATALOGUE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "CODING|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -3.783783783783784,
+     "ci95": [
+      -7.567772317772318,
+      0.0
+     ]
+    },
+    "CODING|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -7.650273224043716,
+     "ci95": [
+      -12.429378531073446,
+      -3.2707740755790318
+     ]
+    },
+    "CODING|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -0.5181347150259068,
+     "ci95": [
+      -4.477611940298507,
+      3.314917127071823
+     ]
+    },
+    "CODING|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -8.571428571428571,
+     "ci95": [
+      -21.428571428571427,
+      3.336206896551735
+     ]
+    },
+    "CODING|coding_own": {
+     "class": "SHARED",
+     "est": 6.976744186046512,
+     "ci95": [
+      0.0,
+      15.555555555555555
+     ]
+    },
+    "CODING|coding_ind": {
+     "class": "PARTLY",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "REGULATORY|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -9.72972972972973,
+     "ci95": [
+      -15.730337078651685,
+      -3.867403314917127
+     ]
+    },
+    "REGULATORY|eqtl_other": {
+     "class": "DISJOINT",
+     "est": -9.289617486338798,
+     "ci95": [
+      -14.796390778533636,
+      -3.8887540453074427
+     ]
+    },
+    "REGULATORY|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -4.145077720207254,
+     "ci95": [
+      -9.411896597203905,
+      1.0418030104712046
+     ]
+    },
+    "REGULATORY|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": -5.714285714285714,
+     "ci95": [
+      -20.0,
+      8.002702702702713
+     ]
+    },
+    "REGULATORY|coding_own": {
+     "class": "DISJOINT",
+     "est": -4.651162790697675,
+     "ci95": [
+      -11.627906976744185,
+      0.0
+     ]
+    },
+    "REGULATORY|coding_ind": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ]
+    },
+    "MAGMA|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": -0.5405405405405406,
+     "ci95": [
+      -7.569635208979472,
+      6.5869908534579205
+     ]
+    },
+    "MAGMA|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 1.639344262295082,
+     "ci95": [
+      -4.546760710553814,
+      8.046440489432705
+     ]
+    },
+    "MAGMA|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 5.181347150259067,
+     "ci95": [
+      -1.0529115341545352,
+      11.36419891989199
+     ]
+    },
+    "MAGMA|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -13.88888888888889,
+      14.634146341463413
+     ]
+    },
+    "MAGMA|coding_own": {
+     "class": "DISJOINT",
+     "est": 0.0,
+     "ci95": [
+      -6.822145877378434,
+      6.666666666666667
+     ]
+    },
+    "MAGMA|coding_ind": {
+     "class": "DISJOINT",
+     "est": 6.451612903225806,
+     "ci95": [
+      -5.88235294117647,
+      20.0
+     ]
+    },
+    "DISTANCE|eqtl_gtex": {
+     "class": "DISJOINT",
+     "est": 4.324324324324325,
+     "ci95": [
+      -2.551347462061748,
+      10.857991513437062
+     ]
+    },
+    "DISTANCE|eqtl_other": {
+     "class": "DISJOINT",
+     "est": 7.103825136612022,
+     "ci95": [
+      1.0101010101010102,
+      13.333333333333334
+     ]
+    },
+    "DISTANCE|sqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 13.730569948186528,
+     "ci95": [
+      7.142857142857142,
+      20.792547497993045
+     ]
+    },
+    "DISTANCE|pqtl_coloc": {
+     "class": "DISJOINT",
+     "est": 17.142857142857142,
+     "ci95": [
+      0.0,
+      36.36363636363637
+     ]
+    },
+    "DISTANCE|coding_own": {
+     "class": "PARTLY",
+     "est": 58.139534883720934,
+     "ci95": [
+      43.75,
+      72.72727272727273
+     ]
+    },
+    "DISTANCE|coding_ind": {
+     "class": "DISJOINT",
+     "est": 9.67741935483871,
+     "ci95": [
+      -6.896551724137931,
+      26.925675675675684
+     ]
+    }
+   },
+   "contrasts": {
+    "S": {
+     "est": 6.221073696949716,
+     "ci95": [
+      1.9619274633026904,
+      11.048391919203034
+     ]
+    },
+    "excess_CODING": {
+     "est": 12.107649259617006,
+     "ci95": [
+      4.338088080026679,
+      21.631902000794774
+     ]
+    },
+    "dd_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.00590754689115347,
+     "ci95": [
+      -3.4869130683924894,
+      3.488372093023256
+     ]
+    }
+   },
+   "contrasts_without_crispri": {
+    "S": {
+     "est": 6.221073696949716,
+     "ci95": [
+      1.9619274633026904,
+      11.048391919203034
+     ]
+    },
+    "excess_CODING": {
+     "est": 12.107649259617006,
+     "ci95": [
+      4.338088080026679,
+      21.631902000794774
+     ]
+    },
+    "dd_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "dd_v122form_CODING": {
+     "est": 9.539134387674306,
+     "ci95": [
+      -0.07599340898280715,
+      20.995967735533473
+     ]
+    },
+    "excess_EQTL_GTEX": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "dd_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "dd_v122form_EQTL_GTEX": {
+     "est": 6.863607793840352,
+     "ci95": [
+      -0.0753223165003137,
+      13.783043781776035
+     ]
+    },
+    "excess_EQTL_GTEX_against_labels_without_coding_own": {
+     "est": -0.5405405405405406,
+     "ci95": [
+      -4.25531914893617,
+      3.225806451612903
+     ]
+    },
+    "GTEX_same_data_minus_same_kind": {
+     "est": 0.00590754689115347,
+     "ci95": [
+      -3.4869130683924894,
+      3.488372093023256
+     ]
+    }
+   }
+  },
+  "decision": {
+   "word": "does not hold",
+   "families_that_pass": {}
+  },
+  "labels": [
+   "eqtl_gtex",
+   "eqtl_other",
+   "sqtl_coloc",
+   "pqtl_coloc",
+   "coding_own",
+   "coding_ind"
+  ],
+  "advantage_over_body": {
+   "FULL": {
+    "on_eqtl_gtex": {
+     "est": -13.243243243243244,
+     "ci95": [
+      -20.85430494719587,
+      -6.145128883661667
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": 3.225806451612903,
+     "ci95": [
+      0.0,
+      10.526315789473683
+     ]
+    },
+    "difference": {
+     "est": -16.469049694856146,
+     "ci95": [
+      -26.41683383443552,
+      -7.366371330335881
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -13.243243243243244,
+      "ci95": [
+       -20.85430494719587,
+       -6.145128883661667
+      ]
+     },
+     "eqtl_other": {
+      "est": -12.841530054644808,
+      "ci95": [
+       -20.14944908963038,
+       -5.801104972375691
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -3.7996545768566494,
+      "ci95": [
+       -10.382851809771141,
+       2.4875621890547266
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -10.0,
+      "ci95": [
+       -29.03225806451613,
+       8.826155462184884
+      ]
+     },
+     "coding_own": {
+      "est": -4.651162790697675,
+      "ci95": [
+       -15.625,
+       4.878048780487805
+      ]
+     },
+     "coding_ind": {
+      "est": 3.225806451612903,
+      "ci95": [
+       0.0,
+       10.526315789473683
+      ]
+     }
+    }
+   },
+   "NO_QTL": {
+    "on_eqtl_gtex": {
+     "est": -12.702702702702704,
+     "ci95": [
+      -19.736842105263158,
+      -5.7365890277552305
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": 3.225806451612903,
+     "ci95": [
+      0.0,
+      10.526315789473683
+     ]
+    },
+    "difference": {
+     "est": -15.928509154315606,
+     "ci95": [
+      -25.784241775889242,
+      -7.262506459192529
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -12.702702702702704,
+      "ci95": [
+       -19.736842105263158,
+       -5.7365890277552305
+      ]
+     },
+     "eqtl_other": {
+      "est": -12.841530054644808,
+      "ci95": [
+       -19.946721311475407,
+       -6.043719211822659
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -2.763385146804836,
+      "ci95": [
+       -9.375,
+       3.4191792294807386
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -7.142857142857142,
+      "ci95": [
+       -25.0,
+       9.762195121951242
+      ]
+     },
+     "coding_own": {
+      "est": -2.3255813953488373,
+      "ci95": [
+       -11.842105263157894,
+       6.25
+      ]
+     },
+     "coding_ind": {
+      "est": 3.225806451612903,
+      "ci95": [
+       0.0,
+       10.526315789473683
+      ]
+     }
+    }
+   },
+   "EQTL_GTEX": {
+    "on_eqtl_gtex": {
+     "est": -12.702702702702704,
+     "ci95": [
+      -19.78021978021978,
+      -5.881570713391737
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": 3.225806451612903,
+     "ci95": [
+      0.0,
+      10.526315789473683
+     ]
+    },
+    "difference": {
+     "est": -15.928509154315606,
+     "ci95": [
+      -25.663291008772617,
+      -7.25716845878136
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -12.702702702702704,
+      "ci95": [
+       -19.78021978021978,
+       -5.881570713391737
+      ]
+     },
+     "eqtl_other": {
+      "est": -12.295081967213115,
+      "ci95": [
+       -19.275324855705424,
+       -5.688452640174196
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -2.763385146804836,
+      "ci95": [
+       -9.375617101105846,
+       3.578089176333712
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -4.285714285714286,
+      "ci95": [
+       -23.080357142857142,
+       14.102564102564102
+      ]
+     },
+     "coding_own": {
+      "est": -4.651162790697675,
+      "ci95": [
+       -15.625,
+       4.878048780487805
+      ]
+     },
+     "coding_ind": {
+      "est": 3.225806451612903,
+      "ci95": [
+       0.0,
+       10.526315789473683
+      ]
+     }
+    }
+   },
+   "rE2G": {
+    "on_eqtl_gtex": {
+     "est": -10.0,
+     "ci95": [
+      -16.576158466819223,
+      -3.142819745699327
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": 6.451612903225806,
+     "ci95": [
+      0.0,
+      16.666666666666664
+     ]
+    },
+    "difference": {
+     "est": -16.451612903225808,
+     "ci95": [
+      -28.3118353423374,
+      -6.182795698924731
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -10.0,
+      "ci95": [
+       -16.576158466819223,
+       -3.142819745699327
+      ]
+     },
+     "eqtl_other": {
+      "est": -5.737704918032787,
+      "ci95": [
+       -12.09738514173998,
+       0.9625000000000036
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -8.981001727115718,
+      "ci95": [
+       -15.365084134615385,
+       -2.7227301811813835
+      ]
+     },
+     "pqtl_coloc": {
+      "est": 7.142857142857142,
+      "ci95": [
+       -4.0,
+       19.230769230769234
+      ]
+     },
+     "coding_own": {
+      "est": -1.1627906976744187,
+      "ci95": [
+       -7.142857142857142,
+       3.226683029453018
+      ]
+     },
+     "coding_ind": {
+      "est": 6.451612903225806,
+      "ci95": [
+       0.0,
+       16.666666666666664
+      ]
+     }
+    }
+   },
+   "TSS": {
+    "on_eqtl_gtex": {
+     "est": -10.54054054054054,
+     "ci95": [
+      -17.23347101572702,
+      -4.209975199779551
+     ]
+    },
+    "on_non_qtl_labels": {
+     "est": -16.129032258064516,
+     "ci95": [
+      -30.303030303030305,
+      -3.8461538461538463
+     ]
+    },
+    "difference": {
+     "est": 5.588491717523975,
+     "ci95": [
+      -8.12965740480776,
+      20.777745245308967
+     ]
+    },
+    "by_label": {
+     "eqtl_gtex": {
+      "est": -10.54054054054054,
+      "ci95": [
+       -17.23347101572702,
+       -4.209975199779551
+      ]
+     },
+     "eqtl_other": {
+      "est": -8.469945355191257,
+      "ci95": [
+       -14.641023494614652,
+       -2.4057804940157856
+      ]
+     },
+     "sqtl_coloc": {
+      "est": -16.753022452504315,
+      "ci95": [
+       -23.349649715306466,
+       -10.262567891878236
+      ]
+     },
+     "pqtl_coloc": {
+      "est": -4.285714285714286,
+      "ci95": [
+       -20.0,
+       10.938452743902442
+      ]
+     },
+     "coding_own": {
+      "est": -25.581395348837212,
+      "ci95": [
+       -40.326420890937015,
+       -12.5
+      ]
+     },
+     "coding_ind": {
+      "est": -16.129032258064516,
+      "ci95": [
+       -30.303030303030305,
+       -3.8461538461538463
+      ]
+     }
+    }
+   }
+  },
+  "labels_without_enough_rows": {
+   "burden": 0,
+   "crispri": 1,
+   "metabolite": 0
+  },
+  "verdict": {
+   "word": "does not hold",
+   "families_that_pass": {},
+   "gtex_undecided": true
+  },
+  "control_rE2G": "control behaves as expected: no extra lead on eQTL labels"
+ },
+ "FLAMES_word_UKB": "holds in part",
+ "set_word": "holds in two of three methods tested, in part in the third"
+}

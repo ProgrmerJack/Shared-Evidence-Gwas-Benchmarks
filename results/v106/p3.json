@@ -1,0 +1,457 @@
+{
+ "UKB": {
+  "theta": 0.6971,
+  "q": {
+   "pqtl_coloc": 0.7952947927126667,
+   "coding_ind": 0.7349017357624443,
+   "coding_own": 1.0,
+   "burden": 0.6811074451298235,
+   "crispri": 0.9826423755558743,
+   "clingen": 0.6250179314302108,
+   "chembl": 0.8215464065413857
+  },
+  "pairs": {
+   "pqtl_coloc|coding_ind": {
+    "n": 244,
+    "agree": 0.5615,
+    "ci95": [
+     0.4534,
+     0.6741
+    ],
+    "null": 0.0808,
+    "pred_single_causal": 0.5895,
+    "pred_ci95": [
+     0.3465,
+     0.7449
+    ],
+    "decision": "single shared effector",
+    "by_ncand_tertile": {
+     "<=5": {
+      "n": 15,
+      "agree": 0.9333,
+      "pred": 0.605
+     },
+     "6-12": {
+      "n": 69,
+      "agree": 0.6812,
+      "pred": 0.5928
+     },
+     ">12": {
+      "n": 160,
+      "agree": 0.475,
+      "pred": 0.5867
+     }
+    }
+   },
+   "pqtl_coloc|coding_own": {
+    "n": 1219,
+    "agree": 0.6916,
+    "ci95": [
+     0.3993,
+     0.9723
+    ],
+    "null": 0.0745,
+    "pred_single_causal": 0.7953,
+    "pred_ci95": [
+     0.4606,
+     0.9152
+    ]
+   },
+   "pqtl_coloc|burden": {
+    "n": 115,
+    "agree": 0.6,
+    "ci95": [
+     0.4504,
+     0.7383
+    ],
+    "null": 0.0896,
+    "pred_single_causal": 0.5487,
+    "pred_ci95": [
+     0.3283,
+     0.6899
+    ],
+    "decision": "single shared effector",
+    "by_ncand_tertile": {
+     "<=5": {
+      "n": 10,
+      "agree": 1.0,
+      "pred": 0.576
+     },
+     "6-12": {
+      "n": 35,
+      "agree": 0.7714,
+      "pred": 0.5492
+     },
+     ">12": {
+      "n": 70,
+      "agree": 0.4571,
+      "pred": 0.5446
+     }
+    }
+   },
+   "pqtl_coloc|crispri": {
+    "n": 6,
+    "agree": 0.5,
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "null": 0.1147,
+    "pred_single_causal": 0.782,
+    "pred_ci95": [
+     0.4962,
+     0.8792
+    ]
+   },
+   "pqtl_coloc|clingen": {
+    "n": 13,
+    "agree": 0.5385,
+    "ci95": [
+     0.2222,
+     0.8
+    ],
+    "null": 0.0805,
+    "pred_single_causal": 0.5039,
+    "pred_ci95": [
+     0.2795,
+     0.6783
+    ]
+   },
+   "pqtl_coloc|chembl": {
+    "n": 22,
+    "agree": 0.6818,
+    "ci95": [
+     0.0833,
+     0.9091
+    ],
+    "null": 0.0729,
+    "pred_single_causal": 0.6563,
+    "pred_ci95": [
+     0.3163,
+     0.8674
+    ]
+   },
+   "coding_ind|coding_own": {
+    "n": 351,
+    "agree": 0.7892,
+    "ci95": [
+     0.6763,
+     0.8833
+    ],
+    "null": 0.0948,
+    "pred_single_causal": 0.7349,
+    "pred_ci95": [
+     0.4279,
+     0.8426
+    ]
+   },
+   "coding_ind|burden": {
+    "n": 282,
+    "agree": 0.8652,
+    "ci95": [
+     0.8107,
+     0.9136
+    ],
+    "null": 0.1352,
+    "pred_single_causal": 0.5147,
+    "pred_ci95": [
+     0.3194,
+     0.6383
+    ],
+    "decision": "agreement exceeds the single-gene prediction",
+    "by_ncand_tertile": {
+     "<=5": {
+      "n": 53,
+      "agree": 0.9434,
+      "pred": 0.5475
+     },
+     "6-12": {
+      "n": 87,
+      "agree": 0.9425,
+      "pred": 0.5122
+     },
+     ">12": {
+      "n": 142,
+      "agree": 0.7887,
+      "pred": 0.504
+     }
+    }
+   },
+   "coding_own|burden": {
+    "n": 248,
+    "agree": 0.8669,
+    "ci95": [
+     0.8009,
+     0.9225
+    ],
+    "null": 0.0992,
+    "pred_single_causal": 0.6811,
+    "pred_ci95": [
+     0.3948,
+     0.7773
+    ]
+   },
+   "coding_own|clingen": {
+    "n": 12,
+    "agree": 0.5833,
+    "ci95": [
+     0.25,
+     0.8889
+    ],
+    "null": 0.0918,
+    "pred_single_causal": 0.625,
+    "pred_ci95": [
+     0.3437,
+     0.7865
+    ]
+   },
+   "coding_own|chembl": {
+    "n": 14,
+    "agree": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "null": 0.0849,
+    "pred_single_causal": 0.8215,
+    "pred_ci95": [
+     0.3853,
+     1.0
+    ]
+   },
+   "clingen|chembl": {
+    "n": 11,
+    "agree": 0.6364,
+    "ci95": [
+     0.2495,
+     0.9167
+    ],
+    "null": 0.0886,
+    "pred_single_causal": 0.5202,
+    "pred_ci95": [
+     0.2444,
+     0.7258
+    ]
+   }
+  }
+ },
+ "FinnGen": {
+  "theta": 0.669,
+  "q": {
+   "pqtl_coloc": 0.8530642750373691,
+   "coding_ind": 0.6503736920777279,
+   "coding_own": 1.0,
+   "burden": 0.9708520179372196,
+   "crispri": 0.24857997010463379,
+   "clingen": 0.3985052316890882,
+   "chembl": 0.6754857997010464
+  },
+  "pairs": {
+   "pqtl_coloc|coding_ind": {
+    "n": 14,
+    "agree": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "null": 0.0407,
+    "pred_single_causal": 0.557,
+    "pred_ci95": [
+     0.2867,
+     0.9144
+    ],
+    "decision": "agreement exceeds the single-gene prediction",
+    "by_ncand_tertile": {
+     "<=5": {
+      "n": 0,
+      "agree": 0.0,
+      "pred": null
+     },
+     "6-12": {
+      "n": 1,
+      "agree": 1.0,
+      "pred": 0.5621
+     },
+     ">12": {
+      "n": 13,
+      "agree": 1.0,
+      "pred": 0.5566
+     }
+    }
+   },
+   "pqtl_coloc|coding_own": {
+    "n": 111,
+    "agree": 0.9189,
+    "ci95": [
+     0.6999,
+     1.0
+    ],
+    "null": 0.0595,
+    "pred_single_causal": 0.8531,
+    "pred_ci95": [
+     0.6697,
+     0.9912
+    ]
+   },
+   "pqtl_coloc|burden": {
+    "n": 5,
+    "agree": 0.4,
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "null": 0.0727,
+    "pred_single_causal": 0.8285,
+    "pred_ci95": [
+     0.4882,
+     1.0
+    ],
+    "decision": "single shared effector",
+    "by_ncand_tertile": {
+     "<=5": {
+      "n": 0,
+      "agree": 0.0,
+      "pred": null
+     },
+     "6-12": {
+      "n": 1,
+      "agree": 1.0,
+      "pred": 0.8286
+     },
+     ">12": {
+      "n": 4,
+      "agree": 0.25,
+      "pred": 0.8285
+     }
+    }
+   },
+   "pqtl_coloc|clingen": {
+    "n": 16,
+    "agree": 0.75,
+    "ci95": [
+     0.4,
+     0.9445
+    ],
+    "null": 0.077,
+    "pred_single_causal": 0.3475,
+    "pred_ci95": [
+     0.2081,
+     0.5329
+    ]
+   },
+   "pqtl_coloc|chembl": {
+    "n": 30,
+    "agree": 0.8,
+    "ci95": [
+     0.3529,
+     0.9688
+    ],
+    "null": 0.0766,
+    "pred_single_causal": 0.5802,
+    "pred_ci95": [
+     0.3562,
+     0.8607
+    ]
+   },
+   "coding_ind|coding_own": {
+    "n": 41,
+    "agree": 0.9024,
+    "ci95": [
+     0.7878,
+     0.9811
+    ],
+    "null": 0.1061,
+    "pred_single_causal": 0.6504,
+    "pred_ci95": [
+     0.365,
+     0.95
+    ]
+   },
+   "coding_own|burden": {
+    "n": 8,
+    "agree": 0.75,
+    "ci95": [
+     0.4,
+     1.0
+    ],
+    "null": 0.1147,
+    "pred_single_causal": 0.9709,
+    "pred_ci95": [
+     0.6573,
+     1.0
+    ]
+   },
+   "coding_own|clingen": {
+    "n": 21,
+    "agree": 0.8571,
+    "ci95": [
+     0.68,
+     1.0
+    ],
+    "null": 0.0926,
+    "pred_single_causal": 0.3985,
+    "pred_ci95": [
+     0.2569,
+     0.5373
+    ]
+   },
+   "coding_own|chembl": {
+    "n": 21,
+    "agree": 0.9524,
+    "ci95": [
+     0.75,
+     1.0
+    ],
+    "null": 0.1187,
+    "pred_single_causal": 0.6755,
+    "pred_ci95": [
+     0.4765,
+     0.8835
+    ]
+   },
+   "burden|clingen": {
+    "n": 8,
+    "agree": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "null": 0.0637,
+    "pred_single_causal": 0.3882,
+    "pred_ci95": [
+     0.2149,
+     0.5407
+    ]
+   },
+   "burden|chembl": {
+    "n": 7,
+    "agree": 0.7143,
+    "ci95": [
+     0.3333,
+     1.0
+    ],
+    "null": 0.0681,
+    "pred_single_causal": 0.6565,
+    "pred_ci95": [
+     0.3718,
+     0.8848
+    ]
+   },
+   "clingen|chembl": {
+    "n": 21,
+    "agree": 0.8095,
+    "ci95": [
+     0.5714,
+     0.963
+    ],
+    "null": 0.0713,
+    "pred_single_causal": 0.2846,
+    "pred_ci95": [
+     0.1726,
+     0.4513
+    ]
+   }
+  }
+ },
+ "primary_decision": "single shared effector"
+}

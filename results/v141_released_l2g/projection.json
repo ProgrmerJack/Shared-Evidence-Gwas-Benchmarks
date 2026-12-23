@@ -1,0 +1,32 @@
+{
+ "QTL-dependent picks at released >= 0.5 in 26.12 (credible sets)": 38193,
+ "panel loci at >= 0.5: breaks, fixes, dependent": [
+  81,
+  126,
+  315
+ ],
+ "made wrong by QTL features": {
+  "share of dependent picks": [
+   0.257,
+   0.212,
+   0.308
+  ],
+  "projected credible sets": [
+   9821,
+   8097,
+   11769
+  ]
+ },
+ "fixed by QTL features": {
+  "share of dependent picks": [
+   0.4,
+   0.347,
+   0.455
+  ],
+  "projected credible sets": [
+   15277,
+   13269,
+   17378
+  ]
+ }
+}

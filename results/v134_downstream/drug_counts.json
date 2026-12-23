@@ -1,0 +1,94 @@
+{
+ "pairs_in_clinic": 13022,
+ "sets": {
+  "L2G 22.09, all OTG loci": {
+   "loci_with_a_mesh_term": 238594,
+   "settings": 67,
+   "pairs_whose_target_is_a_candidate_at_a_similar_indication": 1456,
+   "supported_in_clinic": {
+    "SHARED": 568.0,
+    "LITTLE": 569.7,
+    "PUBLISHED": 581.0,
+    "BODY": 553.0
+   },
+   "discordant": {
+    "SHARED - LITTLE": {
+     "only_first": 29.9,
+     "only_second": 31.6,
+     "genes": 45.4
+    },
+    "SHARED - PUBLISHED": {
+     "only_first": 31.1,
+     "only_second": 44.2,
+     "genes": 57.2
+    },
+    "SHARED - BODY": {
+     "only_first": 67.9,
+     "only_second": 52.9,
+     "genes": 83.9
+    },
+    "LITTLE - BODY": {
+     "only_first": 56.3,
+     "only_second": 39.7,
+     "genes": 68.4
+    },
+    "LITTLE - PUBLISHED": {
+     "only_first": 19.3,
+     "only_second": 30.6,
+     "genes": 37.0
+    }
+   },
+   "forecast_log_rs": {
+    "SHARED - LITTLE": {
+     "half_width": 0.052,
+     "largest_possible": -0.037,
+     "expected_from_F49": -0.001,
+     "ratio_largest": 0.72,
+     "ratio_expected": 0.01
+    },
+    "SHARED - PUBLISHED": {
+     "half_width": 0.055,
+     "largest_possible": -0.04,
+     "expected_from_F49": 0.007,
+     "ratio_largest": 0.72,
+     "ratio_expected": 0.13
+    },
+    "SHARED - BODY": {
+     "half_width": 0.07,
+     "largest_possible": -0.08,
+     "expected_from_F49": -0.005,
+     "ratio_largest": 1.14,
+     "ratio_expected": 0.07
+    },
+    "LITTLE - BODY": {
+     "half_width": 0.063,
+     "largest_possible": -0.065,
+     "expected_from_F49": -0.004,
+     "ratio_largest": 1.02,
+     "ratio_expected": 0.07
+    }
+   },
+   "loci_named_differently": {
+    "SHARED - LITTLE": 0.118,
+    "SHARED - PUBLISHED": 0.155,
+    "SHARED - BODY": 0.239
+   },
+   "mean_weights_position_variant_qtl": {
+    "SHARED": [
+     0.21,
+     0.26,
+     0.53
+    ],
+    "LITTLE": [
+     0.29,
+     0.45,
+     0.26
+    ]
+   },
+   "share_of_draws_choosing_the_published_model": {
+    "SHARED": 0.003,
+    "LITTLE": 0.036
+   }
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+  "n_matched_LOGO_loci": 381,
+  "n_regulatory": 350,
+  "n_coding": 31,
+  "eqtl_coloc_max_coverage": {
+    "nonzero_rows": 1973,
+    "total_rows": 2394,
+    "mean": 0.5762653312380663,
+    "median_nonzero": 0.859100928281186
+  },
+  "precision": {
+    "overall": {
+      "primary_L2G_4f": {
+        "n": 381,
+        "wins": 182,
+        "prec": 0.4777,
+        "ci_lo": 0.428,
+        "ci_hi": 0.5278
+      },
+      "augmented_5f": {
+        "n": 381,
+        "wins": 175,
+        "prec": 0.4593,
+        "ci_lo": 0.4099,
+        "ci_hi": 0.5095
+      }
+    },
+    "regulatory": {
+      "primary_L2G_4f": {
+        "n": 350,
+        "wins": 169,
+        "prec": 0.4829,
+        "ci_lo": 0.431,
+        "ci_hi": 0.5351
+      },
+      "augmented_5f": {
+        "n": 350,
+        "wins": 162,
+        "prec": 0.4629,
+        "ci_lo": 0.4113,
+        "ci_hi": 0.5152
+      }
+    },
+    "coding": {
+      "primary_L2G_4f": {
+        "n": 31,
+        "wins": 13,
+        "prec": 0.4194,
+        "ci_lo": 0.2642,
+        "ci_hi": 0.5923
+      },
+      "augmented_5f": {
+        "n": 31,
+        "wins": 13,
+        "prec": 0.4194,
+        "ci_lo": 0.2642,
+        "ci_hi": 0.5923
+      }
+    }
+  },
+  "paired_McNemar_augmented_vs_primary": {
+    "overall": {
+      "n": 381,
+      "a_wins": 175,
+      "b_wins": 182,
+      "b01": 34,
+      "b10": 27,
+      "p": 0.4426260049464714
+    },
+    "regulatory": {
+      "n": 350,
+      "a_wins": 162,
+      "b_wins": 169,
+      "b01": 32,
+      "b10": 25,
+      "p": 0.42704285650325524
+    },
+    "coding": {
+      "n": 31,
+      "a_wins": 13,
+      "b_wins": 13,
+      "b01": 2,
+      "b10": 2,
+      "p": 1.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+burden 67 {'v125 (removal of QTL features)': 1, 'v124 (removal of QTL features)': 0, 'v121 burden+CRISPRi (accuracy, confidence)': 39} | MVP paper share 0.81 | top traits {'Diabetes mellitus (PheCode 250)': 3, 'high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)': 3, 'red cell diameter width (RDW, minimum, inv-norm transformed)': 2, 'monocyte (absolute count, mean, inv-norm transformed)': 2}
+crispri 28 {'v125 (removal of QTL features)': 0, 'v124 (removal of QTL features)': 19, 'v121 burden+CRISPRi (accuracy, confidence)': 9} | MVP paper share 0.79 | top traits {'monocyte (fraction, mean, inv-norm transformed)': 2, 'heart rate (HR, mean, inv-normal transformed)': 2, 'mean corpuscular hemoglobin concentration (MCHC, maximum, inv-norm transformed)': 2, 'X-25523 metabolite level': 1}
+metabolite 65 {'v125 (removal of QTL features)': 65, 'v124 (removal of QTL features)': 0, 'v121 burden+CRISPRi (accuracy, confidence)': 1} | MVP paper share 0.00 | top traits {'Uric acid levels': 3, 'Serum uric acid levels': 3, 'Urinary citrate to urinary creatinine ratio': 2, 'Cerebrospinal fluid asparagine levels': 2}
+pqtl_coloc 252 {'v125 (removal of QTL features)': 8, 'v124 (removal of QTL features)': 1, 'v121 burden+CRISPRi (accuracy, confidence)': 2} | MVP paper share 0.52 | top traits {'high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)': 7, 'heart rate (HR, mean, inv-normal transformed)': 6, 'Basophil (fraction, mean, inv-norm transformed)': 5, 'diastolic blood pressure (DBP, mean, inv-normal transformed)': 4}
+eqtl_coloc 1955 {'v125 (removal of QTL features)': 19, 'v124 (removal of QTL features)': 5, 'v121 burden+CRISPRi (accuracy, confidence)': 5} | MVP paper share 0.69 | top traits {'heart rate (HR, mean, inv-normal transformed)': 57, 'high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)': 47, 'Body mass index (BMI, minimum, inv-normal transformed)': 40, 'diastolic blood pressure (DBP, mean, inv-normal transformed)': 36}
+sqtl_coloc 1553 {'v125 (removal of QTL features)': 19, 'v124 (removal of QTL features)': 1, 'v121 burden+CRISPRi (accuracy, confidence)': 5} | MVP paper share 0.66 | top traits {'heart rate (HR, mean, inv-normal transformed)': 53, 'high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)': 39, 'Body mass index (BMI, minimum, inv-normal transformed)': 34, 'Glucose (fasting status unknown, maximum, inv-norm transformed)': 31}
+label    trait                                                                          
+burden   Diabetes mellitus (PheCode 250)                                                    3
+         high density lipoprotein cholesterol (HDLC, maximum, inv-norm transformed)         3
+         Height                                                                             2
+         high density lipoprotein cholesterol (HDLC, mean, inv-norm transformed)            2
+crispri  monocyte (fraction, mean, inv-norm transformed)                                    2
+         mean corpuscular hemoglobin concentration (MCHC, maximum, inv-norm transformed)    2
+burden   Hemoglobin A1c (HbA1c, maximum, inv-norm transformed)                              2
+         red blood cell count (RBC, maximum, inv-norm transformed)                          2
+         red cell diameter width (RDW, mean, inv-norm transformed)                          2
+         red cell diameter width (RDW, minimum, inv-norm transformed)                       2
+         monocyte (absolute count, mean, inv-norm transformed)                              2
+         Total cholesterol levels                                                           2
+         hemoglobin (maximum, inv-norm transformed)                                         2
+crispri  heart rate (HR, mean, inv-normal transformed)                                      2
+burden   Cardiac pacemaker in situ (PheCode 426.91)                                         1
+         Iron deficiency anemias, unspecified or notdue to blood loss (PheCode 280.1)       1
+         High density lipoprotein cholesterol levels                                        1
+         Hemoglobin A1c (HbA1c, mean, inv-norm transformed)                                 1
+         Glaucoma                                                                           1
+         Diabetic retinopathy (PheCode 250.7)                                               1
+         Cerebrospinal fluid N-acetyl-beta-alanine levels                                   1
+         Congestive heart failure; nonhypertensive (PheCode 428)                            1
+         Deep vein thrombosis [DVT] (PheCode 452.2)                                         1
+         Cancer of prostate (PheCode 185)                                                   1
+         Calculus of kidney (PheCode 594.1)                                                 1
+         1,5-anhydroglucitol (1,5-ag) levels                                                1
+         Pulmonary embolism and infarction, acute (PheCode 415.11)                          1
+         Primary/intrinsic cardiomyopathies (PheCode 425.1)                                 1
+         Isovalerylcarnitine levels                                                         1
+         Mean corpuscular hemoglobin                                                        1
+         Malignant neoplasm of kidney, except pelvis (PheCode 189.11)                       1
+         diastolic blood pressure (DBP, minimum, inv-normal transformed)                    1
+         creatinine (mean, inv-norm transformed)                                            1
+         Weight                                                                             1
+         Type 2 diabetes (PheCode 250.2)                                                    1
+         hematocrit (mean, inv-norm transformed)                                            1
+         eosinophil (fraction, mean, inv-norm transformed)                                  1
+         low density lipoprotein cholesterol (LDLC, maximum, inv-norm transformed)          1
+         eosinophil (fraction, maximum, inv-norm transformed)                               1
+         lymphocyte (absolute count, maximum, inv-norm transformed)                         1
+rows from the lipid paper that includes UKB African-ancestry participants (37669986): {'burden': 2, 'eqtl_coloc': 1}

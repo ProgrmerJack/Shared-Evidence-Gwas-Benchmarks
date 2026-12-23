@@ -1,0 +1,377 @@
+{
+ "n_loci": 70669,
+ "n_boot": 500,
+ "sources": [
+  "pqtl_coloc",
+  "coding_ind",
+  "coding_own",
+  "burden",
+  "crispri"
+ ],
+ "L2G_vs_TSS": {
+  "rules": [
+   "l2g_top",
+   "nearest1"
+  ],
+  "n_loci_disc": 18123,
+  "n_loci_conc": 52264,
+  "disc_NC": {
+   "acc_l2g_top": 0.3845,
+   "acc_nearest1": 0.14,
+   "ci_l2g_top": [
+    0.3176,
+    0.4573
+   ],
+   "ci_nearest1": [
+    0.0964,
+    0.194
+   ]
+  },
+  "disc_S2": {
+   "acc_l2g_top": 0.7129,
+   "acc_nearest1": 0.0602
+  },
+  "disc_per_source": {
+   "pqtl_coloc": {
+    "acc_l2g_top": 0.7903,
+    "acc_nearest1": 0.0332
+   },
+   "coding_ind": {
+    "acc_l2g_top": 0.3563,
+    "acc_nearest1": 0.1262
+   },
+   "coding_own": {
+    "acc_l2g_top": 0.9832,
+    "acc_nearest1": 0.0
+   },
+   "burden": {
+    "acc_l2g_top": 0.4341,
+    "acc_nearest1": 0.156
+   },
+   "crispri": {
+    "acc_l2g_top": 0.3497,
+    "acc_nearest1": 0.2046
+   }
+  },
+  "disc": {
+   "acc_l2g_top": 0.7314,
+   "acc_nearest1": 0.0538,
+   "ci_l2g_top": [
+    0.6739,
+    0.7797
+   ],
+   "ci_nearest1": [
+    0.0352,
+    0.0752
+   ],
+   "labelled_loci": {
+    "pqtl_coloc": 1593,
+    "coding_ind": 635,
+    "coding_own": 1094,
+    "burden": 390,
+    "crispri": 40
+   }
+  },
+  "conc_NC": {
+   "acc_l2g_top": 0.6366,
+   "acc_nearest1": 0.6359,
+   "ci_l2g_top": [
+    0.5735,
+    0.6831
+   ],
+   "ci_nearest1": [
+    0.5735,
+    0.6826
+   ]
+  },
+  "conc_S2": {
+   "acc_l2g_top": 0.7612,
+   "acc_nearest1": 0.7611
+  },
+  "conc_per_source": {
+   "pqtl_coloc": {
+    "acc_l2g_top": 0.7955,
+    "acc_nearest1": 0.7955
+   },
+   "coding_ind": {
+    "acc_l2g_top": 0.6386,
+    "acc_nearest1": 0.6379
+   },
+   "coding_own": {
+    "acc_l2g_top": 0.9997,
+    "acc_nearest1": 0.9997
+   },
+   "burden": {
+    "acc_l2g_top": 0.6042,
+    "acc_nearest1": 0.6036
+   },
+   "crispri": {
+    "acc_l2g_top": 0.8295,
+    "acc_nearest1": 0.8295
+   }
+  },
+  "conc": {
+   "acc_l2g_top": 0.8102,
+   "acc_nearest1": 0.8101,
+   "ci_l2g_top": [
+    0.7738,
+    0.8398
+   ],
+   "ci_nearest1": [
+    0.7736,
+    0.8396
+   ],
+   "labelled_loci": {
+    "pqtl_coloc": 3333,
+    "coding_ind": 1638,
+    "coding_own": 2577,
+    "burden": 778,
+    "crispri": 113
+   }
+  }
+ },
+ "L2G_vs_body": {
+  "rules": [
+   "l2g_top",
+   "nearest_body"
+  ],
+  "n_loci_disc": 10423,
+  "n_loci_conc": 59964,
+  "disc_NC": {
+   "acc_l2g_top": 0.3616,
+   "acc_nearest_body": 0.1423,
+   "ci_l2g_top": [
+    0.2166,
+    0.4751
+   ],
+   "ci_nearest_body": [
+    0.087,
+    0.2166
+   ]
+  },
+  "disc_S2": {
+   "acc_l2g_top": 0.7867,
+   "acc_nearest_body": 0.0569
+  },
+  "disc_per_source": {
+   "pqtl_coloc": {
+    "acc_l2g_top": 0.8778,
+    "acc_nearest_body": 0.0248
+   },
+   "coding_ind": {
+    "acc_l2g_top": 0.4081,
+    "acc_nearest_body": 0.0938
+   },
+   "coding_own": {
+    "acc_l2g_top": 0.0,
+    "acc_nearest_body": 0.5903
+   },
+   "burden": {
+    "acc_l2g_top": 0.285,
+    "acc_nearest_body": 0.2251
+   },
+   "crispri": {
+    "acc_l2g_top": 0.1674,
+    "acc_nearest_body": 0.3271
+   }
+  },
+  "disc": {
+   "acc_l2g_top": 0.6962,
+   "acc_nearest_body": 0.0678,
+   "ci_l2g_top": [
+    0.6283,
+    0.7421
+   ],
+   "ci_nearest_body": [
+    0.046,
+    0.0947
+   ],
+   "labelled_loci": {
+    "pqtl_coloc": 996,
+    "coding_ind": 351,
+    "coding_own": 7,
+    "burden": 150,
+    "crispri": 25
+   }
+  },
+  "conc_NC": {
+   "acc_l2g_top": 0.6062,
+   "acc_nearest_body": 0.591,
+   "ci_l2g_top": [
+    0.5523,
+    0.6524
+   ],
+   "ci_nearest_body": [
+    0.5338,
+    0.6384
+   ]
+  },
+  "conc_S2": {
+   "acc_l2g_top": 0.7397,
+   "acc_nearest_body": 0.7283
+  },
+  "conc_per_source": {
+   "pqtl_coloc": {
+    "acc_l2g_top": 0.7739,
+    "acc_nearest_body": 0.7626
+   },
+   "coding_ind": {
+    "acc_l2g_top": 0.5966,
+    "acc_nearest_body": 0.5794
+   },
+   "coding_own": {
+    "acc_l2g_top": 1.0,
+    "acc_nearest_body": 0.944
+   },
+   "burden": {
+    "acc_l2g_top": 0.5984,
+    "acc_nearest_body": 0.5863
+   },
+   "crispri": {
+    "acc_l2g_top": 0.8131,
+    "acc_nearest_body": 0.803
+   }
+  },
+  "conc": {
+   "acc_l2g_top": 0.8033,
+   "acc_nearest_body": 0.7756,
+   "ci_l2g_top": [
+    0.769,
+    0.8351
+   ],
+   "ci_nearest_body": [
+    0.7372,
+    0.8104
+   ],
+   "labelled_loci": {
+    "pqtl_coloc": 3930,
+    "coding_ind": 1922,
+    "coding_own": 3664,
+    "burden": 1018,
+    "crispri": 128
+   }
+  }
+ },
+ "L2G_vs_cS2G": {
+  "rules": [
+   "l2g_top",
+   "cs2g_top"
+  ],
+  "n_loci_disc": 15833,
+  "n_loci_conc": 39623,
+  "disc_NC": {
+   "acc_l2g_top": 0.3141,
+   "acc_cs2g_top": 0.1717,
+   "ci_l2g_top": [
+    0.24,
+    0.3983
+   ],
+   "ci_cs2g_top": [
+    0.1195,
+    0.2376
+   ]
+  },
+  "disc_S2": {
+   "acc_l2g_top": 0.626,
+   "acc_cs2g_top": 0.1129
+  },
+  "disc_per_source": {
+   "pqtl_coloc": {
+    "acc_l2g_top": 0.7313,
+    "acc_cs2g_top": 0.0917
+   },
+   "coding_ind": {
+    "acc_l2g_top": 0.3571,
+    "acc_cs2g_top": 0.1611
+   },
+   "coding_own": {
+    "acc_l2g_top": 0.9184,
+    "acc_cs2g_top": 0.0816
+   },
+   "burden": {
+    "acc_l2g_top": 0.2154,
+    "acc_cs2g_top": 0.1875
+   },
+   "crispri": {
+    "acc_l2g_top": 0.3372,
+    "acc_cs2g_top": 0.2193
+   }
+  },
+  "disc": {
+   "acc_l2g_top": 0.5723,
+   "acc_cs2g_top": 0.1238,
+   "ci_l2g_top": [
+    0.5047,
+    0.6251
+   ],
+   "ci_cs2g_top": [
+    0.0944,
+    0.1661
+   ],
+   "labelled_loci": {
+    "pqtl_coloc": 1035,
+    "coding_ind": 525,
+    "coding_own": 123,
+    "burden": 238,
+    "crispri": 39
+   }
+  },
+  "conc_NC": {
+   "acc_l2g_top": 0.6547,
+   "acc_cs2g_top": 0.6538,
+   "ci_l2g_top": [
+    0.592,
+    0.7076
+   ],
+   "ci_cs2g_top": [
+    0.5911,
+    0.7055
+   ]
+  },
+  "conc_S2": {
+   "acc_l2g_top": 0.7857,
+   "acc_cs2g_top": 0.7855
+  },
+  "conc_per_source": {
+   "pqtl_coloc": {
+    "acc_l2g_top": 0.8115,
+    "acc_cs2g_top": 0.8115
+   },
+   "coding_ind": {
+    "acc_l2g_top": 0.6473,
+    "acc_cs2g_top": 0.6465
+   },
+   "coding_own": {
+    "acc_l2g_top": 1.0,
+    "acc_cs2g_top": 0.9996
+   },
+   "burden": {
+    "acc_l2g_top": 0.6414,
+    "acc_cs2g_top": 0.6399
+   },
+   "crispri": {
+    "acc_l2g_top": 0.8324,
+    "acc_cs2g_top": 0.8324
+   }
+  },
+  "conc": {
+   "acc_l2g_top": 0.8424,
+   "acc_cs2g_top": 0.842,
+   "ci_l2g_top": [
+    0.8061,
+    0.8742
+   ],
+   "ci_cs2g_top": [
+    0.8055,
+    0.8738
+   ],
+   "labelled_loci": {
+    "pqtl_coloc": 3638,
+    "coding_ind": 1380,
+    "coding_own": 3300,
+    "burden": 686,
+    "crispri": 109
+   }
+  }
+ }
+}

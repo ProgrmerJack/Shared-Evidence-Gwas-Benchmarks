@@ -1,0 +1,37 @@
+{
+ "studies planned": 251,
+ "studies fetched": 249,
+ "failed": {
+  "GCST90449935": "the .tbi on the server is empty (0 bytes), so no byte ranges can be read",
+  "GCST90450032": "the .tbi on the server is empty (0 bytes), so no byte ranges can be read"
+ },
+ "by route": {
+  "tbi": 213,
+  "full": 36
+ },
+ "bytes transferred, with the self-check": 1557896403,
+ "rows kept": 14095783,
+ "stored bytes": 559678813,
+ "loci of the fetched studies": 555,
+ "genes": 207,
+ "whole files: md5 differs": [],
+ "whole files: no md5 published": [],
+ "left out, by reason": {
+  "no index, and no metabolite, Mendelian or new-gene locus": {
+   "studies": 1,
+   "loci": 2
+  },
+  "none: FinnGen asks for a form before download": {
+   "studies": 1,
+   "loci": 1
+  },
+  "none: no harmonised file listed": {
+   "studies": 254,
+   "loci": 1014
+  },
+  "not fetched: the .tbi on the server is empty (0 bytes), so no byte ranges can be read": {
+   "studies": 2,
+   "loci": 3
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "panel_rows_without_crispri": 6517,
+ "tau_v129": 0.25,
+ "label_primary_conflicts_dropped": 0,
+ "label_primary_all_conflicts_dropped": 1,
+ "label_metabolite_conflicts_dropped": 0,
+ "label_metabolite_all_conflicts_dropped": 0,
+ "label_mendelian_conflicts_dropped": 0,
+ "label_mendelian_all_conflicts_dropped": 1,
+ "label_burden_conflicts_dropped": 1,
+ "label_burden_all_conflicts_dropped": 2,
+ "primary": {
+  "loci": 486,
+  "labelled_genes": 337,
+  "studies": 376,
+  "loci_by_route": {
+   "tbi": 275,
+   "none": 165,
+   "full": 46
+  },
+  "loci_with_stats": 321,
+  "loci_with_stats_in_fetch_plan": 321,
+  "studies_in_fetch_plan": 243,
+  "of_these_loci_with_an_eqtlgen_probe_for_a_candidate": 319,
+  "of_these_loci_with_an_instrumented_candidate (P < 5e-8)": 316,
+  "of_these_loci_whose_labelled_gene_is_instrumented": 216,
+  "labelled_genes_at_instrumented_loci_in_plan": 240,
+  "instrumented_candidates_per_locus_median": 8.0,
+  "mean_coincidental_share_of_labels_in_plan": 0.083
+ },
+ "metabolite": {
+  "loci": 190,
+  "labelled_genes": 141,
+  "studies": 169,
+  "loci_by_route": {
+   "tbi": 135,
+   "none": 40,
+   "full": 15
+  },
+  "loci_with_stats": 150,
+  "loci_with_stats_in_fetch_plan": 150,
+  "studies_in_fetch_plan": 133,
+  "of_these_loci_with_an_eqtlgen_probe_for_a_candidate": 149,
+  "of_these_loci_with_an_instrumented_candidate (P < 5e-8)": 149,
+  "of_these_loci_whose_labelled_gene_is_instrumented": 100,
+  "labelled_genes_at_instrumented_loci_in_plan": 113,
+  "instrumented_candidates_per_locus_median": 8.5,
+  "mean_coincidental_share_of_labels_in_plan": 0.051
+ },
+ "mendelian": {
+  "loci": 312,
+  "labelled_genes": 223,
+  "studies": 227,
+  "loci_by_route": {
+   "tbi": 151,
+   "none": 130,
+   "full": 31
+  },
+  "loci_with_stats": 182,
+  "loci_with_stats_in_fetch_plan": 182,
+  "studies_in_fetch_plan": 126,
+  "of_these_loci_with_an_eqtlgen_probe_for_a_candidate": 181,
+  "of_these_loci_with_an_instrumented_candidate (P < 5e-8)": 178,
+  "of_these_loci_whose_labelled_gene_is_instrumented": 125,
+  "labelled_genes_at_instrumented_loci_in_plan": 146,
+  "instrumented_candidates_per_locus_median": 8.0,
+  "mean_coincidental_share_of_labels_in_plan": 0.105
+ },
+ "burden": {
+  "loci": 2024,
+  "labelled_genes": 355,
+  "studies": 1034,
+  "loci_by_route": {
+   "tbi": 1602,
+   "none": 217,
+   "full": 205
+  },
+  "loci_with_stats": 1807,
+  "loci_with_stats_in_fetch_plan": 1640,
+  "studies_in_fetch_plan": 780,
+  "of_these_loci_with_an_eqtlgen_probe_for_a_candidate": 1633,
+  "of_these_loci_with_an_instrumented_candidate (P < 5e-8)": 1629,
+  "of_these_loci_whose_labelled_gene_is_instrumented": 860,
+  "labelled_genes_at_instrumented_loci_in_plan": 255,
+  "instrumented_candidates_per_locus_median": 7.0,
+  "mean_coincidental_share_of_labels_in_plan": 0.08
+ },
+ "primary_all": {
+  "loci": 1338,
+  "labelled_genes": 756,
+  "studies": 780,
+  "loci_by_route": {
+   "tbi": 824,
+   "none": 321,
+   "full": 193
+  },
+  "loci_with_stats": 1017,
+  "loci_with_stats_in_fetch_plan": 1015,
+  "studies_in_fetch_plan": 549,
+  "of_these_loci_with_an_eqtlgen_probe_for_a_candidate": 1001,
+  "of_these_loci_with_an_instrumented_candidate (P < 5e-8)": 997,
+  "of_these_loci_whose_labelled_gene_is_instrumented": 727,
+  "labelled_genes_at_instrumented_loci_in_plan": 603,
+  "instrumented_candidates_per_locus_median": 8.0,
+  "mean_coincidental_share_of_labels_in_plan": 0.482
+ },
+ "burden_all": {
+  "loci": 5098,
+  "labelled_genes": 1195,
+  "studies": 2004,
+  "loci_by_route": {
+   "tbi": 3853,
+   "full": 867,
+   "none": 378
+  },
+  "loci_with_stats": 4720,
+  "loci_with_stats_in_fetch_plan": 4066,
+  "studies_in_fetch_plan": 1596,
+  "of_these_loci_with_an_eqtlgen_probe_for_a_candidate": 4024,
+  "of_these_loci_with_an_instrumented_candidate (P < 5e-8)": 4009,
+  "of_these_loci_whose_labelled_gene_is_instrumented": 2491,
+  "labelled_genes_at_instrumented_loci_in_plan": 970,
+  "instrumented_candidates_per_locus_median": 8.0,
+  "mean_coincidental_share_of_labels_in_plan": 0.405
+ },
+ "studies": {
+  "panel_studies (no CRISPRi)": 2539,
+  "route": {
+   "tbi": 1855,
+   "none": 426,
+   "full": 260
+  },
+  "finngen_studies_left_out": 186,
+  "planned_studies": 1938,
+  "planned_tbi": 1854,
+  "planned_full": 84,
+  "full_studies_not_planned": 176,
+  "planned_bytes_estimate": 59992519526.2629,
+  "budget_bytes": 60000000000.0,
+  "window_each_side_of_lead_bp": 2500000
+ }
+}

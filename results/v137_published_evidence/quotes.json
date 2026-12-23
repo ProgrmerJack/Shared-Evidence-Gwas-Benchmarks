@@ -1,0 +1,21 @@
+{
+ "PMC7611956|molecular QTL colocalization (average precision = 0.36)": true,
+ "PMC7611956|when molecular QTL colocalization evidence was removed from ": true,
+ "PMC9729111|was high across predictors, including nearest gene (84%), Po": true,
+ "PMC9729111|All predictors demonstrated high accuracy, including nearest": true,
+ "PMC13142515|yielded low sensitivity (21.8%) and a high false discovery r": true,
+ "PMC9894581|0.68\u00b10.07 vs. 0.40\u00b10.04 in GTeX, 0.81\u00b10.11 vs. 0.29\u00b10.03 in ": true,
+ "PMC11416642|the colocalization method with the highest recall (coloc.sus": true,
+ "PMC11577829|molQTL colocalization also enriched for gold standard genes ": true,
+ "PMC7610464|target-indication pairs with MR and colocalization support w": true,
+ "PMC11789355|the KBA nominates 423 unique gene-metabolite pairs in total": true,
+ "PMC10836580|except CLPP, which had both the highest precision, 52%, and ": true,
+ "PMC13012518|many commonly-used gene prioritization features could be rem": true,
+ "PMC9842386|for only 7 genes out of 147 (4.8%) for coloc": true,
+ "PMC12704523|ENCODE-rE2G significantly outperformed pgBoost on CRISPR eva": true,
+ "PMC13471189|achieved the highest precision at identifying target genes (": true,
+ "PMC10567551|65% (1,220 out of 1,889) shared casual variants with direct ": true,
+ "PMC6697541|was highly likely (posterior probability (PP) > 0.8) for 179": true,
+ "PMC9904207|we annotated a gene different from the reported or mapped ge": true,
+ "PMC10567571|39% and 35% for Olink and SomaScan, respectively": true
+}

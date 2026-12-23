@@ -1,0 +1,207 @@
+{
+ "cfg": {
+  "tau": "0.25",
+  "tau_train": "None",
+  "M": "240",
+  "CAP": "5",
+  "groups": "8",
+  "learner": "xgb",
+  "hp": "{}",
+  "tests": "['burden', 'crispri', 'metabolite', 'mendelian']",
+  "arms": "['LITTLE', 'QTL', 'LITTLE_noQ', 'QTL_noQ']",
+  "qtypes": "['EQTL', 'SQTL', 'PQTL']",
+  "negratio": "3"
+ },
+ "seeds": 20,
+ "boots": 0,
+ "tied_pct": {
+  "LITTLE": 0.0,
+  "QTL": 0.26,
+  "LITTLE_noQ": 0.05,
+  "QTL_noQ": 0.11
+ },
+ "lost": {
+  "burden": 15,
+  "mendelian": 1
+ },
+ "PRIMARY": {
+  "genes": 747,
+  "windows": 396,
+  "acc": {
+   "LITTLE": 63.57,
+   "QTL": 58.41,
+   "LITTLE_noQ": 63.37,
+   "QTL_noQ": 63.74
+  },
+  "nearest_body": 62.85,
+  "cost": {
+   "est": 5.16,
+   "ci": null,
+   "seed_sd": 0.87
+  },
+  "cost_noQ": {
+   "est": -0.37,
+   "ci": null,
+   "seed_sd": 0.52
+  },
+  "shared": {
+   "est": 5.53,
+   "ci": null,
+   "seed_sd": 0.79
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.2,
+   "ci": null,
+   "seed_sd": 0.52
+  },
+  "cost QTL_noQ": {
+   "est": -0.17,
+   "ci": null,
+   "seed_sd": 0.66
+  }
+ },
+ "burden": {
+  "genes": 354,
+  "windows": 256,
+  "acc": {
+   "LITTLE": 66.24,
+   "QTL": 61.06,
+   "LITTLE_noQ": 66.17,
+   "QTL_noQ": 67.24
+  },
+  "nearest_body": 65.14,
+  "cost": {
+   "est": 5.17,
+   "ci": null,
+   "seed_sd": 1.62
+  },
+  "cost_noQ": {
+   "est": -1.07,
+   "ci": null,
+   "seed_sd": 0.91
+  },
+  "shared": {
+   "est": 6.24,
+   "ci": null,
+   "seed_sd": 1.33
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.07,
+   "ci": null,
+   "seed_sd": 0.83
+  },
+  "cost QTL_noQ": {
+   "est": -1.0,
+   "ci": null,
+   "seed_sd": 1.03
+  }
+ },
+ "crispri": {
+  "genes": 252,
+  "windows": 200,
+  "acc": {
+   "LITTLE": 53.57,
+   "QTL": 49.14,
+   "LITTLE_noQ": 53.08,
+   "QTL_noQ": 52.8
+  },
+  "nearest_body": 53.24,
+  "cost": {
+   "est": 4.43,
+   "ci": null,
+   "seed_sd": 0.7
+  },
+  "cost_noQ": {
+   "est": 0.28,
+   "ci": null,
+   "seed_sd": 0.77
+  },
+  "shared": {
+   "est": 4.16,
+   "ci": null,
+   "seed_sd": 1.13
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.49,
+   "ci": null,
+   "seed_sd": 0.91
+  },
+  "cost QTL_noQ": {
+   "est": 0.77,
+   "ci": null,
+   "seed_sd": 0.77
+  }
+ },
+ "metabolite": {
+  "genes": 141,
+  "windows": 121,
+  "acc": {
+   "LITTLE": 74.76,
+   "QTL": 68.33,
+   "LITTLE_noQ": 74.73,
+   "QTL_noQ": 74.5
+  },
+  "nearest_body": 74.27,
+  "cost": {
+   "est": 6.43,
+   "ci": null,
+   "seed_sd": 1.18
+  },
+  "cost_noQ": {
+   "est": 0.23,
+   "ci": null,
+   "seed_sd": 1.23
+  },
+  "shared": {
+   "est": 6.2,
+   "ci": null,
+   "seed_sd": 1.17
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.03,
+   "ci": null,
+   "seed_sd": 0.78
+  },
+  "cost QTL_noQ": {
+   "est": 0.26,
+   "ci": null,
+   "seed_sd": 1.22
+  }
+ },
+ "mendelian": {
+  "genes": 222,
+  "windows": 192,
+  "acc": {
+   "LITTLE": 64.33,
+   "QTL": 60.84,
+   "LITTLE_noQ": 63.8,
+   "QTL_noQ": 63.89
+  },
+  "nearest_body": 61.64,
+  "cost": {
+   "est": 3.49,
+   "ci": null,
+   "seed_sd": 0.95
+  },
+  "cost_noQ": {
+   "est": -0.09,
+   "ci": null,
+   "seed_sd": 0.97
+  },
+  "shared": {
+   "est": 3.57,
+   "ci": null,
+   "seed_sd": 1.57
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.53,
+   "ci": null,
+   "seed_sd": 1.25
+  },
+  "cost QTL_noQ": {
+   "est": 0.45,
+   "ci": null,
+   "seed_sd": 1.32
+  }
+ }
+}

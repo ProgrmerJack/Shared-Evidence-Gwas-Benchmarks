@@ -1,0 +1,247 @@
+{
+ "excluded_genes_25_12": 3227,
+ "labelled_positive_genes_26_12": 441,
+ "of_them_new": 19,
+ "effector_list_genes": 5914,
+ "studies": {
+  "panel": 2372,
+  "in_26_12": 2372
+ },
+ "methods": {
+  "25_12": {
+   "susieinf": 20921,
+   "susie": 3216
+  },
+  "26_12_same_studies": {
+   "susieinf": 263634,
+   "susie": 18642,
+   "pics": 11199
+  }
+ },
+ "ambiguous_keys_26_12": 4,
+ "mapped_sets": {
+  "panel": 24137,
+  "exact": 24134,
+  "unmapped_same_lead_other_method": 0
+ },
+ "UKB": {
+  "rows_25_12": {
+   "eqtl_coloc": 12669,
+   "sqtl_coloc": 10249,
+   "pqtl_coloc": 2881,
+   "coding_own": 1711,
+   "coding_ind": 932,
+   "burden": 505,
+   "crispri": 117
+  },
+  "mapped": {
+   "eqtl_coloc": 12668,
+   "sqtl_coloc": 10248,
+   "pqtl_coloc": 2879,
+   "coding_own": 1711,
+   "coding_ind": 932,
+   "burden": 505,
+   "crispri": 117
+  },
+  "mapped_without_candidates_in_fm": 0,
+  "called_gene_absent_from_fm": 36,
+  "dropped_called_gene_is_26_12_positive": {
+   "pqtl_coloc": 87,
+   "coding_own": 71,
+   "sqtl_coloc": 51,
+   "eqtl_coloc": 27,
+   "coding_ind": 19,
+   "burden": 6
+  },
+  "primary_rows": {
+   "eqtl_coloc": 12641,
+   "sqtl_coloc": 10197,
+   "pqtl_coloc": 2792,
+   "coding_own": 1640,
+   "coding_ind": 913,
+   "burden": 499,
+   "crispri": 117
+  },
+  "primary_credible_sets": 20776,
+  "primary_gene_clusters": {
+   "all": 2746,
+   "pqtl_coloc": 449,
+   "eqtl_coloc": 2054,
+   "sqtl_coloc": 1841,
+   "coding_own": 423,
+   "coding_ind": 337,
+   "burden": 242,
+   "crispri": 29
+  },
+  "primary_rows_called_in_effector_list": {
+   "eqtl_coloc": 2741,
+   "sqtl_coloc": 2087,
+   "pqtl_coloc": 493,
+   "coding_own": 361,
+   "coding_ind": 188,
+   "burden": 182,
+   "crispri": 5
+  },
+  "primary_rows_credible_set_in_training": 68,
+  "evidence_of_called_gene": {
+   "pqtl_coloc": {
+    "cis-pQTL H4>=0.8": 0.9996,
+    "trans-pQTL H4>=0.8": 0.0476,
+    "eQTL H4>=0.8": 0.5258,
+    "sQTL H4>=0.8": 0.4019,
+    "E2G>0": 0.6343,
+    "VEP max>=0.66": 0.1981
+   },
+   "eqtl_coloc": {
+    "cis-pQTL H4>=0.8": 0.0451,
+    "trans-pQTL H4>=0.8": 0.022,
+    "eQTL H4>=0.8": 0.851,
+    "sQTL H4>=0.8": 0.5806,
+    "E2G>0": 0.6233,
+    "VEP max>=0.66": 0.0725
+   },
+   "sqtl_coloc": {
+    "cis-pQTL H4>=0.8": 0.0498,
+    "trans-pQTL H4>=0.8": 0.0088,
+    "eQTL H4>=0.8": 0.8672,
+    "sQTL H4>=0.8": 0.9164,
+    "E2G>0": 0.635,
+    "VEP max>=0.66": 0.1011
+   },
+   "coding_own": {
+    "cis-pQTL H4>=0.8": 0.1555,
+    "trans-pQTL H4>=0.8": 0.0226,
+    "eQTL H4>=0.8": 0.2116,
+    "sQTL H4>=0.8": 0.2268,
+    "E2G>0": 0.4957,
+    "VEP max>=0.66": 1.0
+   },
+   "coding_ind": {
+    "cis-pQTL H4>=0.8": 0.0602,
+    "trans-pQTL H4>=0.8": 0.0602,
+    "eQTL H4>=0.8": 0.3242,
+    "sQTL H4>=0.8": 0.276,
+    "E2G>0": 0.3921,
+    "VEP max>=0.66": 0.1369
+   },
+   "burden": {
+    "cis-pQTL H4>=0.8": 0.0561,
+    "trans-pQTL H4>=0.8": 0.024,
+    "eQTL H4>=0.8": 0.3006,
+    "sQTL H4>=0.8": 0.2244,
+    "E2G>0": 0.4569,
+    "VEP max>=0.66": 0.2605
+   },
+   "crispri": {
+    "cis-pQTL H4>=0.8": 0.0513,
+    "trans-pQTL H4>=0.8": 0.0,
+    "eQTL H4>=0.8": 0.8034,
+    "sQTL H4>=0.8": 0.3761,
+    "E2G>0": 0.8632,
+    "VEP max>=0.66": 0.0085
+   }
+  }
+ },
+ "FinnGen": {
+  "rows_25_12": {
+   "eqtl_coloc": 2271,
+   "sqtl_coloc": 1753,
+   "pqtl_coloc": 368,
+   "coding_own": 177,
+   "coding_ind": 34,
+   "crispri": 17
+  },
+  "mapped": {
+   "eqtl_coloc": 2271,
+   "sqtl_coloc": 1753,
+   "pqtl_coloc": 368,
+   "coding_own": 177,
+   "coding_ind": 34,
+   "crispri": 17
+  },
+  "mapped_without_candidates_in_fm": 0,
+  "called_gene_absent_from_fm": 1,
+  "dropped_called_gene_is_26_12_positive": {
+   "pqtl_coloc": 19,
+   "coding_own": 13,
+   "eqtl_coloc": 8,
+   "sqtl_coloc": 7
+  },
+  "primary_rows": {
+   "eqtl_coloc": 2263,
+   "sqtl_coloc": 1746,
+   "pqtl_coloc": 349,
+   "coding_own": 164,
+   "coding_ind": 34,
+   "crispri": 17
+  },
+  "primary_credible_sets": 3187,
+  "primary_gene_clusters": {
+   "all": 1275,
+   "pqtl_coloc": 164,
+   "eqtl_coloc": 872,
+   "sqtl_coloc": 734,
+   "coding_own": 83,
+   "coding_ind": 26,
+   "crispri": 10
+  },
+  "primary_rows_called_in_effector_list": {
+   "eqtl_coloc": 562,
+   "sqtl_coloc": 408,
+   "pqtl_coloc": 87,
+   "coding_own": 42,
+   "coding_ind": 12
+  },
+  "primary_rows_credible_set_in_training": 26,
+  "evidence_of_called_gene": {
+   "pqtl_coloc": {
+    "cis-pQTL H4>=0.8": 1.0,
+    "trans-pQTL H4>=0.8": 0.0172,
+    "eQTL H4>=0.8": 0.5587,
+    "sQTL H4>=0.8": 0.4011,
+    "E2G>0": 0.6934,
+    "VEP max>=0.66": 0.2378
+   },
+   "eqtl_coloc": {
+    "cis-pQTL H4>=0.8": 0.0309,
+    "trans-pQTL H4>=0.8": 0.0124,
+    "eQTL H4>=0.8": 0.8246,
+    "sQTL H4>=0.8": 0.551,
+    "E2G>0": 0.6642,
+    "VEP max>=0.66": 0.0787
+   },
+   "sqtl_coloc": {
+    "cis-pQTL H4>=0.8": 0.0344,
+    "trans-pQTL H4>=0.8": 0.0086,
+    "eQTL H4>=0.8": 0.8213,
+    "sQTL H4>=0.8": 0.8969,
+    "E2G>0": 0.7005,
+    "VEP max>=0.66": 0.1323
+   },
+   "coding_own": {
+    "cis-pQTL H4>=0.8": 0.122,
+    "trans-pQTL H4>=0.8": 0.0061,
+    "eQTL H4>=0.8": 0.2134,
+    "sQTL H4>=0.8": 0.2378,
+    "E2G>0": 0.6098,
+    "VEP max>=0.66": 1.0
+   },
+   "coding_ind": {
+    "cis-pQTL H4>=0.8": 0.0,
+    "trans-pQTL H4>=0.8": 0.0,
+    "eQTL H4>=0.8": 0.3529,
+    "sQTL H4>=0.8": 0.2059,
+    "E2G>0": 0.4118,
+    "VEP max>=0.66": 0.2059
+   },
+   "crispri": {
+    "cis-pQTL H4>=0.8": 0.1176,
+    "trans-pQTL H4>=0.8": 0.0,
+    "eQTL H4>=0.8": 0.9412,
+    "sQTL H4>=0.8": 0.7059,
+    "E2G>0": 0.8824,
+    "VEP max>=0.66": 0.0
+   }
+  }
+ }
+}

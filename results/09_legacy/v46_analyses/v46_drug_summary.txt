@@ -1,0 +1,16 @@
+V46 PROSPECTIVE DRUG-PIPELINE VALIDATION
+(Open Targets Platform v4 - ChEMBL + ClinicalTrials.gov)
+========================================================
+25 rescued (distal haploinsufficient) genes queried.
+
+Any approved drug (FDA/EMA)             : 7/25  (28.0%)
+Phase 3 (approved OR in phase 3)        : 7/25  (28.0%)
+Phase 2+                                : 7/25  (28.0%)
+Phase 1+ (any active clinical program)  : 7/25  (28.0%)
+
+Prospective (active, NOT YET approved)  : 0/25
+(i.e. targets with phase-1/2/3 programs but no FDA approval yet - these
+ represent *prospective* validation: FLAMES-distal mechanism identified
+ these targets before drug discovery reached market.)
+
+Total drug-target pairs                 : 81

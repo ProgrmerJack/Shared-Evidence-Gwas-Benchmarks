@@ -1,0 +1,6 @@
+{
+ "supported_pairs_with_trial_evidence": 790,
+ "exposed_only_QTL_dependent": 8,
+ "exposed_share_pct": 1.0,
+ "derived_from": "c1_counts_prop.json, arms X_only_QTLdep + Y_indep + Z_mixed (propagated support)"
+}

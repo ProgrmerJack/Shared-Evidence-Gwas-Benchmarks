@@ -1,0 +1,17 @@
+{
+ "F77 half-width (points), 311 assays": 7.5,
+ "go/no-go assays": 20,
+ "go/no-go assays with a FOCUS pick": 16,
+ "expected assays with a pick when silent ones are left out": 248.8,
+ "primary (silent -> nearest), n = 311": {
+  "half-width": 7.5,
+  "ratio effect 10 / half-width": 1.33,
+  "ratio effect 19.4 / half-width": 2.59
+ },
+ "silent left out": {
+  "half-width": 8.38,
+  "ratio effect 10 / half-width": 1.19,
+  "ratio effect 19.4 / half-width": 2.32
+ },
+ "reading": "ratio >= 3 proceed; < 2 run only if a null result changes a named sentence. FOCUS vs nearest gene at 10 points is below 2: a null result still changes the manuscript sentence that the paper has no remedy (it would read: a co-regulation-aware method does no better than the nearest gene). FOCUS vs MR pick at 19.4 points is the decidable contrast."
+}

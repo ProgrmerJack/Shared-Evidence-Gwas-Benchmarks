@@ -1,0 +1,99 @@
+{
+ "paper model": {
+  "features": 41,
+  "booster_features": 41,
+  "trees": 55,
+  "calibration loci": {
+   "rows": 3426,
+   "loci": 141,
+   "max_abs_diff": 0.2819495631886292,
+   "rows_off_by_more_than_1e-5": 3419,
+   "corr": 0.9468415461161086,
+   "same_top_gene_rows": 0.98482194979568
+  },
+  "three molecular traits": {
+   "rows": 1479,
+   "loci": 72,
+   "max_abs_diff": 0.21854643720855713,
+   "rows_off_by_more_than_1e-5": 1479,
+   "corr": 0.9554638269651123,
+   "same_top_gene_rows": 0.9918864097363083
+  }
+ },
+ "version 1.1.2 model": {
+  "features": 41,
+  "booster_features": 41,
+  "trees": 55,
+  "calibration loci": {
+   "rows": 3426,
+   "loci": 141,
+   "max_abs_diff": 0.21866327126235963,
+   "rows_off_by_more_than_1e-5": 3423,
+   "corr": 0.9572232313490323,
+   "same_top_gene_rows": 0.9830706363105662
+  },
+  "three molecular traits": {
+   "rows": 1479,
+   "loci": 72,
+   "max_abs_diff": 0.1621928702072144,
+   "rows_off_by_more_than_1e-5": 1479,
+   "corr": 0.9706263438628816,
+   "same_top_gene_rows": 0.9959432048681541
+  }
+ },
+ "training": {
+  "loci": 1181,
+  "rows": 26645,
+  "median_genes": 14.0,
+  "absence": {
+   "GTEx eQTL": {
+    "pct_genes_zero": 80.81816475886659,
+    "pct_nearest_genes_zero": 53.30882352941176,
+    "pct_true_genes_zero": 65.95052083333334,
+    "pct_loci_all_genes_zero": 23.116003386960205
+   },
+   "eQTL Catalogue eQTL": {
+    "pct_genes_zero": 94.20904484893975,
+    "pct_nearest_genes_zero": 75.18382352941177,
+    "pct_true_genes_zero": 89.38802083333334,
+    "pct_loci_all_genes_zero": 57.32430143945809
+   },
+   "eQTL Catalogue rQTL": {
+    "pct_genes_zero": 90.65115406267591,
+    "pct_nearest_genes_zero": 66.29901960784314,
+    "pct_true_genes_zero": 82.74739583333334,
+    "pct_loci_all_genes_zero": 43.60711261642676
+   },
+   "eQTLGen": {
+    "pct_genes_zero": 96.41583786826797,
+    "pct_nearest_genes_zero": 86.3357843137255,
+    "pct_true_genes_zero": 94.27083333333334,
+    "pct_loci_all_genes_zero": 66.97713801862828
+   },
+   "VEP": {
+    "pct_genes_zero": 86.08369300056296,
+    "pct_nearest_genes_zero": 22.794117647058822,
+    "pct_true_genes_zero": 71.80989583333334,
+    "pct_loci_all_genes_zero": 15.156646909398813
+   },
+   "CADD": {
+    "pct_genes_zero": 89.16494651904672,
+    "pct_nearest_genes_zero": 30.698529411764707,
+    "pct_true_genes_zero": 77.66927083333334,
+    "pct_loci_all_genes_zero": 20.999153259949196
+   },
+   "VEP and CADD": {
+    "pct_genes_zero": 86.08369300056296,
+    "pct_nearest_genes_zero": 22.794117647058822,
+    "pct_true_genes_zero": 71.80989583333334,
+    "pct_loci_all_genes_zero": 15.156646909398813
+   },
+   "MAGMA": {
+    "pct_genes_zero": 49.176205667104526,
+    "pct_nearest_genes_zero": 25.98039215686275,
+    "pct_true_genes_zero": 29.622395833333332,
+    "pct_loci_all_genes_zero": 1.0160880609652836
+   }
+  }
+ }
+}

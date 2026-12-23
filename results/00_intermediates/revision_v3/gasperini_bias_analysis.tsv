@@ -1,0 +1,6 @@
+metric	positive_mean_appearances	negative_mean_appearances	positive_median_appearances	negative_median_appearances	mann_whitney_pval	positive_mean_distance_bp	negative_mean_distance_bp	positive_median_distance_bp	negative_median_distance_bp	mann_whitney_pval_pos_vs_neg	frac_loci_with_crispr	frac_candidates_with_crispr	frac_candidates_positive	mean_distance_tested_vs_all	mean_distance_bp	median_distance_bp	frac_within_50kb	frac_within_100kb	frac_within_500kb	frac_within_1mb	gasperini_rows	gasperini_positive_ratio	other_positive_ratio
+Gene Famousness Test	3.682243	3.562691	3.000000	3.000000	0.795044																		
+Distance Distribution						245304.146574	303145.204292	211991.250000	252361.500000	0.000000													
+Coverage Analysis											1.000000	0.252003	0.283444	-25396.702716									
+Positive Genes Distance															245304.146574	211991.250000	0.189086	0.304569	0.914975	0.992386			
+Gasperini vs Other Screens																					5299.000000	0.075863	0.028475

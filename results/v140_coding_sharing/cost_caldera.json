@@ -1,0 +1,1462 @@
+{
+ "method": "caldera",
+ "seeds": 1,
+ "boot": 2000,
+ "M": 240,
+ "coefficients_mean_over_groups": {
+  "PUB": [
+   3.962335743420878,
+   1.6751520005927345,
+   0.9858034462650646,
+   8.033700855828354,
+   2.417564147975277
+  ],
+  "PUB_noC": [
+   4.427942149290048,
+   1.6587603799107165,
+   1.09077481796973,
+   2.3322748300487466
+  ],
+  "COV": [
+   -1.801479654435221,
+   1.7235443383964966,
+   0.9190396309982238,
+   8.670506784845392,
+   2.3684393532865347
+  ],
+  "SAME": [
+   4.509956427091847,
+   1.7195324045443372,
+   1.1347556464676964,
+   6.779650605158108,
+   2.2415636903555125
+  ],
+  "SAME_noC": [
+   4.876140721598074,
+   1.703247341277632,
+   1.2144081869050227,
+   2.187211510490501
+  ],
+  "NAIVE": [
+   4.577184360301967,
+   0.5256598089191448,
+   2.2747213290381936,
+   10.04475214710625,
+   1.1513315437275722
+  ],
+  "NAIVE_noC": [
+   21.939108192617088,
+   1.3619070508182467,
+   6.207111074897344,
+   1.749241230214466
+  ],
+  "QTLs": [
+   7.389317086073118,
+   0.6962316238140753,
+   1.6881429287192002,
+   0.7890491352052231,
+   2.176217612721888
+  ],
+  "QTLs_noC": [
+   7.290978819263097,
+   0.5952962197211726,
+   1.6832012440866304,
+   2.0452544477144623
+  ]
+ },
+ "meta": {
+  "training genes found at their coding signal": 151,
+  "of": 200
+ },
+ "script_sha256": "728948aa302754454ac79d6121e841b4a8907fe66f6687c915f0fe4fff279be5",
+ "results": {
+  "tied_loci_pct": {
+   "PUB": 0.1,
+   "PUB_noC": 0.1,
+   "COV": 0.05,
+   "SAME": 0.1,
+   "SAME_noC": 0.1,
+   "NAIVE": 0.1,
+   "NAIVE_noC": 0.1,
+   "QTLs": 0.1,
+   "QTLs_noC": 0.1
+  },
+  "sets": {
+   "NONCODING": {
+    "genes": 191,
+    "loci": 713,
+    "clusters": 160,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 53.13303158935452,
+      "PUB_noC": 52.33678376565429,
+      "COV": 52.15343381253837,
+      "SAME": 52.44585881448541,
+      "SAME_noC": 53.38826718988843,
+      "NAIVE": 51.5554948119905,
+      "NAIVE_noC": 51.5554948119905,
+      "QTLs": 53.400421279107086,
+      "QTLs_noC": 54.01124151823408
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.7962478237002344,
+       "ci95": [
+        -1.839507265404301,
+        -0.09662482905533802
+       ],
+       "sd": 0.46282028077160475,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": 0.2673896897525623,
+       "ci95": [
+        -4.377995880586764,
+        3.695703885201278
+       ],
+       "sd": 2.0853742527525823,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.9795977768161563,
+       "ci95": [
+        -2.7224762911991096,
+        0.26841928628317946
+       ],
+       "sd": 0.7828738537846233,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 0.8903640024949127,
+       "ci95": [
+        -3.1262082082107048,
+        5.0254429812096335
+       ],
+       "sd": 2.079905650994866,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 50.631136328065544,
+      "PUB_noC": 49.64936914296003,
+      "COV": 50.070126494719304,
+      "SAME": 49.64936914713988,
+      "SAME_noC": 49.78962159946791,
+      "NAIVE": 48.24684460296036,
+      "NAIVE_noC": 48.24684460296036,
+      "QTLs": 48.80785444571126,
+      "QTLs_noC": 48.94810688758967
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.981767185105511,
+       "ci95": [
+        -2.177293939663682,
+        -0.15289354897367805
+       ],
+       "sd": 0.5124074394129052,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -1.8232818823542871,
+       "ci95": [
+        -5.788188265848178,
+        1.0692326632701443
+       ],
+       "sd": 1.759846954251844,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.5610098333462403,
+       "ci95": [
+        -1.6326985583442488,
+        0.30535519656985877
+       ],
+       "sd": 0.4830888194617496,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 1.4025245441795207,
+       "ci95": [
+        -1.577910703303194,
+        4.613267232725202
+       ],
+       "sd": 1.5893043916861316,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "NONCODING with burden": {
+    "genes": 438,
+    "loci": 1560,
+    "clusters": 318,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 58.989142155334285,
+      "PUB_noC": 58.52240284726228,
+      "COV": 58.6629760625972,
+      "SAME": 58.627045169880944,
+      "SAME_noC": 58.772519953787054,
+      "NAIVE": 55.778884375680526,
+      "NAIVE_noC": 55.550573873397425,
+      "QTLs": 57.15418334659104,
+      "QTLs_noC": 57.21425898373127
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.4667393080720075,
+       "ci95": [
+        -1.40883001043401,
+        0.3436801108930755
+       ],
+       "sd": 0.43481633851299384,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -1.8349588087432451,
+       "ci95": [
+        -5.232318133411294,
+        0.42800475123792514
+       ],
+       "sd": 1.4320252646167675,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.32616609273708264,
+       "ci95": [
+        -1.1556446339258586,
+        0.31181105372292595
+       ],
+       "sd": 0.3748794042998072,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 2.8481607942004175,
+       "ci95": [
+        0.17818779906664092,
+        5.496880342771552
+       ],
+       "sd": 1.3516839211473795,
+       "word": "published practice costs accuracy"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.2283105022831009,
+       "ci95": [
+        -0.5952380952380949,
+        0.0
+       ],
+       "sd": 0.15984881322824182,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 60.06410282152967,
+      "PUB_noC": 59.679487438824694,
+      "COV": 59.93589770335417,
+      "SAME": 59.74359001438969,
+      "SAME_noC": 59.74359004113536,
+      "NAIVE": 56.02564138623002,
+      "NAIVE_noC": 55.8974362580249,
+      "QTLs": 56.987179851589296,
+      "QTLs_noC": 56.7307695818062
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.38461538270497897,
+       "ci95": [
+        -1.0652581678201183,
+        0.24667443874499978
+       ],
+       "sd": 0.32545208441302936,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -3.0769229699403766,
+       "ci95": [
+        -6.571848420876524,
+        -0.2623821145846063
+       ],
+       "sd": 1.616396243491355,
+       "word": "opposite"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.12820511817550084,
+       "ci95": [
+        -0.7003415942517472,
+        0.3591422831256263
+       ],
+       "sd": 0.2673614392429132,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 3.717948628159668,
+       "ci95": [
+        0.4833690023194814,
+        6.799777439519645
+       ],
+       "sd": 1.61485016381391,
+       "word": "published practice costs accuracy"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.1282051282051242,
+       "ci95": [
+        -0.33222591362125814,
+        0.0
+       ],
+       "sd": 0.09066229011118764,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "NONCODING, authors' definition (PIP up to 0.5)": {
+    "genes": 242,
+    "loci": 842,
+    "clusters": 168,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 49.680064889517695,
+      "PUB_noC": 47.880822457065264,
+      "COV": 48.9069112722785,
+      "SAME": 48.93109794736894,
+      "SAME_noC": 49.22724119272114,
+      "NAIVE": 46.95426796155035,
+      "NAIVE_noC": 46.609915340365454,
+      "QTLs": 48.13490551242158,
+      "QTLs_noC": 48.3759523361675
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -1.7992424324524308,
+       "ci95": [
+        -3.116398091835917,
+        -0.6681996810900167
+       ],
+       "sd": 0.6528148416417549,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -1.5451593770961125,
+       "ci95": [
+        -5.676448843633157,
+        1.986735313516207
+       ],
+       "sd": 1.9193890843504922,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.7731536172391955,
+       "ci95": [
+        -2.1405828433490206,
+        0.21269690508680814
+       ],
+       "sd": 0.6169736870323885,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 1.9768299858185898,
+       "ci95": [
+        -1.8138927378144605,
+        5.669552515464469
+       ],
+       "sd": 1.8737780187233233,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.3443526211848962,
+       "ci95": [
+        -0.9191893621666043,
+        0.0
+       ],
+       "sd": 0.2482841339923832,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 46.31829004194986,
+      "PUB_noC": 44.77434704553628,
+      "COV": 45.84323064625405,
+      "SAME": 45.36817127710425,
+      "SAME_noC": 45.13064158412312,
+      "NAIVE": 43.824228291309076,
+      "NAIVE_noC": 43.58669859655821,
+      "QTLs": 43.94299315107265,
+      "QTLs_noC": 43.94299313691478
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -1.543942996413577,
+       "ci95": [
+        -2.7429834579131454,
+        -0.6142474742654729
+       ],
+       "sd": 0.5509183531644397,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -2.375296890877209,
+       "ci95": [
+        -5.670942416756494,
+        0.6478465492465827
+       ],
+       "sd": 1.6353148942533544,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.47505939569580846,
+       "ci95": [
+        -1.3279010264058801,
+        0.2607646922056964
+       ],
+       "sd": 0.40328277707523214,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 1.5439429857951765,
+       "ci95": [
+        -1.2500979670072354,
+        4.534989828770553
+       ],
+       "sd": 1.4761980295758932,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.23752969475086871,
+       "ci95": [
+        -0.634991502938386,
+        0.0
+       ],
+       "sd": 0.17003227894223388,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "SUBTHRESHOLD": {
+    "genes": 51,
+    "loci": 129,
+    "clusters": 47,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 36.74836607248175,
+      "PUB_noC": 31.192810497447557,
+      "COV": 36.74836607248175,
+      "SAME": 35.76797391561901,
+      "SAME_noC": 33.64379088960442,
+      "NAIVE": 29.722222305980385,
+      "NAIVE_noC": 28.088235358397167,
+      "QTLs": 28.41503273914842,
+      "QTLs_noC": 27.271241869996576
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -5.5555555750341945,
+       "ci95": [
+        -10.692889976866491,
+        -1.111111111111114
+       ],
+       "sd": 2.4471127474358303,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -8.333333333333332,
+       "ci95": [
+        -15.975459059726676,
+        -0.2374847436071319
+       ],
+       "sd": 4.128071244079102,
+       "word": "opposite"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 6.045751609638625,
+       "ci95": [
+        -0.5380824533120887,
+        14.434771802948994
+       ],
+       "sd": 3.8187732041098696,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": -1.6339869475832174,
+       "ci95": [
+        -4.100068353645789,
+        0.0
+       ],
+       "sd": 1.1261417144261436,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 22.48062025900035,
+      "PUB_noC": 17.829457468302675,
+      "COV": 22.48062025900035,
+      "SAME": 21.705426460550736,
+      "SAME_noC": 19.3798450652019,
+      "NAIVE": 19.37984511140705,
+      "NAIVE_noC": 17.82945749140525,
+      "QTLs": 17.054263669853064,
+      "QTLs_noC": 16.279069848300875
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -4.651162790697676,
+       "ci95": [
+        -9.434333843289876,
+        -0.9519359145527361
+       ],
+       "sd": 2.1654400175086916,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -5.426356589147286,
+       "ci95": [
+        -11.811202719647628,
+        2.105823159276234
+       ],
+       "sd": 3.5691066359184225,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 2.325581349143686,
+       "ci95": [
+        -3.449278335074306,
+        9.322316308319568
+       ],
+       "sd": 3.122677948225237,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": -1.5503876200017999,
+       "ci95": [
+        -4.23728818610563,
+        0.0
+       ],
+       "sd": 1.1563866726045564,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "CODING": {
+    "genes": 24,
+    "loci": 44,
+    "clusters": 22,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 41.666666666666664,
+      "PUB_noC": 41.666666666666664,
+      "COV": 41.666666666666664,
+      "SAME": 41.666666666666664,
+      "SAME_noC": 41.666666666666664,
+      "NAIVE": 41.666666666666664,
+      "NAIVE_noC": 41.666666666666664,
+      "QTLs": 45.833333333333336,
+      "QTLs_noC": 41.666666666666664
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": 4.166666666666671,
+       "ci95": [
+        -18.18181818181818,
+        8.0
+       ],
+       "sd": 6.286167669700016,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 27.272727272727273,
+      "PUB_noC": 27.272727272727273,
+      "COV": 27.272727272727273,
+      "SAME": 27.272727272727273,
+      "SAME_noC": 27.272727272727273,
+      "NAIVE": 27.272727272727273,
+      "NAIVE_noC": 27.272727272727273,
+      "QTLs": 29.545454545454547,
+      "QTLs_noC": 27.272727272727273
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": 2.2727272727272734,
+       "ci95": [
+        -13.050724637681157,
+        8.339285714285683
+       ],
+       "sd": 4.920855101274388,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "burden, noncoding": {
+    "genes": 247,
+    "loci": 847,
+    "clusters": 215,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 63.51755154036317,
+      "PUB_noC": 63.30561436380935,
+      "COV": 63.69667067701517,
+      "SAME": 63.40682895077385,
+      "SAME_noC": 62.93605144327951,
+      "NAIVE": 59.044744321691844,
+      "NAIVE_noC": 58.639886022096704,
+      "QTLs": 60.05689004654826,
+      "QTLs_noC": 59.69108625462181
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.2119371765538247,
+       "ci95": [
+        -1.6511722856104865,
+        1.0068077370421336
+       ],
+       "sd": 0.6878335218884565,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -3.4606614938149107,
+       "ci95": [
+        -7.382282424223744,
+        -0.34738706631342997
+       ],
+       "sd": 1.7909223736233868,
+       "word": "opposite"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.1791191366519982,
+       "ci95": [
+        -0.45115438724249657,
+        0.7367786307841159
+       ],
+       "sd": 0.29592428049430475,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 4.3620846290820054,
+       "ci95": [
+        0.9576076842086495,
+        7.54711200392854
+       ],
+       "sd": 1.6666027205658198,
+       "word": "published practice costs accuracy"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.40485829959514064,
+       "ci95": [
+        -1.0416666666666643,
+        0.0
+       ],
+       "sd": 0.2820077620938349,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 68.00472278592156,
+      "PUB_noC": 68.1227865473861,
+      "COV": 68.2408503264435,
+      "SAME": 68.24085031940636,
+      "SAME_noC": 68.1227866159983,
+      "NAIVE": 62.57379027226458,
+      "NAIVE_noC": 62.3376627634098,
+      "QTLs": 63.87249155689158,
+      "QTLs_noC": 63.28217277068033
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 0.11806376146454056,
+       "ci95": [
+        -0.7018368654576015,
+        0.9318097838906082
+       ],
+       "sd": 0.4227771828265174,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -4.132231229029976,
+       "ci95": [
+        -8.595641454361536,
+        0.12831426662251258
+       ],
+       "sd": 2.242464490804764,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.23612754052194873,
+       "ci95": [
+        -0.3300694053742593,
+        0.8032244059706503
+       ],
+       "sd": 0.2873688692784878,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 5.667060047141781,
+       "ci95": [
+        0.8510507752316618,
+        9.85596470464378
+       ],
+       "sd": 2.2813302657455923,
+       "word": "published practice costs accuracy"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.2361275088547785,
+       "ci95": [
+        -0.6135157745587211,
+        0.0
+       ],
+       "sd": 0.1676986203189582,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "burden, subthreshold": {
+    "genes": 84,
+    "loci": 113,
+    "clusters": 81,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 66.42857147824196,
+      "PUB_noC": 62.500000035478955,
+      "COV": 67.61904766871815,
+      "SAME": 65.9523809949557,
+      "SAME_noC": 61.309523845002765,
+      "NAIVE": 56.388888951568376,
+      "NAIVE_noC": 50.793650852782385,
+      "QTLs": 53.76984132897286,
+      "QTLs_noC": 51.38888894802048
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -3.9285714427630083,
+       "ci95": [
+        -8.585918003915673,
+        -0.5745493730407538
+       ],
+       "sd": 2.020721148888944,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -12.658730149269104,
+       "ci95": [
+        -22.36897483507665,
+        -5.349382692133945
+       ],
+       "sd": 4.209746487002952,
+       "word": "opposite"
+      },
+      "published against the version with gene covariates": {
+       "est": 1.1904761904761898,
+       "ci95": [
+        0.0,
+        4.123711340206185
+       ],
+       "sd": 1.2094445722413114,
+       "word": "undecided"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 9.563492043387328,
+       "ci95": [
+        3.145389761531689,
+        16.228212551407957
+       ],
+       "sd": 3.303097382260415,
+       "word": "published practice costs accuracy"
+      },
+      "naive: part due to the coding feature": {
+       "est": -5.595238098785991,
+       "ci95": [
+        -10.62622893561107,
+        -1.4814814851607778
+       ],
+       "sd": 2.3748979265100196,
+       "word": "opposite"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 67.25663730001028,
+      "PUB_noC": 61.061946981776074,
+      "COV": 68.14159305222266,
+      "SAME": 65.48672576921176,
+      "SAME_noC": 60.17699122956369,
+      "NAIVE": 55.75221253443608,
+      "NAIVE_noC": 50.44247800797488,
+      "QTLs": 53.097345264612045,
+      "QTLs_noC": 51.32743376018727
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -6.194690318234208,
+       "ci95": [
+        -14.019101658907168,
+        -0.8064516129032311
+       ],
+       "sd": 3.539990721743322,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -14.159292035398238,
+       "ci95": [
+        -23.846330412073964,
+        -6.6026136702911264
+       ],
+       "sd": 4.347310724731933,
+       "word": "opposite"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.8849557522123774,
+       "ci95": [
+        0.0,
+        3.125
+       ],
+       "sd": 0.9142081338811331,
+       "word": "undecided"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 9.734513234775676,
+       "ci95": [
+        4.3478260995901135,
+        15.046292853737597
+       ],
+       "sd": 2.746516674716264,
+       "word": "published practice costs accuracy"
+      },
+      "naive: part due to the coding feature": {
+       "est": -5.309734526461206,
+       "ci95": [
+        -9.52484474817048,
+        -1.7699115176116464
+       ],
+       "sd": 2.02380045629154,
+       "word": "opposite"
+      }
+     }
+    }
+   },
+   "burden, coding": {
+    "genes": 99,
+    "loci": 187,
+    "clusters": 93,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 93.93939393939394,
+      "PUB_noC": 90.9090909090909,
+      "COV": 93.93939393939394,
+      "SAME": 93.93939393939394,
+      "SAME_noC": 90.9090909090909,
+      "NAIVE": 93.93939393939394,
+      "NAIVE_noC": 93.93939393939394,
+      "QTLs": 88.88888888888889,
+      "QTLs_noC": 93.93939393939394
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -3.030303030303031,
+       "ci95": [
+        -7.058823529411768,
+        0.0
+       ],
+       "sd": 1.78623841396011,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -5.050505050505052,
+       "ci95": [
+        -21.199390574754126,
+        0.0
+       ],
+       "sd": 6.0714178124930385,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 96.2566844919786,
+      "PUB_noC": 94.6524064171123,
+      "COV": 96.2566844919786,
+      "SAME": 96.2566844919786,
+      "SAME_noC": 94.6524064171123,
+      "NAIVE": 96.2566844919786,
+      "NAIVE_noC": 96.2566844919786,
+      "QTLs": 90.37433155080214,
+      "QTLs_noC": 96.2566844919786
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -1.6042780748663006,
+       "ci95": [
+        -3.8466850828729355,
+        0.0
+       ],
+       "sd": 0.9757758798697546,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -5.882352941176464,
+       "ci95": [
+        -22.335160384490752,
+        0.0
+       ],
+       "sd": 6.483468841643283,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "CRISPRI, noncoding": {
+    "genes": 165,
+    "loci": 665,
+    "clusters": 144,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 51.70752948432258,
+      "PUB_noC": 51.24035776113019,
+      "COV": 50.57357084570509,
+      "SAME": 51.16460018537261,
+      "SAME_noC": 52.2555092744755,
+      "NAIVE": 51.39656266931331,
+      "NAIVE_noC": 51.39656266931331,
+      "QTLs": 52.62311391306646,
+      "QTLs_noC": 52.72412400805589
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.4671717231923864,
+       "ci95": [
+        -1.0283189102104204,
+        -0.03857432969779818
+       ],
+       "sd": 0.26187798051634115,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": 0.9155844287438839,
+       "ci95": [
+        -3.750696912340383,
+        4.159919391762214
+       ],
+       "sd": 1.9777227819758938,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": -1.1339586386174858,
+       "ci95": [
+        -3.1648707434608747,
+        0.31876449353481245
+       ],
+       "sd": 0.9050500526408003,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": -0.2319624839406984,
+       "ci95": [
+        -4.1520900090210695,
+        3.715693145900603
+       ],
+       "sd": 2.008012195982025,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 49.924812324737246,
+      "PUB_noC": 49.3233085608572,
+      "COV": 49.32330854853293,
+      "SAME": 49.172932621007575,
+      "SAME_noC": 49.323308558616425,
+      "NAIVE": 48.12030104654176,
+      "NAIVE_noC": 48.12030104654176,
+      "QTLs": 48.42105295313032,
+      "QTLs_noC": 48.421052939685666
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.6015037638800464,
+       "ci95": [
+        -1.240358235983799,
+        -0.13047337081046037
+       ],
+       "sd": 0.2955639456429212,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -1.5037593716069253,
+       "ci95": [
+        -5.426915653732474,
+        1.2391173368074881
+       ],
+       "sd": 1.6948409758119058,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.6015037762043178,
+       "ci95": [
+        -1.7467631231230094,
+        0.3268646971458697
+       ],
+       "sd": 0.5185470502785159,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 1.0526315744658135,
+       "ci95": [
+        -1.800520817765435,
+        4.388794286414581
+       ],
+       "sd": 1.59746726796111,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "MENDEL, noncoding": {
+    "genes": 24,
+    "loci": 44,
+    "clusters": 24,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 61.11111119389534,
+      "PUB_noC": 57.98611119389534,
+      "COV": 61.11111119389534,
+      "SAME": 59.375000124176346,
+      "SAME_noC": 59.375000124176346,
+      "NAIVE": 50.694444527228676,
+      "NAIVE_noC": 50.694444527228676,
+      "QTLs": 56.944444527228676,
+      "QTLs_noC": 61.11111119389534
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -3.125,
+       "ci95": [
+        -11.25,
+        0.0
+       ],
+       "sd": 3.235889080951071,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -4.166666666666664,
+       "ci95": [
+        -23.68734335839599,
+        12.821969728578217
+       ],
+       "sd": 9.139784410633851,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 8.68055559694767,
+       "ci95": [
+        -8.929716115305714,
+        25.96467402480217
+       ],
+       "sd": 8.828937600127887,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 59.090909226374194,
+      "PUB_noC": 52.272727408192374,
+      "COV": 59.090909226374194,
+      "SAME": 54.5454547486522,
+      "SAME_noC": 54.5454547486522,
+      "NAIVE": 47.72727286273783,
+      "NAIVE_noC": 47.72727286273783,
+      "QTLs": 52.272727408192374,
+      "QTLs_noC": 54.54545468091965
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -6.81818181818182,
+       "ci95": [
+        -21.9579945799458,
+        0.0
+       ],
+       "sd": 6.5176639297443995,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -6.81818181818182,
+       "ci95": [
+        -33.33333324108805,
+        16.666666468812355
+       ],
+       "sd": 12.51668943010069,
+       "word": "undecided"
+      },
+      "published against the version with gene covariates": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 6.81818188591437,
+       "ci95": [
+        -10.813267656201527,
+        24.24242406406186
+       ],
+       "sd": 8.897599992279684,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": 0.0,
+       "ci95": [
+        0.0,
+        0.0
+       ],
+       "sd": 0.0,
+       "word": "no material cost"
+      }
+     }
+    }
+   },
+   "ALL LOCI": {
+    "genes": 266,
+    "loci": 886,
+    "clusters": 170,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 48.95705151602738,
+      "PUB_noC": 47.320146746653364,
+      "COV": 48.25365611989247,
+      "SAME": 48.27566053858377,
+      "SAME_noC": 48.545084092626,
+      "NAIVE": 46.47719115298942,
+      "NAIVE_noC": 46.16390794123474,
+      "QTLs": 47.9272448646843,
+      "QTLs_noC": 47.77060325320502
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -1.6369047693740129,
+       "ci95": [
+        -2.8475546715915176,
+        -0.6065119098076757
+       ],
+       "sd": 0.591169283168838,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -1.0298066513430797,
+       "ci95": [
+        -5.59991748303064,
+        1.6988719123260725
+       ],
+       "sd": 1.8368960884054883,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.7033953961349084,
+       "ci95": [
+        -1.9470789823901509,
+        0.19248790265460544
+       ],
+       "sd": 0.5617102330946703,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 1.7984693855943519,
+       "ci95": [
+        -1.648027360903874,
+        5.166856443067303
+       ],
+       "sd": 1.7038440232773318,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.31328321175467977,
+       "ci95": [
+        -0.8333333433738778,
+        0.0
+       ],
+       "sd": 0.2245113084331059,
+       "word": "no material cost"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 45.372460739640836,
+      "PUB_noC": 43.90519211325231,
+      "COV": 44.92099345840396,
+      "SAME": 44.46952620239478,
+      "SAME_noC": 44.243792566401424,
+      "NAIVE": 43.00225758609734,
+      "NAIVE_noC": 42.77652394842214,
+      "QTLs": 43.22799123386363,
+      "QTLs_noC": 43.1151244032531
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -1.467268626388524,
+       "ci95": [
+        -2.5991388277124545,
+        -0.5853345197340346
+       ],
+       "sd": 0.5202674466903168,
+       "word": "opposite"
+      },
+      "published against QTL-built labels, equal size (caldera)": {
+       "est": -2.1444695057772094,
+       "ci95": [
+        -5.578083203432344,
+        0.5828776607731762
+       ],
+       "sd": 1.5723534616433414,
+       "word": "no material cost"
+      },
+      "published against the version with gene covariates": {
+       "est": -0.45146728123687296,
+       "ci95": [
+        -1.259202578024996,
+        0.24910502716446137
+       ],
+       "sd": 0.38139093863743295,
+       "word": "no material cost"
+      },
+      "REMEDY: naive training (coding signal itself) against the authors' design": {
+       "est": 1.4672686162974387,
+       "ci95": [
+        -1.183608057831102,
+        4.32806521472952
+       ],
+       "sd": 1.4033720566671772,
+       "word": "undecided"
+      },
+      "naive: part due to the coding feature": {
+       "est": -0.22573363767520505,
+       "ci95": [
+        -0.5938301181243176,
+        0.0
+       ],
+       "sd": 0.15976231919774947,
+       "word": "no material cost"
+      }
+     }
+    }
+   }
+  }
+ }
+}

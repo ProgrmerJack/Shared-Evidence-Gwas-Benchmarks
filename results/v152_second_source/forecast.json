@@ -1,0 +1,14 @@
+{
+ "written before any signed gain against a judge was computed (after counts.json)": true,
+ "not blind": "the forecast uses stored results seen before: F61/F65 overstatement (+3.2, +3.5), F62 repeat rates (71.5%, 64.2%), and the v136 gain at wrong GTEx calls judged by the other cohorts' label (+7.7 where they repeat the call, -5.7 where they differ)",
+ "Delta_external pooled": {
+  "expected estimate": "+1.5 to +3 points",
+  "expected word": "undecided",
+  "reason": "expected effect about +2 against a reachable half-width of 1.1 to 2.3 (ratio 0.9 to 1.8)"
+ },
+ "share of the GTEx-label inflation removed": {
+  "expected": "below 0.4",
+  "reason": "only 30 of 1,842 pooled signals can separate the two labels (pick changes and the labels differ)"
+ },
+ "decision to run": "ratio below 2; run because the paired comparison of the two labels rests on 30 signals only and can decide how much of the inflation a second source removes, which bears on the sentence about a second eQTL source; and an interval of Delta_external above 0 would turn the inferred sentence into a measured one, while a large share removed would contradict it"
+}

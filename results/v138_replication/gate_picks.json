@@ -1,0 +1,16 @@
+{
+ "sets": 7958,
+ "same pick, %": {
+  "FULL": 96.85,
+  "noGTEX": 96.86
+ },
+ "pick changes with GTEx, % (full sets, cut sets)": [
+  5.81,
+  5.05
+ ],
+ "the same at loci with a single GTEx call": [
+  10.25,
+  8.8
+ ],
+ "loci with a single call": 1171
+}

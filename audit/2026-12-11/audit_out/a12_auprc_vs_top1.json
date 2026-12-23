@@ -1,0 +1,54 @@
+{
+ "FinnGen_L2G_int": {
+  "LOLO": {
+   "top1": 0.6365,
+   "pooled_AUPRC": 0.6173,
+   "mean_per_locus_AUPRC": 0.7528,
+   "pooled_AUROC": 0.8192
+  },
+  "LOGO": {
+   "top1": 0.4882,
+   "pooled_AUPRC": 0.3878,
+   "mean_per_locus_AUPRC": 0.6226,
+   "pooled_AUROC": 0.6391
+  },
+  "delta_LOLO_minus_LOGO": {
+   "top1": 14.83,
+   "pooled_AUPRC": 22.95,
+   "mean_per_locus_AUPRC": 13.02,
+   "pooled_AUROC": 18.01
+  }
+ },
+ "E2G_v91_protocol": {
+  "LOLO": {
+   "top1": 0.6613,
+   "pooled_AUPRC": 0.7034,
+   "mean_per_locus_AUPRC": 0.7893,
+   "pooled_AUROC": 0.9711
+  },
+  "LOGO": {
+   "top1": 0.564,
+   "pooled_AUPRC": 0.5374,
+   "mean_per_locus_AUPRC": 0.7124,
+   "pooled_AUROC": 0.9532
+  },
+  "LOTO": {
+   "top1": 0.6072,
+   "pooled_AUPRC": 0.6029,
+   "mean_per_locus_AUPRC": 0.7467,
+   "pooled_AUROC": 0.961
+  },
+  "delta_LOLO_minus_LOGO": {
+   "top1": 9.73,
+   "pooled_AUPRC": 16.6,
+   "mean_per_locus_AUPRC": 7.69,
+   "pooled_AUROC": 1.79
+  },
+  "delta_LOTO_minus_LOGO": {
+   "top1": 4.32,
+   "pooled_AUPRC": 6.55,
+   "mean_per_locus_AUPRC": 3.43,
+   "pooled_AUROC": 0.78
+  }
+ }
+}

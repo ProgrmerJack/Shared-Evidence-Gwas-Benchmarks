@@ -1,0 +1,56 @@
+{
+ "picks": {
+  "cs2g g0.0|real": 0,
+  "cs2g g7.5|real": 0,
+  "cs2g g7.5|A|4": 0,
+  "cs2g g1000.0|real": 0,
+  "cs2g g1000.0|A|4": 0,
+  "l2g PUB|real|4": 0,
+  "l2g PUB|all|4": 0,
+  "l2g noQ|real|4": 0,
+  "l2g mix0.3|real|4": 0,
+  "l2g mix0.3|all|4": 0,
+  "l2g eA3.0|real|4": 0,
+  "l2g eA3.0|A|4": 0,
+  "l2g pA3.0|real|4": 0,
+  "l2g pA3.0|A|4": 0
+ },
+ "words": {
+  "L2G 25.12 decoy training": [
+   "undecided",
+   "undecided",
+   true
+  ],
+  "L2G 25.12 blend": [
+   "undecided",
+   "undecided",
+   true
+  ],
+  "FLAMES framework (secondary) decoy training": [
+   "undecided",
+   "undecided",
+   true
+  ],
+  "FLAMES framework (secondary) blend": [
+   "works, and beats dropping the features",
+   "works, and beats dropping the features",
+   true
+  ]
+ },
+ "decoy_training_own": {
+  "accuracy": [
+   63.01463129506228,
+   62.9071640007138
+  ],
+  "reward": [
+   1.4463574137819493,
+   1.335221783816035
+  ]
+ },
+ "estimates": 44,
+ "max_diff_estimate": 2.1316282072803006e-14,
+ "max_diff_interval": 0.2869554702538828,
+ "where_interval": "C L2G, pQTL shared benchmark",
+ "signs_ok": true,
+ "all_match": true
+}

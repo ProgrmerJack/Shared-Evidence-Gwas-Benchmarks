@@ -1,0 +1,257 @@
+{
+ "unique_locus_definition": "gene component (union-find over positive genes) contains only this locus",
+ "design_A_within_unique_subset": {
+  "design": "A: train+evaluate within unique loci (primary)",
+  "per_benchmark": [
+   {
+    "job": "finngen_unique__ABC_int100",
+    "n_loci": 45,
+    "integrator_top1_seed_mean": 0.43,
+    "distance_top1": 0.5111,
+    "adv_pp": -8.11,
+    "ci95_pp": [
+     -21.91,
+     5.84
+    ],
+    "MDE80_pp": 20.03,
+    "per_seed_adv_pp": {
+     "mean": -8.11,
+     "sd": 5.93,
+     "min": -21.48,
+     "max": 4.44,
+     "n_seeds": 50
+    },
+    "mcnemar_p_per_seed": {
+     "median": 0.6072387695312499,
+     "min": 0.021270751953125,
+     "max": 1.0,
+     "n_seeds_p_lt_0.05": 3,
+     "n_seeds": 50
+    },
+    "features": [
+     "distance_score",
+     "PoPS_Score",
+     "MAGMA_Z",
+     "ABC_score"
+    ],
+    "model": [
+     "xgb",
+     100,
+     3
+    ]
+   },
+   {
+    "job": "e2g_unique__XGB22",
+    "n_loci": 83,
+    "integrator_top1_seed_mean": 0.4501,
+    "distance_top1": 0.4639,
+    "adv_pp": -1.37,
+    "ci95_pp": [
+     -8.99,
+     6.31
+    ],
+    "MDE80_pp": 11.02,
+    "per_seed_adv_pp": {
+     "mean": -1.37,
+     "sd": 3.21,
+     "min": -7.83,
+     "max": 5.42,
+     "n_seeds": 50
+    },
+    "mcnemar_p_per_seed": {
+     "median": 0.8145294189453125,
+     "min": 0.143463134765625,
+     "max": 1.0,
+     "n_seeds_p_lt_0.05": 0,
+     "n_seeds": 50
+    },
+    "features": [
+     "POPS.Score",
+     "POPS.P",
+     "MaxABC",
+     "powerlaw",
+     "ABCPrediction",
+     "DistanceRank",
+     "CellTypeCountRank",
+     "DistanceToGeneBodyRank",
+     "ConnectionStrengthRank",
+     "TotalNearbyGenes",
+     "TotalEnhancers",
+     "AverageEnhancerDistance",
+     "CellTypesWithPrediction",
+     "Master_Regulator",
+     "pLI_genes",
+     "GeneCS_MaxABC",
+     "GeneCS_FMOverlapEnriched",
+     "GeneCS_Distance",
+     "AnyCoding",
+     "AnySpliceSite",
+     "AnyPromoter",
+     "IsClosestGeneToBestSNP"
+    ],
+    "model": [
+     "xgb",
+     100,
+     3
+    ]
+   }
+  ],
+  "pooled": {
+   "n_loci": 128,
+   "adv_pp": -3.74,
+   "ci95_pp": [
+    -10.62,
+    3.34
+   ],
+   "one_sided_upper95_pp": 2.16,
+   "MDE80_pp": 10.02,
+   "per_seed_adv_pp": {
+    "mean": -3.74,
+    "sd": 2.69,
+    "min": -8.98,
+    "max": 1.95,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.47312965989112854,
+    "min": 0.050102459732443094,
+    "max": 1.0,
+    "n_seeds_p_lt_0.05": 0,
+    "n_seeds": 50
+   },
+   "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261211,
+    "stratified_by": "benchmark",
+    "unit": "locus"
+   }
+  }
+ },
+ "design_B_train_all_eval_unique": {
+  "design": "B: train strict LOGO on all loci, evaluate unique loci",
+  "per_benchmark": [
+   {
+    "job": "finngen__ABC_int100",
+    "n_loci": 45,
+    "integrator_top1_seed_mean": 0.4289,
+    "distance_top1": 0.5111,
+    "adv_pp": -8.22,
+    "ci95_pp": [
+     -22.62,
+     6.29
+    ],
+    "MDE80_pp": 20.89,
+    "per_seed_adv_pp": {
+     "mean": -8.22,
+     "sd": 5.26,
+     "min": -22.22,
+     "max": 2.22,
+     "n_seeds": 50
+    },
+    "mcnemar_p_per_seed": {
+     "median": 0.4920635223388672,
+     "min": 0.012939453125,
+     "max": 1.0,
+     "n_seeds_p_lt_0.05": 2,
+     "n_seeds": 50
+    },
+    "features": [
+     "distance_score",
+     "PoPS_Score",
+     "MAGMA_Z",
+     "ABC_score"
+    ],
+    "model": [
+     "xgb",
+     100,
+     3
+    ]
+   },
+   {
+    "job": "e2g__XGB22",
+    "n_loci": 83,
+    "integrator_top1_seed_mean": 0.5092,
+    "distance_top1": 0.4639,
+    "adv_pp": 4.53,
+    "ci95_pp": [
+     -3.54,
+     12.96
+    ],
+    "MDE80_pp": 11.84,
+    "per_seed_adv_pp": {
+     "mean": 4.53,
+     "sd": 2.24,
+     "min": 0.6,
+     "max": 9.04,
+     "n_seeds": 50
+    },
+    "mcnemar_p_per_seed": {
+     "median": 0.454498291015625,
+     "min": 0.09228515625,
+     "max": 1.0,
+     "n_seeds_p_lt_0.05": 0,
+     "n_seeds": 50
+    },
+    "features": [
+     "POPS.Score",
+     "POPS.P",
+     "MaxABC",
+     "powerlaw",
+     "ABCPrediction",
+     "DistanceRank",
+     "CellTypeCountRank",
+     "DistanceToGeneBodyRank",
+     "ConnectionStrengthRank",
+     "TotalNearbyGenes",
+     "TotalEnhancers",
+     "AverageEnhancerDistance",
+     "CellTypesWithPrediction",
+     "Master_Regulator",
+     "pLI_genes",
+     "GeneCS_MaxABC",
+     "GeneCS_FMOverlapEnriched",
+     "GeneCS_Distance",
+     "AnyCoding",
+     "AnySpliceSite",
+     "AnyPromoter",
+     "IsClosestGeneToBestSNP"
+    ],
+    "model": [
+     "xgb",
+     100,
+     3
+    ]
+   }
+  ],
+  "pooled": {
+   "n_loci": 128,
+   "adv_pp": 0.05,
+   "ci95_pp": [
+    -7.3,
+    7.66
+   ],
+   "one_sided_upper95_pp": 6.28,
+   "MDE80_pp": 10.68,
+   "per_seed_adv_pp": {
+    "mean": 0.05,
+    "sd": 2.47,
+    "min": -5.86,
+    "max": 5.86,
+    "n_seeds": 50
+   },
+   "mcnemar_p_per_seed": {
+    "median": 0.8641662404406816,
+    "min": 0.1849333420395851,
+    "max": 1.0,
+    "n_seeds_p_lt_0.05": 0,
+    "n_seeds": 50
+   },
+   "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261211,
+    "stratified_by": "benchmark",
+    "unit": "locus"
+   }
+  }
+ }
+}

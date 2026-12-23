@@ -1,0 +1,37 @@
+{
+ "A1": {
+  "loci": 7457,
+  "units": 1457,
+  "blocks": 557,
+  "L2G answers": 7457
+ },
+ "A2": {
+  "loci": 13605,
+  "units": 2055,
+  "blocks": 627,
+  "L2G answers": 2849
+ },
+ "B": {
+  "loci": 21737,
+  "units": 7668,
+  "blocks": 655,
+  "L2G answers": 21737
+ },
+ "C": {
+  "loci": 3624,
+  "units": 822,
+  "blocks": 478,
+  "L2G answers": 3624
+ },
+ "E": {
+  "loci": 235,
+  "units": 180,
+  "blocks": 143,
+  "L2G answers": 0
+ },
+ "families": {
+  "L2G": 18,
+  "cS2G": 10,
+  "total": 28
+ }
+}

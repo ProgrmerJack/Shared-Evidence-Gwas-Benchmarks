@@ -1,0 +1,62 @@
+{
+  "analysis_date": "2025-01-XX",
+  "analyses_completed": 8,
+  "analyses": {
+    "01_pooled_non_heme": {
+      "status": "complete",
+      "key_finding": "LOLO-LOGO gap 11.7pp [2.6pp, 21.1pp], significant",
+      "interpretation": "strengthens_claim"
+    },
+    "02_replogle_null": {
+      "status": "complete",
+      "key_finding": "No enrichment (rescued median=1461 vs null=1459.6, P=0.98)",
+      "interpretation": "weakens_claim"
+    },
+    "03_drug_matched": {
+      "status": "not_computed",
+      "reason": "missing_constraint_data",
+      "interpretation": "cannot_assess_49fold"
+    },
+    "04_logo_nonlin": {
+      "status": "complete",
+      "key_finding": "XGBoost 9.3pp advantage [1.9pp, 16.2pp] under LOGO",
+      "interpretation": "strengthens_claim"
+    },
+    "05_arch_null": {
+      "status": "not_computed",
+      "reason": "missing_pchic_abc_egene_data",
+      "interpretation": "cannot_assess_92pct_claims"
+    },
+    "06_ot_gold": {
+      "status": "file_not_found",
+      "reason": "gold_standard_file_missing",
+      "interpretation": "requires_investigation"
+    },
+    "07_figures": {
+      "status": "complete",
+      "output": "7 figures (PNG+PDF) + captions.md",
+      "limitations": "Fig 3, 6 have placeholders due to missing data"
+    },
+    "08_report": {
+      "status": "complete",
+      "output": "v51_REPORT.md"
+    }
+  },
+  "key_findings": {
+    "strengthened": [
+      "Pooled non-heme LOLO/LOGO gap significant (11.7pp)",
+      "LOGO nonlinearity persists (9.3pp XGBoost advantage)"
+    ],
+    "weakened": [
+      "Replogle footprints NOT enriched (P=0.98)",
+      "49-fold drug enrichment cannot be tested without matched controls",
+      "Architectural features (92%, 100%) cannot be tested vs constraint-matched null"
+    ],
+    "requires_data": [
+      "gnomAD constraint for matched controls",
+      "TF/kinase annotations",
+      "PCHiC/ABC/eGene data",
+      "OT gold standard file"
+    ]
+  }
+}

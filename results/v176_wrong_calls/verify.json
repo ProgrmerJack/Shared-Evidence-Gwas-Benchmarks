@@ -1,0 +1,604 @@
+{
+ "comparisons": 168,
+ "largest difference in an estimate": 0.0005,
+ "largest difference in an interval end": 0.29,
+ "mismatches": [],
+ "VERIFIED": true,
+ "values": {
+  "all studies wrong, %": [
+   35.47,
+   32.97,
+   37.88
+  ],
+  "all studies nearest": [
+   31.73,
+   29.33,
+   34.1
+  ],
+  "all studies difference": [
+   3.74,
+   1.38,
+   6.1
+  ],
+  "all studies repeat": [
+   67.53,
+   62.07,
+   72.77
+  ],
+  "all studies right repeat": [
+   94.54,
+   92.49,
+   96.4
+  ],
+  "all studies any repeat": [
+   44.23,
+   40.53,
+   47.79
+  ],
+  "all studies none to one": [
+   -14.26,
+   -19.35,
+   -9.05
+  ],
+  "first two studies wrong, %": [
+   37.9,
+   34.85,
+   40.96
+  ],
+  "first two studies nearest": [
+   35.23,
+   32.2,
+   38.28
+  ],
+  "first two studies difference": [
+   2.67,
+   -0.06,
+   5.33
+  ],
+  "first two studies repeat": [
+   71.51,
+   64.64,
+   77.95
+  ],
+  "first two studies right repeat": [
+   94.33,
+   91.78,
+   96.63
+  ],
+  "first two studies any repeat": [
+   46.12,
+   41.46,
+   50.84
+  ],
+  "first two studies none to one": [
+   -13.25,
+   -20.24,
+   -6.29
+  ],
+  "further studies wrong, %": [
+   33.16,
+   30.33,
+   35.83
+  ],
+  "further studies nearest": [
+   28.41,
+   25.7,
+   31.18
+  ],
+  "further studies difference": [
+   4.75,
+   1.58,
+   7.84
+  ],
+  "further studies repeat": [
+   63.06,
+   55.63,
+   70.59
+  ],
+  "further studies right repeat": [
+   94.73,
+   92.52,
+   96.81
+  ],
+  "further studies any repeat": [
+   42.2,
+   37.29,
+   46.95
+  ],
+  "further studies none to one": [
+   -15.07,
+   -21.38,
+   -8.36
+  ],
+  "nearest gene answers at silent loci all studies reported": [
+   4.44,
+   3.2,
+   5.66
+  ],
+  "nearest gene answers at silent loci all studies true": [
+   1.11,
+   0.03,
+   2.21
+  ],
+  "nearest gene answers at silent loci all studies over": [
+   3.33,
+   2.23,
+   4.49
+  ],
+  "nearest gene answers at silent loci first two studies reported": [
+   4.04,
+   2.53,
+   5.57
+  ],
+  "nearest gene answers at silent loci first two studies true": [
+   0.86,
+   -0.62,
+   2.31
+  ],
+  "nearest gene answers at silent loci first two studies over": [
+   3.18,
+   1.73,
+   4.68
+  ],
+  "nearest gene answers at silent loci further studies reported": [
+   4.81,
+   2.99,
+   6.64
+  ],
+  "nearest gene answers at silent loci further studies true": [
+   1.34,
+   -0.02,
+   2.74
+  ],
+  "nearest gene answers at silent loci further studies over": [
+   3.47,
+   1.74,
+   5.26
+  ],
+  "silent loci earn no credit all studies reported": [
+   9.99,
+   8.67,
+   11.38
+  ],
+  "silent loci earn no credit all studies true": [
+   6.49,
+   5.22,
+   7.81
+  ],
+  "silent loci earn no credit all studies over": [
+   3.5,
+   2.48,
+   4.58
+  ],
+  "silent loci earn no credit first two studies reported": [
+   8.38,
+   6.72,
+   10.18
+  ],
+  "silent loci earn no credit first two studies true": [
+   5.03,
+   3.37,
+   6.76
+  ],
+  "silent loci earn no credit first two studies over": [
+   3.35,
+   2.05,
+   4.73
+  ],
+  "silent loci earn no credit further studies reported": [
+   11.53,
+   9.58,
+   13.49
+  ],
+  "silent loci earn no credit further studies true": [
+   7.89,
+   6.25,
+   9.64
+  ],
+  "silent loci earn no credit further studies over": [
+   3.64,
+   2.03,
+   5.31
+  ],
+  "cS2G call all studies": [
+   6.73,
+   4.71,
+   8.91
+  ],
+  "cS2G gene all studies": [
+   -2.4,
+   -4.03,
+   -0.89
+  ],
+  "cS2G call first two studies": [
+   6.3,
+   3.66,
+   9.1
+  ],
+  "cS2G gene first two studies": [
+   -2.64,
+   -4.7,
+   -0.76
+  ],
+  "cS2G call further studies": [
+   7.19,
+   3.9,
+   10.85
+  ],
+  "cS2G gene further studies": [
+   -2.15,
+   -4.52,
+   0.17
+  ],
+  "cS2G call all studies, strict truth": [
+   6.36,
+   4.0,
+   8.78
+  ],
+  "cS2G gene all studies, strict truth": [
+   -1.4,
+   -3.36,
+   0.49
+  ],
+  "cS2G call first two studies, strict truth": [
+   6.52,
+   3.47,
+   9.63
+  ],
+  "cS2G gene first two studies, strict truth": [
+   -2.0,
+   -4.32,
+   0.18
+  ],
+  "cS2G call further studies, strict truth": [
+   6.17,
+   2.38,
+   10.03
+  ],
+  "cS2G gene further studies, strict truth": [
+   -0.69,
+   -3.55,
+   2.25
+  ],
+  "L2G, eQTL features all studies call": [
+   3.13,
+   2.1,
+   4.28
+  ],
+  "L2G, eQTL features all studies gene": [
+   -2.02,
+   -3.02,
+   -1.15
+  ],
+  "L2G, eQTL features first two studies call": [
+   3.4,
+   2.19,
+   4.78
+  ],
+  "L2G, eQTL features first two studies gene": [
+   -1.98,
+   -3.09,
+   -1.01
+  ],
+  "L2G, eQTL features further studies call": [
+   2.52,
+   0.94,
+   4.39
+  ],
+  "L2G, eQTL features further studies gene": [
+   -2.1,
+   -3.98,
+   -0.52
+  ],
+  "L2G, eQTL features all studies, strict truth call": [
+   2.8,
+   1.73,
+   4.01
+  ],
+  "L2G, eQTL features all studies, strict truth gene": [
+   -1.71,
+   -2.76,
+   -0.83
+  ],
+  "L2G, eQTL features first two studies, strict truth call": [
+   2.85,
+   1.57,
+   4.26
+  ],
+  "L2G, eQTL features first two studies, strict truth gene": [
+   -1.51,
+   -2.65,
+   -0.53
+  ],
+  "L2G, eQTL features further studies, strict truth call": [
+   2.67,
+   0.64,
+   5.07
+  ],
+  "L2G, eQTL features further studies, strict truth gene": [
+   -2.25,
+   -4.64,
+   -0.26
+  ],
+  "L2G, sQTL features all studies call": [
+   5.37,
+   3.95,
+   6.84
+  ],
+  "L2G, sQTL features all studies gene": [
+   -2.7,
+   -3.82,
+   -1.63
+  ],
+  "L2G, sQTL features first two studies call": [
+   6.34,
+   4.51,
+   8.35
+  ],
+  "L2G, sQTL features first two studies gene": [
+   -2.57,
+   -3.8,
+   -1.42
+  ],
+  "L2G, sQTL features further studies call": [
+   3.13,
+   1.21,
+   5.24
+  ],
+  "L2G, sQTL features further studies gene": [
+   -3.0,
+   -5.34,
+   -0.98
+  ],
+  "L2G, sQTL features all studies, strict truth call": [
+   6.27,
+   4.58,
+   8.16
+  ],
+  "L2G, sQTL features all studies, strict truth gene": [
+   -3.14,
+   -4.57,
+   -1.81
+  ],
+  "L2G, sQTL features first two studies, strict truth call": [
+   7.23,
+   5.16,
+   9.56
+  ],
+  "L2G, sQTL features first two studies, strict truth gene": [
+   -3.1,
+   -4.65,
+   -1.72
+  ],
+  "L2G, sQTL features further studies, strict truth call": [
+   3.72,
+   1.54,
+   6.39
+  ],
+  "L2G, sQTL features further studies, strict truth gene": [
+   -3.24,
+   -6.2,
+   -0.75
+  ],
+  "FLAMES call": [
+   5.67,
+   2.31,
+   8.87
+  ],
+  "FLAMES gene": [
+   -0.24,
+   -2.35,
+   1.96
+  ],
+  "support by tissues": [
+   -17.81,
+   -23.86,
+   -11.81
+  ],
+  "support by posterior": [
+   -20.3,
+   -24.45,
+   -16.08
+  ],
+  "support by both": [
+   -19.07,
+   -25.05,
+   -13.21
+  ],
+  "call minus nearest, tissues 1": [
+   10.77,
+   7.29,
+   14.17
+  ],
+  "call minus nearest, tissues 4 or more": [
+   -5.69,
+   -8.49,
+   -2.93
+  ],
+  "call minus nearest, tissues 4 or more, first two studies": [
+   -6.57,
+   -9.93,
+   -3.21
+  ],
+  "call minus nearest, tissues 4 or more, further studies": [
+   -4.86,
+   -8.53,
+   -1.39
+  ],
+  "call minus nearest, tissues 4 or more, at most one supporting cohort": [
+   -3.75,
+   -10.69,
+   2.73
+  ],
+  "strongest signals, wrong": [
+   25.55,
+   21.04,
+   29.83
+  ],
+  "strongest signals, difference": [
+   1.97,
+   -2.43,
+   6.05
+  ],
+  "support, crude": [
+   -22.66,
+   -26.66,
+   -18.59
+  ],
+  "no support, one tissue": [
+   53.94,
+   49.66,
+   57.95
+  ],
+  "no support, four or more tissues": [
+   24.18,
+   14.54,
+   35.05
+  ],
+  "MR colocalisation wrong": [
+   63.42,
+   55.26,
+   71.58
+  ],
+  "MR colocalisation right": [
+   26.79,
+   19.58,
+   34.84
+  ],
+  "MR colocalisation difference": [
+   36.64,
+   25.76,
+   47.05
+  ],
+  "MR replication in GTEx wrong": [
+   20.69,
+   13.74,
+   27.82
+  ],
+  "MR replication in GTEx right": [
+   14.64,
+   8.89,
+   20.9
+  ],
+  "MR replication in GTEx difference": [
+   6.05,
+   -3.79,
+   15.42
+  ],
+  "mixture 0 benchmark built from QTL calls": [
+   65.19,
+   62.66,
+   67.78
+  ],
+  "mixture 0 QTL-free labels": [
+   63.34,
+   59.86,
+   66.75
+  ],
+  "mixture 50 benchmark built from QTL calls": [
+   82.23,
+   80.47,
+   84.04
+  ],
+  "mixture 50 QTL-free labels": [
+   61.96,
+   58.39,
+   65.39
+  ],
+  "mixture 75 benchmark built from QTL calls": [
+   87.71,
+   86.13,
+   89.23
+  ],
+  "mixture 75 QTL-free labels": [
+   59.97,
+   56.31,
+   63.38
+  ],
+  "mixture 100 benchmark built from QTL calls": [
+   90.69,
+   89.15,
+   92.15
+  ],
+  "mixture 100 QTL-free labels": [
+   57.86,
+   54.27,
+   61.27
+  ],
+  "QTL-derived minus nearest, labels built from QTL calls": [
+   29.75,
+   28.21,
+   31.3
+  ],
+  "QTL-free minus nearest, labels built from QTL calls": [
+   3.84,
+   3.22,
+   4.45
+  ],
+  "QTL-derived minus nearest, QTL-free labels": [
+   -3.96,
+   -6.63,
+   -1.31
+  ],
+  "QTL-free minus nearest, QTL-free labels": [
+   1.73,
+   0.05,
+   3.38
+  ],
+  "only a neighbour has a QTL, QTL-trained": [
+   1.18,
+   0.14,
+   2.54
+  ],
+  "only a neighbour has a QTL, QTL-free-trained": [
+   25.46,
+   19.66,
+   31.49
+  ],
+  "only the labelled gene has a QTL, difference": [
+   8.69,
+   4.3,
+   13.55
+  ],
+  "L2G top-1 accuracy, the strongest call supplies the label": [
+   4.54,
+   2.61,
+   6.53
+  ],
+  "L2G top-1 accuracy, the strongest call supplies the label, reported": [
+   6.14,
+   4.41,
+   7.87
+  ],
+  "L2G top-1 accuracy, all called genes share the credit": [
+   1.38,
+   -0.1,
+   2.88
+  ],
+  "L2G top-1 accuracy, all called genes share the credit, reported": [
+   2.98,
+   2.04,
+   3.95
+  ],
+  "L2G reciprocal rank x 100, the strongest call supplies the label": [
+   5.46,
+   4.08,
+   6.84
+  ],
+  "L2G reciprocal rank x 100, the strongest call supplies the label, reported": [
+   6.59,
+   5.3,
+   7.9
+  ],
+  "L2G reciprocal rank x 100, all called genes share the credit": [
+   3.9,
+   2.84,
+   4.97
+  ],
+  "L2G reciprocal rank x 100, all called genes share the credit, reported": [
+   5.03,
+   4.19,
+   5.95
+  ]
+ }
+}

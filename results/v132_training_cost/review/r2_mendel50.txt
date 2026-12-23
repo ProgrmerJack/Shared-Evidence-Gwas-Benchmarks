@@ -1,0 +1,8 @@
+mendel50 units {'burden': 609, 'mendelian': 338, 'crispri': 252, 'metabolite': 173} lost {'burden': 27, 'metabolite': 1, 'mendelian': 1} sec 41
+tied % {'LITTLE': 0.0, 'QTL': 0.1, 'LITTLE_noQ': 0.01, 'QTL_noQ': 0.04}
+
+mendelian genes 338 windows 257 | nearest body 51.6 | LITTLE 52.9  QTL 50.4  LITTLE_noQ 52.8  QTL_noQ 52.4
+   cost             +2.46 [-1.05, 7.08] seed sd 1.29 boot mean +2.86 sd 2.00
+   cost_noQ         +0.40 [-2.27, 3.13] seed sd 0.82 boot mean +0.34 sd 1.34
+   shared           +2.07 [-2.03, 6.48] seed sd 1.26 boot mean +2.53 sd 2.20
+done 41 s

@@ -1,0 +1,20 @@
+{
+ "genes": 746,
+ "clusters": 634,
+ "effective": 553.196819085487,
+ "two LITTLE seeds differ, rows": 8.232530827950676,
+ "name different genes, %": {
+  "LITTLE / QTL": 25.552962181705936,
+  "LITTLE / LITTLE_noQ": 6.6478232281662235,
+  "LITTLE / QTL_noQ": 12.661010639767486,
+  "LITTLE / MATCHED": 25.6423989428829
+ },
+ "tied_pct": {
+  "LITTLE": 0.01,
+  "QTL": 0.27,
+  "LITTLE_noQ": 0.07,
+  "QTL_noQ": 0.02,
+  "MATCHED": 0.07
+ },
+ "half_width_worst": 4.212470381931118
+}

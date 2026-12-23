@@ -1,0 +1,171 @@
+{
+ "rows": 14016,
+ "unique_CS": 560,
+ "unique_CS_trait_pairs": 569,
+ "truth_rows": 569,
+ "CS_in_2_traits": 9,
+ "n_features_used": 22,
+ "features_used": [
+  "POPS.Score",
+  "POPS.P",
+  "MaxABC",
+  "powerlaw",
+  "ABCPrediction",
+  "DistanceRank",
+  "CellTypeCountRank",
+  "DistanceToGeneBodyRank",
+  "ConnectionStrengthRank",
+  "TotalNearbyGenes",
+  "TotalEnhancers",
+  "AverageEnhancerDistance",
+  "CellTypesWithPrediction",
+  "Master_Regulator",
+  "pLI_genes",
+  "GeneCS_MaxABC",
+  "GeneCS_FMOverlapEnriched",
+  "GeneCS_Distance",
+  "AnyCoding",
+  "AnySpliceSite",
+  "AnyPromoter",
+  "IsClosestGeneToBestSNP"
+ ],
+ "MAGMA_like_feature_present": false,
+ "v48_protocol": {
+  "LOLO": {
+   "n_CS": 560,
+   "correct": 368.0,
+   "prec": 0.6571,
+   "wilson95": [
+    0.6169,
+    0.6953
+   ],
+   "tied_CS": 1
+  },
+  "LOGO": {
+   "n_CS": 560,
+   "correct": 322.0,
+   "prec": 0.575,
+   "wilson95": [
+    0.5337,
+    0.6153
+   ],
+   "tied_CS": 0
+  },
+  "gap_pp": 8.21
+ },
+ "v91_protocol": {
+  "n_CS_ge3_candidates": 555,
+  "LOGO_vs_distance": {
+   "n": 555,
+   "a": 0.564,
+   "b": 0.5387,
+   "adv_pp": 2.52,
+   "b10": 59,
+   "b01": 45,
+   "mcnemar_exact_p": 0.20217310609617536
+  },
+  "LOTO_vs_distance": {
+   "n": 555,
+   "a": 0.6072,
+   "b": 0.5387,
+   "adv_pp": 6.85,
+   "b10": 67,
+   "b01": 30,
+   "mcnemar_exact_p": 0.00021890976301036633
+  },
+  "LOGO_reuse_eq_1": {
+   "n": 83,
+   "a": 0.4819,
+   "b": 0.4639,
+   "adv_pp": 1.81,
+   "b10": 9,
+   "b01": 8,
+   "mcnemar_exact_p": 1.0
+  },
+  "LOTO_reuse_eq_1": {
+   "n": 83,
+   "a": 0.5422,
+   "b": 0.4639,
+   "adv_pp": 7.83,
+   "b10": 12,
+   "b01": 6,
+   "mcnemar_exact_p": 0.237884521484375
+  },
+  "LOGO_reuse_eq_2": {
+   "n": 82,
+   "a": 0.5,
+   "b": 0.5366,
+   "adv_pp": -3.66,
+   "b10": 6,
+   "b01": 9,
+   "mcnemar_exact_p": 0.6072387695312499
+  },
+  "LOTO_reuse_eq_2": {
+   "n": 82,
+   "a": 0.5244,
+   "b": 0.5366,
+   "adv_pp": -1.22,
+   "b10": 8,
+   "b01": 9,
+   "mcnemar_exact_p": 1.0
+  },
+  "LOGO_reuse_ge_3": {
+   "n": 390,
+   "a": 0.5949,
+   "b": 0.5551,
+   "adv_pp": 3.97,
+   "b10": 44,
+   "b01": 28,
+   "mcnemar_exact_p": 0.07636915467183139
+  },
+  "LOTO_reuse_ge_3": {
+   "n": 390,
+   "a": 0.6385,
+   "b": 0.5551,
+   "adv_pp": 8.33,
+   "b10": 47,
+   "b01": 15,
+   "mcnemar_exact_p": 5.778372004920304e-05
+  },
+  "LOTO_cross_trait_recurrent": {
+   "n": 209,
+   "a": 0.6746,
+   "b": 0.5311,
+   "adv_pp": 14.35,
+   "b10": 34,
+   "b01": 4,
+   "mcnemar_exact_p": 6.038535502739251e-07
+  },
+  "LOGO_cross_trait_recurrent": {
+   "n": 209,
+   "a": 0.6268,
+   "b": 0.5311,
+   "adv_pp": 9.57,
+   "b10": 29,
+   "b01": 9,
+   "mcnemar_exact_p": 0.0016580525261815637
+  },
+  "LOTO_not_cross_trait_recurrent": {
+   "n": 346,
+   "a": 0.5665,
+   "b": 0.5434,
+   "adv_pp": 2.31,
+   "b10": 33,
+   "b01": 26,
+   "mcnemar_exact_p": 0.43499280512215344
+  },
+  "LOGO_not_cross_trait_recurrent": {
+   "n": 346,
+   "a": 0.526,
+   "b": 0.5434,
+   "adv_pp": -1.73,
+   "b10": 30,
+   "b01": 36,
+   "mcnemar_exact_p": 0.5385827752459466
+  },
+  "CS_shared_by_two_traits_in_set": 9,
+  "tied_CS_LOGO": 2,
+  "tied_CS_LOTO": 0
+ },
+ "reuse_density_E2G_pct_truth_genes_ge2_CS": 59.31
+}

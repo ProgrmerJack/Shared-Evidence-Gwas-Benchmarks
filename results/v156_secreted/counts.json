@@ -1,0 +1,90 @@
+{
+ "HPA": {
+  "genes": 20162,
+  "secreted": 1903
+ },
+ "sets": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "secreted": {
+    "single GTEx calls": 611,
+    "genes": 341,
+    "blocks": 209
+   },
+   "not secreted": {
+    "single GTEx calls": 955,
+    "genes": 588,
+    "blocks": 326
+   },
+   "not in HPA": {
+    "single GTEx calls": 2,
+    "genes": 1,
+    "blocks": 1
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "secreted": {
+    "single GTEx calls": 963,
+    "genes": 393,
+    "blocks": 213
+   },
+   "not secreted": {
+    "single GTEx calls": 1256,
+    "genes": 587,
+    "blocks": 297
+   },
+   "not in HPA": {
+    "single GTEx calls": 2,
+    "genes": 1,
+    "blocks": 1
+   }
+  },
+  "pooled": {
+   "secreted": {
+    "single GTEx calls": 1574,
+    "genes": 734,
+    "blocks": 300
+   },
+   "not secreted": {
+    "single GTEx calls": 2211,
+    "genes": 1175,
+    "blocks": 463
+   },
+   "not in HPA": {
+    "single GTEx calls": 4,
+    "genes": 2,
+    "blocks": 1
+   }
+  }
+ },
+ "decidability": {
+  "predicted half-width of the overstatement": {
+   "secreted": {
+    "first protein set (UKB-PPP, Sun 2018)": 2.4014481382701316,
+    "replication (ARIC, MESA, EPIC)": 2.7134339042320814,
+    "pooled": 1.7983136585499773
+   },
+   "not secreted": {
+    "first protein set (UKB-PPP, Sun 2018)": 1.920844159225534,
+    "replication (ARIC, MESA, EPIC)": 2.3759514991733437,
+    "pooled": 1.4937484828982475
+   }
+  },
+  "ratio, overstatement in the not-secreted stratum (pooled)": 2.2092072646642427,
+  "ratio, difference between strata (pooled)": 1.4115954592781133,
+  "predicted half-width of the error rate (pooled)": {
+   "secreted": 3.1639522997382654,
+   "not secreted": 2.6695491431644855
+  },
+  "ratio, error-rate difference of 10 points": 2.415636048701848
+ },
+ "go/no-go": {
+  "rule": "at least 150 blocks among not-secreted single-call signals (pooled)",
+  "blocks": 463,
+  "go": true
+ },
+ "GWAS-locus gene mix": {
+  "labelled genes (v129 panel)": 1934,
+  "in HPA": 1931,
+  "secreted share": 0.13723459347488348
+ }
+}

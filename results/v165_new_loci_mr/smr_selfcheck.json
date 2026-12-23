@@ -1,0 +1,11 @@
+{
+ "runs_compared": 80,
+ "by_kind": {
+  "random": 60,
+  "stopped run": 20
+ },
+ "runs_with_rows": 37,
+ "rows_compared": 99,
+ "identical_runs": 80,
+ "differing": []
+}

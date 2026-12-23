@@ -1,0 +1,76 @@
+{
+  "sting_validated_unique_genes": [
+    "APOC1",
+    "APOE",
+    "APPBP2",
+    "ATP1A1",
+    "CD52",
+    "GFI1B",
+    "HHEX",
+    "IKZF1",
+    "LTBR",
+    "MAPKAPK2",
+    "MIR142HG",
+    "NFE2",
+    "PTPRC",
+    "RUNX1",
+    "ZNF593"
+  ],
+  "n_sting_validated": 15,
+  "n_background": 581,
+  "fisher_tests": {
+    "canonical_25": {
+      "a": 3,
+      "b": 22,
+      "c": 12,
+      "d": 563,
+      "OR": 6.3977272727272725,
+      "p": 0.020896077111320077,
+      "class_size": 25,
+      "n_overlap": 3
+    },
+    "canonical_v61": {
+      "a": 0,
+      "b": 31,
+      "c": 15,
+      "d": 564,
+      "OR": 0.0,
+      "p": 1.0,
+      "class_size": 31,
+      "n_overlap": 0
+    },
+    "L2Gsub_44": {
+      "a": 1,
+      "b": 43,
+      "c": 14,
+      "d": 562,
+      "OR": 0.9335548172757475,
+      "p": 0.6728470175730654,
+      "class_size": 44,
+      "n_overlap": 1
+    },
+    "shared_core": {
+      "a": 0,
+      "b": 19,
+      "c": 15,
+      "d": 564,
+      "OR": 0.0,
+      "p": 1.0,
+      "class_size": 19,
+      "n_overlap": 0
+    }
+  },
+  "overlap_genes": {
+    "canonical_25": [
+      "IKZF1",
+      "NFE2",
+      "RUNX1"
+    ],
+    "canonical_v61": [],
+    "L2Gsub_44": [
+      "GFI1B"
+    ],
+    "shared_core": []
+  },
+  "stratification_note": "All STING-seq hits are regulatory CRE\u2192gene pairs by construction; overlap therefore tests regulatory (not coding) mechanism."
+}

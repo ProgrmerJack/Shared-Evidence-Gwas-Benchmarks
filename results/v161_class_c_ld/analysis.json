@@ -1,0 +1,144 @@
+{
+ "calls analysed": 784,
+ "calls analysable": 690,
+ "calls with no LD-reference match": 94,
+ "genes (set|gene)": 530,
+ "blocks": 266,
+ "PRIMARY: max r^2, shares %": {
+  "same signal": {
+   "est": 3.8050314465408803,
+   "ci95": [
+    2.276692867629068,
+    5.498299284019568
+   ]
+  },
+  "ambiguous": {
+   "est": 50.29874213836478,
+   "ci95": [
+    45.70382943105873,
+    54.91662737859828
+   ]
+  },
+  "distinct": {
+   "est": 45.89622641509434,
+   "ci95": [
+    41.06160097922939,
+    50.69846579081195
+   ]
+  }
+ },
+ "sensitivity: max r^2 >= 0.5, share %": {
+  "est": 14.729559748427672,
+  "ci95": [
+   11.510773393709092,
+   18.081648507671172
+  ]
+ },
+ "secondary: nearest-lead r^2, shares %": {
+  "same signal": {
+   "est": 1.8553459119496853,
+   "ci95": [
+    0.8024474875677281,
+    3.048470153018786
+   ]
+  },
+  "ambiguous": {
+   "est": 30.39622641509434,
+   "ci95": [
+    26.221545161762556,
+    34.67939468674116
+   ]
+  },
+  "distinct": {
+   "est": 67.74842767295597,
+   "ci95": [
+    63.37850096358742,
+    72.06308452105193
+   ]
+  }
+ },
+ "max r^2 quantiles (10, 25, 50, 75, 90)": [
+  0.008713310169354293,
+  0.032669522431408894,
+  0.11484008482324096,
+  0.36612882983703576,
+  0.5902088453221018
+ ],
+ "nearest r^2 median": 0.034881493890878135,
+ "matched encoding-gene leads per call, median": 12.0,
+ "positive control: called gene's colocalising GTEx lead": {
+  "calls": 672,
+  "share with r^2 >= 0.8, %": {
+   "est": 74.43802183686577,
+   "ci95": [
+    70.33136828213986,
+    78.34027506962049
+   ]
+  },
+  "share with r^2 >= 0.5, %": {
+   "est": 92.21258831085422,
+   "ci95": [
+    89.90718429984989,
+    94.36855918864337
+   ]
+  },
+  "share with r^2 < 0.1, %": {
+   "est": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "median r^2": 0.9770798015784405
+ },
+ "by set (unweighted counts)": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "same signal": 9,
+   "ambiguous": 158,
+   "distinct": 186
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "same signal": 16,
+   "ambiguous": 190,
+   "distinct": 131
+  }
+ },
+ "word": "mixed",
+ "descriptive: nearest eQTL set of the encoding gene, tissue (calls)": {
+  "monocyte": 85,
+  "brain (DLPFC)": 50,
+  "adipose": 49,
+  "testis": 40,
+  "skin": 39,
+  "blood": 36,
+  "tibial nerve": 26,
+  "pancreas": 26,
+  "macrophage": 25,
+  "lung": 25,
+  "brain (cerebellum)": 23,
+  "iPSC": 22,
+  "thyroid": 20,
+  "muscle": 19,
+  "placenta": 16
+ },
+ "descriptive: nearest set from GTEx, share %": {
+  "est": 47.48062015503876,
+  "ci95": [
+   42.9299902065527,
+   52.1725415923474
+  ]
+ },
+ "descriptive: encoding gene has a GTEx liver eQTL set within 1 Mb, share % (all analysed calls)": {
+  "est": 19.435215946843854,
+  "ci95": [
+   16.14006791171477,
+   22.980251346499102
+  ]
+ },
+ "descriptive: same, among calls classed 'distinct' / 'same signal' (counts)": [
+  58,
+  317,
+  5,
+  25
+ ]
+}

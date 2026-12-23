@@ -1,0 +1,1094 @@
+{
+ "m_genomewide": 15693,
+ "bootstrap": "v149 Boot: 5,000 draws of clusters (leads within 1 Mb, joined by shared labelled genes); each labelled gene weight 1 within a set",
+ "nomination": "P_SMR < 0.05/m, P_HEIDI >= 0.01 (HEIDI not run = not passed), gene among the locus's protein-coding candidates (TSS within 500 kb)",
+ "replication": "same sign of b_SMR and P_SMR < 0.05 in at least one of 49 GTEx v8 tissues (lite BESD, --heidi-off)",
+ "PRIMARY: metabolite and Mendelian labels": {
+  "labelled_loci": 486,
+  "loci_run": 309,
+  "loci_with_a_tested_candidate": 276,
+  "labelled_genes_tested_at_their_locus": 193,
+  "nominations": 48,
+  "loci_with_a_nomination": 39,
+  "labelled_genes_judged": 35,
+  "clusters": 31,
+  "wrong_nominations": 36,
+  "W_nom (P1)": {
+   "est": 72.85714285714286,
+   "ci95": [
+    57.407407407407405,
+    86.84367167919797
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "W_near, same loci": {
+   "est": 46.19047619047618,
+   "ci95": [
+    31.312823355506282,
+    60.6845238095238
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 26.66666666666668,
+   "ci95": [
+    6.018518518518519,
+    47.369106359649116
+   ]
+  },
+  "mean coincidental share of the judged labels": 0.052,
+  "W, nominated gene is the nearest gene": {
+   "nominations": 11,
+   "est": 40.0,
+   "ci95": [
+    10.0,
+    71.42857142857143
+   ]
+  },
+  "W, nominated gene is not the nearest gene": {
+   "nominations": 37,
+   "est": 82.75862068965517,
+   "ci95": [
+    68.74553571428572,
+    94.73684210526316
+   ]
+  },
+  "replicated nominations": 38,
+  "W_rep": {
+   "est": 69.64285714285714,
+   "ci95": [
+    53.7037037037037,
+    83.92857142857143
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 3.2142857142857224,
+   "ci95": [
+    -2.614996289195377,
+    9.881640099031388
+   ]
+  },
+  "W_near at loci with a replicated nomination": {
+   "est": 45.238095238095234,
+   "ci95": [
+    27.924174174174173,
+    63.095238095238095
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 24.404761904761905,
+   "ci95": [
+    0.0,
+    47.851142473118266
+   ]
+  },
+  "ONE PICK": {
+   "loci": 39,
+   "labelled_genes": 35,
+   "clusters": 31,
+   "W pick (protocol's best gene)": {
+    "est": 68.57142857142857,
+    "ci95": [
+     51.515151515151516,
+     84.21052631578948
+    ]
+   },
+   "W nearest gene": {
+    "est": 46.19047619047618,
+    "ci95": [
+     31.312823355506282,
+     60.6845238095238
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 22.380952380952387,
+    "ci95": [
+     0.0,
+     44.118309485956544
+    ]
+   },
+   "loci where the two picks differ": 30,
+   "of these: protocol right, nearest wrong": 5,
+   "of these: nearest right, protocol wrong": 15,
+   "of these: both wrong": 10,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "ONE PICK, replicated": {
+   "loci": 31,
+   "labelled_genes": 28,
+   "clusters": 26,
+   "W pick (protocol's best gene)": {
+    "est": 64.28571428571429,
+    "ci95": [
+     46.15384615384615,
+     81.48148148148148
+    ]
+   },
+   "W nearest gene": {
+    "est": 45.238095238095234,
+    "ci95": [
+     27.924174174174173,
+     63.095238095238095
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 19.047619047619058,
+    "ci95": [
+     -8.333333333333336,
+     44.08602150537634
+    ]
+   },
+   "loci where the two picks differ": 23,
+   "of these: protocol right, nearest wrong": 5,
+   "of these: nearest right, protocol wrong": 12,
+   "of these: both wrong": 6,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "nominations at loci where the labelled gene was tested": {
+   "nominations": 34,
+   "est": 60.416666666666664,
+   "ci95": [
+    41.17384453781513,
+    78.94736842105263
+   ]
+  },
+  "ONE PICK at loci where the labelled gene was tested": {
+   "loci": 27,
+   "labelled_genes": 24,
+   "clusters": 22,
+   "W pick (protocol's best gene)": {
+    "est": 54.166666666666664,
+    "ci95": [
+     34.375,
+     75.0
+    ]
+   },
+   "W nearest gene": {
+    "est": 59.02777777777777,
+    "ci95": [
+     40.665625000000006,
+     77.27272727272727
+    ]
+   },
+   "difference pick - nearest": {
+    "est": -4.861111111111107,
+    "ci95": [
+     -28.000757575757575,
+     19.168269230769212
+    ]
+   },
+   "loci where the two picks differ": 18,
+   "of these: protocol right, nearest wrong": 5,
+   "of these: nearest right, protocol wrong": 5,
+   "of these: both wrong": 8,
+   "word": "not distinguishable from the nearest gene"
+  }
+ },
+ "metabolite labels": {
+  "labelled_loci": 190,
+  "loci_run": 145,
+  "loci_with_a_tested_candidate": 129,
+  "labelled_genes_tested_at_their_locus": 89,
+  "nominations": 27,
+  "loci_with_a_nomination": 20,
+  "labelled_genes_judged": 17,
+  "clusters": 16,
+  "wrong_nominations": 20,
+  "W_nom (P1)": {
+   "est": 70.58823529411765,
+   "ci95": [
+    50.0,
+    88.23529411764706
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "W_near, same loci": {
+   "est": 39.2156862745098,
+   "ci95": [
+    16.666666666666668,
+    62.96296296296296
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 31.372549019607852,
+   "ci95": [
+    6.25,
+    55.55555555555556
+   ]
+  },
+  "mean coincidental share of the judged labels": 0.019,
+  "W, nominated gene is the nearest gene": {
+   "nominations": 8,
+   "est": 28.571428571428573,
+   "ci95": [
+    0.0,
+    62.78409090909091
+   ]
+  },
+  "W, nominated gene is not the nearest gene": {
+   "nominations": 19,
+   "est": 92.3076923076923,
+   "ci95": [
+    80.0,
+    100.0
+   ]
+  },
+  "replicated nominations": 24,
+  "W_rep": {
+   "est": 66.66666666666667,
+   "ci95": [
+    45.0,
+    85.71428571428571
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 3.9215686274509807,
+   "ci95": [
+    0.0,
+    11.764705882352942
+   ]
+  },
+  "W_near at loci with a replicated nomination": {
+   "est": 37.77777777777778,
+   "ci95": [
+    14.285714285714286,
+    63.63636363636363
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 28.888888888888893,
+   "ci95": [
+    0.0,
+    55.55555555555556
+   ]
+  },
+  "ONE PICK": {
+   "loci": 20,
+   "labelled_genes": 17,
+   "clusters": 16,
+   "W pick (protocol's best gene)": {
+    "est": 64.70588235294117,
+    "ci95": [
+     41.666666666666664,
+     86.66666666666667
+    ]
+   },
+   "W nearest gene": {
+    "est": 39.2156862745098,
+    "ci95": [
+     16.666666666666668,
+     62.96296296296296
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 25.490196078431374,
+    "ci95": [
+     0.0,
+     52.777777777777786
+    ]
+   },
+   "loci where the two picks differ": 13,
+   "of these: protocol right, nearest wrong": 1,
+   "of these: nearest right, protocol wrong": 7,
+   "of these: both wrong": 5,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "ONE PICK, replicated": {
+   "loci": 18,
+   "labelled_genes": 15,
+   "clusters": 14,
+   "W pick (protocol's best gene)": {
+    "est": 60.0,
+    "ci95": [
+     35.0,
+     84.61538461538461
+    ]
+   },
+   "W nearest gene": {
+    "est": 37.77777777777778,
+    "ci95": [
+     14.285714285714286,
+     63.63636363636363
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 22.22222222222222,
+    "ci95": [
+     -7.142857142857146,
+     50.0
+    ]
+   },
+   "loci where the two picks differ": 11,
+   "of these: protocol right, nearest wrong": 1,
+   "of these: nearest right, protocol wrong": 6,
+   "of these: both wrong": 4,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "nominations at loci where the labelled gene was tested": {
+   "nominations": 22,
+   "est": 64.28571428571429,
+   "ci95": [
+    40.464285714285715,
+    85.0
+   ]
+  },
+  "ONE PICK at loci where the labelled gene was tested": {
+   "loci": 16,
+   "labelled_genes": 14,
+   "clusters": 13,
+   "W pick (protocol's best gene)": {
+    "est": 57.142857142857146,
+    "ci95": [
+     30.76923076923077,
+     83.33333333333333
+    ]
+   },
+   "W nearest gene": {
+    "est": 47.61904761904761,
+    "ci95": [
+     22.22222222222222,
+     75.0
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 9.523809523809533,
+    "ci95": [
+     -15.78947368421052,
+     35.714285714285715
+    ]
+   },
+   "loci where the two picks differ": 9,
+   "of these: protocol right, nearest wrong": 1,
+   "of these: nearest right, protocol wrong": 3,
+   "of these: both wrong": 5,
+   "word": "not distinguishable from the nearest gene"
+  }
+ },
+ "Mendelian labels": {
+  "labelled_loci": 312,
+  "loci_run": 175,
+  "loci_with_a_tested_candidate": 157,
+  "labelled_genes_tested_at_their_locus": 112,
+  "nominations": 23,
+  "loci_with_a_nomination": 20,
+  "labelled_genes_judged": 19,
+  "clusters": 17,
+  "wrong_nominations": 18,
+  "W_nom (P1)": {
+   "est": 76.3157894736842,
+   "ci95": [
+    53.57142857142857,
+    96.875
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "W_near, same loci": {
+   "est": 55.26315789473684,
+   "ci95": [
+    34.77842809364549,
+    75.0
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 21.052631578947363,
+   "ci95": [
+    -12.5,
+    54.166666666666664
+   ]
+  },
+  "mean coincidental share of the judged labels": 0.082,
+  "W, nominated gene is the nearest gene": {
+   "nominations": 3,
+   "est": 66.66666666666667,
+   "ci95": [
+    0.0,
+    100.0
+   ]
+  },
+  "W, nominated gene is not the nearest gene": {
+   "nominations": 20,
+   "est": 76.47058823529412,
+   "ci95": [
+    53.333333333333336,
+    94.73684210526316
+   ]
+  },
+  "replicated nominations": 15,
+  "W_rep": {
+   "est": 75.0,
+   "ci95": [
+    50.0,
+    95.83333333333333
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 1.3157894736842053,
+   "ci95": [
+    -7.7777777777777715,
+    12.338044308632538
+   ]
+  },
+  "W_near at loci with a replicated nomination": {
+   "est": 57.142857142857146,
+   "ci95": [
+    30.0,
+    83.33333333333333
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 17.857142857142854,
+   "ci95": [
+    -25.0,
+    60.0
+   ]
+  },
+  "ONE PICK": {
+   "loci": 20,
+   "labelled_genes": 19,
+   "clusters": 17,
+   "W pick (protocol's best gene)": {
+    "est": 73.6842105263158,
+    "ci95": [
+     50.0,
+     94.74342105263149
+    ]
+   },
+   "W nearest gene": {
+    "est": 55.26315789473684,
+    "ci95": [
+     34.77842809364549,
+     75.0
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 18.421052631578952,
+    "ci95": [
+     -16.666666666666657,
+     52.94117647058824
+    ]
+   },
+   "loci where the two picks differ": 18,
+   "of these: protocol right, nearest wrong": 4,
+   "of these: nearest right, protocol wrong": 8,
+   "of these: both wrong": 6,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "ONE PICK, replicated": {
+   "loci": 14,
+   "labelled_genes": 14,
+   "clusters": 14,
+   "W pick (protocol's best gene)": {
+    "est": 71.42857142857143,
+    "ci95": [
+     46.15384615384615,
+     93.33333333333333
+    ]
+   },
+   "W nearest gene": {
+    "est": 57.142857142857146,
+    "ci95": [
+     30.0,
+     83.33333333333333
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 14.285714285714285,
+    "ci95": [
+     -30.769230769230766,
+     58.33333333333333
+    ]
+   },
+   "loci where the two picks differ": 13,
+   "of these: protocol right, nearest wrong": 4,
+   "of these: nearest right, protocol wrong": 6,
+   "of these: both wrong": 3,
+   "word": "not distinguishable from the nearest gene"
+  },
+  "nominations at loci where the labelled gene was tested": {
+   "nominations": 14,
+   "est": 59.09090909090909,
+   "ci95": [
+    27.77777777777778,
+    93.75
+   ]
+  },
+  "ONE PICK at loci where the labelled gene was tested": {
+   "loci": 12,
+   "labelled_genes": 11,
+   "clusters": 10,
+   "W pick (protocol's best gene)": {
+    "est": 54.54545454545455,
+    "ci95": [
+     22.22222222222222,
+     90.0
+    ]
+   },
+   "W nearest gene": {
+    "est": 77.27272727272727,
+    "ci95": [
+     55.0,
+     100.0
+    ]
+   },
+   "difference pick - nearest": {
+    "est": -22.72727272727272,
+    "ci95": [
+     -60.0,
+     18.75
+    ]
+   },
+   "loci where the two picks differ": 10,
+   "of these: protocol right, nearest wrong": 4,
+   "of these: nearest right, protocol wrong": 2,
+   "of these: both wrong": 4,
+   "word": "not distinguishable from the nearest gene"
+  }
+ },
+ "SECONDARY: burden labels": {
+  "labelled_loci": 2024,
+  "loci_run": 1611,
+  "loci_with_a_tested_candidate": 1583,
+  "labelled_genes_tested_at_their_locus": 834,
+  "nominations": 292,
+  "loci_with_a_nomination": 172,
+  "labelled_genes_judged": 55,
+  "clusters": 51,
+  "wrong_nominations": 244,
+  "W_nom (P1)": {
+   "est": 77.52762923351159,
+   "ci95": [
+    67.33308080808081,
+    87.15236662846955
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "W_near, same loci": {
+   "est": 52.71645021645022,
+   "ci95": [
+    39.84725965858041,
+    65.91076839826837
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 24.81117901706137,
+   "ci95": [
+    9.236654161664667,
+    40.405360060690924
+   ]
+  },
+  "mean coincidental share of the judged labels": 0.088,
+  "W, nominated gene is the nearest gene": {
+   "nominations": 32,
+   "est": 43.75,
+   "ci95": [
+    18.75,
+    69.23076923076923
+   ]
+  },
+  "W, nominated gene is not the nearest gene": {
+   "nominations": 260,
+   "est": 89.0902277515063,
+   "ci95": [
+    80.48328259093937,
+    96.42355480415307
+   ]
+  },
+  "replicated nominations": 190,
+  "W_rep": {
+   "est": 73.97974249940941,
+   "ci95": [
+    61.514562630999585,
+    85.65444927971188
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 3.5478867341021783,
+   "ci95": [
+    -1.5463180182194767,
+    9.036425783347305
+   ]
+  },
+  "W_near at loci with a replicated nomination": {
+   "est": 54.114583333333336,
+   "ci95": [
+    40.3486390063425,
+    68.07351190476187
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 19.865159166076076,
+   "ci95": [
+    3.048529731006698,
+    36.58331165571374
+   ]
+  },
+  "ONE PICK": {
+   "loci": 172,
+   "labelled_genes": 55,
+   "clusters": 51,
+   "W pick (protocol's best gene)": {
+    "est": 78.48484848484848,
+    "ci95": [
+     67.802398989899,
+     88.61174242424242
+    ]
+   },
+   "W nearest gene": {
+    "est": 52.71645021645022,
+    "ci95": [
+     39.84725965858041,
+     65.91076839826837
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 25.768398268398265,
+    "ci95": [
+     10.267708333333344,
+     41.23045962363533
+    ]
+   },
+   "loci where the two picks differ": 152,
+   "of these: protocol right, nearest wrong": 12,
+   "of these: nearest right, protocol wrong": 57,
+   "of these: both wrong": 83,
+   "word": "wrong more often than the nearest gene"
+  },
+  "ONE PICK, replicated": {
+   "loci": 128,
+   "labelled_genes": 48,
+   "clusters": 46,
+   "W pick (protocol's best gene)": {
+    "est": 76.71875000000001,
+    "ci95": [
+     64.30191029900332,
+     88.24305555555553
+    ]
+   },
+   "W nearest gene": {
+    "est": 54.114583333333336,
+    "ci95": [
+     40.3486390063425,
+     68.07351190476187
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 22.60416666666668,
+    "ci95": [
+     6.626750118652119,
+     38.989955357142826
+    ]
+   },
+   "loci where the two picks differ": 111,
+   "of these: protocol right, nearest wrong": 12,
+   "of these: nearest right, protocol wrong": 53,
+   "of these: both wrong": 46,
+   "word": "wrong more often than the nearest gene"
+  },
+  "nominations at loci where the labelled gene was tested": {
+   "nominations": 223,
+   "est": 68.30819507290096,
+   "ci95": [
+    54.030135823429546,
+    81.4555210720652
+   ]
+  },
+  "ONE PICK at loci where the labelled gene was tested": {
+   "loci": 109,
+   "labelled_genes": 39,
+   "clusters": 37,
+   "W pick (protocol's best gene)": {
+    "est": 69.65811965811966,
+    "ci95": [
+     54.57442067736186,
+     83.74063970902867
+    ]
+   },
+   "W nearest gene": {
+    "est": 51.58730158730159,
+    "ci95": [
+     35.997732426303855,
+     67.85714285714286
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 18.07081807081807,
+    "ci95": [
+     -0.665262134348909,
+     37.406238811314
+    ]
+   },
+   "loci where the two picks differ": 94,
+   "of these: protocol right, nearest wrong": 12,
+   "of these: nearest right, protocol wrong": 43,
+   "of these: both wrong": 39,
+   "word": "not distinguishable from the nearest gene"
+  }
+ },
+ "metabolite and Mendelian labels, no coincidence filter": {
+  "labelled_loci": 1338,
+  "loci_run": 857,
+  "loci_with_a_tested_candidate": 789,
+  "labelled_genes_tested_at_their_locus": 577,
+  "nominations": 171,
+  "loci_with_a_nomination": 120,
+  "labelled_genes_judged": 103,
+  "clusters": 76,
+  "wrong_nominations": 148,
+  "W_nom (P1)": {
+   "est": 81.71521035598705,
+   "ci95": [
+    73.71794871794872,
+    88.48865834993791
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "W_near, same loci": {
+   "est": 63.26860841423947,
+   "ci95": [
+    54.37849540603778,
+    71.97821681864234
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 18.44660194174758,
+   "ci95": [
+    9.30124892334195,
+    27.451181292189027
+   ]
+  },
+  "mean coincidental share of the judged labels": 0.46,
+  "W, nominated gene is the nearest gene": {
+   "nominations": 38,
+   "est": 55.88235294117647,
+   "ci95": [
+    39.130434782608695,
+    71.875
+   ]
+  },
+  "W, nominated gene is not the nearest gene": {
+   "nominations": 133,
+   "est": 92.85714285714286,
+   "ci95": [
+    87.05882352941177,
+    97.36842105263158
+   ]
+  },
+  "replicated nominations": 134,
+  "W_rep": {
+   "est": 79.26356589147287,
+   "ci95": [
+    70.73170731707317,
+    86.62887596899223
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 2.451644464514189,
+   "ci95": [
+    0.08758223684210802,
+    4.842264732649378
+   ]
+  },
+  "W_near at loci with a replicated nomination": {
+   "est": 64.72868217054263,
+   "ci95": [
+    54.79370515329419,
+    74.10730116514691
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 14.534883720930239,
+   "ci95": [
+    5.180125513863385,
+    24.01433691756273
+   ]
+  },
+  "ONE PICK": {
+   "loci": 120,
+   "labelled_genes": 103,
+   "clusters": 76,
+   "W pick (protocol's best gene)": {
+    "est": 81.55339805825243,
+    "ci95": [
+     73.19524767412622,
+     88.77551020408163
+    ]
+   },
+   "W nearest gene": {
+    "est": 63.26860841423947,
+    "ci95": [
+     54.37849540603778,
+     71.97821681864234
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 18.284789644012953,
+    "ci95": [
+     8.580858085808586,
+     27.828782239916915
+    ]
+   },
+   "loci where the two picks differ": 88,
+   "of these: protocol right, nearest wrong": 5,
+   "of these: nearest right, protocol wrong": 28,
+   "of these: both wrong": 55,
+   "word": "wrong more often than the nearest gene"
+  },
+  "ONE PICK, replicated": {
+   "loci": 98,
+   "labelled_genes": 86,
+   "clusters": 67,
+   "W pick (protocol's best gene)": {
+    "est": 79.06976744186046,
+    "ci95": [
+     70.0,
+     86.95652173913044
+    ]
+   },
+   "W nearest gene": {
+    "est": 64.72868217054263,
+    "ci95": [
+     54.79370515329419,
+     74.10730116514691
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 14.341085271317837,
+    "ci95": [
+     4.285409035409027,
+     24.11370847331092
+    ]
+   },
+   "loci where the two picks differ": 69,
+   "of these: protocol right, nearest wrong": 5,
+   "of these: nearest right, protocol wrong": 19,
+   "of these: both wrong": 45,
+   "word": "wrong more often than the nearest gene"
+  },
+  "nominations at loci where the labelled gene was tested": {
+   "nominations": 132,
+   "est": 76.74897119341563,
+   "ci95": [
+    66.66666666666667,
+    85.26619010314661
+   ]
+  },
+  "ONE PICK at loci where the labelled gene was tested": {
+   "loci": 93,
+   "labelled_genes": 81,
+   "clusters": 64,
+   "W pick (protocol's best gene)": {
+    "est": 76.54320987654322,
+    "ci95": [
+     66.21621621621621,
+     85.55584192439862
+    ]
+   },
+   "W nearest gene": {
+    "est": 65.63786008230451,
+    "ci95": [
+     55.952380952380956,
+     75.42977934527039
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 10.905349794238703,
+    "ci95": [
+     0.8642361654409838,
+     20.51321138211382
+    ]
+   },
+   "loci where the two picks differ": 64,
+   "of these: protocol right, nearest wrong": 5,
+   "of these: nearest right, protocol wrong": 17,
+   "of these: both wrong": 42,
+   "word": "wrong more often than the nearest gene"
+  }
+ },
+ "burden labels, no coincidence filter": {
+  "labelled_loci": 5098,
+  "loci_run": 3842,
+  "loci_with_a_tested_candidate": 3669,
+  "labelled_genes_tested_at_their_locus": 2225,
+  "nominations": 870,
+  "loci_with_a_nomination": 562,
+  "labelled_genes_judged": 254,
+  "clusters": 165,
+  "wrong_nominations": 737,
+  "W_nom (P1)": {
+   "est": 82.90404852762863,
+   "ci95": [
+    78.30311862881936,
+    87.06802635473113
+   ]
+  },
+  "P1 word": "the protocol names the wrong gene often at disease loci",
+  "W_near, same loci": {
+   "est": 64.37462362659213,
+   "ci95": [
+    57.966830865474975,
+    70.30924337738884
+   ]
+  },
+  "gap W_nom - W_near": {
+   "est": 18.529424901036506,
+   "ci95": [
+    12.270550800267795,
+    24.76703907680325
+   ]
+  },
+  "mean coincidental share of the judged labels": 0.459,
+  "W, nominated gene is the nearest gene": {
+   "nominations": 126,
+   "est": 54.883720930232556,
+   "ci95": [
+    44.18582572858404,
+    65.30864197530865
+   ]
+  },
+  "W, nominated gene is not the nearest gene": {
+   "nominations": 744,
+   "est": 91.63129632633563,
+   "ci95": [
+    88.1311910608399,
+    94.71716150357003
+   ]
+  },
+  "replicated nominations": 608,
+  "W_rep": {
+   "est": 82.19808606339011,
+   "ci95": [
+    77.07774783986852,
+    86.84693569877292
+   ]
+  },
+  "replication drop W_nom - W_rep": {
+   "est": 0.7059624642385245,
+   "ci95": [
+    -1.4529500050710311,
+    2.7235112711612577
+   ]
+  },
+  "W_near at loci with a replicated nomination": {
+   "est": 62.0137420718816,
+   "ci95": [
+    55.07951587951586,
+    68.73101446157624
+   ]
+  },
+  "W_rep - W_near there": {
+   "est": 20.184343991508506,
+   "ci95": [
+    12.73410047011507,
+    27.593771852895344
+   ]
+  },
+  "ONE PICK": {
+   "loci": 562,
+   "labelled_genes": 254,
+   "clusters": 165,
+   "W pick (protocol's best gene)": {
+    "est": 81.75307632000545,
+    "ci95": [
+     76.86786181298376,
+     86.20095563477916
+    ]
+   },
+   "W nearest gene": {
+    "est": 64.37462362659213,
+    "ci95": [
+     57.966830865474975,
+     70.30924337738884
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 17.378452693413323,
+    "ci95": [
+     10.989779239389149,
+     23.78081371437463
+    ]
+   },
+   "loci where the two picks differ": 463,
+   "of these: protocol right, nearest wrong": 43,
+   "of these: nearest right, protocol wrong": 141,
+   "of these: both wrong": 279,
+   "word": "wrong more often than the nearest gene"
+  },
+  "ONE PICK, replicated": {
+   "loci": 429,
+   "labelled_genes": 215,
+   "clusters": 146,
+   "W pick (protocol's best gene)": {
+    "est": 81.41226215644821,
+    "ci95": [
+     75.98791712127284,
+     86.35067851831728
+    ]
+   },
+   "W nearest gene": {
+    "est": 62.0137420718816,
+    "ci95": [
+     55.07951587951586,
+     68.73101446157624
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 19.398520084566606,
+    "ci95": [
+     11.962978157396334,
+     26.957240675990672
+    ]
+   },
+   "loci where the two picks differ": 352,
+   "of these: protocol right, nearest wrong": 40,
+   "of these: nearest right, protocol wrong": 125,
+   "of these: both wrong": 187,
+   "word": "wrong more often than the nearest gene"
+  },
+  "nominations at loci where the labelled gene was tested": {
+   "nominations": 664,
+   "est": 77.14541224219828,
+   "ci95": [
+    71.41516885531803,
+    82.54166929008919
+   ]
+  },
+  "ONE PICK at loci where the labelled gene was tested": {
+   "loci": 398,
+   "labelled_genes": 190,
+   "clusters": 135,
+   "W pick (protocol's best gene)": {
+    "est": 75.6067441330599,
+    "ci95": [
+     69.47502842538987,
+     81.47835276127638
+    ]
+   },
+   "W nearest gene": {
+    "est": 61.900812637654745,
+    "ci95": [
+     54.34388533242524,
+     68.82631246677299
+    ]
+   },
+   "difference pick - nearest": {
+    "est": 13.70593149540516,
+    "ci95": [
+     6.187139698333709,
+     21.133404520508783
+    ]
+   },
+   "loci where the two picks differ": 320,
+   "of these: protocol right, nearest wrong": 43,
+   "of these: nearest right, protocol wrong": 108,
+   "of these: both wrong": 169,
+   "word": "wrong more often than the nearest gene"
+  }
+ },
+ "CONTEXT": {
+  "loci_in_table": 6243,
+  "loci_run": 4574,
+  "smr_rows_at_candidates": 47986,
+  "loci_with_a_tested_candidate": 4342,
+  "nominations_any_locus_any_label": 1017,
+  "loci_with_a_nomination_any_label": 663
+ }
+}

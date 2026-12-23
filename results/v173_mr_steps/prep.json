@@ -1,0 +1,6 @@
+{
+ "druggable genes in DGIdb": 4463,
+ "mapped to an Ensembl gene": 4448,
+ "with an eQTLGen probe": 2857,
+ "m_d, with a cis SNP at P < 5e-8 in the LD reference": 2502
+}

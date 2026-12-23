@@ -1,0 +1,160 @@
+{
+ "2612": {
+  "A": {
+   "D": {
+    "loci": 96,
+    "genes": 53
+   },
+   "DP": {
+    "loci": 99,
+    "genes": 86
+   },
+   "I": {
+    "loci": 3168,
+    "genes": 835
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 12.7,
+   "ratio for 10 points": 0.79,
+   "ratio for 20 points": 1.57
+  },
+  "A protein": {
+   "D": {
+    "loci": 24,
+    "genes": 23
+   },
+   "DP": {
+    "loci": 99,
+    "genes": 86
+   },
+   "I": {
+    "loci": 1418,
+    "genes": 680
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 19.0,
+   "ratio for 10 points": 0.53,
+   "ratio for 20 points": 1.05
+  },
+  "A metabolite": {
+   "D": {
+    "loci": 82,
+    "genes": 33
+   },
+   "I": {
+    "loci": 1872,
+    "genes": 181
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 17.0,
+   "ratio for 10 points": 0.59,
+   "ratio for 20 points": 1.18
+  },
+  "B": {
+   "D": {
+    "loci": 153,
+    "genes": 50
+   },
+   "I": {
+    "loci": 2410,
+    "genes": 556
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 13.3,
+   "ratio for 10 points": 0.75,
+   "ratio for 20 points": 1.51
+  }
+ },
+ "2512": {
+  "A": {
+   "D": {
+    "loci": 92,
+    "genes": 48
+   },
+   "DP": {
+    "loci": 102,
+    "genes": 79
+   },
+   "I": {
+    "loci": 3715,
+    "genes": 884
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 13.3,
+   "ratio for 10 points": 0.75,
+   "ratio for 20 points": 1.5
+  },
+  "A protein": {
+   "D": {
+    "loci": 20,
+    "genes": 20
+   },
+   "DP": {
+    "loci": 102,
+    "genes": 79
+   },
+   "I": {
+    "loci": 1650,
+    "genes": 716
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 20.4,
+   "ratio for 10 points": 0.49,
+   "ratio for 20 points": 0.98
+  },
+  "A metabolite": {
+   "D": {
+    "loci": 83,
+    "genes": 31
+   },
+   "I": {
+    "loci": 2216,
+    "genes": 199
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 17.3,
+   "ratio for 10 points": 0.58,
+   "ratio for 20 points": 1.15
+  },
+  "B": {
+   "D": {
+    "loci": 118,
+    "genes": 39
+   },
+   "I": {
+    "loci": 2663,
+    "genes": 655
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 14.8,
+   "ratio for 10 points": 0.68,
+   "ratio for 20 points": 1.35
+  }
+ },
+ "2209": {
+  "A": {
+   "D": {
+    "loci": 1,
+    "genes": 1
+   },
+   "I": {
+    "loci": 734,
+    "genes": 166
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 90.1,
+   "ratio for 10 points": 0.11,
+   "ratio for 20 points": 0.22
+  },
+  "A protein": {
+   "I": {
+    "loci": 328,
+    "genes": 131
+   }
+  },
+  "A metabolite": {
+   "D": {
+    "loci": 1,
+    "genes": 1
+   },
+   "I": {
+    "loci": 406,
+    "genes": 36
+   },
+   "forecast half-width of Delta (p = 0.7, genes)": 91.1,
+   "ratio for 10 points": 0.11,
+   "ratio for 20 points": 0.22
+  }
+ }
+}

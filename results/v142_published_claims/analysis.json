@@ -1,0 +1,99 @@
+{
+ "script": "v142_01_analysis.py",
+ "claims": 71,
+ "unmapped symbols": [],
+ "P1 QTL-supported causal claims: name a gene other than the truth": {
+  "n": 40,
+  "units": 32,
+  "est": 0.025,
+  "ci": [
+   0.0,
+   0.08333333333333333
+  ],
+  "count": 1
+ },
+ "P1 word": "claims are more often right than colocalisation alone",
+ "P1 by paper": {
+  "36635386": {
+   "n": 10,
+   "units": 9,
+   "est": 0.1,
+   "ci": [
+    0.0,
+    0.3333333333333333
+   ],
+   "count": 1
+  },
+  "37277652": {
+   "n": 16,
+   "units": 13,
+   "est": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "count": 0
+  },
+  "39528826": {
+   "n": 14,
+   "units": 12,
+   "est": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "count": 0
+  }
+ },
+ "S1 colocalisation-only lists: miss the truth": {
+  "n": 47,
+  "units": 37,
+  "est": 0.23404255319148937,
+  "ci": [
+   0.10204081632653061,
+   0.3877834467120177
+  ],
+  "count": 11
+ },
+ "S1 lists of exactly one gene: wrong": {
+  "n": 23,
+  "units": 17,
+  "est": 0.21739130434782608,
+  "ci": [
+   0.04,
+   0.45454545454545453
+  ],
+  "count": 5
+ },
+ "S1 by paper": {
+  "36635386": {
+   "n": 24,
+   "units": 20,
+   "est": 0.16666666666666666,
+   "ci": [
+    0.037037037037037035,
+    0.35
+   ],
+   "count": 4
+  },
+  "37277652": {
+   "n": 23,
+   "units": 19,
+   "est": 0.30434782608695654,
+   "ci": [
+    0.1,
+    0.5416666666666666
+   ],
+   "count": 7
+  }
+ },
+ "S2 where the list misses the truth: claims made / claims naming the truth": [
+  8,
+  7,
+  11
+ ],
+ "S3 claims on other grounds: n / naming another gene": [
+  11,
+  0
+ ]
+}

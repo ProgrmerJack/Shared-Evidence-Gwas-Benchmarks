@@ -1,0 +1,124 @@
+{
+ "credible_sets": 1500,
+ "released_pairs": 56572,
+ "own_pairs": 56572,
+ "in_both": 56572,
+ "h4_max_abs_diff": 2.103694822508384e-13,
+ "clpp_max_abs_diff": 1.1102230246251565e-16,
+ "pairs_h4_side_of_0.8_differs": 0,
+ "feature_rows": {
+  "both": 24605,
+  "left_only": 0,
+  "right_only": 0
+ },
+ "features": {
+  "eQtlColocClppMaximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "pQtlColocClppMaximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "sQtlColocClppMaximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "eQtlColocH4Maximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "pQtlColocH4Maximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "sQtlColocH4Maximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "eQtlColocClppMaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "pQtlColocClppMaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "sQtlColocClppMaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "eQtlColocH4MaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "pQtlColocH4MaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "sQtlColocH4MaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "distanceSentinelFootprint": {
+   "differ_gt_1e-5": 0,
+   "max": 2.979988089624186e-08
+  },
+  "distanceSentinelFootprintNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 2.980112390194023e-08
+  },
+  "distanceFootprintMean": {
+   "differ_gt_1e-5": 0,
+   "max": 2.9798400080771614e-08
+  },
+  "distanceFootprintMeanNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 2.9801465961654117e-08
+  },
+  "distanceTssMean": {
+   "differ_gt_1e-5": 0,
+   "max": 2.980183577694362e-08
+  },
+  "distanceTssMeanNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 2.9801946466179174e-08
+  },
+  "distanceSentinelTss": {
+   "differ_gt_1e-5": 0,
+   "max": 2.9797859180114017e-08
+  },
+  "distanceSentinelTssNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 2.9801272782847832e-08
+  },
+  "vepMaximum": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "vepMaximumNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "vepMean": {
+   "differ_gt_1e-5": 0,
+   "max": 2.8137890017987388e-08
+  },
+  "vepMeanNeighbourhood": {
+   "differ_gt_1e-5": 0,
+   "max": 2.9801371703719326e-08
+  },
+  "geneCount500kb": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "proteinGeneCount500kb": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  },
+  "credibleSetConfidence": {
+   "differ_gt_1e-5": 0,
+   "max": 0.0
+  }
+ }
+}

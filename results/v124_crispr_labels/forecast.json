@@ -1,0 +1,29 @@
+{
+ "credible_sets_scored": 1022,
+ "NOQTL": {
+  "share_of_rows_changed_pct": 12.29,
+  "share_per_cluster_pct": 10.46,
+  "half_width_worst_case_pp": 4.21
+ },
+ "NO_PQTL": {
+  "share_of_rows_changed_pct": 5.63,
+  "share_per_cluster_pct": 4.53,
+  "half_width_worst_case_pp": 1.94
+ },
+ "NO_EQTL": {
+  "share_of_rows_changed_pct": 6.3,
+  "share_per_cluster_pct": 5.78,
+  "half_width_worst_case_pp": 2.45
+ },
+ "NO_SQTL": {
+  "share_of_rows_changed_pct": 7.41,
+  "share_per_cluster_pct": 6.02,
+  "half_width_worst_case_pp": 2.54
+ },
+ "L2G_refit_differs_from_body_pct": 21.3,
+ "released_L2G_differs_from_body": {
+  "share_per_cluster_pct": 25.6,
+  "clusters": 106,
+  "half_width_worst_case_pp": 8.75
+ }
+}

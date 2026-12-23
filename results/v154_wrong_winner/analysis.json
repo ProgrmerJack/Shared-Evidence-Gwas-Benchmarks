@@ -1,0 +1,1030 @@
+{
+ "pairs fixed before running": [
+  "cS2G vs nearest",
+  "L2G vs nearest",
+  "FLAMES vs nearest",
+  "cS2G vs L2G",
+  "FLAMES vs L2G",
+  "FLAMES vs cS2G"
+ ],
+ "FLAMES": "v136 picks WITHOUT MAGMA (not the published method); first set only",
+ "L2G": "v136/v138 refit without pQTL features (arm BASE, 20 seeds); replication: 890 EPIC / MESA signals with L2G picks",
+ "PRIMARY: silence filled by the nearest gene": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "cS2G vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of cS2G, call-built label": {
+     "est": 71.64413722478237,
+     "ci95": [
+      68.6118248282654,
+      74.73280733624155
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 68.78840245775729,
+     "ci95": [
+      65.81687467743797,
+      71.64724518830005
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 67.17281105990783,
+     "ci95": [
+      64.42338648015487,
+      70.00261269042075
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 64.77227342549922,
+     "ci95": [
+      61.673366122616656,
+      67.7407536471552
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": 2.8557347670250888,
+     "ci95": [
+      0.6183342942436981,
+      5.096924022535436
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": 2.400537634408602,
+     "ci95": [
+      0.3503224134712686,
+      4.588838562757354
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 0.45519713261648675,
+     "ci95": [
+      -1.8242422208117695,
+      2.621564482029598
+     ]
+    },
+    "word": "same winner"
+   },
+   "L2G vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of L2G, call-built label": {
+     "est": 74.58648233486944,
+     "ci95": [
+      71.84351141972954,
+      77.35024432621971
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 68.78840245775729,
+     "ci95": [
+      65.81687467743797,
+      71.64724518830005
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 68.03929851510496,
+     "ci95": [
+      65.0059493810751,
+      71.07697217742576
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 64.77227342549922,
+     "ci95": [
+      61.673366122616656,
+      67.7407536471552
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": 5.7980798771121345,
+     "ci95": [
+      4.236780267713202,
+      7.413224229842239
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": 3.2670250896057342,
+     "ci95": [
+      1.7588180253012953,
+      4.833072257676421
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 2.5310547875064002,
+     "ci95": [
+      0.5989979810853115,
+      4.449276236725752
+     ]
+    },
+    "word": "same winner"
+   },
+   "FLAMES vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of FLAMES, call-built label": {
+     "est": 63.26062467997953,
+     "ci95": [
+      60.1488896079514,
+      66.39626955934331
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 68.78840245775729,
+     "ci95": [
+      65.81687467743797,
+      71.64724518830005
+     ]
+    },
+    "accuracy of FLAMES, encoding gene": {
+     "est": 58.96313364055299,
+     "ci95": [
+      55.907454444635455,
+      62.16472950416345
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 64.77227342549922,
+     "ci95": [
+      61.673366122616656,
+      67.7407536471552
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -5.527777777777778,
+     "ci95": [
+      -8.043608563015448,
+      -2.8815354007196263
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -5.809139784946237,
+     "ci95": [
+      -8.179125779965633,
+      -3.335163288288289
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 0.28136200716845927,
+     "ci95": [
+      -2.2720711986535855,
+      2.9229993438111372
+     ]
+    },
+    "word": "same winner"
+   },
+   "cS2G vs L2G": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of cS2G, call-built label": {
+     "est": 71.64413722478237,
+     "ci95": [
+      68.6118248282654,
+      74.73280733624155
+     ]
+    },
+    "accuracy of L2G, call-built label": {
+     "est": 74.58648233486944,
+     "ci95": [
+      71.84351141972954,
+      77.35024432621971
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 67.17281105990783,
+     "ci95": [
+      64.42338648015487,
+      70.00261269042075
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 68.03929851510496,
+     "ci95": [
+      65.0059493810751,
+      71.07697217742576
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -2.942345110087046,
+     "ci95": [
+      -5.053635630970499,
+      -0.8985316659057182
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -0.8664874551971327,
+     "ci95": [
+      -2.9340532911224715,
+      1.2414915506327848
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": -2.0758576548899135,
+     "ci95": [
+      -4.538144558336577,
+      0.3300934152451219
+     ]
+    },
+    "word": "undecided"
+   },
+   "FLAMES vs L2G": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of FLAMES, call-built label": {
+     "est": 63.26062467997953,
+     "ci95": [
+      60.1488896079514,
+      66.39626955934331
+     ]
+    },
+    "accuracy of L2G, call-built label": {
+     "est": 74.58648233486944,
+     "ci95": [
+      71.84351141972954,
+      77.35024432621971
+     ]
+    },
+    "accuracy of FLAMES, encoding gene": {
+     "est": 58.96313364055299,
+     "ci95": [
+      55.907454444635455,
+      62.16472950416345
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 68.03929851510496,
+     "ci95": [
+      65.0059493810751,
+      71.07697217742576
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -11.325857654889914,
+     "ci95": [
+      -13.815147302693688,
+      -8.770672987092393
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -9.076164874551973,
+     "ci95": [
+      -11.392926090534392,
+      -6.728274600035225
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": -2.2496927803379414,
+     "ci95": [
+      -4.87129961741931,
+      0.6079309969369824
+     ]
+    },
+    "word": "same winner"
+   },
+   "FLAMES vs cS2G": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of FLAMES, call-built label": {
+     "est": 63.26062467997953,
+     "ci95": [
+      60.1488896079514,
+      66.39626955934331
+     ]
+    },
+    "accuracy of cS2G, call-built label": {
+     "est": 71.64413722478237,
+     "ci95": [
+      68.6118248282654,
+      74.73280733624155
+     ]
+    },
+    "accuracy of FLAMES, encoding gene": {
+     "est": 58.96313364055299,
+     "ci95": [
+      55.907454444635455,
+      62.16472950416345
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 67.17281105990783,
+     "ci95": [
+      64.42338648015487,
+      70.00261269042075
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -8.383512544802867,
+     "ci95": [
+      -11.119596469384454,
+      -5.5781399782873935
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -8.209677419354838,
+     "ci95": [
+      -10.755826531269374,
+      -5.639189732667204
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": -0.17383512544802926,
+     "ci95": [
+      -2.9727782132884046,
+      2.6990749513837975
+     ]
+    },
+    "word": "same winner"
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "cS2G vs nearest": {
+    "signals": 2221,
+    "genes": 981,
+    "wrong calls": 626,
+    "accuracy of cS2G, call-built label": {
+     "est": 71.30262533932259,
+     "ci95": [
+      68.64671283377903,
+      73.89144459616776
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 67.04145243136068,
+     "ci95": [
+      64.37638863870455,
+      69.8051987504153
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 72.87811520227423,
+     "ci95": [
+      69.99192188815402,
+      75.73834617476373
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 71.58920901275643,
+     "ci95": [
+      68.64196984297301,
+      74.41749339063773
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": 4.261172907961899,
+     "ci95": [
+      1.9674336533566614,
+      6.477419659235718
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": 1.2889061895178102,
+     "ci95": [
+      -0.907658321243171,
+      3.471328778392984
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 2.9722667184440885,
+     "ci95": [
+      0.3477308567010623,
+      5.711813778057379
+     ]
+    },
+    "word": "undecided"
+   },
+   "L2G vs nearest": {
+    "signals": 890,
+    "genes": 553,
+    "wrong calls": 215,
+    "accuracy of L2G, call-built label": {
+     "est": 77.81434599156117,
+     "ci95": [
+      74.28664437833558,
+      81.1959192712465
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 72.26039783001808,
+     "ci95": [
+      68.53470114466798,
+      75.91968787817669
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 79.91952983725136,
+     "ci95": [
+      76.65202197660687,
+      83.0486091092152
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 75.75647980711273,
+     "ci95": [
+      72.18618235312775,
+      79.31213713039331
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": 5.553948161543098,
+     "ci95": [
+      3.2734765444641827,
+      7.810178578986908
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": 4.163050030138638,
+     "ci95": [
+      1.9694043360816966,
+      6.241658760174119
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 1.3908981314044597,
+     "ci95": [
+      -0.917339415604953,
+      3.856741317027901
+     ]
+    },
+    "word": "same winner"
+   },
+   "cS2G vs L2G": {
+    "signals": 890,
+    "genes": 553,
+    "wrong calls": 215,
+    "accuracy of cS2G, call-built label": {
+     "est": 75.1627486437613,
+     "ci95": [
+      71.45536071392861,
+      78.73761223344557
+     ]
+    },
+    "accuracy of L2G, call-built label": {
+     "est": 77.81434599156117,
+     "ci95": [
+      74.28664437833558,
+      81.1959192712465
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 75.97649186256781,
+     "ci95": [
+      72.44274261791419,
+      79.4582874247944
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 79.91952983725136,
+     "ci95": [
+      76.65202197660687,
+      83.0486091092152
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -2.6515973477998793,
+     "ci95": [
+      -5.064240176945095,
+      -0.22714646464646665
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -3.9430379746835444,
+     "ci95": [
+      -6.777488709853273,
+      -1.0627850165280688
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 1.2914406268836651,
+     "ci95": [
+      -2.147242560510412,
+      4.72829658199574
+     ]
+    },
+    "word": "same winner"
+   }
+  }
+ },
+ "silence earns nothing": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "cS2G vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of cS2G, call-built label": {
+     "est": 66.14772145417308,
+     "ci95": [
+      63.05988006600119,
+      69.20725431662933
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 68.78840245775729,
+     "ci95": [
+      65.81687467743797,
+      71.64724518830005
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 61.622631848438296,
+     "ci95": [
+      58.779226206100404,
+      64.54688775579324
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 64.77227342549922,
+     "ci95": [
+      61.673366122616656,
+      67.7407536471552
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -2.6406810035842296,
+     "ci95": [
+      -5.344918502297943,
+      -0.04015945959126562
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -3.149641577060932,
+     "ci95": [
+      -5.724128612400919,
+      -0.49119892148537647
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 0.5089605734767022,
+     "ci95": [
+      -2.0926574840787744,
+      2.974664847894223
+     ]
+    },
+    "word": "same winner"
+   },
+   "L2G vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of L2G, call-built label": {
+     "est": 74.58648233486944,
+     "ci95": [
+      71.84351141972954,
+      77.35024432621971
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 68.78840245775729,
+     "ci95": [
+      65.81687467743797,
+      71.64724518830005
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 68.03929851510496,
+     "ci95": [
+      65.0059493810751,
+      71.07697217742576
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 64.77227342549922,
+     "ci95": [
+      61.673366122616656,
+      67.7407536471552
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": 5.7980798771121345,
+     "ci95": [
+      4.236780267713202,
+      7.413224229842239
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": 3.2670250896057342,
+     "ci95": [
+      1.7588180253012953,
+      4.833072257676421
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 2.5310547875064002,
+     "ci95": [
+      0.5989979810853115,
+      4.449276236725752
+     ]
+    },
+    "word": "same winner"
+   },
+   "FLAMES vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of FLAMES, call-built label": {
+     "est": 63.09933435739888,
+     "ci95": [
+      60.01225803361907,
+      66.21294248608535
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 68.78840245775729,
+     "ci95": [
+      65.81687467743797,
+      71.64724518830005
+     ]
+    },
+    "accuracy of FLAMES, encoding gene": {
+     "est": 58.90937019969277,
+     "ci95": [
+      55.8424059535648,
+      62.140966506663176
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 64.77227342549922,
+     "ci95": [
+      61.673366122616656,
+      67.7407536471552
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -5.689068100358423,
+     "ci95": [
+      -8.23079571363144,
+      -2.996328424851439
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -5.862903225806452,
+     "ci95": [
+      -8.235855935834778,
+      -3.3999078121166124
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 0.17383512544802926,
+     "ci95": [
+      -2.4017759951043294,
+      2.835297359536745
+     ]
+    },
+    "word": "same winner"
+   },
+   "cS2G vs L2G": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of cS2G, call-built label": {
+     "est": 66.14772145417308,
+     "ci95": [
+      63.05988006600119,
+      69.20725431662933
+     ]
+    },
+    "accuracy of L2G, call-built label": {
+     "est": 74.58648233486944,
+     "ci95": [
+      71.84351141972954,
+      77.35024432621971
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 61.622631848438296,
+     "ci95": [
+      58.779226206100404,
+      64.54688775579324
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 68.03929851510496,
+     "ci95": [
+      65.0059493810751,
+      71.07697217742576
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -8.438760880696364,
+     "ci95": [
+      -10.947162396724366,
+      -5.98474584813816
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -6.416666666666667,
+     "ci95": [
+      -9.038496181162031,
+      -3.9046394837907523
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": -2.022094214029697,
+     "ci95": [
+      -4.811223172286579,
+      0.658436669510363
+     ]
+    },
+    "word": "same winner"
+   },
+   "FLAMES vs L2G": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of FLAMES, call-built label": {
+     "est": 63.09933435739888,
+     "ci95": [
+      60.01225803361907,
+      66.21294248608535
+     ]
+    },
+    "accuracy of L2G, call-built label": {
+     "est": 74.58648233486944,
+     "ci95": [
+      71.84351141972954,
+      77.35024432621971
+     ]
+    },
+    "accuracy of FLAMES, encoding gene": {
+     "est": 58.90937019969277,
+     "ci95": [
+      55.8424059535648,
+      62.140966506663176
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 68.03929851510496,
+     "ci95": [
+      65.0059493810751,
+      71.07697217742576
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -11.48714797747056,
+     "ci95": [
+      -14.006364890400606,
+      -8.920837568999543
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -9.129928315412187,
+     "ci95": [
+      -11.464457861260188,
+      -6.785018152574351
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": -2.357219662058373,
+     "ci95": [
+      -4.995204502199057,
+      0.5444595966119092
+     ]
+    },
+    "word": "same winner"
+   },
+   "FLAMES vs cS2G": {
+    "signals": 1568,
+    "genes": 930,
+    "wrong calls": 578,
+    "accuracy of FLAMES, call-built label": {
+     "est": 63.09933435739888,
+     "ci95": [
+      60.01225803361907,
+      66.21294248608535
+     ]
+    },
+    "accuracy of cS2G, call-built label": {
+     "est": 66.14772145417308,
+     "ci95": [
+      63.05988006600119,
+      69.20725431662933
+     ]
+    },
+    "accuracy of FLAMES, encoding gene": {
+     "est": 58.90937019969277,
+     "ci95": [
+      55.8424059535648,
+      62.140966506663176
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 61.622631848438296,
+     "ci95": [
+      58.779226206100404,
+      64.54688775579324
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -3.0483870967741926,
+     "ci95": [
+      -6.02746718589204,
+      0.09923852101268958
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -2.7132616487455197,
+     "ci95": [
+      -5.5665295354850075,
+      0.18952818627450002
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": -0.33512544802867295,
+     "ci95": [
+      -3.20456354156272,
+      2.6730082123329195
+     ]
+    },
+    "word": "undecided"
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "cS2G vs nearest": {
+    "signals": 2221,
+    "genes": 981,
+    "wrong calls": 626,
+    "accuracy of cS2G, call-built label": {
+     "est": 63.883166612524406,
+     "ci95": [
+      61.095880472821904,
+      66.60199711786873
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 67.04145243136068,
+     "ci95": [
+      64.37638863870455,
+      69.8051987504153
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 64.21575564541925,
+     "ci95": [
+      61.10017424567014,
+      67.2898819278784
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 71.58920901275643,
+     "ci95": [
+      68.64196984297301,
+      74.41749339063773
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -3.1582858188362777,
+     "ci95": [
+      -6.065428029459956,
+      -0.3773409426257453
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -7.3734533673371585,
+     "ci95": [
+      -9.886911921927659,
+      -4.81063336872065
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 4.215167548500881,
+     "ci95": [
+      1.41512538457763,
+      7.050107660541455
+     ]
+    },
+    "word": "same winner"
+   },
+   "L2G vs nearest": {
+    "signals": 890,
+    "genes": 553,
+    "wrong calls": 215,
+    "accuracy of L2G, call-built label": {
+     "est": 77.81434599156117,
+     "ci95": [
+      74.28664437833558,
+      81.1959192712465
+     ]
+    },
+    "accuracy of nearest, call-built label": {
+     "est": 72.26039783001808,
+     "ci95": [
+      68.53470114466798,
+      75.91968787817669
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 79.91952983725136,
+     "ci95": [
+      76.65202197660687,
+      83.0486091092152
+     ]
+    },
+    "accuracy of nearest, encoding gene": {
+     "est": 75.75647980711273,
+     "ci95": [
+      72.18618235312775,
+      79.31213713039331
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": 5.553948161543098,
+     "ci95": [
+      3.2734765444641827,
+      7.810178578986908
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": 4.163050030138638,
+     "ci95": [
+      1.9694043360816966,
+      6.241658760174119
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 1.3908981314044597,
+     "ci95": [
+      -0.917339415604953,
+      3.856741317027901
+     ]
+    },
+    "word": "same winner"
+   },
+   "cS2G vs L2G": {
+    "signals": 890,
+    "genes": 553,
+    "wrong calls": 215,
+    "accuracy of cS2G, call-built label": {
+     "est": 68.65280289330923,
+     "ci95": [
+      64.82251149643268,
+      72.29107385980376
+     ]
+    },
+    "accuracy of L2G, call-built label": {
+     "est": 77.81434599156117,
+     "ci95": [
+      74.28664437833558,
+      81.1959192712465
+     ]
+    },
+    "accuracy of cS2G, encoding gene": {
+     "est": 68.38155515370705,
+     "ci95": [
+      64.63739632215359,
+      72.19422386932301
+     ]
+    },
+    "accuracy of L2G, encoding gene": {
+     "est": 79.91952983725136,
+     "ci95": [
+      76.65202197660687,
+      83.0486091092152
+     ]
+    },
+    "d_a: M1 - M2 judged by the call-built label": {
+     "est": -9.161543098251958,
+     "ci95": [
+      -11.988836066310743,
+      -6.270161224821314
+     ]
+    },
+    "d_b: M1 - M2 judged by the encoding gene": {
+     "est": -11.537974683544302,
+     "ci95": [
+      -14.97440911746449,
+      -8.261914206510092
+     ]
+    },
+    "DiD = d_a - d_b": {
+     "est": 2.3764315852923446,
+     "ci95": [
+      -1.021623974577647,
+      5.934039286281568
+     ]
+    },
+    "word": "same winner"
+   }
+  }
+ },
+ "decision": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "cS2G vs nearest": "same winner",
+   "L2G vs nearest": "same winner",
+   "FLAMES vs nearest": "same winner",
+   "cS2G vs L2G": "undecided",
+   "FLAMES vs L2G": "same winner",
+   "FLAMES vs cS2G": "same winner"
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "cS2G vs nearest": "undecided",
+   "L2G vs nearest": "same winner",
+   "cS2G vs L2G": "same winner"
+  }
+ },
+ "any flip (primary)": false
+}

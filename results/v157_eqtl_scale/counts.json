@@ -1,0 +1,119 @@
+{
+ "definitions": "v157 shared definitions: does a larger eQTL map make fewer wrong calls at the known-truth protein signals? (Definitions fixed before any error or repeat rate per dataset was computed.)\nDataset = one eQTL Catalogue sample group (QTS study x sample_group), its gene-expression, exon and microarray quantifications merged (the Open Targets kinds eqtl / sceqtl). Each Open Targets 25.12 QTL study is mapped to its\neQTL Catalogue dataset (QTD) through the study table's summarystatsLocation; sample size and tissue from the eQTL Catalogue r8 dataset metadata (Data/eqtl_catalogue_r8_meta/dataset_metadata.tsv), else the Open Targets nSamples.\nBLOOD/IMMUNE = tissue label 'blood' or a primary immune cell type (label contains monocyte, neutrophil, platelet, B cell, T cell, NK cell, Treg, Th1, Th2, Th17, Tfh, TCM, TEM, dendritic, MAIT or CTL); cell lines (LCL),\nin vitro differentiated macrophages and microglia are not counted. Bulk = study_type 'bulk'; single-cell = 'single-cell'.\nCall of a dataset at a signal: the genes with h4 >= 0.8, cis, among the signal's candidates in any study of the dataset (rule of every QTL call of the project, at dataset level); a single call names exactly one gene;\nwrong if it is not the encoding gene. Signals: all known-truth signals of the first set (v136, genes not seen before) and of the replication set (ARIC_EA, ARIC_AA, MESA_ALL, EPIC; several-gene assays left out; a dataset call\n(encoding gene, called gene) that is a named altering-variant pair of v138 is left out). Size bins: terciles of sample size among the blood/immune bulk datasets that have any colocalisation row at these signals.\nRepeat rate: at signals with a wrong single GTEx call (v152_lib.gtex_single), share of a dataset's single calls that name the same wrong gene; GTEx datasets left out (they make the GTEx call).\n",
+ "sample size: Open Targets nSamples equal to the r8 metadata at the same QTD id, share of datasets": 0.4576612903225806,
+ "sample size: projects where they differ (Open Targets median, r8 median)": {
+  "Cytoimmgen": [
+   95.0,
+   90.0
+  ],
+  "GTEx": [
+   233.0,
+   311.0
+  ],
+  "Jerber_2021": [
+   173.5,
+   137.0
+  ],
+  "Lepik_2017": [
+   471.0,
+   443.0
+  ],
+  "Nathan_2022": [
+   249.0,
+   184.0
+  ],
+  "OneK1K": [
+   980.0,
+   726.0
+  ],
+  "Perez_2022": [
+   193.0,
+   162.5
+  ],
+  "Randolph_2021": [
+   89.0,
+   84.0
+  ]
+ },
+ "tercile cut points (sample size)": [
+  96.0,
+  200.0
+ ],
+ "blood/immune bulk datasets": 49,
+ "bins": {
+  "small": {
+   "datasets": 23,
+   "dataset-signal rows naming a gene": 7047,
+   "single calls": 6652,
+   "signals with a single call": 1938,
+   "genes": 1093,
+   "blocks": 339,
+   "single calls at signals with a wrong single GTEx call (repeat denominator)": 413
+  },
+  "middle": {
+   "datasets": 10,
+   "dataset-signal rows naming a gene": 9183,
+   "single calls": 7991,
+   "signals with a single call": 3122,
+   "genes": 1575,
+   "blocks": 435,
+   "single calls at signals with a wrong single GTEx call (repeat denominator)": 643
+  },
+  "large": {
+   "datasets": 16,
+   "dataset-signal rows naming a gene": 10182,
+   "single calls": 9148,
+   "signals with a single call": 3304,
+   "genes": 1568,
+   "blocks": 443,
+   "single calls at signals with a wrong single GTEx call (repeat denominator)": 615
+  }
+ },
+ "blood/immune bulk, all": {
+  "datasets": 49,
+  "dataset-signal rows naming a gene": 26412,
+  "single calls": 23791,
+  "signals with a single call": 4564,
+  "genes": 1989,
+  "blocks": 498,
+  "single calls at signals with a wrong single GTEx call (repeat denominator)": 1671
+ },
+ "blood/immune single-cell, all": {
+  "datasets": 60,
+  "dataset-signal rows naming a gene": 5304,
+  "single calls": 5125,
+  "signals with a single call": 1409,
+  "genes": 812,
+  "blocks": 307,
+  "single calls at signals with a wrong single GTEx call (repeat denominator)": 261
+ },
+ "OneK1K": {
+  "datasets": 17,
+  "dataset-signal rows naming a gene": 2161,
+  "single calls": 2097,
+  "signals with a single call": 978,
+  "genes": 600,
+  "blocks": 248,
+  "single calls at signals with a wrong single GTEx call (repeat denominator)": 136
+ },
+ "signals with a single call in every bin": 1209,
+ "decidability": {
+  "predicted half-width per bin": {
+   "small": 2.9240894611106247,
+   "middle": 2.435905620190608,
+   "large": 2.441336854625986
+  },
+  "predicted half-width, large - small": 3.8092551521699525,
+  "effect worth a sentence": 10.0,
+  "ratio": 2.625185134764069
+ },
+ "go/no-go": {
+  "rule": "at least 150 blocks with a single call in each size bin (pooled)",
+  "blocks per bin": [
+   339,
+   435,
+   443
+  ],
+  "go": true
+ }
+}

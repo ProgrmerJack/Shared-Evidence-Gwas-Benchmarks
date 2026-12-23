@@ -1,0 +1,170 @@
+{
+ "FinnGen": {
+  "inputs_sha256": {
+   "results/00_intermediates/benchmark/tables/benchmark_scored.tsv": "4f30c15673ff30e57948d996950d0bfa8bde29b2538ebe1b6891d86a09cf7bc7",
+   "results/00_intermediates/revision_v3/benchmark_with_abc.tsv": "32d1a4ca58f77aa964bec715fc7bc46f2d5f2380b32740d5fa9a9b0d591718cc",
+   "results/00_intermediates/revision_v3/benchmark_with_l2g_2025.tsv": "b8847cd3de723474593ec5e66fe8faa03daf20624accfa33799867b27966503d"
+  },
+  "traits": [
+   {
+    "code": "3001308",
+    "name": "LDL Cholesterol",
+    "n_loci": 17
+   },
+   {
+    "code": "3007461",
+    "name": "Platelet count (PLT)",
+    "n_loci": 146
+   },
+   {
+    "code": "3010813",
+    "name": "White blood cell count (WBC)",
+    "n_loci": 117
+   },
+   {
+    "code": "3026361",
+    "name": "Red blood cell count (RBC)",
+    "n_loci": 101
+   }
+  ],
+  "n_traits": 4,
+  "n_loci": 381,
+  "n_candidate_rows_labelled": 2394,
+  "top1_candidate_set": {
+   "definition": "CRISPR-labelled (positive or negative) candidates only",
+   "unlabelled_rows_excluded_at_eval_loci": 7364,
+   "unlabelled_genes_excluded_at_eval_loci": 2311
+  },
+  "labels": {
+   "n_positive_rows": 576,
+   "n_positive_genes": 170,
+   "genes_changing_label_across_loci": 0,
+   "loci_with_ge2_positive_genes": 112,
+   "label_rule_check": "positive iff the gene has >= 1 significant K562 CRISPRi enhancer pair in the truth table (any screen); verified: every benchmark positive gene is positive in the table = True",
+   "screens_in_truth_table": [
+    "Gasperini2019",
+    "Nasser2021",
+    "Schraivogel2020"
+   ],
+   "pct_positive_genes_with_any_gasperini_pair": 87.1,
+   "pct_positive_genes_gasperini_only": 84.7
+  },
+  "feature_gene_level_constancy": {
+   "PoPS_Score": {
+    "genes_at_ge2_loci": 510,
+    "of_which_constant_across_loci": 510,
+    "nan_fraction_before_zero_fill": 0.2627
+   },
+   "MAGMA_Z": {
+    "genes_at_ge2_loci": 510,
+    "of_which_constant_across_loci": 510,
+    "nan_fraction_before_zero_fill": 0.2627
+   },
+   "l2g_2025_score": {
+    "genes_at_ge2_loci": 510,
+    "of_which_constant_across_loci": 510,
+    "nan_fraction_before_zero_fill": 0.0033
+   },
+   "ABC_score": {
+    "genes_at_ge2_loci": 510,
+    "of_which_constant_across_loci": 402,
+    "nan_fraction_before_zero_fill": 0.0
+   },
+   "distance_score": {
+    "genes_at_ge2_loci": 510,
+    "of_which_constant_across_loci": 8,
+    "nan_fraction_before_zero_fill": 0.0
+   }
+  },
+  "feature_provenance_from_code": {
+   "PoPS_Score, MAGMA_Z": "per-gene values carried from the FLAMES pan-trait UKBB training annotations (legacy build; audit M04), not FinnGen-trait scores",
+   "l2g_2025_score": "per gene, maximum Open Targets 25.12 L2G over all study-loci (audit a06 rebuild)",
+   "ABC_score": "ABC enhancer-gene score merged per (locus, gene) (revision_v3/benchmark_with_abc.tsv)",
+   "distance_score": "transformed distance from gene TSS to the credible-set midpoint"
+  },
+  "cs_centre_check": {
+   "distance_to_cs_center_equals_abs_tss_minus_cs_midpoint_fraction": 1.0
+  },
+  "reuse": {
+   "n_positive_genes": 170,
+   "pct_positive_genes_reused_ge2": 68.23529411764706,
+   "loci_per_positive_gene": 3.388235294117647,
+   "pct_loci_with_reused_positive": 88.18897637795276
+  }
+ },
+ "ENCODE_rE2G": {
+  "inputs": {
+   "Data/E2G_benchmarking/resources/UKBiobank.ABCGene.anyabc.tsv": "b876ab77511e13ce6b98a6d9914adeb8e8250602726ca4d31aa80e6e6ef7e50a"
+  },
+  "n_rows_file": 14016,
+  "n_CS_with_truth": 560,
+  "n_CS_trait_pairs_with_truth": 569,
+  "n_CS_dropped_lt_3_candidates": 5,
+  "n_loci": 555,
+  "n_traits": 31,
+  "n_CS_in_2plus_traits": 9,
+  "n_CS_with_2plus_truth_genes": 1,
+  "features_listed_but_absent": [
+   "DistanceToBestSNP",
+   "DistanceToGeneBody",
+   "nearestTSS",
+   "Distance",
+   "Rank",
+   "powerlawGeneCS_Distance"
+  ],
+  "features_used": [
+   "POPS.Score",
+   "POPS.P",
+   "MaxABC",
+   "powerlaw",
+   "ABCPrediction",
+   "DistanceRank",
+   "CellTypeCountRank",
+   "DistanceToGeneBodyRank",
+   "ConnectionStrengthRank",
+   "TotalNearbyGenes",
+   "TotalEnhancers",
+   "AverageEnhancerDistance",
+   "CellTypesWithPrediction",
+   "Master_Regulator",
+   "pLI_genes",
+   "GeneCS_MaxABC",
+   "GeneCS_FMOverlapEnriched",
+   "GeneCS_Distance",
+   "AnyCoding",
+   "AnySpliceSite",
+   "AnyPromoter",
+   "IsClosestGeneToBestSNP"
+  ],
+  "n_features_used": 22,
+  "MAGMA_in_features": false,
+  "genes_positive_somewhere_and_negative_elsewhere": 63,
+  "distance_baseline": "smallest GeneBodyDistanceToBestSNP",
+  "reuse": {
+   "n_positive_genes": 205,
+   "pct_positive_genes_reused_ge2": 59.02439024390244,
+   "loci_per_positive_gene": 2.7121951219512197,
+   "pct_loci_with_reused_positive": 85.04504504504504
+  }
+ },
+ "FLAMES": {
+  "inputs": {
+   "Data/flames/FLAMES_paper_analyses-main/annotated_loci/all_FLAMES.csv": "99394ec984bbbe3c9a20b5c828c05150ff56c0776513dd51cd751e067bfd58ce",
+   "Data/flames/model/features.txt": "ca5f2cecb28b11f3c5302bcd8dac8739ead0f6afdf4c26d329a8da8c7587fa1b"
+  },
+  "n_rows": 26645,
+  "n_loci": 1181,
+  "n_positive_rows": 1536,
+  "n_positive_genes": 846,
+  "n_features": 41,
+  "loci_with_ge2_positive_genes": 0,
+  "recurrent_positive_genes_single_chromosome": true,
+  "reuse": {
+   "n_positive_genes": 846,
+   "pct_positive_genes_reused_ge2": 23.995271867612296,
+   "loci_per_positive_gene": 1.3959810874704492,
+   "pct_loci_with_reused_positive": 45.554614733276885
+  }
+ },
+ "interval_method": "95% CI by cluster bootstrap over gene components (loci sharing a positive gene resampled together; 2,000 resamples; models not refit); fold-seed SD and range over seeds 0-49 reported beside it (Amendment 1). Claim 5: paired bootstrap over loci stratified by benchmark (10,000)."
+}

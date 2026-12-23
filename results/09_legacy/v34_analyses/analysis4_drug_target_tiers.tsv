@@ -1,0 +1,16 @@
+gene	LOEUF	therapeutic	tier
+IKZF1	0.156	Lenalidomide target	Tier1_FDA
+CDK6	0.282	Palbociclib (breast cancer)	Tier1_FDA
+JAK2	0.341	Ruxolitinib (myelofibrosis)	Tier1_FDA
+FGFR3	0.604	Erdafitinib (bladder cancer)	Tier1_FDA
+EED	0.187	MAK683 (PRC2 inhibitor)	Tier2_Clinical
+GATA2	0.292	MDS predisposition	Tier2_Clinical
+CBFB	0.33	CBF leukemia	Tier2_Clinical
+RUNX1	0.438	FPD/AML predisposition	Tier2_Clinical
+NFE2	0.515		Tier2_Clinical
+MEIS1	0.136		Tier3_Preclinical
+SMAD5	0.16	BMP pathway (PAH)	Tier3_Preclinical
+PRKAA1	0.478	AMPK activators	Tier3_Preclinical
+NFE2L2	0.663	Bardoxolone	Tier3_Preclinical
+SH2B3	0.803	Myeloproliferative neoplasms	Tier3_Preclinical
+ALDH2	1.094	Disulfiram	Tier3_Preclinical

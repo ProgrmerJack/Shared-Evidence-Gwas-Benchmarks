@@ -1,0 +1,1074 @@
+{
+ "cfg": {
+  "tau": "0.25",
+  "tau_train": "None",
+  "M": "240",
+  "CAP": "5",
+  "groups": "8",
+  "learner": "xgb",
+  "hp": "{}",
+  "tests": "['burden', 'crispri', 'metabolite', 'mendelian']",
+  "arms": "['LITTLE', 'QTL', 'LITTLE_noQ', 'QTL_noQ', 'MATCHED', 'MATCHED_noQ', 'SL_L', 'SL_Q', 'SL_R', 'SL_L_noQ', 'SL_Q_noQ', 'SL_R_noQ', 'MIX10', 'MIX25', 'MIX50', 'MIX75']",
+  "qtypes": "['EQTL', 'SQTL', 'PQTL']",
+  "negratio": "None"
+ },
+ "seeds": 40,
+ "boots": 400,
+ "tied_pct": {
+  "LITTLE": 0.0,
+  "QTL": 0.08,
+  "LITTLE_noQ": 0.06,
+  "QTL_noQ": 0.11,
+  "MATCHED": 0.06,
+  "MATCHED_noQ": 0.13,
+  "SL_L": 0.0,
+  "SL_Q": 0.05,
+  "SL_R": 0.1,
+  "SL_L_noQ": 0.03,
+  "SL_Q_noQ": 0.04,
+  "SL_R_noQ": 0.07,
+  "MIX10": 0.0,
+  "MIX25": 0.0,
+  "MIX50": 0.0,
+  "MIX75": 0.0
+ },
+ "lost": {
+  "burden": 15,
+  "mendelian": 1
+ },
+ "PRIMARY": {
+  "genes": 747,
+  "windows": 396,
+  "acc": {
+   "LITTLE": 63.71,
+   "QTL": 58.35,
+   "LITTLE_noQ": 63.72,
+   "QTL_noQ": 63.91,
+   "MATCHED": 58.15,
+   "MATCHED_noQ": 63.78,
+   "SL_L": 63.76,
+   "SL_Q": 60.26,
+   "SL_R": 62.49,
+   "SL_L_noQ": 63.99,
+   "SL_Q_noQ": 63.6,
+   "SL_R_noQ": 63.73,
+   "MIX10": 63.76,
+   "MIX25": 63.64,
+   "MIX50": 62.39,
+   "MIX75": 60.52
+  },
+  "nearest_body": 62.85,
+  "cost": {
+   "est": 5.36,
+   "ci": [
+    2.38,
+    8.65
+   ],
+   "seed_sd": 0.93
+  },
+  "cost_noQ": {
+   "est": -0.19,
+   "ci": [
+    -2.43,
+    1.79
+   ],
+   "seed_sd": 0.58
+  },
+  "shared": {
+   "est": 5.55,
+   "ci": [
+    2.56,
+    8.53
+   ],
+   "seed_sd": 0.97
+  },
+  "matched": {
+   "est": 5.56,
+   "ci": [
+    2.47,
+    8.17
+   ],
+   "seed_sd": 0.85
+  },
+  "matched_noQ": {
+   "est": -0.05,
+   "ci": [
+    -2.27,
+    1.72
+   ],
+   "seed_sd": 0.5
+  },
+  "SL": {
+   "est": 3.5,
+   "ci": [
+    0.22,
+    6.28
+   ],
+   "seed_sd": 0.38
+  },
+  "SL_random": {
+   "est": 1.27,
+   "ci": [
+    -1.53,
+    4.81
+   ],
+   "seed_sd": 0.72
+  },
+  "SL_random_noQ": {
+   "est": 0.27,
+   "ci": [
+    -1.85,
+    1.84
+   ],
+   "seed_sd": 0.41
+  },
+  "SL_noQ": {
+   "est": 0.39,
+   "ci": [
+    -2.08,
+    2.15
+   ],
+   "seed_sd": 0.33
+  },
+  "cost LITTLE_noQ": {
+   "est": -0.02,
+   "ci": [
+    -1.01,
+    1.3
+   ],
+   "seed_sd": 0.32
+  },
+  "cost QTL_noQ": {
+   "est": -0.21,
+   "ci": [
+    -2.32,
+    1.94
+   ],
+   "seed_sd": 0.58
+  },
+  "cost MATCHED": {
+   "est": 5.56,
+   "ci": [
+    2.47,
+    8.17
+   ],
+   "seed_sd": 0.85
+  },
+  "cost MATCHED_noQ": {
+   "est": -0.07,
+   "ci": [
+    -2.08,
+    1.73
+   ],
+   "seed_sd": 0.54
+  },
+  "cost SL_L": {
+   "est": -0.05,
+   "ci": [
+    -1.92,
+    2.73
+   ],
+   "seed_sd": 0.45
+  },
+  "cost SL_Q": {
+   "est": 3.44,
+   "ci": [
+    0.74,
+    6.44
+   ],
+   "seed_sd": 0.44
+  },
+  "cost SL_R": {
+   "est": 1.21,
+   "ci": [
+    -0.99,
+    5.17
+   ],
+   "seed_sd": 0.74
+  },
+  "cost SL_L_noQ": {
+   "est": -0.29,
+   "ci": [
+    -1.91,
+    1.96
+   ],
+   "seed_sd": 0.46
+  },
+  "cost SL_Q_noQ": {
+   "est": 0.11,
+   "ci": [
+    -1.92,
+    1.96
+   ],
+   "seed_sd": 0.38
+  },
+  "cost SL_R_noQ": {
+   "est": -0.02,
+   "ci": [
+    -2.05,
+    2.07
+   ],
+   "seed_sd": 0.57
+  },
+  "cost MIX10": {
+   "est": -0.05,
+   "ci": [
+    -1.32,
+    1.51
+   ],
+   "seed_sd": 0.38
+  },
+  "cost MIX25": {
+   "est": 0.06,
+   "ci": [
+    -1.61,
+    1.99
+   ],
+   "seed_sd": 0.58
+  },
+  "cost MIX50": {
+   "est": 1.32,
+   "ci": [
+    -0.94,
+    3.55
+   ],
+   "seed_sd": 0.59
+  },
+  "cost MIX75": {
+   "est": 3.18,
+   "ci": [
+    0.39,
+    5.22
+   ],
+   "seed_sd": 0.61
+  }
+ },
+ "burden": {
+  "genes": 354,
+  "windows": 256,
+  "acc": {
+   "LITTLE": 66.32,
+   "QTL": 60.95,
+   "LITTLE_noQ": 66.62,
+   "QTL_noQ": 67.67,
+   "MATCHED": 59.99,
+   "MATCHED_noQ": 67.77,
+   "SL_L": 65.37,
+   "SL_Q": 61.95,
+   "SL_R": 65.24,
+   "SL_L_noQ": 66.46,
+   "SL_Q_noQ": 67.4,
+   "SL_R_noQ": 66.97,
+   "MIX10": 66.36,
+   "MIX25": 65.99,
+   "MIX50": 65.2,
+   "MIX75": 62.97
+  },
+  "nearest_body": 65.14,
+  "cost": {
+   "est": 5.37,
+   "ci": [
+    0.83,
+    10.0
+   ],
+   "seed_sd": 1.55
+  },
+  "cost_noQ": {
+   "est": -1.06,
+   "ci": [
+    -4.87,
+    1.75
+   ],
+   "seed_sd": 0.89
+  },
+  "shared": {
+   "est": 6.43,
+   "ci": [
+    2.13,
+    10.79
+   ],
+   "seed_sd": 1.72
+  },
+  "matched": {
+   "est": 6.33,
+   "ci": [
+    1.87,
+    10.39
+   ],
+   "seed_sd": 1.44
+  },
+  "matched_noQ": {
+   "est": -1.16,
+   "ci": [
+    -4.67,
+    1.13
+   ],
+   "seed_sd": 0.77
+  },
+  "SL": {
+   "est": 3.41,
+   "ci": [
+    -2.24,
+    7.58
+   ],
+   "seed_sd": 0.6
+  },
+  "SL_random": {
+   "est": 0.13,
+   "ci": [
+    -3.52,
+    5.12
+   ],
+   "seed_sd": 0.82
+  },
+  "SL_random_noQ": {
+   "est": -0.51,
+   "ci": [
+    -3.86,
+    2.17
+   ],
+   "seed_sd": 0.43
+  },
+  "SL_noQ": {
+   "est": -0.94,
+   "ci": [
+    -5.23,
+    2.09
+   ],
+   "seed_sd": 0.44
+  },
+  "cost LITTLE_noQ": {
+   "est": -0.29,
+   "ci": [
+    -2.0,
+    1.91
+   ],
+   "seed_sd": 0.56
+  },
+  "cost QTL_noQ": {
+   "est": -1.35,
+   "ci": [
+    -5.06,
+    1.52
+   ],
+   "seed_sd": 0.86
+  },
+  "cost MATCHED": {
+   "est": 6.33,
+   "ci": [
+    1.87,
+    10.39
+   ],
+   "seed_sd": 1.44
+  },
+  "cost MATCHED_noQ": {
+   "est": -1.45,
+   "ci": [
+    -4.9,
+    1.03
+   ],
+   "seed_sd": 0.82
+  },
+  "cost SL_L": {
+   "est": 0.96,
+   "ci": [
+    -2.09,
+    5.84
+   ],
+   "seed_sd": 0.78
+  },
+  "cost SL_Q": {
+   "est": 4.37,
+   "ci": [
+    0.44,
+    8.77
+   ],
+   "seed_sd": 0.73
+  },
+  "cost SL_R": {
+   "est": 1.08,
+   "ci": [
+    -2.19,
+    7.2
+   ],
+   "seed_sd": 0.96
+  },
+  "cost SL_L_noQ": {
+   "est": -0.14,
+   "ci": [
+    -2.66,
+    3.94
+   ],
+   "seed_sd": 0.59
+  },
+  "cost SL_Q_noQ": {
+   "est": -1.08,
+   "ci": [
+    -4.07,
+    2.13
+   ],
+   "seed_sd": 0.66
+  },
+  "cost SL_R_noQ": {
+   "est": -0.65,
+   "ci": [
+    -3.49,
+    2.69
+   ],
+   "seed_sd": 0.71
+  },
+  "cost MIX10": {
+   "est": -0.04,
+   "ci": [
+    -2.16,
+    2.15
+   ],
+   "seed_sd": 0.53
+  },
+  "cost MIX25": {
+   "est": 0.33,
+   "ci": [
+    -2.48,
+    3.25
+   ],
+   "seed_sd": 0.85
+  },
+  "cost MIX50": {
+   "est": 1.13,
+   "ci": [
+    -1.82,
+    4.46
+   ],
+   "seed_sd": 0.78
+  },
+  "cost MIX75": {
+   "est": 3.35,
+   "ci": [
+    -0.59,
+    6.07
+   ],
+   "seed_sd": 0.82
+  }
+ },
+ "crispri": {
+  "genes": 252,
+  "windows": 200,
+  "acc": {
+   "LITTLE": 53.57,
+   "QTL": 49.07,
+   "LITTLE_noQ": 53.26,
+   "QTL_noQ": 52.5,
+   "MATCHED": 49.28,
+   "MATCHED_noQ": 51.96,
+   "SL_L": 54.53,
+   "SL_Q": 50.33,
+   "SL_R": 51.69,
+   "SL_L_noQ": 54.17,
+   "SL_Q_noQ": 51.98,
+   "SL_R_noQ": 52.95,
+   "MIX10": 53.53,
+   "MIX25": 53.34,
+   "MIX50": 51.0,
+   "MIX75": 49.84
+  },
+  "nearest_body": 53.24,
+  "cost": {
+   "est": 4.5,
+   "ci": [
+    0.66,
+    8.75
+   ],
+   "seed_sd": 0.93
+  },
+  "cost_noQ": {
+   "est": 0.76,
+   "ci": [
+    -2.24,
+    4.62
+   ],
+   "seed_sd": 0.89
+  },
+  "shared": {
+   "est": 3.74,
+   "ci": [
+    -1.32,
+    8.46
+   ],
+   "seed_sd": 0.94
+  },
+  "matched": {
+   "est": 4.29,
+   "ci": [
+    -0.01,
+    8.82
+   ],
+   "seed_sd": 0.92
+  },
+  "matched_noQ": {
+   "est": 1.3,
+   "ci": [
+    -1.83,
+    4.81
+   ],
+   "seed_sd": 0.79
+  },
+  "SL": {
+   "est": 4.2,
+   "ci": [
+    -0.2,
+    9.07
+   ],
+   "seed_sd": 0.71
+  },
+  "SL_random": {
+   "est": 2.84,
+   "ci": [
+    -1.52,
+    10.37
+   ],
+   "seed_sd": 1.08
+  },
+  "SL_random_noQ": {
+   "est": 1.22,
+   "ci": [
+    -2.51,
+    4.38
+   ],
+   "seed_sd": 0.77
+  },
+  "SL_noQ": {
+   "est": 2.2,
+   "ci": [
+    -2.4,
+    5.08
+   ],
+   "seed_sd": 0.59
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.31,
+   "ci": [
+    -1.79,
+    1.97
+   ],
+   "seed_sd": 0.66
+  },
+  "cost QTL_noQ": {
+   "est": 1.07,
+   "ci": [
+    -2.53,
+    4.66
+   ],
+   "seed_sd": 0.86
+  },
+  "cost MATCHED": {
+   "est": 4.29,
+   "ci": [
+    -0.01,
+    8.82
+   ],
+   "seed_sd": 0.92
+  },
+  "cost MATCHED_noQ": {
+   "est": 1.61,
+   "ci": [
+    -1.52,
+    4.98
+   ],
+   "seed_sd": 0.73
+  },
+  "cost SL_L": {
+   "est": -0.95,
+   "ci": [
+    -3.46,
+    2.46
+   ],
+   "seed_sd": 0.73
+  },
+  "cost SL_Q": {
+   "est": 3.25,
+   "ci": [
+    -0.76,
+    8.32
+   ],
+   "seed_sd": 0.8
+  },
+  "cost SL_R": {
+   "est": 1.88,
+   "ci": [
+    -2.09,
+    9.62
+   ],
+   "seed_sd": 1.08
+  },
+  "cost SL_L_noQ": {
+   "est": -0.6,
+   "ci": [
+    -3.21,
+    2.62
+   ],
+   "seed_sd": 0.75
+  },
+  "cost SL_Q_noQ": {
+   "est": 1.59,
+   "ci": [
+    -2.27,
+    4.62
+   ],
+   "seed_sd": 0.57
+  },
+  "cost SL_R_noQ": {
+   "est": 0.62,
+   "ci": [
+    -2.42,
+    3.84
+   ],
+   "seed_sd": 0.96
+  },
+  "cost MIX10": {
+   "est": 0.04,
+   "ci": [
+    -1.85,
+    2.45
+   ],
+   "seed_sd": 0.7
+  },
+  "cost MIX25": {
+   "est": 0.23,
+   "ci": [
+    -2.71,
+    3.93
+   ],
+   "seed_sd": 0.98
+  },
+  "cost MIX50": {
+   "est": 2.57,
+   "ci": [
+    -1.32,
+    6.67
+   ],
+   "seed_sd": 1.25
+  },
+  "cost MIX75": {
+   "est": 3.73,
+   "ci": [
+    -0.14,
+    8.63
+   ],
+   "seed_sd": 1.08
+  }
+ },
+ "metabolite": {
+  "genes": 141,
+  "windows": 121,
+  "acc": {
+   "LITTLE": 75.24,
+   "QTL": 68.38,
+   "LITTLE_noQ": 75.16,
+   "QTL_noQ": 74.86,
+   "MATCHED": 69.38,
+   "MATCHED_noQ": 74.87,
+   "SL_L": 76.22,
+   "SL_Q": 73.78,
+   "SL_R": 74.9,
+   "SL_L_noQ": 75.33,
+   "SL_Q_noQ": 74.81,
+   "SL_R_noQ": 74.82,
+   "MIX10": 75.5,
+   "MIX25": 76.14,
+   "MIX50": 75.68,
+   "MIX75": 73.46
+  },
+  "nearest_body": 74.27,
+  "cost": {
+   "est": 6.86,
+   "ci": [
+    -0.01,
+    14.29
+   ],
+   "seed_sd": 1.77
+  },
+  "cost_noQ": {
+   "est": 0.3,
+   "ci": [
+    -3.41,
+    3.61
+   ],
+   "seed_sd": 1.17
+  },
+  "shared": {
+   "est": 6.56,
+   "ci": [
+    -0.14,
+    14.58
+   ],
+   "seed_sd": 2.04
+  },
+  "matched": {
+   "est": 5.86,
+   "ci": [
+    -2.16,
+    12.69
+   ],
+   "seed_sd": 1.58
+  },
+  "matched_noQ": {
+   "est": 0.29,
+   "ci": [
+    -3.23,
+    3.12
+   ],
+   "seed_sd": 0.89
+  },
+  "SL": {
+   "est": 2.44,
+   "ci": [
+    -5.22,
+    9.67
+   ],
+   "seed_sd": 1.2
+  },
+  "SL_random": {
+   "est": 1.32,
+   "ci": [
+    -5.46,
+    6.44
+   ],
+   "seed_sd": 1.35
+  },
+  "SL_random_noQ": {
+   "est": 0.51,
+   "ci": [
+    -2.74,
+    3.37
+   ],
+   "seed_sd": 0.86
+  },
+  "SL_noQ": {
+   "est": 0.53,
+   "ci": [
+    -3.42,
+    3.29
+   ],
+   "seed_sd": 0.9
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.09,
+   "ci": [
+    -2.51,
+    3.26
+   ],
+   "seed_sd": 1.22
+  },
+  "cost QTL_noQ": {
+   "est": 0.39,
+   "ci": [
+    -3.16,
+    3.96
+   ],
+   "seed_sd": 1.33
+  },
+  "cost MATCHED": {
+   "est": 5.86,
+   "ci": [
+    -2.16,
+    12.69
+   ],
+   "seed_sd": 1.58
+  },
+  "cost MATCHED_noQ": {
+   "est": 0.38,
+   "ci": [
+    -2.97,
+    3.7
+   ],
+   "seed_sd": 0.87
+  },
+  "cost SL_L": {
+   "est": -0.97,
+   "ci": [
+    -4.22,
+    3.66
+   ],
+   "seed_sd": 1.19
+  },
+  "cost SL_Q": {
+   "est": 1.47,
+   "ci": [
+    -5.23,
+    8.92
+   ],
+   "seed_sd": 1.11
+  },
+  "cost SL_R": {
+   "est": 0.34,
+   "ci": [
+    -5.01,
+    5.92
+   ],
+   "seed_sd": 1.41
+  },
+  "cost SL_L_noQ": {
+   "est": -0.09,
+   "ci": [
+    -3.83,
+    3.82
+   ],
+   "seed_sd": 1.15
+  },
+  "cost SL_Q_noQ": {
+   "est": 0.44,
+   "ci": [
+    -3.08,
+    3.52
+   ],
+   "seed_sd": 0.94
+  },
+  "cost SL_R_noQ": {
+   "est": 0.43,
+   "ci": [
+    -3.03,
+    3.71
+   ],
+   "seed_sd": 1.12
+  },
+  "cost MIX10": {
+   "est": -0.25,
+   "ci": [
+    -3.5,
+    2.4
+   ],
+   "seed_sd": 1.19
+  },
+  "cost MIX25": {
+   "est": -0.9,
+   "ci": [
+    -4.66,
+    3.2
+   ],
+   "seed_sd": 1.64
+  },
+  "cost MIX50": {
+   "est": -0.43,
+   "ci": [
+    -5.41,
+    5.32
+   ],
+   "seed_sd": 1.34
+  },
+  "cost MIX75": {
+   "est": 1.78,
+   "ci": [
+    -5.09,
+    8.34
+   ],
+   "seed_sd": 1.49
+  }
+ },
+ "mendelian": {
+  "genes": 222,
+  "windows": 192,
+  "acc": {
+   "LITTLE": 64.27,
+   "QTL": 60.58,
+   "LITTLE_noQ": 63.87,
+   "QTL_noQ": 63.49,
+   "MATCHED": 59.87,
+   "MATCHED_noQ": 63.72,
+   "SL_L": 65.0,
+   "SL_Q": 60.65,
+   "SL_R": 63.13,
+   "SL_L_noQ": 64.56,
+   "SL_Q_noQ": 64.36,
+   "SL_R_noQ": 64.58,
+   "MIX10": 63.95,
+   "MIX25": 64.06,
+   "MIX50": 63.0,
+   "MIX75": 61.6
+  },
+  "nearest_body": 61.64,
+  "cost": {
+   "est": 3.69,
+   "ci": [
+    -1.58,
+    8.96
+   ],
+   "seed_sd": 1.63
+  },
+  "cost_noQ": {
+   "est": 0.38,
+   "ci": [
+    -4.73,
+    3.67
+   ],
+   "seed_sd": 1.0
+  },
+  "shared": {
+   "est": 3.31,
+   "ci": [
+    -1.36,
+    9.64
+   ],
+   "seed_sd": 1.84
+  },
+  "matched": {
+   "est": 4.4,
+   "ci": [
+    -1.45,
+    9.26
+   ],
+   "seed_sd": 0.99
+  },
+  "matched_noQ": {
+   "est": 0.15,
+   "ci": [
+    -4.76,
+    2.51
+   ],
+   "seed_sd": 1.12
+  },
+  "SL": {
+   "est": 4.35,
+   "ci": [
+    -2.29,
+    8.07
+   ],
+   "seed_sd": 0.65
+  },
+  "SL_random": {
+   "est": 1.87,
+   "ci": [
+    -3.86,
+    5.42
+   ],
+   "seed_sd": 0.9
+  },
+  "SL_random_noQ": {
+   "est": -0.02,
+   "ci": [
+    -3.81,
+    2.78
+   ],
+   "seed_sd": 0.71
+  },
+  "SL_noQ": {
+   "est": 0.19,
+   "ci": [
+    -4.52,
+    3.85
+   ],
+   "seed_sd": 0.59
+  },
+  "cost LITTLE_noQ": {
+   "est": 0.4,
+   "ci": [
+    -2.13,
+    3.09
+   ],
+   "seed_sd": 0.67
+  },
+  "cost QTL_noQ": {
+   "est": 0.78,
+   "ci": [
+    -4.42,
+    3.97
+   ],
+   "seed_sd": 0.97
+  },
+  "cost MATCHED": {
+   "est": 4.4,
+   "ci": [
+    -1.45,
+    9.26
+   ],
+   "seed_sd": 0.99
+  },
+  "cost MATCHED_noQ": {
+   "est": 0.55,
+   "ci": [
+    -4.2,
+    3.7
+   ],
+   "seed_sd": 1.1
+  },
+  "cost SL_L": {
+   "est": -0.73,
+   "ci": [
+    -4.17,
+    4.25
+   ],
+   "seed_sd": 0.84
+  },
+  "cost SL_Q": {
+   "est": 3.62,
+   "ci": [
+    -1.88,
+    7.68
+   ],
+   "seed_sd": 0.84
+  },
+  "cost SL_R": {
+   "est": 1.14,
+   "ci": [
+    -3.7,
+    6.13
+   ],
+   "seed_sd": 0.97
+  },
+  "cost SL_L_noQ": {
+   "est": -0.28,
+   "ci": [
+    -3.74,
+    3.91
+   ],
+   "seed_sd": 0.94
+  },
+  "cost SL_Q_noQ": {
+   "est": -0.09,
+   "ci": [
+    -4.15,
+    3.91
+   ],
+   "seed_sd": 0.75
+  },
+  "cost SL_R_noQ": {
+   "est": -0.31,
+   "ci": [
+    -4.13,
+    3.91
+   ],
+   "seed_sd": 0.96
+  },
+  "cost MIX10": {
+   "est": 0.33,
+   "ci": [
+    -3.49,
+    2.61
+   ],
+   "seed_sd": 0.81
+  },
+  "cost MIX25": {
+   "est": 0.21,
+   "ci": [
+    -4.05,
+    3.22
+   ],
+   "seed_sd": 1.1
+  },
+  "cost MIX50": {
+   "est": 1.27,
+   "ci": [
+    -4.19,
+    4.73
+   ],
+   "seed_sd": 1.33
+  },
+  "cost MIX75": {
+   "est": 2.67,
+   "ci": [
+    -3.18,
+    6.96
+   ],
+   "seed_sd": 0.9
+  }
+ }
+}

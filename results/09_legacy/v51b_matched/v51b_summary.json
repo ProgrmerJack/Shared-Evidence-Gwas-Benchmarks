@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-04-23T09:43:28.618010",
+  "analyses_complete": [
+    "drug_matched",
+    "arch_null",
+    "ot_gold"
+  ],
+  "claims_strengthened": [
+    "LOLO/LOGO gap (11.7pp, P=0.014)",
+    "LOGO nonlinearity (9.3pp, P=0.013)",
+    "eGene enrichment (100% vs 82.6%, P=0.010)"
+  ],
+  "claims_weakened": [
+    "Drug enrichment (49x \u2192 5.3x, P=6.6e-5)"
+  ],
+  "claims_refuted": [
+    "Replogle footprints (P=0.98)",
+    "PCHiC enrichment (P=0.17)",
+    "ABC enrichment (P=0.40)",
+    "OT gold standard ensemble advantage (-10.3pp)"
+  ],
+  "net_assessment": "3/8 claims strengthened, 1/8 weakened but significant, 4/8 refuted",
+  "manuscript_ready": true
+}

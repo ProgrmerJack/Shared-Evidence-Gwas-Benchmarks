@@ -1,0 +1,80 @@
+{
+ "2512": {
+  "groups at >= 0.5": {
+   "DES": {
+    "loci": 219,
+    "genes": 182
+   },
+   "DP": {
+    "loci": 2091,
+    "genes": 944
+   },
+   "I": {
+    "loci": 11066,
+    "genes": 2011
+   }
+  },
+  "forecast half-width DES - I (p 0.7)": 7.0,
+  "ratio for 10 points": 1.44,
+  "ratio for 20 points": 2.88,
+  "PART 2 held-out cohorts, rows (all scores) D / I": [
+   121,
+   3826
+  ],
+  "PART 2 fit rows D / I": [
+   178,
+   7813
+  ]
+ },
+ "2612approx": {
+  "groups at >= 0.5": {
+   "DES": {
+    "loci": 205,
+    "genes": 163
+   },
+   "DP": {
+    "loci": 3777,
+    "genes": 1170
+   },
+   "I": {
+    "loci": 8463,
+    "genes": 1867
+   }
+  },
+  "forecast half-width DES - I (p 0.7)": 7.3,
+  "ratio for 10 points": 1.36,
+  "ratio for 20 points": 2.73,
+  "PART 2 held-out cohorts, rows (all scores) D / I": [
+   133,
+   3592
+  ],
+  "PART 2 fit rows D / I": [
+   168,
+   6222
+  ]
+ },
+ "PART 3 2612": {
+  "metabolite": {
+   "DES": 10,
+   "DP": 23,
+   "I": 181
+  },
+  "B": {
+   "DES": 17,
+   "DP": 32,
+   "I": 559
+  }
+ },
+ "PART 3 2512": {
+  "metabolite": {
+   "DES": 11,
+   "DP": 20,
+   "I": 200
+  },
+  "B": {
+   "DES": 13,
+   "DP": 21,
+   "I": 658
+  }
+ }
+}

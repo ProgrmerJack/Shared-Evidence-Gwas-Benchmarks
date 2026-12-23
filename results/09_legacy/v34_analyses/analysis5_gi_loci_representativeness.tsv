@@ -1,0 +1,9 @@
+metric	value
+n_gi_loci	29.0
+n_all_loci	381.0
+median_distance_gi_kb	226.652
+median_distance_nongi_kb	217.3335
+distance_ks_p	0.8871402492295775
+median_loeuf_gi	0.586
+median_loeuf_nongi	0.755
+loeuf_ks_p	0.23149744187152915

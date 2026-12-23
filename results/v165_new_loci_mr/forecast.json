@@ -1,0 +1,282 @@
+{
+ "written": "before any outcome was fetched; the test is run whatever this forecast says",
+ "labels": {
+  "frozen clean loci": 1575,
+  "genes": 336,
+  "nearest gene decided by the tie rule": 83
+ },
+ "studies": {
+  "all": 507,
+  "by route": {
+   "none": 255,
+   "tbi": 215,
+   "full": 37
+  },
+  "no harmonised file listed or FinnGen": 255,
+  "plan": {
+   "fetch": 251,
+   "no index, and no metabolite, Mendelian or new-gene locus": 1
+  },
+  "bytes expected": 1579000931.062904,
+  "budget": 25000000000.0
+ },
+ "loci with a harmonised file": 560,
+ "genes with a harmonised file": 207,
+ "loci in the download plan": 558,
+ "sets (loci in the download plan)": {
+  "PRIMARY, all clean loci": {
+   "labelled loci": 558,
+   "labelled genes": 207,
+   "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 553,
+   "instrumented loci (a candidate has a GTEx instrument)": 553,
+   "labelled genes at instrumented loci": 202,
+   "loci whose labelled gene has a GTEx instrument": 424,
+   "such labelled genes": 169,
+   "forecast": {
+    "(a) all loci with a nomination": {
+     "F88 half-width": 8.75,
+     "F88 genes judged / at instrumented loci": [
+      177,
+      403
+     ],
+     "genes at instrumented loci here": 202,
+     "expected genes judged": 88.7,
+     "expected half-width": 12.36,
+     "ratio of F88's estimate to it": 0.95
+    },
+    "(b) loci whose labelled gene was tested": {
+     "F88 half-width": 9.34,
+     "F88 genes judged / at instrumented loci": [
+      162,
+      356
+     ],
+     "genes at instrumented loci here": 169,
+     "expected genes judged": 76.9,
+     "expected half-width": 13.56,
+     "ratio of F88's estimate to it": 0.74
+    }
+   }
+  },
+  "loci whose gene was not judged in F88": {
+   "labelled loci": 241,
+   "labelled genes": 151,
+   "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 236,
+   "instrumented loci (a candidate has a GTEx instrument)": 236,
+   "labelled genes at instrumented loci": 146,
+   "loci whose labelled gene has a GTEx instrument": 192,
+   "such labelled genes": 120,
+   "forecast": {
+    "(a) all loci with a nomination": {
+     "F88 half-width": 8.75,
+     "F88 genes judged / at instrumented loci": [
+      177,
+      403
+     ],
+     "genes at instrumented loci here": 146,
+     "expected genes judged": 64.1,
+     "expected half-width": 14.54,
+     "ratio of F88's estimate to it": 0.81
+    },
+    "(b) loci whose labelled gene was tested": {
+     "F88 half-width": 9.34,
+     "F88 genes judged / at instrumented loci": [
+      162,
+      356
+     ],
+     "genes at instrumented loci here": 120,
+     "expected genes judged": 54.6,
+     "expected half-width": 16.09,
+     "ratio of F88's estimate to it": 0.62
+    }
+   }
+  },
+  "loci whose gene had no label in v153": {
+   "labelled loci": 9,
+   "labelled genes": 8,
+   "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 8,
+   "instrumented loci (a candidate has a GTEx instrument)": 8,
+   "labelled genes at instrumented loci": 7,
+   "loci whose labelled gene has a GTEx instrument": 6,
+   "such labelled genes": 5,
+   "forecast": {
+    "(a) all loci with a nomination": {
+     "F88 half-width": 8.75,
+     "F88 genes judged / at instrumented loci": [
+      177,
+      403
+     ],
+     "genes at instrumented loci here": 7,
+     "expected genes judged": 3.1,
+     "expected half-width": 66.39,
+     "ratio of F88's estimate to it": 0.18
+    },
+    "(b) loci whose labelled gene was tested": {
+     "F88 half-width": 9.34,
+     "F88 genes judged / at instrumented loci": [
+      162,
+      356
+     ],
+     "genes at instrumented loci here": 5,
+     "expected genes judged": 2.3,
+     "expected half-width": 78.81,
+     "ratio of F88's estimate to it": 0.13
+    }
+   }
+  },
+  "metabolite and Mendelian labels": {
+   "labelled loci": 97,
+   "labelled genes": 75,
+   "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 95,
+   "instrumented loci (a candidate has a GTEx instrument)": 95,
+   "labelled genes at instrumented loci": 73,
+   "loci whose labelled gene has a GTEx instrument": 83,
+   "such labelled genes": 65,
+   "forecast": {
+    "(a) all loci with a nomination": {
+     "F88 half-width": 8.75,
+     "F88 genes judged / at instrumented loci": [
+      177,
+      403
+     ],
+     "genes at instrumented loci here": 73,
+     "expected genes judged": 32.1,
+     "expected half-width": 20.56,
+     "ratio of F88's estimate to it": 0.57
+    },
+    "(b) loci whose labelled gene was tested": {
+     "F88 half-width": 9.34,
+     "F88 genes judged / at instrumented loci": [
+      162,
+      356
+     ],
+     "genes at instrumented loci here": 65,
+     "expected genes judged": 29.6,
+     "expected half-width": 21.86,
+     "ratio of F88's estimate to it": 0.46
+    }
+   }
+  },
+  "burden labels": {
+   "labelled loci": 487,
+   "labelled genes": 155,
+   "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 483,
+   "instrumented loci (a candidate has a GTEx instrument)": 483,
+   "labelled genes at instrumented loci": 151,
+   "loci whose labelled gene has a GTEx instrument": 364,
+   "such labelled genes": 124,
+   "forecast": {
+    "(a) all loci with a nomination": {
+     "F88 half-width": 8.75,
+     "F88 genes judged / at instrumented loci": [
+      177,
+      403
+     ],
+     "genes at instrumented loci here": 151,
+     "expected genes judged": 66.3,
+     "expected half-width": 14.29,
+     "ratio of F88's estimate to it": 0.82
+    },
+    "(b) loci whose labelled gene was tested": {
+     "F88 half-width": 9.34,
+     "F88 genes judged / at instrumented loci": [
+      162,
+      356
+     ],
+     "genes at instrumented loci here": 124,
+     "expected genes judged": 56.4,
+     "expected half-width": 15.83,
+     "ratio of F88's estimate to it": 0.63
+    }
+   }
+  },
+  "coincidental share <= 0.10": {
+   "labelled loci": 324,
+   "labelled genes": 126,
+   "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 321,
+   "instrumented loci (a candidate has a GTEx instrument)": 321,
+   "labelled genes at instrumented loci": 123,
+   "loci whose labelled gene has a GTEx instrument": 230,
+   "such labelled genes": 104,
+   "forecast": {
+    "(a) all loci with a nomination": {
+     "F88 half-width": 8.75,
+     "F88 genes judged / at instrumented loci": [
+      177,
+      403
+     ],
+     "genes at instrumented loci here": 123,
+     "expected genes judged": 54.0,
+     "expected half-width": 15.84,
+     "ratio of F88's estimate to it": 0.74
+    },
+    "(b) loci whose labelled gene was tested": {
+     "F88 half-width": 9.34,
+     "F88 genes judged / at instrumented loci": [
+      162,
+      356
+     ],
+     "genes at instrumented loci here": 104,
+     "expected genes judged": 47.3,
+     "expected half-width": 17.28,
+     "ratio of F88's estimate to it": 0.58
+    }
+   }
+  }
+ },
+ "F88 loci, same counts": {
+  "labelled loci": 1859,
+  "labelled genes": 404,
+  "can be run (chromosome 1-22, a candidate with an eQTLGen probe)": 1857,
+  "instrumented loci (a candidate has a GTEx instrument)": 1856,
+  "labelled genes at instrumented loci": 403,
+  "loci whose labelled gene has a GTEx instrument": 1479,
+  "such labelled genes": 356
+ },
+ "publications left out one at a time": [
+  {
+   "pubmedId": "42162431",
+   "loci in plan": 186
+  },
+  {
+   "pubmedId": "41896352",
+   "loci in plan": 82
+  },
+  {
+   "pubmedId": "41606330",
+   "loci in plan": 69
+  },
+  {
+   "pubmedId": "34662886",
+   "loci in plan": 51
+  },
+  {
+   "pubmedId": "40139892",
+   "loci in plan": 34
+  }
+ ],
+ "overlap with F88's loci, loci in the plan": {
+  "with an F88 locus of the same gene within 1 Mb": 456,
+  "share": 0.817,
+  "publications also behind F88's loci": [
+   "34662886",
+   "40770095"
+  ],
+  "studies in both": 0
+ },
+ "cohorts of the loci in the plan": {
+  "UK Biobank named": 216,
+  "Estonian Biobank only": 169,
+  "loci": 558
+ },
+ "F88 loci with UK Biobank named": [
+  1346,
+  1859
+ ],
+ "ancestry of the loci in the plan (Open Targets LD populations)": {
+  "nfe": 419,
+  "eas": 114,
+  "afr": 18,
+  "afr+amr+eas+nfe": 5,
+  "eas+nfe": 2
+ }
+}

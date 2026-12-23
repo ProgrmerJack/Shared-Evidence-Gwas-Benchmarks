@@ -1,0 +1,103 @@
+{
+ "items": 28,
+ "read_by_second_coder": 28,
+ "same_class": 18,
+ "share_same_class": 0.6428571428571429,
+ "kappa_class": 0.4696969696969697,
+ "same_any_sharing": 27,
+ "kappa_any_sharing": 0.9204545454545455,
+ "first": {
+  "shared": 13,
+  "independent": 9,
+  "partly": 5,
+  "unclear": 1
+ },
+ "second": {
+  "shared": 10,
+  "partly": 9,
+  "independent": 9
+ },
+ "first_any": 18,
+ "second_any": 19,
+ "acknowledgement": {
+  "items": 18,
+  "same": 9,
+  "kappa": 0.2894736842105263,
+  "first_clearly": 5,
+  "second_clearly": 4,
+  "clearly_by_both": 4,
+  "second_clearly_all": 5
+ },
+ "disagreements": [
+  {
+   "n": 3,
+   "evaluation": "Open Targets 2026 (\"Human Pleiotropic Map\"), held-out test",
+   "first": "partly",
+   "second": "shared",
+   "second_reason": "The held-out genes come from the same effector gene list (old gold standards, ChEMBL, rare-disease sources) as the training genes; the source is disclosed and the test is called unbiased."
+  },
+  {
+   "n": 5,
+   "evaluation": "Open Targets documentation and Hugging Face model card, release 26.12",
+   "first": "partly",
+   "second": "shared",
+   "second_reason": "Test and training genes are two parts of one effector gene list, so the label source is the training source; the page discloses this and the model card notes inherited gold-standard bias, but not the consequence for the metrics."
+  },
+  {
+   "n": 7,
+   "evaluation": "Karim 2026 (medRxiv)",
+   "first": "shared",
+   "second": "partly",
+   "second_reason": "pQTL MR and colocalisation do not use drug data, but the L2G filter in the main analysis comes from a model trained partly on drug targets; the paper calls L2G supervised without naming that source."
+  },
+  {
+   "n": 8,
+   "evaluation": "Duffy 2024 (genetic priority score, Nat Genet)",
+   "first": "shared",
+   "second": "partly",
+   "second_reason": "Score weights were fitted on Open Targets drug indications, so that label set shares the training source, while SIDER is a separate set with overlapping drugs removed; alternative: shared, because the L2G feature was itself trained partly on drug targets."
+  },
+  {
+   "n": 9,
+   "evaluation": "Ji 2026 (npj Drug Discov)",
+   "first": "shared",
+   "second": "partly",
+   "second_reason": "Only L2G was trained on pharmacological gold standards; eQTL colocalisation and nearest gene use no drug information."
+  },
+  {
+   "n": 10,
+   "evaluation": "Lessard 2024 (BMC Genomics)",
+   "first": "shared",
+   "second": "partly",
+   "second_reason": "Part of the gold-standard file rests on coding variants, proximity or molecular QTLs that the ranking uses, while other entries rest on drugs, biology or experiments; alternative: shared."
+  },
+  {
+   "n": 13,
+   "evaluation": "PCOS prioritisation 2026 (npj Syst Biol Appl)",
+   "first": "shared",
+   "second": "partly",
+   "second_reason": "The own score was tuned on the same ChEMBL positives used for benchmarking and L2G was trained partly on ChEMBL, but PoPS, MAGMA and FUMA were not; alternative: shared, if only the own score and L2G count."
+  },
+  {
+   "n": 14,
+   "evaluation": "Kohleick 2026 (DEFA), against L2G",
+   "first": "shared",
+   "second": "partly",
+   "second_reason": "Mendelian and drug labels overlap with knowledge-graph features and with L2G training sources, whereas the knowledge-free models and the gene-burden label largely do not, and pairs in L2G training were removed from the drug test."
+  },
+  {
+   "n": 18,
+   "evaluation": "Effector Index 2020 preprint",
+   "first": "partly",
+   "second": "shared",
+   "second_reason": "Mendelian genes and drug targets are both the training and the test labels across held-out traits, and the enlarged T2D list adds coding evidence, a type close to the coding-impact features; alternative: partly, for the independently curated T2D list."
+  },
+  {
+   "n": 28,
+   "evaluation": "ProGeM 2019 (NAR)",
+   "first": "unclear",
+   "second": "partly",
+   "second_reason": "KEGG and biochemical literature informed both the mQTL labels and the top-down component, but the cis-pQTL labels rest on protein identity and were tested only with the bottom-up component."
+  }
+ ]
+}

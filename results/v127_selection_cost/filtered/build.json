@@ -1,0 +1,87 @@
+{
+ "filtered_before_dedup": {
+  "burden": {
+   "size": 2051,
+   "nunique": 356
+  },
+  "crispri": {
+   "size": 1241,
+   "nunique": 252
+  },
+  "metabolite": {
+   "size": 190,
+   "nunique": 141
+  }
+ },
+ "dropped_conflicting": {
+  "BURDEN": 2
+ },
+ "called_gene_not_candidate": {},
+ "gate_published_score_max_diff": 0.0004999999999999449,
+ "rows": {
+  "BURDEN": {
+   "rows": 2023,
+   "genes": 355,
+   "nearest": 0.645,
+   "coding": 0.346
+  },
+  "CODING_OWN": {
+   "rows": 3607,
+   "genes": 743,
+   "nearest": 1.0,
+   "coding": 1.0
+  },
+  "CRISPRI": {
+   "rows": 1200,
+   "genes": 252,
+   "nearest": 0.521,
+   "coding": 0.142
+  },
+  "EQTL": {
+   "rows": 18498,
+   "genes": 4060,
+   "nearest": 0.699,
+   "coding": 0.138
+  },
+  "EQTL_OTHER": {
+   "rows": 6153,
+   "genes": 1950,
+   "nearest": 0.62,
+   "coding": 0.11
+  },
+  "GTEX": {
+   "rows": 16191,
+   "genes": 3676,
+   "nearest": 0.688,
+   "coding": 0.158
+  },
+  "METAB": {
+   "rows": 190,
+   "genes": 141,
+   "nearest": 0.737,
+   "coding": 0.274
+  },
+  "PQTL": {
+   "rows": 4842,
+   "genes": 715,
+   "nearest": 0.606,
+   "coding": 0.423
+  },
+  "SQTL": {
+   "rows": 14847,
+   "genes": 3585,
+   "nearest": 0.67,
+   "coding": 0.168
+  }
+ },
+ "gate_stored_pick": {
+  "v102": {
+   "compared": 32734,
+   "identical": 32734
+  },
+  "v112_labelled": {
+   "compared": 3013,
+   "identical": 3013
+  }
+ }
+}

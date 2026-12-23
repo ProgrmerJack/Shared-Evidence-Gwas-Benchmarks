@@ -1,0 +1,5 @@
+trait	precision	n_loci	n_correct
+Platelet count (PLT)	0.6438356164383562	146	94
+White blood cell count (WBC)	0.5982905982905983	117	70
+Red blood cell count (RBC)	0.504950495049505	101	51
+LDL Cholesterol	0.5294117647058824	17	9

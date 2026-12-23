@@ -1,0 +1,52 @@
+{
+  "benchmark": "FinnGen blood (benchmark_with_l2g_2025.tsv)",
+  "n_positive_bearing_loci": 381,
+  "pct_positive_genes_reused": 68.2,
+  "recurrent_single_chr": 116,
+  "n_recurrent": 116,
+  "metric": "top-1 precision",
+  "results": {
+    "distance_baseline": {
+      "top1": 0.3465,
+      "n": 381
+    },
+    "L2G_integrated_primary": {
+      "LOLO": {
+        "top1": 0.6483,
+        "n": 381
+      },
+      "LOCO": {
+        "top1": 0.4068,
+        "n": 381
+      },
+      "LOGO": {
+        "top1": 0.3727,
+        "n": 381
+      },
+      "deltas_pp": {
+        "LOLO_minus_LOGO": 27.56,
+        "LOLO_minus_LOCO": 24.15,
+        "LOCO_minus_LOGO": 3.41
+      }
+    },
+    "chromatin_ensemble": {
+      "LOLO": {
+        "top1": 0.5774,
+        "n": 381
+      },
+      "LOCO": {
+        "top1": 0.3648,
+        "n": 381
+      },
+      "LOGO": {
+        "top1": 0.3412,
+        "n": 381
+      },
+      "deltas_pp": {
+        "LOLO_minus_LOGO": 23.62,
+        "LOLO_minus_LOCO": 21.26,
+        "LOCO_minus_LOGO": 2.36
+      }
+    }
+  }
+}

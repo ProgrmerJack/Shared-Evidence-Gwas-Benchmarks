@@ -1,0 +1,147 @@
+{
+ "protein_labels": {
+  "main": 569,
+  "own": 569,
+  "same": 569
+ },
+ "geometry_max_abs_difference": 4.996003610813204e-16,
+ "nearest_gene_differs": 0,
+ "protein_loci_also_in_other_sets": 1,
+ "PRIMARY new outcomes": {
+  "loci": 749,
+  "est": {
+   "gain_L2G": 13.94,
+   "gain_geo": 11.28,
+   "D": 2.66,
+   "which": 3.43,
+   "Dmirror": 3.53
+  },
+  "ci95": {
+   "gain_L2G": [
+    11.31,
+    16.27
+   ],
+   "gain_geo": [
+    8.46,
+    13.84
+   ],
+   "D": [
+    -0.62,
+    5.89
+   ],
+   "which": [
+    1.96,
+    4.82
+   ],
+   "Dmirror": [
+    0.2,
+    6.43
+   ]
+  },
+  "max_diff_est": 0.0,
+  "max_diff_ci": 0.3,
+  "word": "undecided",
+  "same_word": true,
+  "same_loci": true
+ },
+ "burcri": {
+  "loci": 1061,
+  "est": {
+   "gain_L2G": 15.28,
+   "gain_geo": 12.81,
+   "D": 2.47,
+   "which": 0.99,
+   "Dmirror": 1.5
+  },
+  "ci95": {
+   "gain_L2G": [
+    11.32,
+    19.13
+   ],
+   "gain_geo": [
+    8.46,
+    16.9
+   ],
+   "D": [
+    -2.59,
+    7.48
+   ],
+   "which": [
+    -0.81,
+    2.71
+   ],
+   "Dmirror": [
+    -3.34,
+    6.14
+   ]
+  },
+  "max_diff_est": 0.0,
+  "max_diff_ci": 0.5600000000000005,
+  "word": "undecided",
+  "same_word": true,
+  "same_loci": true
+ },
+ "POOLED new + burcri": {
+  "loci": 1810,
+  "est": {
+   "gain_L2G": 16.01,
+   "gain_geo": 12.98,
+   "D": 3.03,
+   "which": 2.34,
+   "Dmirror": 3.08
+  },
+  "ci95": {
+   "gain_L2G": [
+    12.8,
+    18.56
+   ],
+   "gain_geo": [
+    10.24,
+    15.66
+   ],
+   "D": [
+    0.02,
+    5.72
+   ],
+   "which": [
+    1.12,
+    3.39
+   ],
+   "Dmirror": [
+    0.27,
+    5.45
+   ]
+  },
+  "max_diff_est": 0.0,
+  "max_diff_ci": 0.6799999999999997,
+  "word": "L2G's confidence adds over geometry",
+  "same_word": true,
+  "same_loci": true
+ },
+ "drug": {
+  "loci": 238595,
+  "est": {
+   "gain_L2G": 0.0538,
+   "gain_geo": 0.0732,
+   "D": -0.0195
+  },
+  "ci95": {
+   "gain_L2G": [
+    -0.078,
+    0.1645
+   ],
+   "gain_geo": [
+    -0.1194,
+    0.2268
+   ],
+   "D": [
+    -0.1322,
+    0.1033
+   ]
+  },
+  "max_diff_est": 0.00035425317019100594,
+  "word": "no test: L2G's confidence itself shows no gain here",
+  "same_word": true
+ },
+ "all_match": true
+}

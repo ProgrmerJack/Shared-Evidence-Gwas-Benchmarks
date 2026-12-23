@@ -1,0 +1,100 @@
+{
+  "per_class": {
+    "canonical_v61": {
+      "n": 31,
+      "n_with_pph4": 25,
+      "n_missing": 6,
+      "mean_pph4": 0.6569869937450414,
+      "median_pph4": 0.75416023068285,
+      "frac_ge_0.5": 0.6,
+      "frac_ge_0.8": 0.48
+    },
+    "L2Gsub_44": {
+      "n": 44,
+      "n_with_pph4": 38,
+      "n_missing": 6,
+      "mean_pph4": 0.7624580198912789,
+      "median_pph4": 0.9484370278940439,
+      "frac_ge_0.5": 0.7368421052631579,
+      "frac_ge_0.8": 0.6578947368421053
+    },
+    "shared_core": {
+      "n": 19,
+      "n_with_pph4": 15,
+      "n_missing": 4,
+      "mean_pph4": 0.7036484965629293,
+      "median_pph4": 0.939931425576453,
+      "frac_ge_0.5": 0.6666666666666666,
+      "frac_ge_0.8": 0.6
+    },
+    "distance_correct_ctrl": {
+      "n": 133,
+      "n_with_pph4": 120,
+      "n_missing": 13,
+      "mean_pph4": 0.7955340214275058,
+      "median_pph4": 0.982650930526838,
+      "frac_ge_0.5": 0.8083333333333333,
+      "frac_ge_0.8": 0.6916666666666667
+    },
+    "random_ctrl": {
+      "n": 100,
+      "n_with_pph4": 88,
+      "n_missing": 12,
+      "mean_pph4": 0.7278218703390782,
+      "median_pph4": 0.8983202015392759,
+      "frac_ge_0.5": 0.7386363636363636,
+      "frac_ge_0.8": 0.5681818181818182
+    }
+  },
+  "comparisons": {
+    "canonical_v61_vs_distance_correct_ctrl": {
+      "n_t": 25,
+      "n_c": 120,
+      "median_t": 0.75416023068285,
+      "median_c": 0.982650930526838,
+      "U": 1159.0,
+      "p": 0.07467278808884478
+    },
+    "canonical_v61_vs_random_ctrl": {
+      "n_t": 25,
+      "n_c": 88,
+      "median_t": 0.75416023068285,
+      "median_c": 0.8983202015392759,
+      "U": 982.5,
+      "p": 0.4183053274726858
+    },
+    "L2Gsub_44_vs_distance_correct_ctrl": {
+      "n_t": 38,
+      "n_c": 120,
+      "median_t": 0.9484370278940439,
+      "median_c": 0.982650930526838,
+      "U": 2114.0,
+      "p": 0.5007183222866518
+    },
+    "L2Gsub_44_vs_random_ctrl": {
+      "n_t": 38,
+      "n_c": 88,
+      "median_t": 0.9484370278940439,
+      "median_c": 0.8983202015392759,
+      "U": 1769.5,
+      "p": 0.6061029136757652
+    },
+    "shared_core_vs_distance_correct_ctrl": {
+      "n_t": 15,
+      "n_c": 120,
+      "median_t": 0.939931425576453,
+      "median_c": 0.982650930526838,
+      "U": 832.0,
+      "p": 0.6364531305524519
+    },
+    "shared_core_vs_random_ctrl": {
+      "n_t": 15,
+      "n_c": 88,
+      "median_t": 0.939931425576453,
+      "median_c": 0.8983202015392759,
+      "U": 685.5,
+      "p": 0.8151719159559706
+    }
+  },
+  "note": "Uses `max` column = max PP.H4 across all eQTL Catalogue datasets (Kerimov 2021). Per-cell-type stratification in v70."
+}

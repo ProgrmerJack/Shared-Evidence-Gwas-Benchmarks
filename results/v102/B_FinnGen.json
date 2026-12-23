@@ -1,0 +1,3015 @@
+{
+ "universe": "FinnGen",
+ "n_loci": 14935,
+ "n_clusters": 3061,
+ "n_boot": 500,
+ "sources": {
+  "pqtl_coloc": {
+   "n_single_call": 696,
+   "n_any_call": 760,
+   "nearest1_raw": {
+    "est": 0.5345,
+    "ci95": [
+     0.4499,
+     0.615
+    ],
+    "se": 0.0446
+   },
+   "nearest1_ipw": {
+    "est": 0.5707,
+    "ci95": [
+     0.5026,
+     0.6329
+    ],
+    "se": 0.0349
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.5645,
+    "ci95": [
+     0.4971,
+     0.6269
+    ],
+    "se": 0.0341
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.5767,
+    "ci95": [
+     0.5049,
+     0.6389
+    ],
+    "se": 0.0352
+   },
+   "nearest_body_raw": {
+    "est": 0.6049,
+    "ci95": [
+     0.5227,
+     0.6793
+    ],
+    "se": 0.0414
+   },
+   "nearest_body_ipw": {
+    "est": 0.6357,
+    "ci95": [
+     0.5678,
+     0.7048
+    ],
+    "se": 0.0354
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.6313,
+    "ci95": [
+     0.5653,
+     0.6995
+    ],
+    "se": 0.035
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.6408,
+    "ci95": [
+     0.5703,
+     0.7088
+    ],
+    "se": 0.0356
+   },
+   "nearest2_raw": {
+    "est": 0.1593,
+    "ci95": [
+     0.1174,
+     0.2073
+    ],
+    "se": 0.0228
+   },
+   "nearest2_ipw": {
+    "est": 0.1661,
+    "ci95": [
+     0.1209,
+     0.219
+    ],
+    "se": 0.0256
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.166,
+    "ci95": [
+     0.1215,
+     0.2146
+    ],
+    "se": 0.025
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.1658,
+    "ci95": [
+     0.121,
+     0.2211
+    ],
+    "se": 0.0256
+   },
+   "nearest3_raw": {
+    "est": 0.0823,
+    "ci95": [
+     0.0515,
+     0.1177
+    ],
+    "se": 0.0175
+   },
+   "nearest3_ipw": {
+    "est": 0.0983,
+    "ci95": [
+     0.0628,
+     0.1429
+    ],
+    "se": 0.0199
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.0983,
+    "ci95": [
+     0.0627,
+     0.1417
+    ],
+    "se": 0.0197
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.0979,
+    "ci95": [
+     0.0624,
+     0.1427
+    ],
+    "se": 0.0198
+   },
+   "l2g_top_raw": {
+    "est": 0.8132,
+    "ci95": [
+     0.7475,
+     0.873
+    ],
+    "se": 0.0317
+   },
+   "l2g_top_ipw": {
+    "est": 0.8251,
+    "ci95": [
+     0.7759,
+     0.875
+    ],
+    "se": 0.0268
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 0.8225,
+    "ci95": [
+     0.7703,
+     0.8744
+    ],
+    "se": 0.0265
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 0.8276,
+    "ci95": [
+     0.7781,
+     0.8763
+    ],
+    "se": 0.0267
+   },
+   "random_candidate_raw": {
+    "est": 0.1293,
+    "ci95": [
+     0.0966,
+     0.1683
+    ],
+    "se": 0.0187
+   },
+   "random_candidate_ipw": {
+    "est": 0.2055,
+    "ci95": [
+     0.1569,
+     0.2657
+    ],
+    "se": 0.0285
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.196,
+    "ci95": [
+     0.1488,
+     0.248
+    ],
+    "se": 0.0253
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.2166,
+    "ci95": [
+     0.164,
+     0.278
+    ],
+    "se": 0.0299
+   },
+   "chance_raw": {
+    "est": 0.1217,
+    "ci95": [
+     0.0975,
+     0.1529
+    ],
+    "se": 0.0147
+   },
+   "chance_ipw": {
+    "est": 0.1925,
+    "ci95": [
+     0.1527,
+     0.2544
+    ],
+    "se": 0.0258
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.1823,
+    "ci95": [
+     0.1468,
+     0.2256
+    ],
+    "se": 0.0213
+   },
+   "chance_ipw_capNone": {
+    "est": 0.2022,
+    "ci95": [
+     0.1567,
+     0.2671
+    ],
+    "se": 0.0278
+   },
+   "nearest1_anycall": {
+    "est": 0.5752,
+    "ci95": [
+     0.5098,
+     0.6368
+    ],
+    "se": 0.0341
+   },
+   "n_single_call_with_l2g_pick": 696,
+   "ess_nearest1_ipw": 473.1,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.5521,
+     413
+    ],
+    "T2": [
+     0.482,
+     222
+    ],
+    "T3_far": [
+     0.6066,
+     61
+    ]
+   }
+  },
+  "coding_ind": {
+   "n_single_call": 130,
+   "n_any_call": 132,
+   "nearest1_raw": {
+    "est": 0.4923,
+    "ci95": [
+     0.3625,
+     0.6272
+    ],
+    "se": 0.0672
+   },
+   "nearest1_ipw": {
+    "est": 0.4351,
+    "ci95": [
+     0.2844,
+     0.6372
+    ],
+    "se": 0.0937
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.4291,
+    "ci95": [
+     0.2739,
+     0.6113
+    ],
+    "se": 0.0844
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.436,
+    "ci95": [
+     0.264,
+     0.6438
+    ],
+    "se": 0.0979
+   },
+   "nearest_body_raw": {
+    "est": 0.6846,
+    "ci95": [
+     0.5817,
+     0.7824
+    ],
+    "se": 0.0524
+   },
+   "nearest_body_ipw": {
+    "est": 0.6122,
+    "ci95": [
+     0.4622,
+     0.8078
+    ],
+    "se": 0.0891
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.6204,
+    "ci95": [
+     0.4687,
+     0.7901
+    ],
+    "se": 0.0813
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.6114,
+    "ci95": [
+     0.4347,
+     0.8095
+    ],
+    "se": 0.0957
+   },
+   "nearest2_raw": {
+    "est": 0.1163,
+    "ci95": [
+     0.0543,
+     0.1951
+    ],
+    "se": 0.0364
+   },
+   "nearest2_ipw": {
+    "est": 0.0918,
+    "ci95": [
+     0.0337,
+     0.1826
+    ],
+    "se": 0.0392
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.1003,
+    "ci95": [
+     0.0411,
+     0.2026
+    ],
+    "se": 0.0432
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.0909,
+    "ci95": [
+     0.0321,
+     0.1804
+    ],
+    "se": 0.0383
+   },
+   "nearest3_raw": {
+    "est": 0.1969,
+    "ci95": [
+     0.113,
+     0.2933
+    ],
+    "se": 0.0464
+   },
+   "nearest3_ipw": {
+    "est": 0.2207,
+    "ci95": [
+     0.0927,
+     0.3301
+    ],
+    "se": 0.0591
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.2396,
+    "ci95": [
+     0.1007,
+     0.3626
+    ],
+    "se": 0.0645
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.2187,
+    "ci95": [
+     0.0899,
+     0.3093
+    ],
+    "se": 0.056
+   },
+   "l2g_top_raw": {
+    "est": 0.7692,
+    "ci95": [
+     0.6551,
+     0.8549
+    ],
+    "se": 0.0514
+   },
+   "l2g_top_ipw": {
+    "est": 0.7204,
+    "ci95": [
+     0.5415,
+     0.8958
+    ],
+    "se": 0.09
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 0.7385,
+    "ci95": [
+     0.5654,
+     0.8833
+    ],
+    "se": 0.0832
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 0.7186,
+    "ci95": [
+     0.5161,
+     0.8992
+    ],
+    "se": 0.0979
+   },
+   "random_candidate_raw": {
+    "est": 0.0385,
+    "ci95": [
+     0.0088,
+     0.0736
+    ],
+    "se": 0.0173
+   },
+   "random_candidate_ipw": {
+    "est": 0.0871,
+    "ci95": [
+     0.0145,
+     0.1856
+    ],
+    "se": 0.0426
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.091,
+    "ci95": [
+     0.0176,
+     0.1861
+    ],
+    "se": 0.0414
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.0863,
+    "ci95": [
+     0.014,
+     0.1828
+    ],
+    "se": 0.0422
+   },
+   "chance_raw": {
+    "est": 0.1138,
+    "ci95": [
+     0.0875,
+     0.1456
+    ],
+    "se": 0.0153
+   },
+   "chance_ipw": {
+    "est": 0.1648,
+    "ci95": [
+     0.1281,
+     0.2337
+    ],
+    "se": 0.0264
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.1656,
+    "ci95": [
+     0.1244,
+     0.2363
+    ],
+    "se": 0.0264
+   },
+   "chance_ipw_capNone": {
+    "est": 0.1647,
+    "ci95": [
+     0.1315,
+     0.2323
+    ],
+    "se": 0.0256
+   },
+   "nearest1_anycall": {
+    "est": 0.4415,
+    "ci95": [
+     0.2926,
+     0.6437
+    ],
+    "se": 0.0932
+   },
+   "n_single_call_with_l2g_pick": 130,
+   "ess_nearest1_ipw": 43.2,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.6301,
+     73
+    ],
+    "T2": [
+     0.2414,
+     29
+    ],
+    "T3_far": [
+     0.3929,
+     28
+    ]
+   }
+  },
+  "coding_own": {
+   "n_single_call": 600,
+   "n_any_call": 600,
+   "nearest1_raw": {
+    "est": 0.6567,
+    "ci95": [
+     0.5438,
+     0.7524
+    ],
+    "se": 0.0565
+   },
+   "nearest1_ipw": {
+    "est": 0.669,
+    "ci95": [
+     0.5195,
+     0.8246
+    ],
+    "se": 0.0767
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.6736,
+    "ci95": [
+     0.5677,
+     0.7814
+    ],
+    "se": 0.0539
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.7447,
+    "ci95": [
+     0.5532,
+     0.872
+    ],
+    "se": 0.082
+   },
+   "nearest_body_raw": {
+    "est": 0.9636,
+    "ci95": [
+     0.9401,
+     0.9837
+    ],
+    "se": 0.0109
+   },
+   "nearest_body_ipw": {
+    "est": 0.9709,
+    "ci95": [
+     0.9294,
+     0.9907
+    ],
+    "se": 0.0157
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.9601,
+    "ci95": [
+     0.9249,
+     0.9824
+    ],
+    "se": 0.0147
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.9784,
+    "ci95": [
+     0.9472,
+     0.9931
+    ],
+    "se": 0.0127
+   },
+   "nearest2_raw": {
+    "est": 0.1589,
+    "ci95": [
+     0.077,
+     0.2754
+    ],
+    "se": 0.051
+   },
+   "nearest2_ipw": {
+    "est": 0.2143,
+    "ci95": [
+     0.0732,
+     0.3324
+    ],
+    "se": 0.0683
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.1859,
+    "ci95": [
+     0.0832,
+     0.2919
+    ],
+    "se": 0.0527
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.1684,
+    "ci95": [
+     0.052,
+     0.3339
+    ],
+    "se": 0.0697
+   },
+   "nearest3_raw": {
+    "est": 0.1244,
+    "ci95": [
+     0.0692,
+     0.1866
+    ],
+    "se": 0.0309
+   },
+   "nearest3_ipw": {
+    "est": 0.0807,
+    "ci95": [
+     0.0272,
+     0.1512
+    ],
+    "se": 0.0337
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.0798,
+    "ci95": [
+     0.0446,
+     0.1229
+    ],
+    "se": 0.0204
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.0562,
+    "ci95": [
+     0.0155,
+     0.1276
+    ],
+    "se": 0.0295
+   },
+   "l2g_top_raw": {
+    "est": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "se": 0.0
+   },
+   "l2g_top_ipw": {
+    "est": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "se": 0.0
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "se": 0.0
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "se": 0.0
+   },
+   "random_candidate_raw": {
+    "est": 0.0667,
+    "ci95": [
+     0.0455,
+     0.0924
+    ],
+    "se": 0.0118
+   },
+   "random_candidate_ipw": {
+    "est": 0.0925,
+    "ci95": [
+     0.0317,
+     0.1718
+    ],
+    "se": 0.0372
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.0861,
+    "ci95": [
+     0.0484,
+     0.1336
+    ],
+    "se": 0.0207
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.0917,
+    "ci95": [
+     0.0167,
+     0.2221
+    ],
+    "se": 0.055
+   },
+   "chance_raw": {
+    "est": 0.0965,
+    "ci95": [
+     0.0813,
+     0.1158
+    ],
+    "se": 0.0091
+   },
+   "chance_ipw": {
+    "est": 0.1533,
+    "ci95": [
+     0.1023,
+     0.2202
+    ],
+    "se": 0.0308
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.1322,
+    "ci95": [
+     0.1062,
+     0.1621
+    ],
+    "se": 0.0136
+   },
+   "chance_ipw_capNone": {
+    "est": 0.1523,
+    "ci95": [
+     0.0919,
+     0.2492
+    ],
+    "se": 0.0435
+   },
+   "nearest1_anycall": {
+    "est": 0.669,
+    "ci95": [
+     0.5195,
+     0.8246
+    ],
+    "se": 0.0767
+   },
+   "n_single_call_with_l2g_pick": 600,
+   "ess_nearest1_ipw": 48.5,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.7645,
+     327
+    ],
+    "T2": [
+     0.511,
+     182
+    ],
+    "T3_far": [
+     0.5604,
+     91
+    ]
+   }
+  },
+  "burden": {
+   "n_single_call": 56,
+   "n_any_call": 61,
+   "nearest1_raw": {
+    "est": 0.5714,
+    "ci95": [
+     0.4156,
+     0.7375
+    ],
+    "se": 0.0832
+   },
+   "nearest1_ipw": {
+    "est": 0.6495,
+    "ci95": [
+     0.452,
+     0.8044
+    ],
+    "se": 0.0943
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.6339,
+    "ci95": [
+     0.4287,
+     0.7874
+    ],
+    "se": 0.0903
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.6498,
+    "ci95": [
+     0.4536,
+     0.8079
+    ],
+    "se": 0.0965
+   },
+   "nearest_body_raw": {
+    "est": 0.5357,
+    "ci95": [
+     0.3938,
+     0.6979
+    ],
+    "se": 0.0788
+   },
+   "nearest_body_ipw": {
+    "est": 0.6724,
+    "ci95": [
+     0.4667,
+     0.8211
+    ],
+    "se": 0.0887
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.6587,
+    "ci95": [
+     0.4602,
+     0.8022
+    ],
+    "se": 0.0868
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.6727,
+    "ci95": [
+     0.4742,
+     0.8301
+    ],
+    "se": 0.0904
+   },
+   "nearest2_raw": {
+    "est": 0.0727,
+    "ci95": [
+     0.0174,
+     0.1522
+    ],
+    "se": 0.0348
+   },
+   "nearest2_ipw": {
+    "est": 0.0426,
+    "ci95": [
+     0.0045,
+     0.1307
+    ],
+    "se": 0.0327
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.0463,
+    "ci95": [
+     0.0051,
+     0.1304
+    ],
+    "se": 0.0331
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.0421,
+    "ci95": [
+     0.0044,
+     0.1287
+    ],
+    "se": 0.0326
+   },
+   "nearest3_raw": {
+    "est": 0.0556,
+    "ci95": [
+     0.0,
+     0.1415
+    ],
+    "se": 0.0391
+   },
+   "nearest3_ipw": {
+    "est": 0.0573,
+    "ci95": [
+     0.0,
+     0.1503
+    ],
+    "se": 0.0426
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.06,
+    "ci95": [
+     0.0,
+     0.1436
+    ],
+    "se": 0.0403
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.0567,
+    "ci95": [
+     0.0,
+     0.1573
+    ],
+    "se": 0.0435
+   },
+   "l2g_top_raw": {
+    "est": 0.5893,
+    "ci95": [
+     0.4496,
+     0.7593
+    ],
+    "se": 0.0821
+   },
+   "l2g_top_ipw": {
+    "est": 0.6916,
+    "ci95": [
+     0.489,
+     0.8432
+    ],
+    "se": 0.0866
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 0.6795,
+    "ci95": [
+     0.4837,
+     0.8202
+    ],
+    "se": 0.0849
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 0.6919,
+    "ci95": [
+     0.4955,
+     0.8473
+    ],
+    "se": 0.0882
+   },
+   "random_candidate_raw": {
+    "est": 0.1071,
+    "ci95": [
+     0.0354,
+     0.1891
+    ],
+    "se": 0.042
+   },
+   "random_candidate_ipw": {
+    "est": 0.2428,
+    "ci95": [
+     0.0269,
+     0.4554
+    ],
+    "se": 0.1085
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.1933,
+    "ci95": [
+     0.0285,
+     0.381
+    ],
+    "se": 0.0871
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.2434,
+    "ci95": [
+     0.0266,
+     0.4819
+    ],
+    "se": 0.1164
+   },
+   "chance_raw": {
+    "est": 0.1189,
+    "ci95": [
+     0.0836,
+     0.1702
+    ],
+    "se": 0.0217
+   },
+   "chance_ipw": {
+    "est": 0.2413,
+    "ci95": [
+     0.1148,
+     0.4305
+    ],
+    "se": 0.0835
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.2067,
+    "ci95": [
+     0.1129,
+     0.3399
+    ],
+    "se": 0.0585
+   },
+   "chance_ipw_capNone": {
+    "est": 0.2419,
+    "ci95": [
+     0.1152,
+     0.474
+    ],
+    "se": 0.0926
+   },
+   "nearest1_anycall": {
+    "est": 0.6469,
+    "ci95": [
+     0.4557,
+     0.8148
+    ],
+    "se": 0.0912
+   },
+   "n_single_call_with_l2g_pick": 56,
+   "ess_nearest1_ipw": 25.6,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.6176,
+     34
+    ],
+    "T2": [
+     0.2143,
+     14
+    ],
+    "T3_far": [
+     1.0,
+     8
+    ]
+   }
+  },
+  "crispri": {
+   "n_single_call": 30,
+   "n_any_call": 33,
+   "nearest1_raw": {
+    "est": 0.4,
+    "ci95": [
+     0.1913,
+     0.6032
+    ],
+    "se": 0.1046
+   },
+   "nearest1_ipw": {
+    "est": 0.1663,
+    "ci95": [
+     0.0674,
+     0.4618
+    ],
+    "se": 0.1007
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.1802,
+    "ci95": [
+     0.0785,
+     0.4513
+    ],
+    "se": 0.0973
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.1647,
+    "ci95": [
+     0.0644,
+     0.4609
+    ],
+    "se": 0.1019
+   },
+   "nearest_body_raw": {
+    "est": 0.3833,
+    "ci95": [
+     0.1905,
+     0.5965
+    ],
+    "se": 0.1013
+   },
+   "nearest_body_ipw": {
+    "est": 0.1249,
+    "ci95": [
+     0.0444,
+     0.2885
+    ],
+    "se": 0.0617
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.1354,
+    "ci95": [
+     0.0503,
+     0.3255
+    ],
+    "se": 0.0686
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.1237,
+    "ci95": [
+     0.0429,
+     0.279
+    ],
+    "se": 0.0608
+   },
+   "nearest2_raw": {
+    "est": 0.1333,
+    "ci95": [
+     0.0,
+     0.3191
+    ],
+    "se": 0.0816
+   },
+   "nearest2_ipw": {
+    "est": 0.0568,
+    "ci95": [
+     0.0,
+     0.1302
+    ],
+    "se": 0.0375
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.0615,
+    "ci95": [
+     0.0,
+     0.15
+    ],
+    "se": 0.0405
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.0562,
+    "ci95": [
+     0.0,
+     0.1298
+    ],
+    "se": 0.037
+   },
+   "nearest3_raw": {
+    "est": 0.0667,
+    "ci95": [
+     0.0,
+     0.1745
+    ],
+    "se": 0.0478
+   },
+   "nearest3_ipw": {
+    "est": 0.2843,
+    "ci95": [
+     0.0,
+     0.6031
+    ],
+    "se": 0.1556
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.2793,
+    "ci95": [
+     0.0,
+     0.5486
+    ],
+    "se": 0.142
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.2815,
+    "ci95": [
+     0.0,
+     0.6167
+    ],
+    "se": 0.1602
+   },
+   "l2g_top_raw": {
+    "est": 0.4333,
+    "ci95": [
+     0.2343,
+     0.6538
+    ],
+    "se": 0.1047
+   },
+   "l2g_top_ipw": {
+    "est": 0.1604,
+    "ci95": [
+     0.0553,
+     0.4215
+    ],
+    "se": 0.1017
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 0.1738,
+    "ci95": [
+     0.0591,
+     0.4291
+    ],
+    "se": 0.0988
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 0.1588,
+    "ci95": [
+     0.0544,
+     0.4169
+    ],
+    "se": 0.1028
+   },
+   "random_candidate_raw": {
+    "est": 0.2,
+    "ci95": [
+     0.0869,
+     0.3333
+    ],
+    "se": 0.0641
+   },
+   "random_candidate_ipw": {
+    "est": 0.2767,
+    "ci95": [
+     0.1022,
+     0.425
+    ],
+    "se": 0.0804
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.2999,
+    "ci95": [
+     0.1161,
+     0.4402
+    ],
+    "se": 0.08
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.274,
+    "ci95": [
+     0.1013,
+     0.426
+    ],
+    "se": 0.082
+   },
+   "chance_raw": {
+    "est": 0.1028,
+    "ci95": [
+     0.0741,
+     0.1364
+    ],
+    "se": 0.0164
+   },
+   "chance_ipw": {
+    "est": 0.1236,
+    "ci95": [
+     0.0928,
+     0.1543
+    ],
+    "se": 0.0158
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.1232,
+    "ci95": [
+     0.0924,
+     0.1525
+    ],
+    "se": 0.0151
+   },
+   "chance_ipw_capNone": {
+    "est": 0.1238,
+    "ci95": [
+     0.0927,
+     0.154
+    ],
+    "se": 0.016
+   },
+   "nearest1_anycall": {
+    "est": 0.3019,
+    "ci95": [
+     0.1099,
+     0.6287
+    ],
+    "se": 0.1287
+   },
+   "n_single_call_with_l2g_pick": 30,
+   "ess_nearest1_ipw": 9.6,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.4615,
+     13
+    ],
+    "T2": [
+     0.3125,
+     16
+    ],
+    "T3_far": [
+     1.0,
+     1
+    ]
+   }
+  },
+  "clingen": {
+   "n_single_call": 164,
+   "n_any_call": 184,
+   "nearest1_raw": {
+    "est": 0.2927,
+    "ci95": [
+     0.2155,
+     0.3757
+    ],
+    "se": 0.0412
+   },
+   "nearest1_ipw": {
+    "est": 0.2666,
+    "ci95": [
+     0.1855,
+     0.3509
+    ],
+    "se": 0.0439
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.2672,
+    "ci95": [
+     0.19,
+     0.3496
+    ],
+    "se": 0.0426
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.2556,
+    "ci95": [
+     0.1788,
+     0.3511
+    ],
+    "se": 0.0451
+   },
+   "nearest_body_raw": {
+    "est": 0.3963,
+    "ci95": [
+     0.3083,
+     0.4799
+    ],
+    "se": 0.0424
+   },
+   "nearest_body_ipw": {
+    "est": 0.3717,
+    "ci95": [
+     0.2774,
+     0.4552
+    ],
+    "se": 0.0484
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.3698,
+    "ci95": [
+     0.2842,
+     0.4559
+    ],
+    "se": 0.0461
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.3569,
+    "ci95": [
+     0.2732,
+     0.4596
+    ],
+    "se": 0.0499
+   },
+   "nearest2_raw": {
+    "est": 0.128,
+    "ci95": [
+     0.0726,
+     0.1866
+    ],
+    "se": 0.0296
+   },
+   "nearest2_ipw": {
+    "est": 0.1743,
+    "ci95": [
+     0.0883,
+     0.2722
+    ],
+    "se": 0.0472
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.1742,
+    "ci95": [
+     0.0869,
+     0.2575
+    ],
+    "se": 0.0446
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.1672,
+    "ci95": [
+     0.0876,
+     0.2704
+    ],
+    "se": 0.0473
+   },
+   "nearest3_raw": {
+    "est": 0.0706,
+    "ci95": [
+     0.0264,
+     0.1161
+    ],
+    "se": 0.0234
+   },
+   "nearest3_ipw": {
+    "est": 0.0675,
+    "ci95": [
+     0.027,
+     0.1179
+    ],
+    "se": 0.0241
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.0695,
+    "ci95": [
+     0.0288,
+     0.1201
+    ],
+    "se": 0.0244
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.0647,
+    "ci95": [
+     0.0264,
+     0.1132
+    ],
+    "se": 0.0237
+   },
+   "l2g_top_raw": {
+    "est": 0.4573,
+    "ci95": [
+     0.3656,
+     0.5347
+    ],
+    "se": 0.0428
+   },
+   "l2g_top_ipw": {
+    "est": 0.4245,
+    "ci95": [
+     0.3313,
+     0.5026
+    ],
+    "se": 0.0442
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 0.4241,
+    "ci95": [
+     0.3379,
+     0.5031
+    ],
+    "se": 0.0421
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 0.4075,
+    "ci95": [
+     0.3226,
+     0.5026
+    ],
+    "se": 0.0466
+   },
+   "random_candidate_raw": {
+    "est": 0.1037,
+    "ci95": [
+     0.0604,
+     0.1504
+    ],
+    "se": 0.0225
+   },
+   "random_candidate_ipw": {
+    "est": 0.1124,
+    "ci95": [
+     0.0596,
+     0.1748
+    ],
+    "se": 0.0297
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.1156,
+    "ci95": [
+     0.0616,
+     0.1738
+    ],
+    "se": 0.0288
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.1078,
+    "ci95": [
+     0.0581,
+     0.1731
+    ],
+    "se": 0.03
+   },
+   "chance_raw": {
+    "est": 0.0946,
+    "ci95": [
+     0.0819,
+     0.1092
+    ],
+    "se": 0.0068
+   },
+   "chance_ipw": {
+    "est": 0.1278,
+    "ci95": [
+     0.1103,
+     0.1492
+    ],
+    "se": 0.0102
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.1271,
+    "ci95": [
+     0.1093,
+     0.1447
+    ],
+    "se": 0.0093
+   },
+   "chance_ipw_capNone": {
+    "est": 0.1249,
+    "ci95": [
+     0.1083,
+     0.1509
+    ],
+    "se": 0.0108
+   },
+   "nearest1_anycall": {
+    "est": 0.2802,
+    "ci95": [
+     0.1997,
+     0.3723
+    ],
+    "se": 0.0452
+   },
+   "n_single_call_with_l2g_pick": 164,
+   "ess_nearest1_ipw": 102.3,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.3684,
+     95
+    ],
+    "T2": [
+     0.2128,
+     47
+    ],
+    "T3_far": [
+     0.1364,
+     22
+    ]
+   }
+  },
+  "chembl": {
+   "n_single_call": 226,
+   "n_any_call": 245,
+   "nearest1_raw": {
+    "est": 0.4381,
+    "ci95": [
+     0.3189,
+     0.5571
+    ],
+    "se": 0.0603
+   },
+   "nearest1_ipw": {
+    "est": 0.4519,
+    "ci95": [
+     0.3602,
+     0.5887
+    ],
+    "se": 0.0562
+   },
+   "nearest1_ipw_cap0.95": {
+    "est": 0.4346,
+    "ci95": [
+     0.3485,
+     0.5604
+    ],
+    "se": 0.0519
+   },
+   "nearest1_ipw_capNone": {
+    "est": 0.4837,
+    "ci95": [
+     0.3645,
+     0.6054
+    ],
+    "se": 0.0586
+   },
+   "nearest_body_raw": {
+    "est": 0.5,
+    "ci95": [
+     0.3942,
+     0.6084
+    ],
+    "se": 0.0556
+   },
+   "nearest_body_ipw": {
+    "est": 0.5056,
+    "ci95": [
+     0.4012,
+     0.6443
+    ],
+    "se": 0.0606
+   },
+   "nearest_body_ipw_cap0.95": {
+    "est": 0.4912,
+    "ci95": [
+     0.3835,
+     0.6095
+    ],
+    "se": 0.0552
+   },
+   "nearest_body_ipw_capNone": {
+    "est": 0.5343,
+    "ci95": [
+     0.4098,
+     0.655
+    ],
+    "se": 0.062
+   },
+   "nearest2_raw": {
+    "est": 0.0807,
+    "ci95": [
+     0.0394,
+     0.1332
+    ],
+    "se": 0.0234
+   },
+   "nearest2_ipw": {
+    "est": 0.0737,
+    "ci95": [
+     0.033,
+     0.1255
+    ],
+    "se": 0.0224
+   },
+   "nearest2_ipw_cap0.95": {
+    "est": 0.0761,
+    "ci95": [
+     0.034,
+     0.1324
+    ],
+    "se": 0.0234
+   },
+   "nearest2_ipw_capNone": {
+    "est": 0.0689,
+    "ci95": [
+     0.0324,
+     0.1215
+    ],
+    "se": 0.022
+   },
+   "nearest3_raw": {
+    "est": 0.0645,
+    "ci95": [
+     0.0202,
+     0.1211
+    ],
+    "se": 0.0268
+   },
+   "nearest3_ipw": {
+    "est": 0.0721,
+    "ci95": [
+     0.0155,
+     0.1323
+    ],
+    "se": 0.0308
+   },
+   "nearest3_ipw_cap0.95": {
+    "est": 0.0702,
+    "ci95": [
+     0.0161,
+     0.1288
+    ],
+    "se": 0.029
+   },
+   "nearest3_ipw_capNone": {
+    "est": 0.0677,
+    "ci95": [
+     0.0145,
+     0.1331
+    ],
+    "se": 0.0305
+   },
+   "l2g_top_raw": {
+    "est": 0.5398,
+    "ci95": [
+     0.4165,
+     0.6482
+    ],
+    "se": 0.0581
+   },
+   "l2g_top_ipw": {
+    "est": 0.5415,
+    "ci95": [
+     0.4407,
+     0.67
+    ],
+    "se": 0.0589
+   },
+   "l2g_top_ipw_cap0.95": {
+    "est": 0.529,
+    "ci95": [
+     0.4364,
+     0.6385
+    ],
+    "se": 0.0532
+   },
+   "l2g_top_ipw_capNone": {
+    "est": 0.5681,
+    "ci95": [
+     0.4461,
+     0.6847
+    ],
+    "se": 0.0604
+   },
+   "random_candidate_raw": {
+    "est": 0.1239,
+    "ci95": [
+     0.0782,
+     0.1732
+    ],
+    "se": 0.0245
+   },
+   "random_candidate_ipw": {
+    "est": 0.1968,
+    "ci95": [
+     0.1313,
+     0.2818
+    ],
+    "se": 0.0376
+   },
+   "random_candidate_ipw_cap0.95": {
+    "est": 0.1758,
+    "ci95": [
+     0.1244,
+     0.2396
+    ],
+    "se": 0.0304
+   },
+   "random_candidate_ipw_capNone": {
+    "est": 0.1944,
+    "ci95": [
+     0.1293,
+     0.2886
+    ],
+    "se": 0.0417
+   },
+   "chance_raw": {
+    "est": 0.1178,
+    "ci95": [
+     0.0959,
+     0.15
+    ],
+    "se": 0.0137
+   },
+   "chance_ipw": {
+    "est": 0.1821,
+    "ci95": [
+     0.1446,
+     0.2495
+    ],
+    "se": 0.028
+   },
+   "chance_ipw_cap0.95": {
+    "est": 0.1667,
+    "ci95": [
+     0.1373,
+     0.2181
+    ],
+    "se": 0.021
+   },
+   "chance_ipw_capNone": {
+    "est": 0.1773,
+    "ci95": [
+     0.1398,
+     0.2589
+    ],
+    "se": 0.0307
+   },
+   "nearest1_anycall": {
+    "est": 0.4738,
+    "ci95": [
+     0.3805,
+     0.5891
+    ],
+    "se": 0.0541
+   },
+   "n_single_call_with_l2g_pick": 226,
+   "ess_nearest1_ipw": 142.1,
+   "raw_nearest1_by_distance_tertile": {
+    "T1_near": [
+     0.4216,
+     102
+    ],
+    "T2": [
+     0.5,
+     80
+    ],
+    "T3_far": [
+     0.3636,
+     44
+    ]
+   }
+  }
+ },
+ "eligible_sources": [
+  "pqtl_coloc",
+  "coding_ind",
+  "coding_own",
+  "burden",
+  "clingen",
+  "chembl"
+ ],
+ "pooled_nearest1": {
+  "raw": {
+   "per_source": {
+    "pqtl_coloc": 0.5345,
+    "coding_ind": 0.4923,
+    "coding_own": 0.6567,
+    "burden": 0.5714,
+    "clingen": 0.2927,
+    "chembl": 0.4381
+   },
+   "pooled": 0.4685,
+   "pooled_ci95": [
+    0.4126,
+    0.5224
+   ],
+   "Q": 33.409,
+   "df": 5,
+   "Q_p": 3.1214955929178587e-06,
+   "max_abs_dev_from_pooled": 0.1881,
+   "excluded_zero_variance": []
+  },
+  "ipw": {
+   "per_source": {
+    "pqtl_coloc": 0.5707,
+    "coding_ind": 0.4351,
+    "coding_own": 0.669,
+    "burden": 0.6495,
+    "clingen": 0.2666,
+    "chembl": 0.4519
+   },
+   "pooled": 0.4806,
+   "pooled_ci95": [
+    0.4411,
+    0.5343
+   ],
+   "Q": 40.128,
+   "df": 5,
+   "Q_p": 1.407509200793201e-07,
+   "max_abs_dev_from_pooled": 0.214,
+   "excluded_zero_variance": [],
+   "leave_one_source_out": {
+    "pqtl_coloc": 0.4204,
+    "coding_ind": 0.4832,
+    "coding_own": 0.4635,
+    "burden": 0.4708,
+    "clingen": 0.5528,
+    "chembl": 0.4858
+   }
+  },
+  "convergent": false
+ },
+ "pooled_nearest_body": {
+  "raw": {
+   "per_source": {
+    "pqtl_coloc": 0.6049,
+    "coding_ind": 0.6846,
+    "coding_own": 0.9636,
+    "burden": 0.5357,
+    "clingen": 0.3963,
+    "chembl": 0.5
+   },
+   "pooled": 0.8823,
+   "pooled_ci95": [
+    0.8603,
+    0.9031
+   ],
+   "Q": 312.814,
+   "df": 5,
+   "Q_p": 1.7585375051613067e-65,
+   "max_abs_dev_from_pooled": 0.4859,
+   "excluded_zero_variance": []
+  },
+  "ipw": {
+   "per_source": {
+    "pqtl_coloc": 0.6357,
+    "coding_ind": 0.6122,
+    "coding_own": 0.9709,
+    "burden": 0.6724,
+    "clingen": 0.3717,
+    "chembl": 0.5056
+   },
+   "pooled": 0.845,
+   "pooled_ci95": [
+    0.8125,
+    0.8663
+   ],
+   "Q": 237.292,
+   "df": 5,
+   "Q_p": 2.9240524582866138e-49,
+   "max_abs_dev_from_pooled": 0.4733,
+   "excluded_zero_variance": [],
+   "leave_one_source_out": {
+    "pqtl_coloc": 0.8783,
+    "coding_ind": 0.8502,
+    "coding_own": 0.5521,
+    "burden": 0.8489,
+    "clingen": 0.8824,
+    "chembl": 0.8617
+   }
+  },
+  "convergent": false
+ },
+ "pooled_nearest2": {
+  "raw": {
+   "per_source": {
+    "pqtl_coloc": 0.1593,
+    "coding_ind": 0.1163,
+    "coding_own": 0.1589,
+    "burden": 0.0727,
+    "clingen": 0.128,
+    "chembl": 0.0807
+   },
+   "pooled": 0.118,
+   "pooled_ci95": [
+    0.0955,
+    0.1483
+   ],
+   "Q": 8.262,
+   "df": 5,
+   "Q_p": 0.1423686416619696,
+   "max_abs_dev_from_pooled": 0.0453,
+   "excluded_zero_variance": []
+  },
+  "ipw": {
+   "per_source": {
+    "pqtl_coloc": 0.1661,
+    "coding_ind": 0.0918,
+    "coding_own": 0.2143,
+    "burden": 0.0426,
+    "clingen": 0.1743,
+    "chembl": 0.0737
+   },
+   "pooled": 0.1082,
+   "pooled_ci95": [
+    0.0871,
+    0.1369
+   ],
+   "Q": 16.091,
+   "df": 5,
+   "Q_p": 0.006589347506837536,
+   "max_abs_dev_from_pooled": 0.106,
+   "excluded_zero_variance": [],
+   "leave_one_source_out": {
+    "pqtl_coloc": 0.0874,
+    "coding_ind": 0.1103,
+    "coding_own": 0.1041,
+    "burden": 0.1209,
+    "clingen": 0.1027,
+    "chembl": 0.1264
+   }
+  },
+  "convergent": false
+ },
+ "pooled_nearest3": {
+  "raw": {
+   "per_source": {
+    "pqtl_coloc": 0.0823,
+    "coding_ind": 0.1969,
+    "coding_own": 0.1244,
+    "burden": 0.0556,
+    "clingen": 0.0706,
+    "chembl": 0.0645
+   },
+   "pooled": 0.0862,
+   "pooled_ci95": [
+    0.0607,
+    0.112
+   ],
+   "Q": 8.983,
+   "df": 5,
+   "Q_p": 0.10972891257119421,
+   "max_abs_dev_from_pooled": 0.1106,
+   "excluded_zero_variance": []
+  },
+  "ipw": {
+   "per_source": {
+    "pqtl_coloc": 0.0983,
+    "coding_ind": 0.2207,
+    "coding_own": 0.0807,
+    "burden": 0.0573,
+    "clingen": 0.0675,
+    "chembl": 0.0721
+   },
+   "pooled": 0.0864,
+   "pooled_ci95": [
+    0.0616,
+    0.11
+   ],
+   "Q": 6.854,
+   "df": 5,
+   "Q_p": 0.23173965157580997,
+   "max_abs_dev_from_pooled": 0.1343,
+   "excluded_zero_variance": [],
+   "leave_one_source_out": {
+    "pqtl_coloc": 0.0797,
+    "coding_ind": 0.0807,
+    "coding_own": 0.0872,
+    "burden": 0.0889,
+    "clingen": 0.0925,
+    "chembl": 0.0889
+   }
+  },
+  "convergent": false
+ },
+ "pooled_l2g_top": {
+  "raw": {
+   "per_source": {
+    "pqtl_coloc": 0.8132,
+    "coding_ind": 0.7692,
+    "burden": 0.5893,
+    "clingen": 0.4573,
+    "chembl": 0.5398
+   },
+   "pooled": 0.6757,
+   "pooled_ci95": [
+    0.6284,
+    0.7179
+   ],
+   "Q": 54.633,
+   "df": 4,
+   "Q_p": 3.877466729328106e-11,
+   "max_abs_dev_from_pooled": 0.2184,
+   "excluded_zero_variance": [
+    "coding_own"
+   ]
+  },
+  "ipw": {
+   "per_source": {
+    "pqtl_coloc": 0.8251,
+    "coding_ind": 0.7204,
+    "burden": 0.6916,
+    "clingen": 0.4245,
+    "chembl": 0.5415
+   },
+   "pooled": 0.6956,
+   "pooled_ci95": [
+    0.6554,
+    0.7336
+   ],
+   "Q": 67.933,
+   "df": 4,
+   "Q_p": 6.196016572444433e-14,
+   "max_abs_dev_from_pooled": 0.2711,
+   "excluded_zero_variance": [
+    "coding_own"
+   ],
+   "leave_one_source_out": {
+    "pqtl_coloc": 0.5247,
+    "coding_ind": 0.6943,
+    "burden": 0.6959,
+    "clingen": 0.7672,
+    "chembl": 0.7162
+   }
+  },
+  "convergent": false
+ },
+ "pooled_random_candidate": {
+  "raw": {
+   "per_source": {
+    "pqtl_coloc": 0.1293,
+    "coding_ind": 0.0385,
+    "coding_own": 0.0667,
+    "burden": 0.1071,
+    "clingen": 0.1037,
+    "chembl": 0.1239
+   },
+   "pooled": 0.0824,
+   "pooled_ci95": [
+    0.0679,
+    0.101
+   ],
+   "Q": 18.597,
+   "df": 5,
+   "Q_p": 0.002284465319074205,
+   "max_abs_dev_from_pooled": 0.0469,
+   "excluded_zero_variance": []
+  },
+  "ipw": {
+   "per_source": {
+    "pqtl_coloc": 0.2055,
+    "coding_ind": 0.0871,
+    "coding_own": 0.0925,
+    "burden": 0.2428,
+    "clingen": 0.1124,
+    "chembl": 0.1968
+   },
+   "pooled": 0.1479,
+   "pooled_ci95": [
+    0.1223,
+    0.1811
+   ],
+   "Q": 12.211,
+   "df": 5,
+   "Q_p": 0.03201399506496241,
+   "max_abs_dev_from_pooled": 0.0949,
+   "excluded_zero_variance": [],
+   "leave_one_source_out": {
+    "pqtl_coloc": 0.1257,
+    "coding_ind": 0.1565,
+    "coding_own": 0.1587,
+    "burden": 0.146,
+    "clingen": 0.16,
+    "chembl": 0.1386
+   }
+  },
+  "convergent": false
+ },
+ "placebo_decay": {
+  "pqtl_coloc": {
+   "theta1": 0.5706990101643296,
+   "theta2": 0.1661462524091018,
+   "theta3": 0.09830182242409216,
+   "decays": true,
+   "sum_le_1": true
+  },
+  "coding_ind": {
+   "theta1": 0.43506461614043584,
+   "theta2": 0.09175754917248875,
+   "theta3": 0.22071915094978645,
+   "decays": false,
+   "sum_le_1": true
+  },
+  "coding_own": {
+   "theta1": 0.669022423899392,
+   "theta2": 0.21427664090083282,
+   "theta3": 0.08069970666198414,
+   "decays": true,
+   "sum_le_1": true
+  },
+  "burden": {
+   "theta1": 0.6494765899629648,
+   "theta2": 0.042598739694224695,
+   "theta3": 0.057346021290102384,
+   "decays": false,
+   "sum_le_1": true
+  },
+  "clingen": {
+   "theta1": 0.26656622214243597,
+   "theta2": 0.1743462411749283,
+   "theta3": 0.06746995305061089,
+   "decays": true,
+   "sum_le_1": true
+  },
+  "chembl": {
+   "theta1": 0.4519142277969487,
+   "theta2": 0.07372269631407598,
+   "theta3": 0.07205567944252385,
+   "decays": true,
+   "sum_le_1": true
+  }
+ },
+ "negative_control": {
+  "pqtl_coloc": {
+   "random_candidate_ipw": 0.2055,
+   "chance_level_ipw": 0.1925,
+   "passes": true
+  },
+  "coding_ind": {
+   "random_candidate_ipw": 0.0871,
+   "chance_level_ipw": 0.1648,
+   "passes": true
+  },
+  "coding_own": {
+   "random_candidate_ipw": 0.0925,
+   "chance_level_ipw": 0.1533,
+   "passes": true
+  },
+  "burden": {
+   "random_candidate_ipw": 0.2428,
+   "chance_level_ipw": 0.2413,
+   "passes": true
+  },
+  "clingen": {
+   "random_candidate_ipw": 0.1124,
+   "chance_level_ipw": 0.1278,
+   "passes": true
+  },
+  "chembl": {
+   "random_candidate_ipw": 0.1968,
+   "chance_level_ipw": 0.1821,
+   "passes": true
+  }
+ },
+ "positivity": {
+  "pqtl_coloc": {
+   "n_single_call": 696,
+   "sum_inverse_propensity_uncapped": 14262.7,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 34
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 20
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 88
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 16
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 27
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 30
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 33
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 39
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 28
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 73
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 12
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 33
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 26
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 33
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 33
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 90
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 18
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 22
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 27
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 14
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 0,
+   "positivity_violated": false
+  },
+  "coding_ind": {
+   "n_single_call": 130,
+   "sum_inverse_propensity_uncapped": 12541.3,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 5
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 5
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 11
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 3
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 11
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 1
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 2
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 4
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 12
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 33
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 1
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 9
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 6
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 8
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 3
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 5
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 1
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 2
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 3
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 5
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 0.2858,
+   "positivity_violated": true
+  },
+  "coding_own": {
+   "n_single_call": 600,
+   "sum_inverse_propensity_uncapped": 16607.7,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 18
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 24
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 66
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 18
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 26
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 18
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 24
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 42
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 48
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 66
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 14
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 44
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 27
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 16
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 22
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 72
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 13
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 5
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 23
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 14
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 0,
+   "positivity_violated": false
+  },
+  "burden": {
+   "n_single_call": 56,
+   "sum_inverse_propensity_uncapped": 13157.3,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 0
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 6
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 9
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 0
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 3
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 0
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 1
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 0
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 2
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 8
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 0
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 5
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 1
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 8
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 2
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 6
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 0
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 0
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 2
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 3
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 0.4715,
+   "positivity_violated": true
+  },
+  "crispri": {
+   "n_single_call": 30,
+   "sum_inverse_propensity_uncapped": 10568.8,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 2
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 2
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 1
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 2
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 2
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 4
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 1
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 1
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 3
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 1
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 0
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 0
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 1
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 3
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 4
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 1
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 0
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 1
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 0
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 1
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 1.0001,
+   "positivity_violated": true
+  },
+  "clingen": {
+   "n_single_call": 164,
+   "sum_inverse_propensity_uncapped": 8340.9,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 0
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 1
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 31
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 6
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 11
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 2
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 5
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 14
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 6
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 0
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 0
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 30
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 23
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 20
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 9
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 0
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 0
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 0
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 0
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 6
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 0.4526,
+   "positivity_violated": true
+  },
+  "chembl": {
+   "n_single_call": 226,
+   "sum_inverse_propensity_uncapped": 12176.2,
+   "universe_n": 14935,
+   "by_trait_class": {
+    "biological_process": {
+     "universe_share": 0.0372,
+     "n_labelled": 0
+    },
+    "cancer or benign tumor": {
+     "universe_share": 0.0427,
+     "n_labelled": 11
+    },
+    "cardiovascular disease": {
+     "universe_share": 0.1269,
+     "n_labelled": 53
+    },
+    "disorder of visual system": {
+     "universe_share": 0.0258,
+     "n_labelled": 1
+    },
+    "endocrine system disease": {
+     "universe_share": 0.0443,
+     "n_labelled": 17
+    },
+    "gastrointestinal disease": {
+     "universe_share": 0.0337,
+     "n_labelled": 2
+    },
+    "genetic, familial or congenital disease": {
+     "universe_share": 0.0364,
+     "n_labelled": 5
+    },
+    "immune system disease": {
+     "universe_share": 0.0605,
+     "n_labelled": 15
+    },
+    "integumentary system disease": {
+     "universe_share": 0.046,
+     "n_labelled": 10
+    },
+    "measurement": {
+     "universe_share": 0.1417,
+     "n_labelled": 1
+    },
+    "medical procedure": {
+     "universe_share": 0.0168,
+     "n_labelled": 0
+    },
+    "musculoskeletal or connective tissue disease": {
+     "universe_share": 0.0816,
+     "n_labelled": 11
+    },
+    "nervous system disease": {
+     "universe_share": 0.0437,
+     "n_labelled": 15
+    },
+    "nutritional or metabolic disease": {
+     "universe_share": 0.0339,
+     "n_labelled": 17
+    },
+    "other": {
+     "universe_share": 0.0339,
+     "n_labelled": 16
+    },
+    "phenotype": {
+     "universe_share": 0.1018,
+     "n_labelled": 16
+    },
+    "psychiatric disorder": {
+     "universe_share": 0.0187,
+     "n_labelled": 3
+    },
+    "reproductive system or breast disease": {
+     "universe_share": 0.0191,
+     "n_labelled": 5
+    },
+    "respiratory or thoracic disease": {
+     "universe_share": 0.0409,
+     "n_labelled": 24
+    },
+    "urinary system disease": {
+     "universe_share": 0.0145,
+     "n_labelled": 4
+    }
+   },
+   "universe_share_in_classes_with_lt5_labelled": 0.2884,
+   "positivity_violated": true
+  }
+ },
+ "POSTHOC_b_convergence_on_sources_without_positivity_violation": {
+  "note": "POST-HOC (Amendment 7): registered convergence rule on eligible sources without a positivity violation",
+  "sources": [
+   "pqtl_coloc",
+   "coding_own"
+  ],
+  "pooled_nearest1": {
+   "raw": {
+    "per_source": {
+     "pqtl_coloc": 0.5345,
+     "coding_own": 0.6567
+    },
+    "pooled": 0.5814,
+    "pooled_ci95": [
+     0.5059,
+     0.6617
+    ],
+    "Q": 2.878,
+    "df": 1,
+    "Q_p": 0.08979188757664003,
+    "max_abs_dev_from_pooled": 0.0753,
+    "excluded_zero_variance": []
+   },
+   "ipw": {
+    "per_source": {
+     "pqtl_coloc": 0.5707,
+     "coding_own": 0.669
+    },
+    "pooled": 0.5876,
+    "pooled_ci95": [
+     0.5269,
+     0.6498
+    ],
+    "Q": 1.361,
+    "df": 1,
+    "Q_p": 0.24335790708696048,
+    "max_abs_dev_from_pooled": 0.0815,
+    "excluded_zero_variance": [],
+    "leave_one_source_out": {
+     "pqtl_coloc": 0.669,
+     "coding_own": 0.5707
+    }
+   },
+   "convergent": false
+  }
+ },
+ "POSTHOC_a_restricted_trait_classes": {
+  "note": "POST-HOC (Amendment 7): B restricted to trait classes where every eligible source has >= 5 single-call loci",
+  "trait_classes": [
+   "cardiovascular disease",
+   "musculoskeletal or connective tissue disease",
+   "nutritional or metabolic disease"
+  ],
+  "n_loci": 3620,
+  "eligible_sources": [
+   "pqtl_coloc",
+   "coding_own",
+   "clingen",
+   "chembl"
+  ],
+  "pooled_nearest1": {
+   "raw": {
+    "per_source": {
+     "pqtl_coloc": 0.5325,
+     "coding_own": 0.6667,
+     "clingen": 0.2593,
+     "chembl": 0.5432
+    },
+    "pooled": 0.4685,
+    "pooled_ci95": [
+     0.3775,
+     0.5486
+    ],
+    "Q": 20.451,
+    "df": 3,
+    "Q_p": 0.00013687320277496647,
+    "max_abs_dev_from_pooled": 0.2093,
+    "excluded_zero_variance": []
+   },
+   "ipw": {
+    "per_source": {
+     "pqtl_coloc": 0.5118,
+     "coding_own": 0.7215,
+     "clingen": 0.2227,
+     "chembl": 0.5035
+    },
+    "pooled": 0.4212,
+    "pooled_ci95": [
+     0.3531,
+     0.5049
+    ],
+    "Q": 19.504,
+    "df": 3,
+    "Q_p": 0.00021505307795394415,
+    "max_abs_dev_from_pooled": 0.3004,
+    "excluded_zero_variance": [],
+    "leave_one_source_out": {
+     "pqtl_coloc": 0.3664,
+     "coding_own": 0.3941,
+     "clingen": 0.537,
+     "chembl": 0.4041
+    }
+   },
+   "convergent": false
+  },
+  "per_source": {
+   "pqtl_coloc": {
+    "n_single_call": 154,
+    "nearest1_raw": {
+     "est": 0.5325,
+     "ci95": [
+      0.3983,
+      0.657
+     ],
+     "se": 0.0714
+    },
+    "nearest1_ipw": {
+     "est": 0.5118,
+     "ci95": [
+      0.3991,
+      0.6209
+     ],
+     "se": 0.0598
+    }
+   },
+   "coding_ind": {
+    "n_single_call": 28,
+    "nearest1_raw": {
+     "est": 0.5,
+     "ci95": [
+      0.2636,
+      0.7625
+     ],
+     "se": 0.1309
+    },
+    "nearest1_ipw": {
+     "est": 0.2679,
+     "ci95": [
+      0.0511,
+      0.8445
+     ],
+     "se": 0.2044
+    }
+   },
+   "coding_own": {
+    "n_single_call": 126,
+    "nearest1_raw": {
+     "est": 0.6667,
+     "ci95": [
+      0.4927,
+      0.7985
+     ],
+     "se": 0.0768
+    },
+    "nearest1_ipw": {
+     "est": 0.7215,
+     "ci95": [
+      0.5506,
+      0.9863
+     ],
+     "se": 0.1275
+    }
+   },
+   "burden": {
+    "n_single_call": 22,
+    "nearest1_raw": {
+     "est": 0.5,
+     "ci95": [
+      0.2857,
+      0.7368
+     ],
+     "se": 0.1128
+    },
+    "nearest1_ipw": {
+     "est": 0.5708,
+     "ci95": [
+      0.2791,
+      0.8164
+     ],
+     "se": 0.1443
+    }
+   },
+   "crispri": {
+    "n_single_call": 4,
+    "nearest1_raw": null,
+    "nearest1_ipw": null
+   },
+   "clingen": {
+    "n_single_call": 81,
+    "nearest1_raw": {
+     "est": 0.2593,
+     "ci95": [
+      0.1402,
+      0.386
+     ],
+     "se": 0.0601
+    },
+    "nearest1_ipw": {
+     "est": 0.2227,
+     "ci95": [
+      0.1121,
+      0.3415
+     ],
+     "se": 0.0604
+    }
+   },
+   "chembl": {
+    "n_single_call": 81,
+    "nearest1_raw": {
+     "est": 0.5432,
+     "ci95": [
+      0.3874,
+      0.6963
+     ],
+     "se": 0.0798
+    },
+    "nearest1_ipw": {
+     "est": 0.5035,
+     "ci95": [
+      0.3375,
+      0.6916
+     ],
+     "se": 0.0885
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "n_boot": 2000,
+ "per_source": {
+  "ENCODE-rE2G (coding-signal)": {
+   "n_discordant": 394,
+   "n_clusters": 180,
+   "pops_acc": 0.1675,
+   "nearest_acc": 0.4188,
+   "diff_pp": -25.13,
+   "ci95_pp": [
+    -36.84,
+    -13.48
+   ]
+  },
+  "FinnGen CRISPRi": {
+   "n_discordant": 218,
+   "n_clusters": 64,
+   "pops_acc": 0.2385,
+   "nearest_acc": 0.3165,
+   "diff_pp": -7.8,
+   "ci95_pp": [
+    -25.95,
+    11.57
+   ]
+  },
+  "FLAMES ExWAS": {
+   "n_discordant": 891,
+   "n_clusters": 682,
+   "pops_acc": 0.1358,
+   "nearest_acc": 0.1825,
+   "diff_pp": -4.67,
+   "ci95_pp": [
+    -8.81,
+    -0.72
+   ]
+  }
+ },
+ "POOLED": {
+  "n_discordant": 1503,
+  "n_clusters": 887,
+  "pops_acc": 0.159,
+  "nearest_acc": 0.2639,
+  "diff_pp": -10.49,
+  "ci95_pp": [
+   -15.45,
+   -5.65
+  ],
+  "decision": "nearest better"
+ }
+}

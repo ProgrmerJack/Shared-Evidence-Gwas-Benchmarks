@@ -1,0 +1,20 @@
+key	value	meaning	quote	cache	access_date	quote_check
+litJiNearest	3.76	Ji 2026 nearest gene odds ratio	the nearest-gene method (OR = 3.76, 95% CI of 2.59 to 5.47;	ji.xml	2026-12-12	verified
+litJiNearestCi	2.59 to 5.47	Ji 2026 nearest gene 95% CI	the nearest-gene method (OR = 3.76, 95% CI of 2.59 to 5.47;	ji.xml	2026-12-12	verified
+litJiLtg	3.40	Ji 2026 L2G odds ratio	the L2G score (OR = 3.40, 95% CI of 2.35 to 4.93)	ji.xml	2026-12-12	verified
+litJiLtgCi	2.35 to 4.93	Ji 2026 L2G 95% CI	the L2G score (OR = 3.40, 95% CI of 2.35 to 4.93)	ji.xml	2026-12-12	verified
+litKohHigh	0.91	Kohleick 2026 highest AUPRC	(AUPRC 0.91 to 0.46 for the same method)	defa.json	2026-12-12	verified
+litKohLow	0.46	Kohleick 2026 lowest AUPRC	(AUPRC 0.91 to 0.46 for the same method)	defa.json	2026-12-12	verified
+litCosLow	50	Costanzo 2025 lowest concordance (percent as printed)	in 50% of shared Alzheimer’s loci, 67% of shared heart failure loci, and 75% of shared stroke loci	costanzo.xml	2026-12-12	verified
+litCosHigh	75	Costanzo 2025 highest concordance (percent as printed)	in 50% of shared Alzheimer’s loci, 67% of shared heart failure loci, and 75% of shared stroke loci	costanzo.xml	2026-12-12	verified
+litMoTp	238	Mountjoy 2021 true positives of the full L2G model	correctly identified 238 out of 445 true positives	mountjoy2021.xml	2026-12-12	verified
+litMoLost	3	Mountjoy 2021 true positives lost without QTL colocalization	with 3 fewer true positives identified	mountjoy2021.xml	2026-12-12	verified
+litKoKgLow	7.9	Kohleick 2026 smallest gain over L2G with knowledge-graph features (points)	exceeded it by 7.9 to 20.0 percentage points with it	defa_v1_full.txt	2026-12-12	verified
+litKoKgHigh	20.0	Kohleick 2026 largest gain over L2G with knowledge-graph features (points)	exceeded it by 7.9 to 20.0 percentage points with it	defa_v1_full.txt	2026-12-12	verified
+litKoNearLow	8	Kohleick 2026 smallest gain of knowledge-free DEFA over the nearest gene (points)	exceeded nearest-gene assignment by 8-10 points on gene-burden	defa_v1_full.txt	2026-12-12	verified
+litKoNearHigh	10	Kohleick 2026 largest gain of knowledge-free DEFA over the nearest gene (points)	exceeded nearest-gene assignment by 8-10 points on gene-burden	defa_v1_full.txt	2026-12-12	verified
+litKpPairs	16,808	Kohleick and Pietzner 2026 target-indication pairs	we linked the 16,808 target-indication pairs that had reached Phase I	kohleickpietzner_v2_full.txt	2026-12-12	verified
+litKpLtg	1.86	Kohleick and Pietzner 2026 odds ratio for launch, L2G	1.77 (1.38-2.27) / GWAS support 773 (147) 1.86 (1.45-2.40) 2.08 (1.61-2.69) 1.77 (1.39-2.26)	kohleickpietzner_v2_full.txt	2026-12-12	verified
+litKpLtgCi	1.45 to 2.40	the same, 95% CI	1.77 (1.38-2.27) / GWAS support 773 (147) 1.86 (1.45-2.40) 2.08 (1.61-2.69) 1.77 (1.39-2.26)	kohleickpietzner_v2_full.txt	2026-12-12	verified
+litKpNear	1.77	Kohleick and Pietzner 2026 odds ratio for launch, nearest-gene rule	1.77 (1.38-2.27) / GWAS support 773 (147) 1.86 (1.45-2.40) 2.08 (1.61-2.69) 1.77 (1.39-2.26)	kohleickpietzner_v2_full.txt	2026-12-12	verified
+litKpNearCi	1.38 to 2.27	the same, 95% CI	1.77 (1.38-2.27) / GWAS support 773 (147) 1.86 (1.45-2.40) 2.08 (1.61-2.69) 1.77 (1.39-2.26)	kohleickpietzner_v2_full.txt	2026-12-12	verified

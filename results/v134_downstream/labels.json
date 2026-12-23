@@ -1,0 +1,20 @@
+{
+ "approved_rows_before_filter": 397,
+ "labels": {
+  "approved": {
+   "rows": 143,
+   "genes": 58,
+   "traits": 80,
+   "coincidental_share_upper": 0.109
+  },
+  "mendelian": {
+   "rows": 313,
+   "genes": 223,
+   "traits": 169,
+   "coincidental_share_upper": 0.099
+  }
+ },
+ "validated_loci": 14,
+ "published_score_max_diff": 0.0005000000000000004,
+ "lead_variants_with_links": 56650
+}

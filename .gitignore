@@ -1,0 +1,29 @@
+# inputs and large outputs: Zenodo deposit and reproduce/fetch_data.py
+Data/
+data_cache/
+external_inputs/
+results/**/*.npz
+results/**/*.parquet
+logs/
+archive/
+zenodo_staging/
+# environments and caches
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+# secrets
+.env
+*.env
+*token*
+# LaTeX build
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+7_manuscript/
+manuscript/
+ZENODO_MANIFEST.md
+docs/research/

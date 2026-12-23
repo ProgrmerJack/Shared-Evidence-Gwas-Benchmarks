@@ -1,0 +1,14 @@
+{
+ "loci with a pooled label": 1859,
+ "loci with a GTEx colocalisation call": 697,
+ "base: loci, genes": [
+  862,
+  177
+ ],
+ "with colocalisation: loci, genes": [
+  375,
+  116
+ ],
+ "nominations (locus, gene)": 1429,
+ "of which colocalise": 438
+}

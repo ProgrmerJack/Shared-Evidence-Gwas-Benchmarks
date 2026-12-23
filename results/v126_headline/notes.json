@@ -1,0 +1,14 @@
+[
+ "The corrections of Note 33a were written and hashed after the registered run had finished, but before any outcome was opened. They came from a fresh code review that did not read outcomes.",
+ "Against the claim: in the primary set, with the reference matched on the share of loci with a pQTL colocalisation, the L2G overstatement is not decided (14 reference rows with such a colocalisation). In the wide set without biobank participants it holds.",
+ "Against the claim: at loci carrying both label types the primary set shows no difference. Where both labels name the same gene the difference is zero or close to it by construction; only loci where they disagree can show one, and the primary set has few of them.",
+ "cS2G in the primary set rests on very few reference loci where GTEx changes the pick, so its bootstrap interval is too narrow; use the Dirichlet interval or the wide set.",
+ "For L2G the pQTL labels carry most of the number. For eQTL evidence on eQTL labels the overstatement is about 2 points or less.",
+ "The overstatement is relative to labels not built from QTL evidence; it does not show that QTL evidence has no value. The gain on those labels has a wide interval around zero.",
+ "Random labels give an overstatement word slightly more often than 2.5% in the primary set (200 draws), so the primary intervals are slightly too narrow.",
+ "The strict set is unusual by construction: signals not seen in UK Biobank or FinnGen. The pooled override rows count a locus once per label type.",
+ "The wide set includes loci near UKB or FinnGen loci of the same trait, so it is not independent of the earlier UKB result; only the strict sets are.",
+ "Coincidental reference labels: in the primary set the filter leaves 19 burden rows with almost no changed pick, so its interval is too narrow; the correction interval is the one to quote. The share for CRISPRi labels is unknown.",
+ "Coincidence among the QTL-built labels was not estimated (the gene-set formula does not apply to colocalisations). Direction: a wrong QTL label that the method does not see pulls the QTL-built gain towards 0, against the claim; a wrong colocalisation that the method also reads is counted as a gain, and that is the overstatement being measured.",
+ "The same-loci difference in the wide set shrinks by about half when coincidental reference labels are filtered out, because those labels are often the ones that disagree."
+]

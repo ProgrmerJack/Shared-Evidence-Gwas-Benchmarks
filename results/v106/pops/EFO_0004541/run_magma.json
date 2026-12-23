@@ -1,0 +1,32 @@
+{
+ "efo": "EFO_0004541",
+ "study": "GCST90691576",
+ "url": "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90691001-GCST90692000/GCST90691576/harmonised/GCST90691576.h.tsv.gz",
+ "start_utc": "2026-12-12T14:06:11Z",
+ "stream": {
+  "sha256_compressed": "758490d5f91561e8d5a4f9f79c95a7544b62d4bcc95438082fb66e2a2636799e",
+  "bytes": 764349298,
+  "rows_in": 22434592,
+  "rows_kept": 22434543,
+  "header": [
+   "chromosome",
+   "base_pair_location",
+   "effect_allele",
+   "other_allele",
+   "beta",
+   "standard_error",
+   "effect_allele_frequency",
+   "p_value",
+   "rsid",
+   "low_confidence",
+   "hm_coordinate_conversion",
+   "hm_code",
+   "variant_id"
+  ]
+ },
+ "stream_attempts": 3,
+ "snps_matched_1000G": 9473867,
+ "magma_genes": 17989,
+ "status": "magma_ok",
+ "end_utc": "2026-12-12T14:57:50Z"
+}

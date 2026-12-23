@@ -1,0 +1,22 @@
+{
+ "n_parquet_files": 200,
+ "l2g_rows": 2854486,
+ "l2g_studyLoci": 1408464,
+ "l2g_genes": 18810,
+ "ABC": {
+  "rows_dep": 9758,
+  "rows_new": 9758,
+  "keys_only_one_side": 0,
+  "nan_mismatch": 0,
+  "max_abs_diff": 0.0,
+  "n_rows_diff_gt_1e-9": 0
+ },
+ "L2G2025": {
+  "rows_dep": 9758,
+  "rows_new": 9758,
+  "keys_only_one_side": 0,
+  "nan_mismatch": 0,
+  "max_abs_diff": 1.1102230246251565e-16,
+  "n_rows_diff_gt_1e-9": 0
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "result": "VERIFIED",
+ "differences": [],
+ "recomputed": {
+  "strongest call equal, share of loci": 1.0,
+  "loci shared with a single-call test": 0,
+  "blocks": 246,
+  "top-1 accuracy | PRIMARY: L2G 25.12": [
+   5.568,
+   2.249,
+   9.021
+  ],
+  "top-1 accuracy | L2G 26.12": [
+   0.304,
+   -3.054,
+   3.489
+  ],
+  "top-1 accuracy | 25.12 minus 26.12 on the same loci and features": [
+   4.542,
+   0.686,
+   8.519
+  ],
+  "top-1 accuracy | genes in no single-call test": [
+   6.326,
+   2.435,
+   10.39
+  ],
+  "top-1 accuracy | without a pQTL call": [
+   6.744,
+   3.938,
+   9.692
+  ],
+  "top-1 accuracy | N: loci of new studies": [
+   5.161,
+   -1.887,
+   12.26
+  ],
+  "top-1 accuracy | without the 5 genes that favour it most": [
+   3.557,
+   0.7,
+   6.291
+  ],
+  "reciprocal rank x 100 | PRIMARY: L2G 25.12": [
+   6.431,
+   4.081,
+   8.823
+  ],
+  "reciprocal rank x 100 | L2G 26.12": [
+   1.835,
+   -0.267,
+   3.912
+  ],
+  "reciprocal rank x 100 | 25.12 minus 26.12 on the same loci and features": [
+   3.236,
+   0.928,
+   5.643
+  ],
+  "reciprocal rank x 100 | genes in no single-call test": [
+   7.275,
+   4.662,
+   9.985
+  ],
+  "reciprocal rank x 100 | without a pQTL call": [
+   7.6,
+   5.494,
+   9.781
+  ],
+  "reciprocal rank x 100 | N: loci of new studies": [
+   5.141,
+   0.471,
+   9.652
+  ],
+  "reciprocal rank x 100 | without the 5 genes that favour it most": [
+   5.286,
+   3.273,
+   7.286
+  ]
+ }
+}

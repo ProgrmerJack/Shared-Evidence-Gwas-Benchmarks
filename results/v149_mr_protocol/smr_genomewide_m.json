@@ -1,0 +1,5 @@
+{
+ "probes_with_cis_snp_p_below_5e-8": 15785,
+ "of_which_with_such_a_snp_in_ld_reference": 15693,
+ "bonferroni_threshold": 3.186133945071051e-06
+}

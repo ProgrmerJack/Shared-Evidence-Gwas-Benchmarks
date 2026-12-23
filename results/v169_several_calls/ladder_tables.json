@@ -1,0 +1,38 @@
+{
+ "25.12 training sets": 6240,
+ "found in 26.12 credible sets": 6236,
+ "of these in the 26.12 table": 4371,
+ "sets of the 26.12 table": 10097,
+ "positives of the 26.12 table": 10476,
+ "of these in sets not in the 25.12 table": 5952,
+ "rows in both tables": 72480,
+ "of these with another label": 29,
+ "colocalisation (h4 >= 0.8) on the matched rows, % of positives and of negatives, 25.12 values": {
+  "eQtl": [
+   38.1,
+   4.3
+  ],
+  "sQtl": [
+   27.5,
+   1.9
+  ],
+  "pQtl": [
+   15.1,
+   0.2
+  ]
+ },
+ "the same, 26.12 values": {
+  "eQtl": [
+   46.5,
+   5.7
+  ],
+  "sQtl": [
+   37.8,
+   3.9
+  ],
+  "pQtl": [
+   15.1,
+   0.2
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "benchmark": "FinnGen (v61 pipeline)",
+  "question": "Does any integrator's LOGO advantage over distance survive leakage controls?",
+  "models": {
+    "L2G_integrated": {
+      "LOGO_vs_distance": {
+        "n": 381,
+        "prec_a": 0.4777,
+        "prec_b": 0.3465,
+        "adv_pp": 13.12,
+        "b10": 99,
+        "b01": 49,
+        "mcnemar_p": 4.829140790433135e-05
+      },
+      "LOGO_vs_rawL2G": {
+        "n": 381,
+        "prec_a": 0.4777,
+        "prec_b": 0.4173,
+        "adv_pp": 6.04,
+        "b10": 59,
+        "b01": 36,
+        "mcnemar_p": 0.023488002836921144
+      }
+    },
+    "chromatin_ABC": {
+      "LOGO_vs_distance": {
+        "n": 381,
+        "prec_a": 0.3386,
+        "prec_b": 0.3465,
+        "adv_pp": -0.79,
+        "b10": 56,
+        "b01": 59,
+        "mcnemar_p": 0.852155526629713
+      },
+      "LOGO_vs_rawL2G": {
+        "n": 381,
+        "prec_a": 0.3386,
+        "prec_b": 0.4173,
+        "adv_pp": -7.87,
+        "b10": 61,
+        "b01": 91,
+        "mcnemar_p": 0.018367392110610697
+      }
+    },
+    "all_features": {
+      "LOGO_vs_distance": {
+        "n": 381,
+        "prec_a": 0.4619,
+        "prec_b": 0.3465,
+        "adv_pp": 11.55,
+        "b10": 87,
+        "b01": 43,
+        "mcnemar_p": 0.0001420042757992572
+      },
+      "LOGO_vs_rawL2G": {
+        "n": 381,
+        "prec_a": 0.4619,
+        "prec_b": 0.4173,
+        "adv_pp": 4.46,
+        "b10": 60,
+        "b01": 43,
+        "mcnemar_p": 0.11446824201255822
+      }
+    }
+  },
+  "leave_overlap_out_L2G_integrated_vs_distance": {
+    "n": 222,
+    "prec_a": 0.2973,
+    "prec_b": 0.2387,
+    "adv_pp": 5.86,
+    "b10": 41,
+    "b01": 28,
+    "mcnemar_p": 0.1480321806927584,
+    "MDE_80pct_pp": 8.0
+  },
+  "VERDICT": {
+    "a_model_survives_all_controls": false,
+    "any_nonL2G_model_beats_distance_under_LOGO": false,
+    "trackB_B3_viable": false
+  }
+}

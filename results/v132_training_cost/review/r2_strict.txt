@@ -1,0 +1,37 @@
+strict units {'crispri': 252, 'burden': 210, 'metabolite': 106, 'mendelian': 95} lost {} sec 207
+tied % {'LITTLE': 0.0, 'QTL': 0.03, 'LITTLE_noQ': 0.0, 'QTL_noQ': 0.01, 'SL_L': 0.0, 'SL_Q': 0.0}
+
+PRIMARY genes 568 windows 332 | nearest body 62.2 | LITTLE 64.0  QTL 58.6  LITTLE_noQ 63.8  QTL_noQ 63.6  SL_L 63.9  SL_Q 59.9
+   cost             +5.43 [1.95, 8.02] seed sd 0.86 boot mean +5.03 sd 1.56
+   cost_noQ         +0.20 [-2.35, 2.27] seed sd 0.52 boot mean -0.04 sd 1.25
+   shared           +5.22 [1.81, 8.18] seed sd 0.94 boot mean +5.07 sd 1.66
+   SL               +3.98 [0.74, 7.09] seed sd 0.42 boot mean +3.84 sd 1.87
+   cost LITTLE_noQ  +0.18 [-1.11, 1.21] seed sd 0.31 boot mean +0.06 sd 0.62
+   cost QTL_noQ     +0.38 [-2.09, 2.47] seed sd 0.53 boot mean +0.02 sd 1.18
+   cost SL_L        +0.12 [-2.31, 2.42] seed sd 0.43 boot mean +0.09 sd 1.20
+   cost SL_Q        +4.10 [0.41, 7.48] seed sd 0.4 boot mean +3.93 sd 1.81
+
+burden genes 210 windows 171 | nearest body 67.1 | LITTLE 70.2  QTL 64.9  LITTLE_noQ 70.1  QTL_noQ 71.0  SL_L 67.4  SL_Q 64.4
+   cost             +5.34 [-1.47, 9.72] seed sd 1.85 boot mean +4.32 sd 2.79
+   cost_noQ         -0.82 [-7.49, 2.26] seed sd 0.83 boot mean -1.82 sd 2.37
+   shared           +6.17 [0.81, 11.54] seed sd 1.91 boot mean +6.14 sd 2.83
+   SL               +2.99 [-3.41, 9.31] seed sd 0.86 boot mean +2.98 sd 3.30
+
+crispri genes 252 windows 200 | nearest body 53.2 | LITTLE 53.7  QTL 48.9  LITTLE_noQ 53.5  QTL_noQ 52.6  SL_L 55.7  SL_Q 50.1
+   cost             +4.87 [1.21, 9.58] seed sd 0.87 boot mean +5.02 sd 2.25
+   cost_noQ         +0.94 [-1.34, 4.79] seed sd 1.03 boot mean +1.40 sd 1.74
+   shared           +3.94 [-0.73, 8.37] seed sd 1.1 boot mean +3.62 sd 2.31
+   SL               +5.67 [1.09, 9.81] seed sd 0.37 boot mean +5.45 sd 2.42
+
+metabolite genes 106 windows 93 | nearest body 73.8 | LITTLE 76.0  QTL 69.1  LITTLE_noQ 75.7  QTL_noQ 75.2  SL_L 76.1  SL_Q 74.2
+   cost             +6.90 [-3.78, 13.92] seed sd 1.75 boot mean +6.43 sd 4.63
+   cost_noQ         +0.50 [-4.51, 4.76] seed sd 1.38 boot mean +0.09 sd 2.37
+   shared           +6.40 [-3.09, 13.91] seed sd 2.13 boot mean +6.34 sd 4.68
+   SL               +1.91 [-8.88, 9.24] seed sd 1.53 boot mean +1.72 sd 4.86
+
+mendelian genes 95 windows 89 | nearest body 73.3 | LITTLE 74.9  QTL 74.6  LITTLE_noQ 74.7  QTL_noQ 72.7  SL_L 75.4  SL_Q 74.3
+   cost             +0.30 [-7.53, 7.67] seed sd 2.16 boot mean -0.16 sd 4.06
+   cost_noQ         +1.94 [-4.94, 7.13] seed sd 1.49 boot mean +0.81 sd 2.99
+   shared           -1.64 [-11.24, 9.85] seed sd 2.31 boot mean -0.96 sd 4.99
+   SL               +1.11 [-6.64, 7.97] seed sd 1.2 boot mean +0.81 sd 4.07
+done 207 s

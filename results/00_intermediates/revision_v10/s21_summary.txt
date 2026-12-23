@@ -1,0 +1,7 @@
+=== S21 R12 Fixes Summary ===
+
+LOTO Reconciliation: see console output
+Gene-level holdout (relaxed): 366 valid iters
+  Mean: 0.426, CI: [0.000, 1.000]
+Failure mode: 255 success, 126 fail
+Density permutation P: 0.6604

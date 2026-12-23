@@ -1,0 +1,459 @@
+path	former_path	status	stages
+code/1_core/v100_v104_corrected_pipeline/run_v100.py	scripts/10_corrected/run_v100.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v100_v104_corrected_pipeline/v100_01_oof.py	scripts/10_corrected/v100_01_oof.py	on a cited chain	v100_corrected,v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_02_stats.py	scripts/10_corrected/v100_02_stats.py	on a cited chain	v100_corrected,v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_04_deployment.py	scripts/10_corrected/v100_04_deployment.py	on a cited chain	v100_corrected,v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_05_flames_causalcall.py	scripts/10_corrected/v100_05_flames_causalcall.py	on a cited chain	v100_corrected
+code/1_core/v100_v104_corrected_pipeline/v100_06_benchmark_descriptions.py	scripts/10_corrected/v100_06_benchmark_descriptions.py	on a cited chain	v100_corrected,v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_07_summary.py	scripts/10_corrected/v100_07_summary.py	on a cited chain	v100_corrected,v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_08_figure.py	scripts/10_corrected/v100_08_figure.py	on a cited chain	v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_10_b1_benchmarks.py	scripts/10_corrected/v100_10_b1_benchmarks.py	on a cited chain	v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_11_b1prime_counts.py	scripts/10_corrected/v100_11_b1prime_counts.py	on a cited chain	v100_corrected,v100_crispri_fix
+code/1_core/v100_v104_corrected_pipeline/v100_20_b3_search.py	scripts/10_corrected/v100_20_b3_search.py	on a cited chain	v100_corrected
+code/1_core/v100_v104_corrected_pipeline/v100_21_b3_census.py	scripts/10_corrected/v100_21_b3_census.py	on a cited chain	v100_corrected
+code/1_core/v100_v104_corrected_pipeline/v100_data.py	scripts/10_corrected/v100_data.py	on a cited chain	v100_corrected
+code/1_core/v100_v104_corrected_pipeline/v101_01_coverage.py	scripts/10_corrected/v101_01_coverage.py	on a cited chain	v101_counts
+code/1_core/v100_v104_corrected_pipeline/v101_02_discordant_counts.py	scripts/10_corrected/v101_02_discordant_counts.py	on a cited chain	v100_crispri_fix,v101_counts
+code/1_core/v100_v104_corrected_pipeline/v101_03_summary.py	scripts/10_corrected/v101_03_summary.py	on a cited chain	v101_counts
+code/1_core/v100_v104_corrected_pipeline/v102_01_build.py	scripts/10_corrected/v102_01_build.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_01b_cs2g.py	scripts/10_corrected/v102_01b_cs2g.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_01c_crispri_fix.py	scripts/10_corrected/v102_01c_crispri_fix.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_01d_burden_fix.py	scripts/10_corrected/v102_01d_burden_fix.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_01e_freeze.py	scripts/10_corrected/v102_01e_freeze.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_02_coloc.py	scripts/10_corrected/v102_02_coloc.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_03_B.py	scripts/10_corrected/v102_03_B.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_04_A.py	scripts/10_corrected/v102_04_A.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_05_C.py	scripts/10_corrected/v102_05_C.py	on a cited chain	v100_crispri_fix,v102
+code/1_core/v100_v104_corrected_pipeline/v102_06_verify_B.py	scripts/10_corrected/v102_06_verify_B.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_07_summary.py	scripts/10_corrected/v102_07_summary.py	on a cited chain	v102
+code/1_core/v100_v104_corrected_pipeline/v102_lib.py	scripts/10_corrected/v102_lib.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v100_v104_corrected_pipeline/v103_00_literature.py	scripts/10_corrected/v103_00_literature.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	v103_ms
+code/1_core/v100_v104_corrected_pipeline/v103_00b_refs.py	scripts/10_corrected/v103_00b_refs.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	v103_ms
+code/1_core/v100_v104_corrected_pipeline/v103_01_numbers.py	scripts/10_corrected/v103_01_numbers.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v100_v104_corrected_pipeline/v103_02_figures.py	scripts/10_corrected/v103_02_figures.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v100_v104_corrected_pipeline/v103_03_check.py	scripts/10_corrected/v103_03_check.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v100_v104_corrected_pipeline/v104_00_novelty.py	scripts/10_corrected/v104_00_novelty.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_01_e1_validate.py	scripts/10_corrected/v104_01_e1_validate.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_02_e1_remap.py	scripts/10_corrected/v104_02_e1_remap.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_03_e1_accuracy.py	scripts/10_corrected/v104_03_e1_accuracy.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_04_e1_rs.py	scripts/10_corrected/v104_04_e1_rs.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_05_e2_covariates.py	scripts/10_corrected/v104_05_e2_covariates.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_06_e2.py	scripts/10_corrected/v104_06_e2.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_07_verify.py	scripts/10_corrected/v104_07_verify.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_08_summary.py	scripts/10_corrected/v104_08_summary.py	on a cited chain	v104
+code/1_core/v100_v104_corrected_pipeline/v104_lib.py	scripts/10_corrected/v104_lib.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v105_v117_frozen_label_tests/remote_zip.py	scripts/11_v105/remote_zip.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v105_v117_frozen_label_tests/v105_00_dl_otg2209.py	scripts/11_v105/v105_00_dl_otg2209.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v105_v117_frozen_label_tests/v105_01_disc_accuracy.py	scripts/11_v105/v105_01_disc_accuracy.py	on a cited chain	v105
+code/1_core/v105_v117_frozen_label_tests/v105_02_p2_build.py	scripts/11_v105/v105_02_p2_build.py	on a cited chain	v105
+code/1_core/v105_v117_frozen_label_tests/v105_03_p2.py	scripts/11_v105/v105_03_p2.py	on a cited chain	v105
+code/1_core/v105_v117_frozen_label_tests/v105_04_verify_p2.py	scripts/11_v105/v105_04_verify_p2.py	on a cited chain	v105
+code/1_core/v105_v117_frozen_label_tests/v105_05_summary.py	scripts/11_v105/v105_05_summary.py	on a cited chain	v105
+code/1_core/v105_v117_frozen_label_tests/v106_00_p3_counts.py	scripts/11_v105/v106_00_p3_counts.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_01_select.py	scripts/11_v105/v106_01_select.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_01b_select_v2.py	scripts/11_v105/v106_01b_select_v2.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_02_extract_pops.py	scripts/11_v105/v106_02_extract_pops.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/1_core/v105_v117_frozen_label_tests/v106_03_p3.py	scripts/11_v105/v106_03_p3.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_04_pops_run.py	scripts/11_v105/v106_04_pops_run.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_04b_driver.py	scripts/11_v105/v106_04b_driver.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_04c_restart.sh	scripts/11_v105/v106_04c_restart.sh	run script (records how steps were run)	
+code/1_core/v105_v117_frozen_label_tests/v106_05_p1_eval.py	scripts/11_v105/v106_05_p1_eval.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_06_verify.py	scripts/11_v105/v106_06_verify.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v106_07_summary.py	scripts/11_v105/v106_07_summary.py	on a cited chain	v106
+code/1_core/v105_v117_frozen_label_tests/v107_01_matched.py	scripts/11_v105/v107_01_matched.py	on a cited chain	v107
+code/1_core/v105_v117_frozen_label_tests/v107_02_gamma.py	scripts/11_v105/v107_02_gamma.py	on a cited chain	v107
+code/1_core/v105_v117_frozen_label_tests/v107_03_verify.py	scripts/11_v105/v107_03_verify.py	on a cited chain	v107
+code/1_core/v105_v117_frozen_label_tests/v108_00_counts.py	scripts/11_v105/v108_00_counts.py	on a cited chain	v108
+code/1_core/v105_v117_frozen_label_tests/v108_01_analyses.py	scripts/11_v105/v108_01_analyses.py	on a cited chain	v108
+code/1_core/v105_v117_frozen_label_tests/v108_02_verify.py	scripts/11_v105/v108_02_verify.py	on a cited chain	v108
+code/1_core/v105_v117_frozen_label_tests/v109_00_rerun_A17.sh	scripts/11_v105/v109_00_rerun_A17.sh	run script (records how steps were run)	
+code/1_core/v105_v117_frozen_label_tests/v109_01_compare.py	scripts/11_v105/v109_01_compare.py	upstream of a cited result	v109_crispri_fix
+code/1_core/v105_v117_frozen_label_tests/v110_00_rerun_A18.sh	scripts/11_v105/v110_00_rerun_A18.sh	run script (records how steps were run)	
+code/1_core/v105_v117_frozen_label_tests/v110_01_verify.py	scripts/11_v105/v110_01_verify.py	on a cited chain	v100_corrected
+code/1_core/v105_v117_frozen_label_tests/v110_02_compare.py	scripts/11_v105/v110_02_compare.py	on a cited chain	v100_crispri_fix
+code/1_core/v105_v117_frozen_label_tests/v113_00_rerun_A20.sh	scripts/11_v105/v113_00_rerun_A20.sh	run script (records how steps were run)	
+code/1_core/v105_v117_frozen_label_tests/v113_01_compare.py	scripts/11_v105/v113_01_compare.py	upstream of a cited result	v113_burden_fix
+code/1_core/v105_v117_frozen_label_tests/v113_02_label_audit.py	scripts/11_v105/v113_02_label_audit.py	upstream of a cited result	v113_burden_fix
+code/1_core/v105_v117_frozen_label_tests/v115_00_rerun_A21.sh	scripts/11_v105/v115_00_rerun_A21.sh	run script (records how steps were run)	
+code/1_core/v105_v117_frozen_label_tests/v115_01_sensitivity.py	scripts/11_v105/v115_01_sensitivity.py	on a cited chain	v115_freeze
+code/1_core/v105_v117_frozen_label_tests/v115_02_compare.py	scripts/11_v105/v115_02_compare.py	on a cited chain	v115_freeze
+code/1_core/v105_v117_frozen_label_tests/v116_01_rs.py	scripts/11_v105/v116_01_rs.py	on a cited chain	v116_rs_confirm
+code/1_core/v105_v117_frozen_label_tests/v116_02_verify.py	scripts/11_v105/v116_02_verify.py	on a cited chain	v116_rs_confirm
+code/1_core/v105_v117_frozen_label_tests/v116_03_summary.py	scripts/11_v105/v116_03_summary.py	on a cited chain	v116_rs_confirm
+code/1_core/v105_v117_frozen_label_tests/v117_01_pops_ext.py	scripts/11_v105/v117_01_pops_ext.py	on a cited chain	v117_pops
+code/1_core/v105_v117_frozen_label_tests/v117_02_gate_diagnosis.py	scripts/11_v105/v117_02_gate_diagnosis.py	on a cited chain	v117_pops
+code/1_core/v112_independent_labels/v112_00_leads.py	scripts/14_v112/v112_00_leads.py	on a cited chain	v112
+code/1_core/v112_independent_labels/v112_01_build.py	scripts/14_v112/v112_01_build.py	on a cited chain	v112
+code/1_core/v112_independent_labels/v112_02_mouse_gate.py	scripts/14_v112/v112_02_mouse_gate.py	on a cited chain	v112
+code/1_core/v112_independent_labels/v112_03_analysis.py	scripts/14_v112/v112_03_analysis.py	on a cited chain	v112
+code/1_core/v112_independent_labels/v112_04_verify.py	scripts/14_v112/v112_04_verify.py	on a cited chain	v112
+code/1_core/v112_independent_labels/v112_05_summary.py	scripts/14_v112/v112_05_summary.py	on a cited chain	v112
+code/2_evidence_sharing/v108_v119_l2g_refits/v108_01_retrain.py	scripts/12_v108/v108_01_retrain.py	on a cited chain	v108_l2g_retrain
+code/2_evidence_sharing/v108_v119_l2g_refits/v108_02_summary.py	scripts/12_v108/v108_02_summary.py	on a cited chain	v108_l2g_retrain
+code/2_evidence_sharing/v108_v119_l2g_refits/v108_03_verify.py	scripts/12_v108/v108_03_verify.py	on a cited chain	v108_l2g_retrain
+code/2_evidence_sharing/v108_v119_l2g_refits/v113_00_sources.py	scripts/12_v108/v113_00_sources.py	on a cited chain	v113_l2g_drug
+code/2_evidence_sharing/v108_v119_l2g_refits/v113_01_drug.py	scripts/12_v108/v113_01_drug.py	on a cited chain	v113_l2g_drug
+code/2_evidence_sharing/v108_v119_l2g_refits/v113_02_verify.py	scripts/12_v108/v113_02_verify.py	on a cited chain	v113_l2g_drug
+code/2_evidence_sharing/v108_v119_l2g_refits/v113_03_summary.py	scripts/12_v108/v113_03_summary.py	on a cited chain	v113_l2g_drug
+code/2_evidence_sharing/v108_v119_l2g_refits/v113_04_run_all.sh	scripts/12_v108/v113_04_run_all.sh	run script (records how steps were run)	
+code/2_evidence_sharing/v108_v119_l2g_refits/v113_lib.py	scripts/12_v108/v113_lib.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/2_evidence_sharing/v108_v119_l2g_refits/v114_00_qtl_labels.py	scripts/12_v108/v114_00_qtl_labels.py	on a cited chain	v114_l2g_matrix
+code/2_evidence_sharing/v108_v119_l2g_refits/v114_01_matrix.py	scripts/12_v108/v114_01_matrix.py	on a cited chain	v114_l2g_matrix
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_00_counts.py	scripts/12_v108/v119_00_counts.py	on a cited chain	v119_external
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_01_matrix.py	scripts/12_v108/v119_01_matrix.py	on a cited chain	v119_external
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_02_verify.py	scripts/12_v108/v119_02_verify.py	on a cited chain	v119_external
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_03_summary.py	scripts/12_v108/v119_03_summary.py	on a cited chain	v119_external
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_04_run.sh	scripts/12_v108/v119_04_run.sh	run script (records how steps were run)	
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_05_defa.py	scripts/12_v108/v119_05_defa.py	on a cited chain	v119_external
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_06_posthoc.py	scripts/12_v108/v119_06_posthoc.py	on a cited chain	v119_external
+code/2_evidence_sharing/v108_v119_l2g_refits/v119_lib.py	scripts/12_v108/v119_lib.py	on a cited chain	v119_external
+code/2_evidence_sharing/v117_v118_swap/run_24_25.sh	scripts/16_v117/run_24_25.sh	run script (records how steps were run)	
+code/2_evidence_sharing/v117_v118_swap/v117_00_counts.py	scripts/16_v117/v117_00_counts.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/2_evidence_sharing/v117_v118_swap/v117_01_features.py	scripts/16_v117/v117_01_features.py	on a cited chain	v117_swap
+code/2_evidence_sharing/v117_v118_swap/v117_02_swap.py	scripts/16_v117/v117_02_swap.py	on a cited chain	v117_swap
+code/2_evidence_sharing/v117_v118_swap/v117_03_verify.py	scripts/16_v117/v117_03_verify.py	on a cited chain	v117_swap
+code/2_evidence_sharing/v117_v118_swap/v117_04_summary.py	scripts/16_v117/v117_04_summary.py	on a cited chain	v117_swap
+code/2_evidence_sharing/v117_v118_swap/v117_lib.py	scripts/16_v117/v117_lib.py	on a cited chain	v117_swap
+code/2_evidence_sharing/v117_v118_swap/v118_01_inference.py	scripts/16_v117/v118_01_inference.py	on a cited chain	v118_matrix_inference
+code/2_evidence_sharing/v122_second_method/v122_01_build.py	scripts/18_v122/v122_01_build.py	on a cited chain	v122_second_method
+code/2_evidence_sharing/v122_second_method/v122_02_matrix.py	scripts/18_v122/v122_02_matrix.py	on a cited chain	v122_second_method
+code/2_evidence_sharing/v122_second_method/v122_03_verify.py	scripts/18_v122/v122_03_verify.py	on a cited chain	v122_second_method
+code/2_evidence_sharing/v122_second_method/v122_04_summary.py	scripts/18_v122/v122_04_summary.py	on a cited chain	v122_second_method
+code/2_evidence_sharing/v122_second_method/v122_05_posthoc.py	scripts/18_v122/v122_05_posthoc.py	on a cited chain	v122_second_method
+code/2_evidence_sharing/v122_second_method/v122_lib.py	scripts/18_v122/v122_lib.py	on a cited chain	v122_second_method
+code/2_evidence_sharing/v123_swap_2612/run.sh	scripts/18_v123/run.sh	run script (records how steps were run)	
+code/2_evidence_sharing/v123_swap_2612/v123_00_build.py	scripts/18_v123/v123_00_build.py	on a cited chain	v123_swap_2612
+code/2_evidence_sharing/v123_swap_2612/v123_01_swap.py	scripts/18_v123/v123_01_swap.py	on a cited chain	v123_swap_2612
+code/2_evidence_sharing/v123_swap_2612/v123_02_verify.py	scripts/18_v123/v123_02_verify.py	on a cited chain	v123_swap_2612
+code/2_evidence_sharing/v123_swap_2612/v123_03_summary.py	scripts/18_v123/v123_03_summary.py	on a cited chain	v123_swap_2612
+code/2_evidence_sharing/v123_swap_2612/v123_04_why.py	scripts/18_v123/v123_04_why.py	on a cited chain	v123_swap_2612
+code/2_evidence_sharing/v126_headline/run_all.sh	scripts/23_v126/run_all.sh	run script (records how steps were run)	
+code/2_evidence_sharing/v126_headline/v126_00_universe.py	scripts/23_v126/v126_00_universe.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_01_fit.py	scripts/23_v126/v126_01_fit.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_02_cs2g.py	scripts/23_v126/v126_02_cs2g.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_03_headline.py	scripts/23_v126/v126_03_headline.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_04_reach.py	scripts/23_v126/v126_04_reach.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_05_l2g2612.py	scripts/23_v126/v126_05_l2g2612.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_06_verify.py	scripts/23_v126/v126_06_verify.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_07_summary.py	scripts/23_v126/v126_07_summary.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_08_corrected.py	scripts/23_v126/v126_08_corrected.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_09_verify_corrected.py	scripts/23_v126/v126_09_verify_corrected.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_10_after.py	scripts/23_v126/v126_10_after.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_11_coincidence.py	scripts/23_v126/v126_11_coincidence.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v126_headline/v126_12_verify_coincidence.py	scripts/23_v126/v126_12_verify_coincidence.py	on a cited chain	v126_headline
+code/2_evidence_sharing/v128_third_method/v128_00_gate.py	scripts/23_v128/v128_00_gate.py	on a cited chain	v128_third_method
+code/2_evidence_sharing/v128_third_method/v128_01_inputs.py	scripts/23_v128/v128_01_inputs.py	on a cited chain	v128_third_method
+code/2_evidence_sharing/v128_third_method/v128_02_annotate.py	scripts/23_v128/v128_02_annotate.py	on a cited chain	v128_third_method
+code/2_evidence_sharing/v128_third_method/v128_03_matrix.py	scripts/23_v128/v128_03_matrix.py	on a cited chain	v128_third_method
+code/2_evidence_sharing/v128_third_method/v128_04_verify.py	scripts/23_v128/v128_04_verify.py	on a cited chain	v128_third_method
+code/2_evidence_sharing/v128_third_method/v128_05_posthoc.py	scripts/23_v128/v128_05_posthoc.py	on a cited chain	v128_third_method
+code/2_evidence_sharing/v128_third_method/v128_06_summary.py	scripts/23_v128/v128_06_summary.py	on a cited chain	v128_third_method
+code/3_label_value/v121_where_which/v121_00_metabolite_labels.py	scripts/18_v121/v121_00_metabolite_labels.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_01_build.py	scripts/18_v121/v121_01_build.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_02_analysis.py	scripts/18_v121/v121_02_analysis.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_03_drug.py	scripts/18_v121/v121_03_drug.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_04_labelled.py	scripts/18_v121/v121_04_labelled.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_05_verify.py	scripts/18_v121/v121_05_verify.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_06_summary.py	scripts/18_v121/v121_06_summary.py	on a cited chain	v121_where_which
+code/3_label_value/v121_where_which/v121_07_seedcheck.py	scripts/18_v121/v121_07_seedcheck.py	on a cited chain	v121_where_which
+code/3_label_value/v124_crispr_labels/v124_00_harmonise.py	scripts/21_v124/v124_00_harmonise.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_01_counts.py	scripts/21_v124/v124_01_counts.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_02_panel.py	scripts/21_v124/v124_02_panel.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_03_fit.py	scripts/21_v124/v124_03_fit.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_04_analysis.py	scripts/21_v124/v124_04_analysis.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_05_verify.py	scripts/21_v124/v124_05_verify.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_06_summary.py	scripts/21_v124/v124_06_summary.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v124_crispr_labels/v124_lib.py	scripts/21_v124/v124_lib.py	on a cited chain	v124_crispr_labels
+code/3_label_value/v125_qtl_new_labels/v125_01_fit.py	scripts/19_v125/v125_01_fit.py	on a cited chain	v125_qtl_new_labels
+code/3_label_value/v125_qtl_new_labels/v125_02_analysis.py	scripts/19_v125/v125_02_analysis.py	on a cited chain	v125_qtl_new_labels
+code/3_label_value/v125_qtl_new_labels/v125_03_verify.py	scripts/19_v125/v125_03_verify.py	on a cited chain	v125_qtl_new_labels
+code/3_label_value/v125_qtl_new_labels/v125_04_summary.py	scripts/19_v125/v125_04_summary.py	on a cited chain	v125_qtl_new_labels
+code/3_label_value/v129_true_value/v129_00_labels.py	scripts/24_v129/v129_00_labels.py	on a cited chain	v129_true_value
+code/3_label_value/v129_true_value/v129_01_fit.py	scripts/24_v129/v129_01_fit.py	on a cited chain	v129_true_value
+code/3_label_value/v129_true_value/v129_02_analysis.py	scripts/24_v129/v129_02_analysis.py	on a cited chain	v129_true_value
+code/3_label_value/v129_true_value/v129_03_verify.py	scripts/24_v129/v129_03_verify.py	on a cited chain	v129_true_value
+code/3_label_value/v129_true_value/v129_04_summary.py	scripts/24_v129/v129_04_summary.py	on a cited chain	v129_true_value
+code/3_label_value/v130_coincidence_audit/v130_00_share.py	scripts/25_v130/v130_00_share.py	on a cited chain	v130_coincidence_audit
+code/3_label_value/v130_coincidence_audit/v130_01_recompute.py	scripts/25_v130/v130_01_recompute.py	on a cited chain	v125_qtl_new_labels
+code/3_label_value/v130_coincidence_audit/v130_02_verify.py	scripts/25_v130/v130_02_verify.py	on a cited chain	v130_coincidence_audit
+code/3_label_value/v130_coincidence_audit/v130_03_summary.py	scripts/25_v130/v130_03_summary.py	on a cited chain	v130_coincidence_audit
+code/4_consequences/v127_selection_cost/run_after_registration.sh	scripts/23_v127/run_after_registration.sh	run script (records how steps were run)	
+code/4_consequences/v127_selection_cost/run_tie.sh	scripts/23_v127/run_tie.sh	run script (records how steps were run)	
+code/4_consequences/v127_selection_cost/v127_01_build.py	scripts/23_v127/v127_01_build.py	on a cited chain	v127_selection_cost
+code/4_consequences/v127_selection_cost/v127_02_credit.py	scripts/23_v127/v127_02_credit.py	on a cited chain	v127_selection_cost
+code/4_consequences/v127_selection_cost/v127_03_select.py	scripts/23_v127/v127_03_select.py	on a cited chain	v127_selection_cost
+code/4_consequences/v127_selection_cost/v127_04_verify.py	scripts/23_v127/v127_04_verify.py	on a cited chain	v127_selection_cost
+code/4_consequences/v127_selection_cost/v127_05_posthoc.py	scripts/23_v127/v127_05_posthoc.py	on a cited chain	v127_selection_cost
+code/4_consequences/v127_selection_cost/v127_06_summary.py	scripts/23_v127/v127_06_summary.py	on a cited chain	v127_selection_cost
+code/4_consequences/v127_selection_cost/v127_07_training_labels.py	scripts/23_v127/v127_07_training_labels.py	on a cited chain	v127_selection_cost
+code/4_consequences/v131_false_evidence/run_after.sh	scripts/26_v131/run_after.sh	run script (records how steps were run)	
+code/4_consequences/v131_false_evidence/run_cal.sh	scripts/26_v131/run_cal.sh	run script (records how steps were run)	
+code/4_consequences/v131_false_evidence/run_scores.sh	scripts/26_v131/run_scores.sh	run script (records how steps were run)	
+code/4_consequences/v131_false_evidence/v131_00_build.py	scripts/26_v131/v131_00_build.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_01_l2g25.py	scripts/26_v131/v131_01_l2g25.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_02_l2g2612.py	scripts/26_v131/v131_02_l2g2612.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_03_cs2g_flames.py	scripts/26_v131/v131_03_cs2g_flames.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_04_analysis.py	scripts/26_v131/v131_04_analysis.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_05_verify.py	scripts/26_v131/v131_05_verify.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_06_summary.py	scripts/26_v131/v131_06_summary.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_07_flames2.py	scripts/26_v131/v131_07_flames2.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_08_calibrated.py	scripts/26_v131/v131_08_calibrated.py	on a cited chain	v131_false_evidence
+code/4_consequences/v131_false_evidence/v131_lib.py	scripts/26_v131/v131_lib.py	on a cited chain	v131_false_evidence
+code/4_consequences/v132_training_cost/lane.sh	scripts/27_v132/lane.sh	run script (records how steps were run)	
+code/4_consequences/v132_training_cost/run.sh	scripts/27_v132/run.sh	run script (records how steps were run)	
+code/4_consequences/v132_training_cost/v132_00_flames_inputs.py	scripts/27_v132/v132_00_flames_inputs.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_01_rows.py	scripts/27_v132/v132_01_rows.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_02_data.py	scripts/27_v132/v132_02_data.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_03_train.py	scripts/27_v132/v132_03_train.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_04_choose.py	scripts/27_v132/v132_04_choose.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_05_greedy.py	scripts/27_v132/v132_05_greedy.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_06_picks.py	scripts/27_v132/v132_06_picks.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_07_verify.py	scripts/27_v132/v132_07_verify.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_08_summary.py	scripts/27_v132/v132_08_summary.py	on a cited chain	v132_training_cost
+code/4_consequences/v132_training_cost/v132_09_downstream.py	scripts/27_v132/v132_09_downstream.py	on a cited chain	v132_training_cost
+code/4_consequences/v133_flames_mechanism/v133_01_stage1.py	scripts/27_v133/v133_01_stage1.py	on a cited chain	v133_flames_mechanism
+code/4_consequences/v133_flames_mechanism/v133_02_verify.py	scripts/27_v133/v133_02_verify.py	on a cited chain	v133_flames_mechanism
+code/4_consequences/v133_flames_mechanism/v133_03_posthoc.py	scripts/27_v133/v133_03_posthoc.py	on a cited chain	v133_flames_mechanism
+code/4_consequences/v133_flames_mechanism/v133_04_both_copies.py	scripts/27_v133/v133_04_both_copies.py	on a cited chain	v133_flames_mechanism
+code/4_consequences/v134_downstream/v134_00_picks.py	scripts/27_v134/v134_00_picks.py	on a cited chain	v134_downstream
+code/4_consequences/v134_downstream/v134_01_drug_counts.py	scripts/27_v134/v134_01_drug_counts.py	on a cited chain	v134_downstream
+code/4_consequences/v134_downstream/v134_02_labels_links.py	scripts/27_v134/v134_02_labels_links.py	on a cited chain	v134_downstream
+code/4_consequences/v134_downstream/v134_03_analysis.py	scripts/27_v134/v134_03_analysis.py	on a cited chain	v134_downstream
+code/4_consequences/v134_downstream/v134_04_verify.py	scripts/27_v134/v134_04_verify.py	on a cited chain	v134_downstream
+code/4_consequences/v134_downstream/v134_05_summary.py	scripts/27_v134/v134_05_summary.py	on a cited chain	v134_downstream
+code/4_consequences/v134_downstream/v134_lib.py	scripts/27_v134/v134_lib.py	on a cited chain	v134_downstream
+code/4_consequences/v136_real_errors/run_after.sh	scripts/30_v136/run_after.sh	run script (records how steps were run)	
+code/4_consequences/v136_real_errors/run_build.sh	scripts/30_v136/run_build.sh	run script (records how steps were run)	
+code/4_consequences/v136_real_errors/run_fix.sh	scripts/30_v136/run_fix.sh	run script (records how steps were run)	
+code/4_consequences/v136_real_errors/run_picks.sh	scripts/30_v136/run_picks.sh	run script (records how steps were run)	
+code/4_consequences/v136_real_errors/v136_00_loci.py	scripts/30_v136/v136_00_loci.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_01_features.py	scripts/30_v136/v136_01_features.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_02_picks.py	scripts/30_v136/v136_02_picks.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_03_calls.py	scripts/30_v136/v136_03_calls.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_04_flames.py	scripts/30_v136/v136_04_flames.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_05_analysis.py	scripts/30_v136/v136_05_analysis.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_06_verify.py	scripts/30_v136/v136_06_verify.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_07_corrected.py	scripts/30_v136/v136_07_corrected.py	on a cited chain	v136_real_errors
+code/4_consequences/v136_real_errors/v136_08_summary.py	scripts/30_v136/v136_08_summary.py	on a cited chain	v136_real_errors
+code/4_consequences/v138_replication/run_after.sh	scripts/32_v138/run_after.sh	run script (records how steps were run)	
+code/4_consequences/v138_replication/v138_00_signals.py	scripts/32_v138/v138_00_signals.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_01_build.py	scripts/32_v138/v138_01_build.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_02_picks.py	scripts/32_v138/v138_02_picks.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_03_l2g.py	scripts/32_v138/v138_03_l2g.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_04_analysis.py	scripts/32_v138/v138_04_analysis.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_05_verify.py	scripts/32_v138/v138_05_verify.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_06_corrected.py	scripts/32_v138/v138_06_corrected.py	on a cited chain	v138_replication
+code/4_consequences/v138_replication/v138_07_summary.py	scripts/32_v138/v138_07_summary.py	on a cited chain	v138_replication
+code/4_consequences/v139_gwas_same_loci/v139_00_build.py	scripts/32_v139/v139_00_build.py	on a cited chain	v139_gwas_same_loci
+code/4_consequences/v139_gwas_same_loci/v139_01_forecast.py	scripts/32_v139/v139_01_forecast.py	on a cited chain	v139_gwas_same_loci
+code/4_consequences/v139_gwas_same_loci/v139_02_analysis.py	scripts/32_v139/v139_02_analysis.py	on a cited chain	v139_gwas_same_loci
+code/4_consequences/v139_gwas_same_loci/v139_03_verify.py	scripts/32_v139/v139_03_verify.py	on a cited chain	v139_gwas_same_loci
+code/4_consequences/v139_gwas_same_loci/v139_04_posthoc.py	scripts/32_v139/v139_04_posthoc.py	on a cited chain	v139_gwas_same_loci
+code/4_consequences/v139_gwas_same_loci/v139_05_summary.py	scripts/32_v139/v139_05_summary.py	on a cited chain	v139_gwas_same_loci
+code/4_consequences/v140_coding_sharing/rds.py	scripts/33_v140/rds.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/4_consequences/v140_coding_sharing/run.sh	scripts/33_v140/run.sh	run script (records how steps were run)	
+code/4_consequences/v140_coding_sharing/v140_00_caldera_labels.py	scripts/33_v140/v140_00_caldera_labels.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v140_coding_sharing/v140_01_l2g26_data.py	scripts/33_v140/v140_01_l2g26_data.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v140_coding_sharing/v140_01b_train_coding.py	scripts/33_v140/v140_01b_train_coding.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v140_coding_sharing/v140_02_train.py	scripts/33_v140/v140_02_train.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v140_coding_sharing/v140_03_gates.py	scripts/33_v140/v140_03_gates.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v140_coding_sharing/v140_04_verify.py	scripts/33_v140/v140_04_verify.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v140_coding_sharing/v140_05_summary.py	scripts/33_v140/v140_05_summary.py	on a cited chain	v140_coding_sharing
+code/4_consequences/v141_released_l2g/v141_00_models.py	scripts/34_v141/v141_00_models.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_01_panels.py	scripts/34_v141/v141_01_panels.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_01c_panel2209.py	scripts/34_v141/v141_01c_panel2209.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_02_supported.py	scripts/34_v141/v141_02_supported.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_03_analysis.py	scripts/34_v141/v141_03_analysis.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_04_verify.py	scripts/34_v141/v141_04_verify.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_05_summary.py	scripts/34_v141/v141_05_summary.py	on a cited chain	v141_released_l2g
+code/4_consequences/v141_released_l2g/v141_06_projection.py	scripts/34_v141/v141_06_projection.py	on a cited chain	v141_released_l2g
+code/5_published_claims/v120_ot2026/v120_01_analysis.py	scripts/17_v120/v120_01_analysis.py	on a cited chain	v120_ot2026
+code/5_published_claims/v120_ot2026/v120_02_verify.py	scripts/17_v120/v120_02_verify.py	on a cited chain	v120_ot2026
+code/5_published_claims/v120_ot2026/v120_03_summary.py	scripts/17_v120/v120_03_summary.py	on a cited chain	v120_ot2026
+code/5_published_claims/v137_published_evidence/v137_01_analysis.py	scripts/31_v137/v137_01_analysis.py	on a cited chain	v137_published_evidence
+code/5_published_claims/v137_published_evidence/v137_02_verify.py	scripts/31_v137/v137_02_verify.py	on a cited chain	v137_published_evidence
+code/5_published_claims/v137_published_evidence/v137_03_summary.py	scripts/31_v137/v137_03_summary.py	on a cited chain	v137_published_evidence
+code/5_published_claims/v142_published_claims/v142_00_claims.py	scripts/33_v142/v142_00_claims.py	on a cited chain	v142_published_claims
+code/5_published_claims/v142_published_claims/v142_01_analysis.py	scripts/33_v142/v142_01_analysis.py	on a cited chain	v142_published_claims
+code/5_published_claims/v142_published_claims/v142_02_verify.py	scripts/33_v142/v142_02_verify.py	on a cited chain	v142_published_claims
+code/5_published_claims/v142_published_claims/v142_03_summary.py	scripts/33_v142/v142_03_summary.py	on a cited chain	v142_published_claims
+code/5_published_claims/v144_no_biology_check/v144_01_analysis.py	scripts/34_v144/v144_01_analysis.py	on a cited chain	v144_no_biology_check
+code/5_published_claims/v144_no_biology_check/v144_02_verify.py	scripts/34_v144/v144_02_verify.py	on a cited chain	v144_no_biology_check
+code/5_published_claims/v144_no_biology_check/v144_03_summary.py	scripts/34_v144/v144_03_summary.py	on a cited chain	v144_no_biology_check
+code/6_remedies/v135_remedy/run_checks.sh	scripts/28_v135/run_checks.sh	run script (records how steps were run)	
+code/6_remedies/v135_remedy/run_fits.sh	scripts/28_v135/run_fits.sh	run script (records how steps were run)	
+code/6_remedies/v135_remedy/v135_00_blind.py	scripts/28_v135/v135_00_blind.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_00b_blind_swap.py	scripts/28_v135/v135_00b_blind_swap.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_01_fit.py	scripts/28_v135/v135_01_fit.py	on a cited chain	v117_swap
+code/6_remedies/v135_remedy/v135_02_cs2g.py	scripts/28_v135/v135_02_cs2g.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_03_calibrate.py	scripts/28_v135/v135_03_calibrate.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_04_analysis.py	scripts/28_v135/v135_04_analysis.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_05_verify_calibration.py	scripts/28_v135/v135_05_verify_calibration.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_06_verify.py	scripts/28_v135/v135_06_verify.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_07_posthoc.py	scripts/28_v135/v135_07_posthoc.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_08_shared_error.py	scripts/28_v135/v135_08_shared_error.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_09_verify_shared.py	scripts/28_v135/v135_09_verify_shared.py	on a cited chain	v135_remedy
+code/6_remedies/v135_remedy/v135_09b_switch_point.py	scripts/28_v135/v135_09b_switch_point.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/6_remedies/v135_remedy/v135_lib.py	scripts/28_v135/v135_lib.py	in a cited stage folder, not run for the stored files (helper, superseded or post hoc step)	
+code/6_remedies/v143_caldera_mechanism/run.sh	scripts/34_v143/run.sh	run script (records how steps were run)	
+code/6_remedies/v143_caldera_mechanism/v143_00_sep_loci.py	scripts/34_v143/v143_00_sep_loci.py	on a cited chain	v143_caldera_mechanism
+code/6_remedies/v143_caldera_mechanism/v143_01_caldera.py	scripts/34_v143/v143_01_caldera.py	on a cited chain	v143_caldera_mechanism
+code/6_remedies/v143_caldera_mechanism/v143_02_sep.py	scripts/34_v143/v143_02_sep.py	on a cited chain	v143_caldera_mechanism
+code/6_remedies/v143_caldera_mechanism/v143_03_verify.py	scripts/34_v143/v143_03_verify.py	on a cited chain	v143_caldera_mechanism
+code/6_remedies/v143_caldera_mechanism/v143_04_summary.py	scripts/34_v143/v143_04_summary.py	on a cited chain	v143_caldera_mechanism
+code/6_remedies/v145_masking_remedy/run.sh	scripts/35_v145/run.sh	run script (records how steps were run)	
+code/6_remedies/v145_masking_remedy/v145_00_data.py	scripts/35_v145/v145_00_data.py	on a cited chain	v145_masking_remedy
+code/6_remedies/v145_masking_remedy/v145_01_mask.py	scripts/35_v145/v145_01_mask.py	on a cited chain	v145_masking_remedy
+code/6_remedies/v145_masking_remedy/v145_02_verify.py	scripts/35_v145/v145_02_verify.py	on a cited chain	v145_masking_remedy
+code/6_remedies/v145_masking_remedy/v145_03_summary.py	-	on a cited chain	v145_masking_remedy
+code/6_remedies/v146_known_truth_benchmark/v146_00_build.py	scripts/35_v146/v146_00_build.py	on a cited chain	v146_known_truth_benchmark
+code/6_remedies/v146_known_truth_benchmark/v146_01_analysis.py	scripts/35_v146/v146_01_analysis.py	on a cited chain	v146_known_truth_benchmark
+code/6_remedies/v146_known_truth_benchmark/v146_02_verify.py	scripts/35_v146/v146_02_verify.py	on a cited chain	v146_known_truth_benchmark
+code/6_remedies/v146_known_truth_benchmark/v146_03_summary.py	scripts/35_v146/v146_03_summary.py	on a cited chain	v146_known_truth_benchmark
+code/6_remedies/v147_calibration/v147_00_scores.py	scripts/35_v147/v147_00_scores.py	on a cited chain	v147_calibration
+code/6_remedies/v147_calibration/v147_01_analysis.py	scripts/35_v147/v147_01_analysis.py	on a cited chain	v147_calibration
+code/6_remedies/v147_calibration/v147_02_verify.py	scripts/35_v147/v147_02_verify.py	on a cited chain	v147_calibration
+code/6_remedies/v147_calibration/v147_03_recount_posthoc.py	scripts/35_v147/v147_03_recount_posthoc.py	on a cited chain	v147_calibration
+code/6_remedies/v147_calibration/v147_04_summary.py	scripts/35_v147/v147_04_summary.py	on a cited chain	v147_calibration
+code/6_remedies/v148_benchmark_extended/v148_00_build.py	scripts/36_v148/v148_00_build.py	on a cited chain	v148_benchmark_extended
+code/6_remedies/v148_benchmark_extended/v148_01_analysis.py	scripts/36_v148/v148_01_analysis.py	on a cited chain	v148_benchmark_extended
+code/6_remedies/v148_benchmark_extended/v148_02_verify.py	scripts/36_v148/v148_02_verify.py	on a cited chain	v148_benchmark_extended
+code/6_remedies/v148_benchmark_extended/v148_03_review.py	scripts/36_v148/v148_03_review.py	on a cited chain	v148_benchmark_extended
+code/6_remedies/v148_benchmark_extended/v148_04_summary.py	scripts/36_v148/v148_04_summary.py	on a cited chain	v148_benchmark_extended
+code/7_manuscript/ng_v3/build.sh	scripts/13_ng_v3/build.sh	manuscript build	
+code/7_manuscript/ng_v3/ng3_00_derived.py	scripts/13_ng_v3/ng3_00_derived.py	manuscript build	
+code/7_manuscript/ng_v3/ng3_00b_refs.py	scripts/13_ng_v3/ng3_00b_refs.py	manuscript build	
+code/7_manuscript/ng_v3/ng3_01_numbers.py	scripts/13_ng_v3/ng3_01_numbers.py	manuscript build	
+code/7_manuscript/ng_v3/ng3_02_figures.py	scripts/13_ng_v3/ng3_02_figures.py	manuscript build	
+code/7_manuscript/ng_v3/ng3_03_check.py	scripts/13_ng_v3/ng3_03_check.py	manuscript build	
+code/7_manuscript/ng_v3/ng3_04_supp.py	scripts/13_ng_v3/ng3_04_supp.py	manuscript build	
+code/7_manuscript/ng_v4/build.sh	scripts/15_ng_v4/build.sh	manuscript build	
+code/7_manuscript/ng_v4/ng4_00_derived.py	scripts/15_ng_v4/ng4_00_derived.py	manuscript build	
+code/7_manuscript/ng_v4/ng4_00b_refs.py	scripts/15_ng_v4/ng4_00b_refs.py	manuscript build	
+code/7_manuscript/ng_v4/ng4_01_numbers.py	scripts/15_ng_v4/ng4_01_numbers.py	manuscript build	
+code/7_manuscript/ng_v4/ng4_02_figures.py	scripts/15_ng_v4/ng4_02_figures.py	manuscript build	
+code/7_manuscript/ng_v4/ng4_03_check.py	scripts/15_ng_v4/ng4_03_check.py	manuscript build	
+code/7_manuscript/ng_v4/ng4_04_supp.py	scripts/15_ng_v4/ng4_04_supp.py	manuscript build	
+code/7_manuscript/ng_v4/ng4_05_agreement.py	scripts/15_ng_v4/ng4_05_agreement.py	on a cited chain	ng_v4_ms
+code/7_manuscript/ng_v5/ng5_00_derived.py	scripts/22_ng_v5/ng5_00_derived.py	manuscript build	ng_v5_ms
+code/7_manuscript/ng_v5/ng5_01_numbers.py	scripts/22_ng_v5/ng5_01_numbers.py	manuscript build	
+code/lib/__init__.py	scripts/lib/__init__.py	shared library	
+code/lib/evalstats.py	scripts/lib/evalstats.py	shared library	
+code/lib/run_heavy.sh	scripts/10_corrected/run_heavy.sh	shared library	
+code/lib/run_logged.sh	scripts/10_corrected/run_logged.sh	shared library	
+code/lib/splits.py	scripts/lib/splits.py	shared library	
+code/lib/tests/test_evalstats.py	scripts/lib/tests/test_evalstats.py	shared library	
+code/lib/tests/test_splits.py	scripts/lib/tests/test_splits.py	shared library	
+code/lib/tests/test_v102_lib.py	scripts/lib/tests/test_v102_lib.py	shared library	
+code/lib/tests/test_v104.py	scripts/lib/tests/test_v104.py	shared library	
+code/publishing/build_github_export.py	-	publishing (new)	
+code/publishing/build_zenodo_staging.py	-	publishing (new)	
+code/publishing/zenodo_upload.py	-	publishing (new)	
+archive/pre_audit_scripts/01_leakage_core/v54_01_reuse_stratified_leakage.py	scripts/01_leakage_core/v54_01_reuse_stratified_leakage.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/01_leakage_core/v59_per_method_leakage_audit.py	scripts/01_leakage_core/v59_per_method_leakage_audit.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/01_leakage_core/v60_unified_audit.py	scripts/01_leakage_core/v60_unified_audit.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/01_leakage_core/v61_pivot_l2gsub_primary.py	scripts/01_leakage_core/v61_pivot_l2gsub_primary.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/01_leakage_core/v76_leave_overlap_out.py	scripts/01_leakage_core/v76_leave_overlap_out.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v48_logo_94trait.py	scripts/02_benchmarks/v48_logo_94trait.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v48b_loto.py	scripts/02_benchmarks/v48b_loto.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v50_non_heme_01_build_truth.py	scripts/02_benchmarks/v50_non_heme_01_build_truth.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v50_non_heme_02_feature_eval.py	scripts/02_benchmarks/v50_non_heme_02_feature_eval.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v56_00_helpers.py	scripts/02_benchmarks/v56_00_helpers.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v56_zeroshot_finngen_to_e2g.py	scripts/02_benchmarks/v56_zeroshot_finngen_to_e2g.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v58_build_abc_xgb.py	scripts/02_benchmarks/v58_build_abc_xgb.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v58_build_magma.py	scripts/02_benchmarks/v58_build_magma.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v58_build_pops.py	scripts/02_benchmarks/v58_build_pops.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v58_real_features_e2g.py	scripts/02_benchmarks/v58_real_features_e2g.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v68_logo_bench_resource.py	scripts/02_benchmarks/v68_logo_bench_resource.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v80_flames_native_characterize.py	scripts/02_benchmarks/v80_flames_native_characterize.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v81_flames_native_logo_audit.py	scripts/02_benchmarks/v81_flames_native_logo_audit.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v82_flames_native_causalcall_audit.py	scripts/02_benchmarks/v82_flames_native_causalcall_audit.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v83_finngen_loco_audit.py	scripts/02_benchmarks/v83_finngen_loco_audit.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v84_finngen_loco_on_v61.py	scripts/02_benchmarks/v84_finngen_loco_on_v61.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v85_e2g_loco_audit.py	scripts/02_benchmarks/v85_e2g_loco_audit.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v86_cs2g_logo_panel.py	scripts/02_benchmarks/v86_cs2g_logo_panel.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/02_benchmarks/v87_leakage_simulation.py	scripts/02_benchmarks/v87_leakage_simulation.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/03_mechanism/v93_audit_tf_enrichment_limb.py	scripts/03_mechanism/v93_audit_tf_enrichment_limb.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/03_mechanism/v95_benchmark_ascertainment.py	scripts/03_mechanism/v95_benchmark_ascertainment.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/03_mechanism/v96_method_failure_on_constrained_TF.py	scripts/03_mechanism/v96_method_failure_on_constrained_TF.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_01_pchic_count.py	scripts/04_biology/v52_01_pchic_count.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_02_abc_count.py	scripts/04_biology/v52_02_abc_count.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_03_ot_stratify.py	scripts/04_biology/v52_03_ot_stratify.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_04_replogle_topquartile.py	scripts/04_biology/v52_04_replogle_topquartile.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_05_same45_lolo.py	scripts/04_biology/v52_05_same45_lolo.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_06_mcnemar_pairwise.py	scripts/04_biology/v52_06_mcnemar_pairwise.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_07_same31_logo.py	scripts/04_biology/v52_07_same31_logo.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v52_08_clean_abc_ablation.py	scripts/04_biology/v52_08_clean_abc_ablation.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v54_02_trend_and_otcollapsed.py	scripts/04_biology/v54_02_trend_and_otcollapsed.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v54_03_ot_gene_collapsed.py	scripts/04_biology/v54_03_ot_gene_collapsed.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v54_04_predeclared_omnibus.py	scripts/04_biology/v54_04_predeclared_omnibus.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v55_00_helpers.py	scripts/04_biology/v55_00_helpers.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v55_01_depmap_essentiality.py	scripts/04_biology/v55_01_depmap_essentiality.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v55_02_gwas_pleiotropy.py	scripts/04_biology/v55_02_gwas_pleiotropy.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v55_03_gwas_catalog_recurrence.py	scripts/04_biology/v55_03_gwas_catalog_recurrence.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v55_05_chembl_rescued_pipeline.py	scripts/04_biology/v55_05_chembl_rescued_pipeline.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v62_primary_rescue_biology.py	scripts/04_biology/v62_primary_rescue_biology.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v63_eqtl_augmentation.py	scripts/04_biology/v63_eqtl_augmentation.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v63b_linear_augmentation.py	scripts/04_biology/v63b_linear_augmentation.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v64_shap_mechanism.py	scripts/04_biology/v64_shap_mechanism.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v65_sting_seq_replication.py	scripts/04_biology/v65_sting_seq_replication.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v66_class_eqtl_enrichment.py	scripts/04_biology/v66_class_eqtl_enrichment.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v67_mpra_variant_validation.py	scripts/04_biology/v67_mpra_variant_validation.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v69_chembl_temporal_holdout.py	scripts/04_biology/v69_chembl_temporal_holdout.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/04_biology/v70_onek1k_celltype.py	scripts/04_biology/v70_onek1k_celltype.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/build_data_catalog.py	scripts/05_tooling/build_data_catalog.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/make_v65_v70_figures.py	scripts/05_tooling/make_v65_v70_figures.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/v88_trim_si.py	scripts/05_tooling/v88_trim_si.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/v89_trim_si_narrative.py	scripts/05_tooling/v89_trim_si_narrative.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/v97_trim_si_narrative2.py	scripts/05_tooling/v97_trim_si_narrative2.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/v98_purge_legacy_methods.py	scripts/05_tooling/v98_purge_legacy_methods.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/05_tooling/v99_make_figures.py	scripts/05_tooling/v99_make_figures.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/06_negative_tests/v90_trackB_model_search.py	scripts/06_negative_tests/v90_trackB_model_search.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/06_negative_tests/v91_e2g_genuine_advantage.py	scripts/06_negative_tests/v91_e2g_genuine_advantage.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/06_negative_tests/v92_maxpower_leakageclean.py	scripts/06_negative_tests/v92_maxpower_leakageclean.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/_chembl_peek.py	scripts/09_legacy/_chembl_peek.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/_ot_test.py	scripts/09_legacy/_ot_test.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/analyze_heldout.py	scripts/09_legacy/analyze_heldout.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/biological_discovery.py	scripts/09_legacy/biological_discovery.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/depmap_analysis.py	scripts/09_legacy/depmap_analysis.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/fix_analysis4_summary.py	scripts/09_legacy/fix_analysis4_summary.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/mcnemar_gi.py	scripts/09_legacy/mcnemar_gi.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/mcnemar_gi2.py	scripts/09_legacy/mcnemar_gi2.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/mcnemar_gi3.py	scripts/09_legacy/mcnemar_gi3.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/multi_celltype_analysis.py	scripts/09_legacy/multi_celltype_analysis.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/multicell_analysis.py	scripts/09_legacy/multicell_analysis.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/orthogonal_validation.py	scripts/09_legacy/orthogonal_validation.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/run_v44_analyses.py	scripts/09_legacy/run_v44_analyses.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/scope_expansion_analysis.py	scripts/09_legacy/scope_expansion_analysis.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v28_biological_depth.py	scripts/09_legacy/v28_biological_depth.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v28_biological_depth_pt2.py	scripts/09_legacy/v28_biological_depth_pt2.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v28_winners_curse.py	scripts/09_legacy/v28_winners_curse.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v29_critical_analyses.py	scripts/09_legacy/v29_critical_analyses.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v29_gasperini_circularity.py	scripts/09_legacy/v29_gasperini_circularity.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v29_supplementary_analyses.py	scripts/09_legacy/v29_supplementary_analyses.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v31_targeted_analyses.py	scripts/09_legacy/v31_targeted_analyses.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v32_targeted_analyses.py	scripts/09_legacy/v32_targeted_analyses.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v34_reviewer_analyses.py	scripts/09_legacy/v34_reviewer_analyses.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v41_comprehensive_multicell.py	scripts/09_legacy/v41_comprehensive_multicell.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v42_simple_rule.py	scripts/09_legacy/v42_simple_rule.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v46_celltype_transfer.py	scripts/09_legacy/v46_celltype_transfer.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v46_chembl_prospective.py	scripts/09_legacy/v46_chembl_prospective.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v46_chembl_prospective_v2.py	scripts/09_legacy/v46_chembl_prospective_v2.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v46_logo_expansion.py	scripts/09_legacy/v46_logo_expansion.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v47_summary.py	scripts/09_legacy/v47_summary.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v47_unused_data.py	scripts/09_legacy/v47_unused_data.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v49_replogle.py	scripts/09_legacy/v49_replogle.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_01_pooled_non_heme.py	scripts/09_legacy/v51_01_pooled_non_heme.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_02_replogle_null.py	scripts/09_legacy/v51_02_replogle_null.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_03_drug_matched.py	scripts/09_legacy/v51_03_drug_matched.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_04_logo_nonlin.py	scripts/09_legacy/v51_04_logo_nonlin.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_05_arch_null.py	scripts/09_legacy/v51_05_arch_null.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_06_ot_gold.py	scripts/09_legacy/v51_06_ot_gold.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_07_figures.py	scripts/09_legacy/v51_07_figures.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_08_report.py	scripts/09_legacy/v51_08_report.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51_check_truth.py	scripts/09_legacy/v51_check_truth.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51b_03_drug_matched.py	scripts/09_legacy/v51b_03_drug_matched.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51b_05_arch_null.py	scripts/09_legacy/v51b_05_arch_null.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51b_06_ot_gold.py	scripts/09_legacy/v51b_06_ot_gold.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v51b_08_report.py	scripts/09_legacy/v51b_08_report.py	archived: pre-audit analysis, no cited result depends on it	
+archive/pre_audit_scripts/09_legacy/v53_01_egene_proper.py	scripts/09_legacy/v53_01_egene_proper.py	archived: pre-audit analysis, no cited result depends on it	

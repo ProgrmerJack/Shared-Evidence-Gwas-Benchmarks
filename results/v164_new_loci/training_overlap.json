@@ -1,0 +1,18 @@
+{
+ "training table": {
+  "rows": 154523,
+  "credible sets": 10097
+ },
+ "from studies new since 25.12": {
+  "rows": 7078,
+  "credible sets": 487
+ },
+ "from the studies of the loci used": {
+  "rows": 1599,
+  "credible sets": 113
+ },
+ "the loci themselves": {
+  "rows": 380,
+  "credible sets": 23
+ }
+}

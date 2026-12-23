@@ -1,0 +1,551 @@
+part	pair	paper	put_forward	strength	trait	evidence	other_evidence	variant	variant_from	encoding_mention	names	quote	relation	encoding_disease	encoding_other	called_evidence	second_reading	note
+main	PFKM/COL2A1	PMC12924904	no							none								pq: protein-level instrument (SMR of plasma protein), bladder cancer
+main	PFKM/COL2A1	PMC11904851	yes	headline	osteoarthritis	TWAS (FUSION)	expression in OA tissue for other genes; none for PFKM			none		with seven recognized as potential drug targets including GCAT, MAPK3, MST1R, PFKM						
+main	PFKM/COL2A1	PPR880489	yes	headline	oral squamous cell carcinoma	MR with expression instruments	differential expression, prognosis			none		4 prognostic genes						
+main	PFKM/COL2A1	43080141	no							none								de: expression in a cell model
+main	PFKM/COL2A1	37212950	no							none								pq: blood proteome MR
+main	PFKM/COL2A1	PPR639162	no							none								pq: blood proteome MR
+main	PFKM/COL2A1	PMC12896881	no							none								nh: ground squirrel, expression
+main	PFKM/COL2A1	PMC3931395	yes	headline	fasting insulin, type 2 diabetes	eQTL in skeletal muscle	expression-phenotype association, glucose uptake, overexpression in patients	rs4547172	text	none		One of these associations, fasting insulin/phosphofructokinase (PFKM), overlaps with an eQTL						
+main	PFKM/COL2A1	PMC13523972	no							none								de: prognostic genes; MR significant for PFKP only
+main	PFKM/COL2A1	PMC11538735	no							mentioned								pq: protein MR; COL2A1 protein is named as well
+main	PFKM/COL2A1	PMC10939427	no					rs7967762	text	none	none							gene of the CpG only (mQTL colocalisation)
+main	PFKM/COL2A1	PMC8459317	yes	text	osteoarthritis	eQTL colocalisation (GTEx, OA tissue)	proteomics/differential expression columns; COL2A1 and VDR listed at the same signal	rs7967762	text	alternative	both	rs7967762 (PFKM/WNT10B)	direct	mild spondyloepiphyseal dysplasia due to COL2A1 mutation with early-onset osteoarthritis		in the paper's own table: lower protein abundance in affected cartilage and a mouse musculoskeletal phenotype of PFKM	unchanged	effector gene table lists COL2A1, PFKM and VDR
+main	PFKM/COL2A1	PMC2908705	no					rs1859441	text	none	other							VDR, candidate gene for serum calcium
+main	GRK6/F12	42322592	no							none								de: prognostic model
+main	GRK6/F12	30675935	no							none								nh: protein levels in monkeys
+main	GRK6/F12	PMC13572346	yes	text	hepatocellular carcinoma	SMR, colocalisation (eQTLGen)	none for GRK6			none		Colocalization analysis further identified seven genes (ADAM10, ADRB2, CAPN2, CASP1, GRK6, LPL, RARG)						
+main	GRK6/F12	PMC13594155	yes	list	inflammatory bowel disease	cell-type cis-eQTL matching	none			none		Biological functions of IBD-matching e-genes						
+main	GRK6/F12	PMC11418197	no							none								chromatin contact (variant-to-gene) and inhibitor test, not eQTL
+main	GRK6/F12	PMC13326363	no					rs1801020	text	preferred	encoding							F12 protein for chronic kidney disease
+main	GRK6/F12	PMC13578292	no					rs1801020	text	preferred	protein							
+main	GRK6/F12	PMC11872534	no					rs1801020	text	preferred	encoding							metabolites
+main	GRK6/F12	PMC13585789	no					rs1801020	text	preferred	protein							
+main	GRK6/F12	PMC13681151	no					rs2731674	text	none	none							iv: instrument for another exposure
+main	GRK6/F12	PMC8640022	no					rs2731674	text	preferred	encoding							trans pQTL, pleiotropic locus named F12
+main	GRK6/F12	PMC12936488	no					rs1801020	text	preferred	encoding							APOL1 level
+main	GRK6/F12	PMC8688480	no					rs2731674	text	none	none							iv: trans instrument
+main	MOV10L1/TYMP	PMC13115880	no							none								eQTL look-up, relevance stated as unclear
+main	MOV10L1/TYMP	PMC4719699	no							none								methylation
+main	MOV10L1/TYMP	PMC12932927	no					rs543594419	text	preferred	encoding							blood traits; TYMP, ODF3B and ARSA transcript usage
+main	SRPRB/TF	PMC11061949	no							none								nh: duck
+main	SRPRB/TF	PMC13592854	yes	list	polycystic ovary syndrome	MR, druggable cis-eQTL	none			none		Mendelian randomization estimates for 52 druggable genes in relation to PCOS risk						
+main	SRPRB/TF	PMC12799877	yes	text	bladder cancer	MR with cis-eQTL	differential expression			none		we identified six core genes—MRTO4, DARS2, ENO1, MCM2, MRPL37, and SRPRB—exhibiting significant causal associations with BC						
+main	SRPRB/TF	PMC8576647	no					rs1525892	text	mentioned	none							iv: instruments for iron status, annotated TF and SRPRB
+main	SRPRB/TF	PMC4215164	no					rs8177240	text	preferred	encoding							iron status locus named TF; text notes eQTLs for SRPRB but not for TF
+main	SRPRB/TF	PMC13392482	no					rs6762719	text	preferred	encoding							transferrin, iron status
+main	SRPRB/TF	PMC13219586	no					rs3811658	text	mentioned	none							iv: instrument for a drug class
+main	SRPRB/TF	PMC11270780	no					rs1525892	text	none	none							iv
+main	SRPRB/TF	PMC12569288	no					rs1525892	text	none	none							iv
+main	SRPRB/TF	PMC8948205	no					rs8177240	text	preferred	encoding							transferrin glycosylation
+main	SRPRB/TF	PMC11521090	no					rs8177240	text	none	none							iv
+main	SRPRB/TF	PMC10713307	no					rs8177240	text	none	none							iv
+main	B9D2/TGFB1	PMC13471568	yes	headline	migraine	SMR (eQTLGen), splicing, TWAS	none for B9D2	rs4803457	supplement	none		MEF2D, OSBPL10, B9D2, HTRA1 and PRDM16 were classified as high- or medium-evidence genes						
+main	B9D2/TGFB1	PMC11811349	yes	list	lung cancer	single-cell TWAS	none			none		The significant genes for LC risk in single cell TWAS analysis						
+main	B9D2/TGFB1	PMC12360011	yes	list	migraine	TWAS (FUSION), MAGMA	gene-based test, PoPS score			none		Multi-omics identified positive genes for migraine and its subtypes						
+main	B9D2/TGFB1	PMC12132849	yes	list	coronary artery disease	SMR	none			none		with 18 genes replicated in both data sets (B9D2, BCAR1, CCDC97						
+main	B9D2/TGFB1	PMC13351343	no					rs1982072	text	none	label_called							nearest-gene label (TMEM91, B9D2); TGFB1 is the label of another lead
+main	B9D2/TGFB1	PMC10449685	yes	list	migraine	TWAS and SMR/MR across tissues	none	rs1982072	text	alternative	both	Four loci (rs12598836, rs74182632, rs1982072, rs28451064) were common between the MASHR all 49 tissue and top 5 tissue analyses	none					B9D2 and EXOSC5 in the table; TGFB1 and TMEM91 in the brain analysis
+main	B9D2/TGFB1	PMC7252574	no					rs1800469	text	preferred	encoding						changed: first read as putting B9D2 forward beside TGFB1; the experiment at rs1800469 supports TGFB1 only	asthma, COPD, cystic fibrosis; CRISPR interference at rs1800469 lowers TGFB1 and not B9D2; a region at rs2241712 lowers TGFB1, B9D2 and TMEM91
+main	B9D2/TGFB1	PMC9641770	no							none								trans gene of another locus
+main	B9D2/TGFB1	PMC8789809	no					rs1800469	text	preferred	encoding							colorectal cancer; TGFB1 and B3GNT8 proteins; TMEM91 is the reported gene
+main	B9D2/TGFB1	PMC6483948	no					rs1800469	text	preferred	encoding							colorectal cancer; PrediXcan supports TGFB1; B9D2 is an earlier label
+main	B9D2/TGFB1	PMC4068797	no					rs1800469	text	preferred	both							colorectal cancer; B9D2 by a missense variant, TGFB1 by its promoter variant; not eQTL
+main	B9D2/TGFB1	PMC13508431	no					rs1982072	text	none	none							no gene given in the text read
+main	B9D2/TGFB1	PMC12877115	no					rs1800469	text	none	other							ACTN4, 2.6 Mb away
+main	B9D2/TGFB1	PMC8756519	no					rs11668109	text	none	none							no trait
+main	B9D2/TGFB1	PMC13331977	no					rs1800469	text	preferred	encoding							eosinophilic oesophagitis candidate SNP in TGFB1
+main	DDB2/F2	PMC11089160	no							none								genes near instruments with differential expression
+main	DDB2/F2	36048437	yes	headline	Alzheimer's disease	TWAS	co-expression network, classifier			none		RF identified 5 predictive biomarkers (FAM71E1, DDB2, AP4M1, GPR4, DOC2A)						
+main	DDB2/F2	PPR296525	yes	headline	anti-NMDAR encephalitis	eQTL colocalisation	none			none		suggested ACP2, NR1H3, MADD, DDB2 , and C11orf49 as putatively causal genes						preprint of the next paper
+main	DDB2/F2	PMC8479862	yes	headline	anti-NMDAR encephalitis	eQTL colocalisation	none			none		suggested ACP2, NR1H3, MADD, DDB2, and C11orf49 as putatively causal genes						
+main	DDB2/F2	31865061	no							none								xeroderma pigmentosum pathway genes, population genetics
+main	DDB2/F2	PMC13578292	no							none								pq: skin protein MR
+main	DDB2/F2	PMC12530597	yes	list	inflammatory bowel disease and metabolic syndrome (shared factor)	TWAS	none			none		indicating that reduced predicted expression of these genes may be associated with increased risk of mvIGLMS						
+main	DDB2/F2	PMC12016563	yes	list	hepatic fat content	GTEx eQTL look-up	none	rs72910057	text	alternative		has cis-eQTL effects on four genes: ARHGAP1, F2, DDB2, and C11orf49						the authors favour ARHGAP1
+main	DDB2/F2	PMC7955030	yes	list	Alzheimer's disease	myeloid enhancer activity to expression	enhancer marks			none		Genes implicated through enhancer activity to gene expression associations						not in the column that reaches disease risk
+main	DDB2/F2	PMC9618774	no							none								EWAS annotation
+main	B3GALNT2/TBCE	PMC13541292	no							none								nh: animal feed efficiency
+main	B3GALNT2/TBCE	PMC5119954	no							none								no trait
+main	DOCK7/ANGPTL3	PMC11288879	yes	headline	serum creatinine and sepsis (shared)	whole-blood eQTL mapping	position, MAGMA	rs1167998	text	none	called	DOCK7 for creatinine, and HIBADH for kidney stones were identified as shared risk genes by all three methods	none					
+main	DOCK7/ANGPTL3	PMC12614400	no							none								colocalisation of proteins in cells
+main	DOCK7/ANGPTL3	PMC5476422	yes	headline	blood lipids	eQTL in hepatocyte-like cells	reporter assay, genome editing, CRISPR interference; mouse work for ANGPTL3	rs10889356	text	preferred	both	rs10889356-DOCK7, rs10889356-ANGPTL3, and rs10872142-FRK as functional SNP-gene sets	direct	familial hypobetalipoproteinemia 2; total cholesterol measurement; familial hypercholesterolemia		in the paper: editing of the variant lowers DOCK7 expression in hepatocyte-like cells (the lipid effect in mice is shown for ANGPTL3, not for DOCK7)	unchanged	
+main	DOCK7/ANGPTL3	PMC4773290	no					rs2131925	text	preferred	encoding							triglycerides, LDL cholesterol; DOCK7 transcript association noted
+main	DOCK7/ANGPTL3	PMC13438822	yes	headline	salt restriction behaviour in hypertension	GTEx eQTL look-up	candidate SNP study	rs1167998	text	none	called	strongly associated with the expression of DOCK7	none					
+main	DOCK7/ANGPTL3	PMC12272887	no					rs2934744	text	none	label_called							circulating fatty acids; 'potential causal variants in DOCK7' is a position label in GWAS-GWAS colocalisation, no eQTL
+main	DOCK7/ANGPTL3	PMC9283523	yes	list	Crohn's disease	NK-cell TWAS	none	rs4409689	text	none	called	Novel gene-trait associations identified by TWAS	none					
+main	DOCK7/ANGPTL3	PMC10391992	no					rs12136083	text	mentioned	called							total cholesterol; DNA methylation QTL colocalisation, not eQTL; the text notes that DOCK7 overlaps ANGPTL3, which regulates lipids
+main	DOCK7/ANGPTL3	PMC11173129	no					rs1167998	text	none	label_called							GlycA and lipids; position label in GWAS-GWAS colocalisation
+main	DOCK7/ANGPTL3	PMC9709072	yes	headline	reading disability	eQTL and sQTL look-up	position, gene set prior	rs1168041	text	none	called	The top marker, rs1168041, is an eQTL and sQTL for DOCK7	none					
+main	DOCK7/ANGPTL3	PMC9852701	no					rs11207977	text	preferred	encoding							ANGPTL3 instrument, hepatic eQTL of ANGPTL3
+main	DOCK7/ANGPTL3	PMC6938343	no					rs10889334	text	none	label_called							LDL cholesterol and smoking; position label, eQTL look-up without a gene claim
+main	DOCK7/ANGPTL3	PMC6686932	yes	list	total cholesterol	adipose eQTL colocalisation	open chromatin at the eQTL variant	rs2131925	text	mentioned	called	Selected variants at GWAS-eQTL colocalized loci that overlap ATAC-seq peaks	direct	familial hypobetalipoproteinemia 2; total cholesterol measurement; familial hypercholesterolemia		cell study: DOCK7 raises ABCA1 and cholesterol efflux in colorectal cancer cells (PMID 38385857, abstract); Dock7 mutant mice have less white adipose tissue (Open Targets 25.12 mouse phenotypes)	unchanged	locus label is DOCK7-ANGPTL3, the only colocalised eQTL gene listed is DOCK7
+main	DOCK7/ANGPTL3	PMC13271776	no					rs1168040	text	preferred	encoding							ANGPTL3 expression as drug-target instrument
+main	DOCK7/ANGPTL3	PMC13619288	no					rs1002687	text	none	none							iv
+main	DOCK7/ANGPTL3	PMC13398627	no					rs11207997	text	none	none							iv
+main	DOCK7/ANGPTL3	PMC12366636	no					rs1002687	text	none	none							iv
+main	DOCK7/ANGPTL3	PMC12170990	no					rs1002687	text	none	none							iv
+main	TTC21B/GALNT3	43076155	yes	headline	epilepsy	SMR, colocalisation, TWAS	gene-pathology integration			none		prioritized four Tier 1 genes (RMI1, TVP23B, ARHGEF15, and TTC21B)						
+main	TTC21B/GALNT3	PMC8397525	yes	headline	epilepsy	TWAS (PsychENCODE)	none			none		we identified three risk genes (TTC21B, RP11-375N15.2, and TNKS) whose expression perturbation may have a role in epilepsy						the text notes that the locus contains SCN1A
+main	TTC21B/GALNT3	PMC10415436	no							none								cites the TWAS of another paper
+main	TTC21B/GALNT3	PMC5411756	yes	headline	epilepsy, febrile seizures	hippocampus cis-eQTL	transcription factor motifs	rs12992163	text	none		Hence, TTC21B is potentially an important causal gene						
+main	TTC21B/GALNT3	PMC6288131	yes	text	epilepsy	brain expression and eQTL score among others	biological prioritisation score; SCN1A, SCN2A, SCN3A named too			none		implicates SCN1A, SCN2A, SCN3A, and TTC21B as the most likely genes underlying the signal at 2q24.3						
+main	TTC21B/GALNT3	PMC4244308	no					rs6432860	text	none								SCN1A preferred; liver eQTL for TTC21B mentioned
+main	TTC21B/GALNT3	PMC7527956	no							none								trans-eQTL list
+main	TTC21B/GALNT3	PMC12622632	no					rs11680288	text	preferred	encoding							bone mineral density; GTEx eQTL of GALNT3
+main	TTC21B/GALNT3	PMC10717893	no					rs7586085	text	preferred	encoding							bone mineral density; GTEx eQTL of GALNT3
+main	TTC21B/GALNT3	PMC10729283	no					rs7586085	text	preferred	encoding							bone mineral density
+main	TTC21B/GALNT3	PMC9874138	no					rs7586085	text	none	none							iv
+main	TTC21B/GALNT3	PMC5527106	no					rs6726821	text	preferred	label_encoding							bone mineral density
+main	TTC21B/GALNT3	PMC5017755	no					rs1346004	text	preferred	encoding							bone mineral density
+main	TTC21B/GALNT3	PMC4099216	no					rs6710518	text	none	other							long non-coding transcript
+main	TTC21B/GALNT3	PMC4063697	no					rs6726821	text	preferred	label_encoding							bone mineral density
+main	CBLC/APOE	12226085	no							none								protein interaction
+main	CBLC/APOE	PMC13594819	yes	list	type 2 diabetes and dementia (shared)	effector-gene score with eQTL colocalisation	several annotation scores			alternative		six (APOE, APOC2						six genes of the APOE region
+main	CBLC/APOE	PMC12851719	no							none								protein network
+main	CBLC/APOE	PMC7164172	yes	list	Alzheimer's disease	S-PrediXcan	none			alternative		Number of significant S-PrediXcan associations per tissue						APOE is the strongest gene in the paper
+main	CBLC/APOE	PMC9530202	no							mentioned								position labels
+main	CBLC/APOE	PMC9927941	yes	list	triglycerides, LDL cholesterol	pancreatic islet eQTL look-up	none	rs8104467	text	none		6 eQTL SNPs associated with islet expression of ACP2 (rs11039194), CBLC (rs8104467)						
+main	STRADB/CASP8	PMC13193292	no							none								de: diagnostic model
+main	STRADB/CASP8	PMC13436695	yes	text	basal cell carcinoma	TWAS (GTEx whole blood)	none			preferred		STRADB (TWAS.Z = -6.86, TWAS.P = 7.07 × 10-12)						CASP8 is the top gene
+main	STRADB/CASP8	PMC11893943	yes	text	basal cell carcinoma	cross-tissue TWAS, SMR	MAGMA	rs700635	supplement	preferred		C2CD6, CASP10, CASP8, FLACC1, STRADB, TMEM237, and TRAK2 genes were confirmed in the replicated stage						CASP8 is in the final list, STRADB is not
+main	STRADB/CASP8	PMC12001416	yes	list	breast cancer	cross-tissue TWAS	none	rs10931936	supplement	preferred		The significant genes for breast cancer risk in cross-tissue UTMOST analysis						CASP8 is the final gene
+main	STRADB/CASP8	PMC7866769	yes	text	basal cell carcinoma	SMR (eQTLGen)	methylation SMR	rs7575721	text	alternative	both	BCC susceptibility functional candidate genes identified via SMR analysis	none					CASP8 in the same table with another top SNP
+main	STRADB/CASP8	PMC7192504	no							none								exon QTL, no trait
+main	TMEM50B/IFNGR2	PPR853512	yes	headline	Sjogren's disease	SMR, colocalisation	methylation, cytokine colocalisation			none		identified thirteen putative MSG IFN-associated genes, four of which were involved in gene–inflammatory cytokines interactions: APOBEC3G, IFI27L2, TMEM50B, and SH2B3						preprint of the next paper
+main	TMEM50B/IFNGR2	PMC12996708	yes	text	Sjogren's disease	SMR (eQTLGen), colocalisation	methylation, cytokine colocalisation	rs2834224	supplement	none		SMR results showing the association between TMEM50B expression and SD GWAS						
+main	TMEM50B/IFNGR2	PMC13279042	yes	list	long COVID	TWAS (GTEx)	none	rs2834164	text	none		Top genes adjacent to prioritized candidate SNPs						
+main	TMEM50B/IFNGR2	PMC13594155	yes	list	inflammatory bowel disease	cell-type cis-eQTL matching	listed as a gene of monogenic disease			none		This included six genes associated with monogenic forms of human inflammatory bowel disease (BACH2, CARMIL2, PMVK, SLC9A3, TMEM50B and TNIP1)						
+main	TMEM50B/IFNGR2	PMC9462377	yes	list	rheumatoid arthritis	cross-tissue TWAS	differential expression in patients' blood	rs11702844	text	none		The significant genes for RA risk in both cross-tissue and single-tissue TWAS analysis						
+main	TMEM50B/IFNGR2	PMC11429307	no							none								cites another paper
+main	TMEM50B/IFNGR2	PMC8124085	yes	headline	hydrocephalus	PrediXcan	rare-variant scan, mouse model (nominal)	rs34327244	text	none		justify additional functional follow-up studies on the role of TMEM50B in hydrocephalus						
+main	TMEM50B/IFNGR2	PMC4931595	yes	list	Crohn's disease	blood and intestine eQTL	none	rs2834215	text	alternative		Intersection of blood and intestine eQTLs with GWAS hits						IFNGR2 is the reported gene; both are eQTL genes
+main	TMEM50B/IFNGR2	PMC4853861	yes	list	rheumatoid arthritis	cis-eQTL overlapping GWAS and enhancers	enhancer marks			none		12 genes were associated with all three cell types						
+main	TMEM50B/IFNGR2	PMC11783861	no					rs9808753	text	none	other							psoriasis, IFNAR1
+main	TMEM50B/IFNGR2	PMC11147890	no					rs9808753	text	preferred	encoding							multiple sclerosis and falls; missense variant of IFNGR2
+main	TMEM50B/IFNGR2	PMC7519728	no					rs17879003	text	preferred	encoding							multiple sclerosis, SMR
+main	TMEM50B/IFNGR2	PMC11272285	no					rs8126756	text	none	none							iv
+main	TMEM50B/IFNGR2	PMC10335315	no					rs9808753	text	preferred	encoding							stroke candidate SNP
+main	TMEM50B/IFNGR2	PMC6957475	no					rs9808753	text	preferred	encoding							multiple sclerosis, viral load; eQTL of IFNGR2
+main	TMEM50B/IFNGR2	PMC9275392	no					rs9808753	text	preferred	encoding							colorectal cancer prognosis candidate SNP
+main	TMEM50B/IFNGR2	PMC7366925	no					rs9808753	text	preferred	encoding							leukaemia candidate SNP
+main	NUBP2/IGFALS	PMC5013013	yes	headline	IGF-I level	blood eQTL look-up	position	rs1065656	text	alternative		one or more cis eQTL associations were found: rs1065656 (NUBP2)						locus named NUBP2/IGFALS
+main	NUBP2/IGFALS	PMC12477485	yes	list	idiopathic pulmonary fibrosis (sex-specific)	GTEx eQTL look-up	none	rs62040020	text	none		was associated with increased expression of fumarylacetoacetate hydrolase domain containing 1 (FAHD1)						FAHD1, MEIOB and NUBP2
+main	UGT3A1/IL7R	PMC8530739	no					rs1073548	text	none								estradiol; gene chosen by position and function, no eQTL in the passages read
+main	UGT3A1/IL7R	PPR365442	no							none								preprint of the previous paper
+main	UGT3A1/IL7R	PMC11019359	no							none								trans gene set
+main	MRPS21/ADAMTSL4	PMC13565513	no							none								de: machine-learning marker; SMR result is for CD4
+main	MRPS21/ADAMTSL4	PMC8283668	yes	headline	spontaneous coronary artery dissection	eQTL look-up of RNA-modification variants	RNA modification site	rs3818978	text	alternative		These nine SNPs all showed eQTL effects						ADAMTSL4 is cited as the known gene of the region
+main	MRPS21/ADAMTSL4	PMC12440422	no							none								DNA methylation QTL
+main	MRPS21/ADAMTSL4	PMC5942893	yes	list	schizophrenia	TWAS	chromatin TWAS	rs140505938	supplement	none		TWAS genes with association to schizophrenia and chromatin phenotypes						
+main	MRPS21/ADAMTSL4	PMC7645414	yes	list	progression of islet autoimmunity to type 1 diabetes	blood eQTL look-up	position	rs111776337	text	none		the variant is an eQTL for six genes: MCL1, APH1A, CTSK, BNIPL, MRPS21						
+main	MRPS21/ADAMTSL4	PMC7316754	yes	list	chronic musculoskeletal pain	blood SMR	none	rs3737240	text	none		the locus tagged by rs3737240 associated with GIP1 and MRPS21 gene expression in blood						
+main	TSPOAP1/MPO	PMC10273745	yes	text	Alzheimer's disease and related dementias, amyotrophic lateral sclerosis	brain eQTL and other annotation	position	rs2526377	text	none		between ADRD and ALS at the TSPOAP1 locus (73.9% chance)						
+main	TSPOAP1/MPO	PMC13816961	yes	text	restless legs syndrome	colocalisation, TWAS	position	rs12600886	text	none	called	additional candidates like OMA1, ACP1, ALKAL2, TSPOAP1, LRRC45 that showed strong support across multiple brain tissues	none					
+main	TSPOAP1/MPO	PMC13262423	yes	list	ferritin (delirium study)	liver SMR	none	rs8263	text	alternative		SMR/HEIDI Bonferroni-significant probe counts and top hits by trait, tissue, and omics layer						MPO is the top plasma protein for the same trait
+main	TSPOAP1/MPO	PMC11848548	no							none								gene taken from an earlier GWAS
+main	TSPOAP1/MPO	PMC12751413	no					rs2526377	text	none								DNA methylation
+main	TSPOAP1/MPO	PMC13116102	no							none								locus label
+main	TSPOAP1/MPO	PMC10615750	no							none								locus label
+main	TSPOAP1/MPO	PMC11493193	no							none								position
+main	TSPOAP1/MPO	PMC9293965	no					rs2526380	text	none								position
+main	TSPOAP1/MPO	PMC5769240	yes	list	chronic obstructive pulmonary disease	Sherlock (lung eQTL)	differential methylation	rs62084580	supplement	none		COPD genes identified in the Sherlock analysis						named by its former symbol BZRAP1
+main	TSPOAP1/MPO	PMC9981660	no					rs2333227	text	preferred	encoding							cognition
+main	TSPOAP1/MPO	PMC11403484	no					rs2243828	text	preferred	encoding							pre-eclampsia candidate SNP
+main	TSPOAP1/MPO	PMC10133348	no					rs2333227	text	preferred	encoding							vasculitis candidate SNP, cited
+main	TSPOAP1/MPO	PMC4045190	no					rs2243828	text	preferred	encoding							cardiovascular mortality
+main	TSPOAP1/MPO	PMC8060523	no					rs2333227	text	preferred	label_encoding							candidate SNP in a cohort profile
+main	RNPEP/LMOD1	PMC11811349	no							none								pq: plasma protein association
+main	RNPEP/LMOD1	PMC12708154	no							mentioned								pq: plasma protein MR
+main	RNPEP/LMOD1	PMC12236031	no							none								pq: protein
+main	RNPEP/LMOD1	PMC12846996	no					rs2820309	text	preferred	encoding							poor sleep quality, TWAS fine-mapping
+main	RNPEP/LMOD1	PMC13384580	no					rs903678	text	none	none							iv
+main	RNPEP/LMOD1	PMC12972487	no					rs2678204	text	none	none							iv
+main	RNPEP/LMOD1	PMC9316745	no					rs8024	text	none	other							body mass index, IPO9
+main	RNPEP/LMOD1	PMC12509812	no					rs2820309	text	none	none							iv
+main	RNPEP/LMOD1	PMC11806085	no					rs2820314	text	none	none							iv
+main	RNPEP/LMOD1	PMC11829606	no					rs2250377	text	none	none							iv
+main	RNPEP/LMOD1	PMC11883946	no					rs903678	text	none	none							iv
+main	UBXN4/LCT	39999931	yes	headline	obesity, metabolic disorders	MR, colocalisation	none			none		three genes (MCM6, MAPRE3 and UBXN4) were identified as being shared						
+main	UBXN4/LCT	PMC12906265	yes	headline	inflammatory bowel disease	MR with expression instruments	none			alternative		pinpoints specific host genes (LCT, MCM6, UBXN4)						
+main	UBXN4/LCT	PMC13285033	yes	text	Alzheimer's disease	cell-type TWAS/colocalisation	none			none		UBXN4 may impact AD through its role in endoplasmic reticulum protein degradation						
+main	UBXN4/LCT	PMC5390679	yes	list	mosquito bite size	eQTL look-up	none	rs6754311	text	alternative		Summary of supporting evidence for GWS mosquito-associated loci						LCT missense variant listed beside the eQTL genes
+main	ARL14EP/FSHB	36720993	yes	headline	polycystic ovary syndrome	TWAS, gene prioritisation	differential expression in patients			none		ARL14EP is the most likely causal gene at this locus						
+main	ARL14EP/FSHB	PMC12910984	yes	headline	endometriosis and bipolar disorder (shared locus)	SMR, MAGMA, fastBAT	none	rs11031047	text	none	called	Gene annotation implicated specific candidate genes, including ARL14EP for the endometriosis-BD link	near	hypogonadotropic hypogonadism 24 without anosmia		for the brain side of the trait pair only: mouse work on callosal development (PMID 31511512, title); none found for endometriosis	unchanged	
+main	ARL14EP/FSHB	PMC12009655	no					rs1228479	text	mentioned								fibrinogen and C-reactive protein; GWAS-GWAS colocalisation near ARL14EP, no eQTL; FSHB discussed as neighbour
+main	ARL14EP/FSHB	PMC13381352	yes	text	endometriosis and menstrual traits (shared)	GTEx whole-blood eQTL integration, MAGMA	position	rs11031005	text	alternative	both	Its expression may be influenced by genetic variation in the FSHB region and may act as a downstream effector relevant to EM biology	near	hypogonadotropic hypogonadism 24 without anosmia			unchanged	FSHB and ARL14EP are both recurrent pleiotropic genes
+main	ARL14EP/FSHB	PMC13208232	yes	text	endometrial hyperplasia	GTEx eQTL look-up	candidate SNPs named for FSHB	rs11031005	text	preferred	both	were associated with higher transcription of the ARL14EP gene in more than ten different organs	near	hypogonadotropic hypogonadism 24 without anosmia			unchanged	
+main	ARL14EP/FSHB	PMC12361435	no					rs4071558	text	none	label_both							polycystic ovary syndrome; locus label KCNA4/FSHB/ARL14EP, reporter assay
+main	ARL14EP/FSHB	PMC12385710	no					rs11031005	text	none	other							endometriosis; eQTL gene is the antisense transcript ARL14EP-DT
+main	ARL14EP/FSHB	PMC13302068	yes	text	endometrial hyperplasia	GTEx eQTL look-up	candidate SNPs named for FSHB	rs11031005	text	preferred	both	were associated with higher ARL14EP transcription in subcutaneous adipose	near	hypogonadotropic hypogonadism 24 without anosmia			unchanged	
+main	ARL14EP/FSHB	PMC10767824	yes	text	dizygotic twinning	TWAS, SMR	gene-based test	rs11031005	text	preferred	both	The TWAS identified ARL14EP as the top hit in nearly all tissues	near	hypogonadotropic hypogonadism 24 without anosmia			unchanged	the authors state that FSHB is the likely target gene
+main	ARL14EP/FSHB	PMC9464923	yes	text	polycystic ovary syndrome	eQTL look-up in 20 tissues	position; the paper's own colocalisation favours distinct variants	rs7929660	text	none	called	mapped to ARL14EP (rs7929660) and NEIL2/CTSB (rs804274), three candidate genes for PCOS	near	hypogonadotropic hypogonadism 24 without anosmia		for this trait only expression data: ARL14EP expression differs between patients and controls (PMID 36720993, abstract)	unchanged	
+main	ARL14EP/FSHB	PMC9345824	yes	text	type 2 diabetes and polycystic ovary syndrome (shared)	TWAS (48 GTEx tissues)	none	rs10835649	text	none	called	suggesting potential shared biology through a protein encoded by ARL14EP	near	hypogonadotropic hypogonadism 24 without anosmia		for this trait only expression data: ARL14EP expression differs between patients and controls (PMID 36720993, abstract)	unchanged	lead variant of the gene for polycystic ovary syndrome
+main	ARL14EP/FSHB	PPR826157	no							alternative								locus labels; anovulatory infertility
+main	ARL14EP/FSHB	PMC7863975	yes	list	uterine leiomyoma	blood and GTEx eQTL look-up	candidate SNPs named for FSHB	rs11031010	text	preferred		affecting expression of the FSHB, ARL14EP, and RP4-710M3.1 genes						
+main	ARL14EP/FSHB	PMC6416889	no					rs11031006	text	none	label_called							endometriosis; DNA methylation QTL, closest gene of the CpG
+main	ARL14EP/FSHB	PMC7140889	no					rs4071559	text	mentioned	called							endometriosis and migraine; gene-based test (position), no eQTL; the authors caution that the gene is not functionally implicated
+main	ARL14EP/FSHB	PMC13634253	no					rs11031006	text	preferred	encoding							uterine leiomyoma, protein MR
+main	ARL14EP/FSHB	PMC13246116	no					rs11031006	text	preferred	encoding							endometriosis, protein MR
+main	ARL14EP/FSHB	PMC13608154	no					rs11031005	text	preferred	encoding							pre-eclampsia candidate SNP
+main	NRGN/ESAM	PPR1177186	no							none								long non-coding RNA
+main	NRGN/ESAM	PMC12036247	no							none								pq: protein levels
+main	NRGN/ESAM	PPR1000275	no							none								pq: protein levels
+main	NRGN/ESAM	PMC7480928	yes	headline	ischaemic stroke	eQTL by disease interaction	none	rs56348411	text	none		Cis‐eQTL involved in the inflammatory response to IS included rs56348411 which correlated with neurogranin expression (NRGN)						
+main	NRGN/ESAM	PMC4903003	yes	headline	schizophrenia	frontal-lobe promoter-level eQTL	position	rs12807809	text	none		previously identified GWAS loci for schizophrenia (NRGN)						
+main	NRGN/ESAM	PMC11633343	no							none								trans locus for NRGN protein
+main	NRGN/ESAM	21538840	no					rs12807809	text	none								tests NRGN for schizophrenia by sequencing and expression; abstract gives no positive claim
+main	NRGN/ESAM	PMC13619633	no					rs12293670	text	none	other							schizophrenia; colocalises with NRGN-AS1 rather than NRGN
+main	NRGN/ESAM	PMC11976564	no							none								cell-type label
+main	NRGN/ESAM	PMC11535513	no							none								abbreviation, protein
+main	NRGN/ESAM	PMC11187243	no					rs55661361	text	none	label_called							hypothyroidism and schizophrenia; position label NRGN
+main	NRGN/ESAM	PMC7550587	no					rs55661361	text	none	other							schizophrenia; lncRNA RP11-677M14.2, NRGN does not colocalise
+main	NRGN/ESAM	PMC6438700	yes	list	schizophrenia	cortex eQTL at GWAS index variants	conditional analysis	rs55661361	text	none	called	GWAS-significant index variants and eQTL associations, for those GWAS loci associating with only one or two genes	none					
+main	NRGN/ESAM	PMC5804029	no					rs55661361	text	none	other							schizophrenia; lncRNA RP11-677M14.2
+main	NRGN/ESAM	PMC3759718	yes	list	congenital heart defects in Down syndrome	interacting cis-eQTL pair	none	rs681418	text	none		A pair of interacting cis-eQTLs involving CNOT11 on chromosome 2 and NRGN on chromosome 11						the authors call the evidence marginal
+main	NRGN/ESAM	PMC7797043	no					rs12293670	text	none	called							schizophrenia; cites another paper for NRGN
+main	PARK7/TNFRSF9	PMC12851650	no							none								pq: PARK7 protein
+main	PARK7/TNFRSF9	PMC13200442	yes	headline	streptococcal septicaemia	MR with blood and single-cell eQTL	methylation and protein instruments, differential expression			none		identifies PARK7 as a causal gene in streptococcal septicemia						
+main	PARK7/TNFRSF9	PMC12244032	yes	headline	breast cancer	SMR (eQTL)	methylation, splicing and protein instruments, patient samples	rs225132	supplement	none		we identified PARK7 as a key oxidative stress-related gene						
+main	PARK7/TNFRSF9	PMC13390678	yes	headline	vitiligo	SMR (eQTLGen)	differential expression	rs35675666	text	none		intersection with PCD genes highlighted PARK7 and SLC1A5 as key candidates						colocalisation supports SLC1A5, not PARK7
+main	PARK7/TNFRSF9	PMC12606907	yes	headline	breast cancer	SMR, colocalisation	methylation and protein instruments, expression in tumours			none		mechanisms and prognostic value of the mitochondrial-related gene PARK7 in breast cancer						
+main	PARK7/TNFRSF9	PMC11439655	no							alternative								pq: plasma protein MR; TNFRSF9 and PARK7 proteins both named
+main	PARK7/TNFRSF9	PMC10833003	no							none								pq: plasma protein MR
+main	PARK7/TNFRSF9	PMC10765009	yes	headline	inflammatory bowel disease, ulcerative colitis	SMR, colocalisation (eQTLGen)	methylation and protein instruments			none		we identified two mitochondrial genes, i.e., PARK7 and ACADM, with tier 1 evidence						
+main	PARK7/TNFRSF9	PMC11661923	yes	headline	survival in non-small-cell lung cancer	eQTL look-up	candidate pathway SNPs	rs225120	text	none		two independent SNPs, PARK7 rs225120 C>T and DDR2 rs881127 T>C, were identified						
+main	PARK7/TNFRSF9	PMC11367891	yes	headline	airway microbiome in chronic obstructive pulmonary disease	MR with expression instruments	expression correlation	rs34157438	supplement	none		a potential causal link between PARK7 expression and microbial type III secretion system						
+main	AGPAT5/ANGPT2	PMC13135997	no							none								de
+main	AGPAT5/ANGPT2	PMC11702855	no							none								mouse knockout; AGPAT5 as the gene within GWAS loci
+main	AGPAT5/ANGPT2	PMC12216935	no							none								metabolite locus annotated earlier
+main	AGPAT5/ANGPT2	PMC10721151	no							none								one of eleven genes in a pathway instrument
+main	CCDC30/PPCS	PPR1290380	yes	headline	coronary artery disease	eQTL colocalisation	replication analyses			none		Follow-up replication and validation analyses prioritized 5 novel						
+main	CCDC30/PPCS	PMC13844475	yes	list	myocardial infarction	SMR (methylation to expression)	methylation	rs55861965	supplement	none	called	mQTLs- eQTLs SMR analysis results	none					
+main	CCDC30/PPCS	PMC12664279	yes	headline	migraine	two-step MR (methylation to expression), MAGMA	methylation	rs1572318	supplement	none	called	seven Tier 1 genes (CCDC30, FHL3, DOT1L, NOC3L, LY6G5C, IPO13, and WDR12) emerged as novel candidates	none					
+main	CCDC30/PPCS	PMC12173328	yes	list	atherosclerosis	SMR	none			none		The SMR test was successful for 173 genes in total						
+main	CCDC30/PPCS	PMC5717336	no							none								nh: pig
+main	CCDC30/PPCS	PMC10632135	no					rs11799356	text	none	label_encoding							migraine
+main	VPS36/THSD1	PPR1304035	no							none								cell biology
+main	VPS36/THSD1	PMC13332204	no							none								pq: cites protein MR
+main	VPS36/THSD1	PMC9022281	no							none								pq: brain protein association
+main	VPS36/THSD1	PMC8199344	no							none								variant classifier
+main	CDK18/CNTN2	PMC13013683	yes	text	inflammatory bowel disease	colon eQTL colocalisation in three cohorts	none	rs10494870	supplement	none		with six eGenes colocalizing in all three cohorts: TMEM170A, HORMAD1, CDK18, DR1, FLRT3, and ELMO1						
+main	CDK18/CNTN2	PMC10764069	no							none								no trait
+main	CDK18/CNTN2	PMC8654685	yes	text	stool frequency	colon eQTL	cell-type expression	rs11240503	text	none		The SNP rs11240503 is associated with a colon-specific eQTL for CDK18						
+main	RBBP5/CNTN2	PMC12937556	no							none								network membership only
+main	RBBP5/CNTN2	PMC13267675	yes	list	physical activity	TWAS	none			none		showed significant associations						
+main	RBBP5/CNTN2	PMC8896503	no							none								binding assay
+main	RBBP5/CNTN2	PMC11624196	yes	list	soluble transferrin receptor	candidate-gene annotation incl. eQTL	position	rs6696846	text	alternative		Conditionally independent and uncorrelated sentinel variants associated with hepcidin						CNTN2, DSTYK, RBBP5, TMCC2 and TMEM81 listed
+main	RBBP5/CNTN2	PMC8784893	yes	text	lymphangioleiomyomatosis and lung function (shared)	eQTL look-up	position	rs16937	text	preferred		which may target the transmembrane protein 81 (TMEM81) and/or retinoblastoma binding protein 5 (RBBP5) genes						CNTN2 was prioritised for immunostaining
+main	RBBP5/CNTN2	PMC6126875	no					rs12143085	text	none								eQTL gene is TMEM81
+main	RBBP5/CNTN2	PMC5993513	yes	list	schizophrenia	cortex eQTL colocalisation	none	rs16937	text	none		GWAS-eQTL Co-localized Loci						with TMEM81
+main	RBBP5/CNTN2	PMC6368563	yes	list	schizophrenia	cortex eQTL at binding-disrupting SNPs	transcription factor binding	rs16937	text	none		Association significance between the TF binding–disrupting SNPs and gene expression in human brain tissues						with TMEM81
+main	RBBP5/CNTN2	PMC7697406	no					rs3903399	text	preferred	encoding							waist-hip ratio, type 2 diabetes
+main	ODF2L/COL24A1	PMC11432203	yes	headline	pulmonary tuberculosis	MR with single-cell eQTL	single-cell marker expression	rs7523135	supplement	none		strong evidence of positive correlations between CD4+ TEM cell markers (GBP2, TRAV1-2, and ODF2L) and PTB						
+main	ODF2L/COL24A1	PMC13494581	yes	headline	lung cancer, chronic obstructive pulmonary disease	SMR with cis-eQTL	machine learning, macrophage knock-down	rs11161811	text	none		identified TREM1 and ODF2L as shared hub genes						
+main	ODF2L/COL24A1	PMC10854446	yes	headline	survival after chemotherapy in colorectal cancer	eQTL and sQTL look-up	pathway SNPs, expression	rs4288473	text	none		We identified that rs4288473 C allele of ODF2L had poor progression‐free survival						
+main	ODF2L/COL24A1	32188542	no							none								nh: cattle
+main	ODF2L/COL24A1	PMC10786720	no							none								nh: pig
+main	ODF2L/COL24A1	PMC6065421	no							none								top eQTL list without a trait claim for this gene
+main	ODF2L/COL24A1	PMC5565194	no							none								response eQTL without a trait claim
+main	ODF2L/COL24A1	PMC3514666	no							none								no trait
+main	ODF2L/COL24A1	PMC12889177	no					rs11161756	text	preferred	encoding							glaucoma, protein MR
+main	GSPT1/TNFRSF17	PMC12431752	no							none								de: hub genes; the MR was null
+main	GSPT1/TNFRSF17	PMC8245375	no							none								gene-set count table
+main	GSPT1/TNFRSF17	PMC10502738	no					rs33650	text	none	label_called							age at natural menopause
+main	GSPT1/TNFRSF17	PPR573875	no							none								allele-specific expression after infection
+main	GSPT1/TNFRSF17	PMC9929942	no							none								allele-specific expression after infection
+main	GSPT1/TNFRSF17	PMC4846317	yes	headline	testicular germ cell tumour	tumour eQTL	position	rs4561483	text	mentioned		identifying a possible cis-regulatory effect on GSPT1 expression at 16p13.13						TNFRSF17 was tested and had no eQTL
+main	GSPT1/TNFRSF17	PMC5266624	no					rs10852344	text	none	label_both							age at natural menopause
+main	GSPT1/TNFRSF17	PMC7055313	no							none								drug degradation study
+main	GSPT1/TNFRSF17	PMC4661791	yes	list	age at natural menopause	eQTL flag in the locus table	nearest gene, coding variant in LD	rs10852344	text	none	called	54 common HapMap 2 signals at 44 genomic loci	none					entry 'GSPT1(N,C,E) / BCAR4(B)': nearest, coding, expression
+main	GSPT1/TNFRSF17	PMC3288642	no					rs10852344	text	alternative	both							age at natural menopause; TNFRSF17 also in the pathway analysis
+main	GSPT1/TNFRSF17	PMC3953017	no					rs11544193	text	none	called							bipolar disorder; exonic variant in a linkage region, not eQTL
+main	GSPT1/TNFRSF17	PMC12482086	no					rs10852344	text	none	none							reproductive ageing, no gene in the text read
+main	PRR12/IRF3	PMC8778304	yes	headline	disordered eating behaviour	in silico multi-tissue eQTL	enhancer mark	rs10419198	text	none		could change the expression of PRR12 in blood, adipocytes, and brain areas that regulate food intake						
+main	PRR12/IRF3	PMC6800208	no							none								position label (intronic variant)
+main	PRR12/IRF3	PMC13630456	no					rs6509439	text	none								label; schizophrenia and lupus
+main	PRR12/IRF3	PMC12888748	no					rs7251	text	alternative	both							schizophrenia and immune disease; PRR12 by a gene-based test, IRF3 by a missense variant, not eQTL
+main	PRR12/IRF3	PMC10725500	no							none								rare variants in PRR12
+main	PRR12/IRF3	PMC6126834	yes	list	schizophrenia	cross-tissue eQTL in GWAS loci	none			none		Cross-tissue eQTLs in the loci with genome-wide significant association with schizophrenia						
+main	PRR12/IRF3	PMC7527956	no							none								trans-eQTL list
+main	PRR12/IRF3	PMC13855955	no					rs7251	text	none	none							inflammatory bowel disease, no gene in the text read
+main	PRR12/IRF3	PMC10183592	no					rs7251	text	preferred	encoding							autoimmune thyroid disease, SMR
+main	PRR12/IRF3	PMC12175323	no					rs7251	text	none	none							lupus and schizophrenia, no gene in the text read
+main	PRR12/IRF3	PMC9283523	no					rs12104272	text	preferred	encoding							systemic lupus erythematosus, TWAS
+main	PRR12/IRF3	PMC7925885	no					rs7251	text	preferred	encoding							vitiligo, SMR
+main	PRR12/IRF3	PMC10315832	no					rs10415576	text	preferred	encoding							varicose veins, protein MR
+main	PRR12/IRF3	PMC9619055	no					rs7251	text	none	label_encoding							systemic lupus erythematosus
+main	CABIN1/GGT1	PMC7186505	yes	text	coronary artery disease	Sherlock (eQTL)	DEPICT, literature	rs5760229	supplement	none		Another candidate, CABIN1, plays a pivotal role in the T cell receptor-mediated signal transduction pathway						
+main	CABIN1/GGT1	PMC3564008	no							none								no trait; label of eQTL variants of GSTT1
+main	CABIN1/GGT1	PMC7552402	no					rs9608247	text	none	none							expression of MIF and DDTL in lung, no trait
+main	ADH7/ADH1C	PMC13677505	no							none								pq: circulating ADH7 protein
+main	ADH7/ADH1C	PMC11775103	no							none								pq: plasma protein MR
+main	ADH7/ADH1C	PPR918736	no							none								pq: plasma protein MR
+main	ADH7/ADH1C	PMC12491539	no					rs17529509	text	alternative								head and neck cancer; locus labels, ADH1B by its coding variant
+main	ADH7/ADH1C	PMC10944037	no							none								pq: plasma protein MR
+main	ADH7/ADH1C	PMC9547508	no							mentioned								natural selection study
+main	ADH7/ADH1C	PMC4989154	no							none								nh: pig
+main	ADH7/ADH1C	PMC4855628	no					rs284779	text	mentioned								iv: alcohol metabolism instruments
+main	ADH7/ADH1C	PMC6430207	no					rs1229984	text	none	encoding_b							alcohol dependence, ADH1B coding variant
+main	ADH7/ADH1C	PMC13547935	no					rs1229984	text	none	encoding_b							aortic aneurysm, ADH1B
+main	ADH7/ADH1C	PMC13019979	no					rs1229984	text	none	encoding_b							liver traits, ADH1B
+main	ADH7/ADH1C	PMC13869239	no					rs1229984	text	none	encoding_b							longevity, ADH1B protein
+main	ADH7/ADH1C	PMC13646353	no					rs1229984	text	none	encoding_b							iv: ADH1B protein
+main	ADH7/ADH1C	PMC13445208	no					rs1229984	text	none	encoding_b							hepatocellular carcinoma, ADH1B coding variant
+main	ADH7/ADH1C	PMC12627942	no					rs1229984	text	none	encoding_b							gout, nearest gene ADH1B
+main	ADH7/ADH1C	PMC13146168	no					rs1229984	text	none	encoding_b							liver disease, ADH1B protein
+main	ADH7/ADH1C	PMC13628697	no					rs1229984	text	none	encoding_b							alcohol intake, ADH1B
+main	EIF4A1/TNFSF13	42888200	no							none								protein location in cells
+main	EIF4A1/TNFSF13	PMC10137243	no							none								pq: protein MR
+main	EIF4A1/TNFSF13	PMC11364806	no							none								pq: protein MR
+main	EIF4A1/TNFSF13	PPR793020	no							none								pq: protein MR
+main	EIF4A1/TNFSF13	36773079	no							none								pq: protein MR, null
+main	EIF4A1/TNFSF13	PMC10916235	no							preferred								amyotrophic lateral sclerosis; TNFSF13 and TNFSF12 named, EIF4A1 only as another eQTL gene of the instrument
+main	EIF4A1/TNFSF13	PMC13008937	no							none								pq: plasma protein MR
+main	EIF4A1/TNFSF13	PMC13208232	no							mentioned								name in a list of 23 eQTL genes without a claim
+main	EIF4A1/TNFSF13	PMC13789745	no							none								proteomics in cells
+main	EIF4A1/TNFSF13	PMC12233555	no					rs3803800	text	preferred	encoding							amyotrophic lateral sclerosis, protein MR
+main	EIF4A1/TNFSF13	PMC13452702	no					rs3803800	text	preferred	encoding							amyotrophic lateral sclerosis and lipids; missense variant (TNFSF12-TNFSF13)
+main	EIF4A1/TNFSF13	PMC7618579	no					rs3803800	text	preferred	encoding							IgA level; missense variant
+main	EIF4A1/TNFSF13	PMC10667215	no					rs3803800	text	preferred	encoding							alcohol consumption, cortex eQTL
+main	EIF4A1/TNFSF13	PMC9651905	no					rs3803800	text	preferred	encoding							IgA level
+main	EIF4A1/TNFSF13	PMC5613054	no					rs3803800	text	none	label_encoding							membranous nephropathy
+main	EIF4A1/TNFSF13	PMC8152000	no					rs3803800	text	none	label_encoding							alcohol intake instrument, label TNFSF12-13
+main	EIF4A1/TNFSF13	PMC7601931	no					rs3803800	text	preferred	encoding							chronic lymphocytic leukaemia candidate SNP
+main	MTX1/THBS3	41238714	yes	headline	mean arterial pressure	MR with blood eQTL	none			none		MTX1 expression was negatively associated with MAP						
+main	MTX1/THBS3	PMC11145851	yes	headline	gout	SMR, colocalisation	protein network	rs2070803	supplement	alternative		including four genes related by protein-protein interaction network (PPI) analysis: TRIM46, THBS3, MTX1, and KRTCAP2						THBS3 and MTX1 both colocalise
+main	MTX1/THBS3	PPR769789	yes	headline	gout	SMR, colocalisation	protein network			alternative		including four genes related by protein-protein interaction network (PPI) analysis: TRIM46, THBS3, MTX1, and KRTCAP2						preprint of the previous paper
+main	MTX1/THBS3	39952317	yes	headline	idiopathic pulmonary fibrosis	SMR, colocalisation	methylation and protein instruments, single-cell expression			none		METAP1D and MTX1 as Grade 4						
+main	MTX1/THBS3	PMC11702437	yes	headline	epilepsy	MR with blood eQTL	differential expression			none		MTX1, and SSH2 expression decreases epilepsy risk						
+main	MTX1/THBS3	36995485	yes	headline	gastric cancer, kidney traits	eQTL look-up	disease network			alternative		Seven genes (MTX1, GBAP1, MUC1, TRIM46, THBS3, PSCA, and ABO) were associated with GC						
+main	MTX1/THBS3	PMC5862250	no							none								tumour expression and survival
+main	MTX1/THBS3	PPR307598	no							alternative								locus label THBS3/MTX1/GBAP1
+main	MTX1/THBS3	PMC11464144	yes	text	kidney function and soluble RAGE	blood TWAS meta-analysis	none			none		Fourteen out of 17 identified pleiotropic gene expressions for kidney function and sRAGE are linked to this database						
+main	MTX1/THBS3	PMC10765009	yes	text	inflammatory bowel disease	MR and colocalisation (eQTLGen)	none			none		MTX1 (OR 1.31, 95% CI 1.17–1.47; PPH4 = 0.82)						
+main	MTX1/THBS3	PMC8509060	no					rs72704117	text	mentioned	label_both							waist circumference (cited); region TRIM46-MUC1-THBS3-MTX1
+main	MTX1/THBS3	PMC6341104	no					rs180921974	text	preferred	encoding							body fat distribution
+main	ICAM5/ICAM1	PMC13175846	no							none								pq: plasma protein MR
+main	ICAM5/ICAM1	PMC13680458	yes	headline	non-infectious uveitis	MR with eQTLGen, colocalisation	plasma protein instruments, ELISA in patients			none		ICAM5 was evaluated using complementary MR estimators, sensitivity analyses, reverse MR, and Bayesian colocalization						
+main	ICAM5/ICAM1	PMC12357608	no					rs5498	text	preferred	encoding							psoriasis, ICAM1 protein
+main	ICAM5/ICAM1	PMC11745758	yes	headline	intracranial aneurysm	SMR (eQTL)	protein instruments			none		tier 3:ICAM5 (OR: 0.89, 95% CI: 0.82–0.96), and ERAP2						
+main	ICAM5/ICAM1	PMC11950375	no							none								pq: plasma protein MR
+main	ICAM5/ICAM1	PMC12145347	no					rs281439	text	none	called							lung adenocarcinoma; ICAM5 protein (aptamer) instrument, not eQTL
+main	ICAM5/ICAM1	PMC13275128	no							alternative								pq: protein MR, expression only as support; ICAM1 and ICAM5 both named
+main	ICAM5/ICAM1	PMC12135537	no					rs281439	text	none	called							lung adenocarcinoma; ICAM5 protein instrument, not eQTL
+main	ICAM5/ICAM1	PMC12173313	no							none								pq: protein MR
+main	ICAM5/ICAM1	PMC11004296	no							none								pq: protein MR
+main	ICAM5/ICAM1	PMC10512580	no					rs281439	text	none	called							pq: lung cancer; ICAM5 protein instrument, not eQTL
+main	ICAM5/ICAM1	PMC9235320	no							alternative								pq: COVID-19 severity; ICAM5 prioritised, ICAM1 suggestive
+main	ICAM5/ICAM1	PMC13673223	yes	headline	severe influenza and COVID-19 (shared)	TWAS, splicing TWAS	MAGMA, protein association			mentioned		highlighted candidate shared genetic factors, including ST6GAL1 and ICAM5						
+main	ICAM5/ICAM1	PMC11572760	no					rs281439	text	alternative	both							diabetic retinopathy; protein instruments for ICAM1 and ICAM5, not eQTL
+main	ICAM5/ICAM1	PMC11741580	no					rs5498	text	preferred	encoding							systemic lupus erythematosus, protein MR
+main	ICAM5/ICAM1	PMC11835111	no					rs5498	text	preferred	encoding							systemic lupus erythematosus, protein MR
+main	ICAM5/ICAM1	PMC12269108	no					rs5498	text	preferred	encoding							type 2 diabetes complications candidate SNP
+main	ICAM5/ICAM1	PMC12744576	no					rs5498	text	preferred	encoding							sickle cell crisis candidate SNP
+main	MARCHF2/ANGPTL4	PMC12099291	yes	headline	lung function	colocalisation of alternative polyadenylation QTL	none			none		Genes containing the top APA sites associated with GWAS variants include membrane associated ring-CH-type finger 2 (MARCHF2)						3' UTR usage, not total expression
+main	MARCHF2/ANGPTL4	PMC11182694	no					rs139469000	text	preferred	encoding							cardiovascular disease, ANGPTL4 as a target
+main	TP53/TNFSF13	PMC13681113	no							none								de: network pharmacology hub
+main	TP53/TNFSF13	PMC13825709	no							none								network hub; MR supports ESR1
+main	TP53/TNFSF13	PMC13211372	no							none								network pharmacology, experiment
+main	TP53/TNFSF13	PMC10958972	yes	headline	breast cancer	TWAS (expression and splicing)	TP53 is an established tumour suppressor	rs78378222	text	none		several well-studied tumor suppressor genes such as TP53 and CHEK2						
+main	TP53/TNFSF13	PMC12665478	no							none								network pharmacology hub
+main	TP53/TNFSF13	PMC12562993	no							none								network toxicology target
+main	TP53/TNFSF13	PMC12070650	no							none								network, protein
+main	TP53/TNFSF13	PMC10106413	yes	text	tumour mutation counts in endometrial cancer	cancer-gene eQTL	none	rs17884306	text	none		eQTL related to expression of APC, WRN, GLI1, FANCA, and TP53 were associated with mutations in genes specific to endometrial cancer						
+main	TP53/TNFSF13	PMC11613084	yes	headline	ovarian cancer	MR with expression instruments	network pharmacology, differential expression			none		The results revealed that CCND1 and TP53 were risk factors for OC						
+main	TP53/TNFSF13	PMC12454065	no							none								de: the MR supports MAPKAPK5
+main	TP53/TNFSF13	PMC8142426	yes	text	anthropometric traits	cancer eSNPs (variants linked to TP53 expression)	TP53 is an established cancer gene	rs78378222	text	none	called	The cancer eSNPs for TP53 showed strikingly strong associations with 10 different anthropometric traits						rs8753, a linked SNP of the list, is the proxy of the protein lead
+main	TP53/TNFSF13	PMC12635163	no					rs143094271	text	none	label_encoding							high-grade serous ovarian cancer; TP53 is the label of another variant
+main	CFHR1/CFHR4	PMC13593046	no							mentioned								pq: plasma protein MR
+main	CFHR1/CFHR4	39120624	no							none								pq: plasma protein MR
+main	CFHR1/CFHR4	42918416	no							none								proteomics
+main	CFHR1/CFHR4	PMC11476976	no							none								pq: protein MR
+main	CFHR1/CFHR4	PMC10776287	no							mentioned								pq: plasma protein MR
+main	CFHR1/CFHR4	PPR694806	no							none								pq: plasma protein MR
+main	CFHR1/CFHR4	PPR376410	no							none								pq: serum protein MR
+main	CFHR1/CFHR4	30669151	yes	headline	age-related macular degeneration	model joining eQTL, GWAS and protein interactions	protein interactions			none		CFHR1, CGHR3, HTRA1, and CFH are AMD-related in the MalaCards database						method paper
+main	CFHR1/CFHR4	27279373	no							none								cell biology
+main	CFHR1/CFHR4	PMC12660060	no							alternative								deletion CFHR3-CFHR1 in kidney transplantation; eQTL look-up names CFHR1, CFHR3, CFHR4
+main	CFHR1/CFHR4	PMC13585789	no					rs6695525	text	mentioned	protein							CFHR1 protein, gene of the variant CFHR4
+main	CFHR1/CFHR4	PMC12860336	no					rs1359594	text	none	other							macular disease, CFHR2 tagging SNP
+main	CFHR1/CFHR4	PMC13157670	no					rs393955	text	none	other							macular degeneration, CFH
+main	CFHR1/CFHR4	PMC10709849	no					rs381974	text	none	none							no trait
+main	CFHR1/CFHR4	PMC12898610	no					rs395544	text	none	none							complement protein marker
+main	CFHR1/CFHR4	PMC10794688	no					rs395544	text	none	other							retinopathy of prematurity, CFH
+main	CFHR1/CFHR4	PMC5342610	no					rs10733086	text	none	other							schizophrenia, CFH
+main	CFHR1/CFHR4	PMC4133950	no					rs1853883	text	none	label_encoding							macular degeneration, table of studied genes
+main	DRC5/NFKBIE	39707004	yes	headline	diffuse large B-cell lymphoma	eQTL, colocalisation	functional annotation	rs2233434	text	alternative	both	implicated NFKBIE/TCTE1, ALDH2/BRAP and CD40 as candidate disease genes	near	lymphoid leukemia; B-cell chronic lymphocytic leukemia			unchanged	TCTE1 is the former symbol of DRC5
+main	DRC5/NFKBIE	PMC8385949	no							alternative								rheumatoid arthritis; long lists of genes assigned by chromatin contact, NFKBIE and TCTE1 among them
+main	DRC5/NFKBIE	PMC7468106	yes	text	rheumatoid arthritis	eQTL (GTEx tissues among others) with T-cell chromatin contact	promoter capture and open chromatin	rs2233424	supplement	mentioned	called	implicate either a single ATAC-seq peak (CD5, PXK, TCTE1, CDK6, TPD52)	near	lymphoid leukemia	functional study of the NFKBIE missense variants at this locus in rheumatoid arthritis (PMC3441678, passages read)		unchanged	TCTE1 is the former symbol of DRC5
+main	DRC5/NFKBIE	PMC13246107	no					rs3734708	text	none	none							iv
+main	DRC5/NFKBIE	PMC12019653	no					rs28362859	text	none	none							iv
+main	DRC5/NFKBIE	PMC12865512	no					rs2233424	text	none	none							iv
+main	DRC5/NFKBIE	PMC11272285	no					rs2233424	text	none	none							iv
+main	DRC5/NFKBIE	PMC12060185	no					rs2233434	text	none	none							iv
+main	DRC5/NFKBIE	PMC3441678	no					rs2233434	text	preferred	encoding							rheumatoid arthritis, missense variants of NFKBIE
+main	DRC5/NFKBIE	PMC10041783	no					rs2233424	text	none	none							iv
+main	DRC5/NFKBIE	PMC11416997	no					rs28362859	text	preferred	encoding							rheumatoid arthritis and thyroiditis
+main	TNFSF12/TNFSF13	PMC11040902	yes	headline	myasthenia gravis	MR with eQTL, colocalisation	protein instruments	rs118098353	supplement	mentioned		CD226, CDC42BPB, PRSS36, and TNFSF12 possess evidence for colocalization with MG or late-onset MG						
+main	TNFSF12/TNFSF13	PMC11745758	yes	headline	intracranial aneurysm	SMR (eQTL)	protein instruments			none		TNFSF12 (OR: 1.24, 95% CI: 1.24–1.43)						
+main	TNFSF12/TNFSF13	PMC12293052	no							none								pq: plasma protein MR
+main	TNFSF12/TNFSF13	PMC12783836	no							none								pq: inflammatory protein MR
+main	TNFSF12/TNFSF13	PMC13083206	yes	headline	erectile dysfunction	SMR (protein, expression, methylation)	protein instruments	rs80067372	supplement	none		Integrated eQTL and mQTL analyses further prioritized FIS1, TNFSF12, and CNP as core targets						
+main	TNFSF12/TNFSF13	PMC11772512	yes	headline	intracranial aneurysm, haemorrhagic stroke	MR with eQTL of druggable genes	none	rs12940684	supplement	none		The inhibition of TNFSF12, SLC22A4, and SPARC can reduce the risk of intracranial aneurysm						
+main	TNFSF12/TNFSF13	PMC10916235	yes	headline	amyotrophic lateral sclerosis	MR with blood eQTL, colocalisation	none			alternative		TBK1, TNFSF12, RESP18, and GPX3 were then validated in the colocalization						TNFSF13 was also a target in the MR step
+main	TNFSF12/TNFSF13	PMC11900869	yes	headline	brain age gap	MR and colocalisation (eQTL, pQTL)	protein instruments	rs6503037	supplement	alternative		we prioritized seven genetically supported druggable genes, including MAPT, TNFSF12, GZMB, SIRPB1, GNLY, NMB, and C1RL						TNFSF13 is among the 22 eQTL genes
+main	TNFSF12/TNFSF13	PMC12587232	no							none								pq: plasma protein MR
+main	TNFSF12/TNFSF13	PMC11169836	no							none								pq: inflammatory protein MR
+main	TNFSF12/TNFSF13	PMC11836263	no					rs11552708	text	alternative	other							breast cancer and Crohn's disease; the text links this variant to HP
+main	TNFSF12/TNFSF13	PMC11048332	no					rs6259	text	none	other							breast cancer, SHBG missense variant
+main	TNFSF12/TNFSF13	PMC8317803	no					rs6259	text	none	none							testosterone, no gene in the text read
+main	TNFSF12/TNFSF13	PMC13170008	no					rs6259	text	none	other							type 2 diabetes, SHBG
+main	TNFSF12/TNFSF13	PMC7521544	no					rs11552708	text	preferred	encoding							atrial fibrillation, missense variant of TNFSF13
+main	TNFSF12/TNFSF13	PMC5789875	no					rs11552708	text	none	other							methylphenidate response, eQTL of SENP3
+main	TNFSF12/TNFSF13	PMC4654400	no					rs6259	text	none	other							type 2 diabetes, SHBG instrument
+main	TNFSF12/TNFSF13	PMC6024225	no					rs6259	text	none	other							testosterone, SHBG instrument
+main	POPDC2/CD80	PMC12870246	yes	text	prostate cancer	MR with expression instruments	differential expression			mentioned		a total of 9 PCa-TGs were finally identified (POPDC2, SCRN1						CD80 only as a cell marker
+main	POPDC2/CD80	PMC10867627	no					rs1599795	text	preferred	encoding							systemic lupus erythematosus candidate SNP
+main	POPDC2/CD80	PMC9559786	no					rs4688011	text	none	label_encoding							juvenile arthritis, locus TIMMDC1-CD80
+main	POPDC2/CD80	PMC3673707	no					rs4688013	text	none	label_encoding							juvenile arthritis, locus C3orf1/CD80
+main	DUSP23/APCS	PMC12993704	no							none								label in GWAS-GWAS colocalisation, differential expression
+main	DUSP23/APCS	PMC7997802	yes	list	cardiovascular disease after chemotherapy	cis-eQTL flag in the locus table	none	rs2027469	text	none		DUSP23(ce)						
+main	DUSP23/APCS	PMC5561220	no							none								label of protein instruments
+main	DUSP23/APCS	PMC11251762	no					rs1341664	text	preferred	encoding							neurodegenerative disorders, SAP protein as target
+main	KLK8/KLK11	40028697	no							none								pq: plasma protein MR
+main	KLK8/KLK11	PMC13175845	yes	text	gastric cancer	MR with expression instruments	expression in tumours			none		protective genes (INHBC, GAL3ST4, COPB1, IL1R1, LHB, and KLK8)						
+main	KLK8/KLK11	PMC13297859	no							none								pq: protein ratio
+main	KLK8/KLK11	PMC11262184	no							alternative								prostate-specific antigen TWAS; both genes only in a pathway list
+main	KLK8/KLK11	PMC11417002	no							none								pq: plasma protein MR
+main	KLK8/KLK11	PMC11700069	no							none								pq: protein ratio
+main	KLK8/KLK11	PMC10808752	no							alternative								pq: diabetic retinopathy; KLK8 and KLK11 proteins both significant
+main	KLK8/KLK11	PMC12220005	no							none								pq: protein MR
+main	KLK8/KLK11	PMC7977470	no							mentioned								rat experiment
+main	KLK8/KLK11	PMC6061045	no							none								gene-based test and mouse expression
+main	KLK8/KLK11	PMC4143927	no					rs117268623	text	preferred	protein							
+main	POU6F1/BIN2	PMC12356881	no							none								DNA methylation QTL
+main	POU6F1/BIN2	PMC7413857	no					rs6580806	text	none	none							splicing QTL of POU6F1, no trait claim for this variant
+main	POU6F1/BIN2	PMC4663677	no							none								transcription factor motif
+main	NUDT1/MAD1L1	40957961	no							none								de: diagnostic marker
+main	NUDT1/MAD1L1	PMC11367891	yes	text	airway microbiome in chronic obstructive pulmonary disease	expression correlated with the associated SNP	none	rs62442525	supplement	alternative		NUDT1, MAD1L1 and Veillonella parvula						
+main	NUDT1/MAD1L1	PMC12685808	yes	text	locally advanced rectal cancer	MR with expression instruments	differential expression	rs1108036	supplement	none		nine co-expressed genes, including six upregulated genes (FPR2, GZMB, NUDT1, PDGFRB, SLC19A1, ZNF239)						
+main	NUDT1/MAD1L1	PMC11351708	no							none								DNA methylation
+main	NUDT1/MAD1L1	PMC9811786	no							preferred								depression, methylation at MAD1L1
+main	NUDT1/MAD1L1	PMC4254432	no							none								review table, eQTL of a variant on the X chromosome
+main	NUDT1/MAD1L1	PMC3827979	yes	list	schizophrenia	eQTL column of the locus table	position			preferred		Description of 22 genome-wide significant regions in the combined analysis						MAD1L1 is the gene of the index SNP; both genes have eQTLs
+main	NUDT1/MAD1L1	PMC5326681	no							none								listed for a locus on chromosome 17
+main	UBLCP1/IL12B	PMC11950375	no							none								pq: plasma protein MR
+main	UBLCP1/IL12B	PMC13275128	no							alternative								pq: psoriasis; UBLCP1 and IL12B proteins both named
+main	UBLCP1/IL12B	PMC13063122	no							none								de: gene overlapping instruments of immune cells
+main	UBLCP1/IL12B	34409462	yes	headline	psoriasis	TWAS (blood and skin)	none			none		such as the most significant genes UBLCP1 (PYFS = 2.98 × 10-16) and LCE3C						
+main	UBLCP1/IL12B	PMC11752815	no							none								pq: protein SMR, not colocalised
+main	UBLCP1/IL12B	PMC12127507	yes	list	endometriosis and multiple sclerosis (shared)	eQTL look-up	none	rs2546890	text	none		Genome-wide significant lead single nucleotide polymorphisms (SNPs) associated with endometriosis						
+main	UBLCP1/IL12B	PMC12065688	no							none								pq: protein MR
+main	UBLCP1/IL12B	PMC10314028	no					rs7725339	text	preferred								vasculitis; IL12B named, UBLCP1 by chromatin contact only
+main	UBLCP1/IL12B	PMC5691155	no							none								position label
+main	UBLCP1/IL12B	PMC12659791	no					rs11746138	text	none	none							inflammatory bowel disease, no gene in the text read
+main	UBLCP1/IL12B	PMC10427854	no					rs36048684	text	none	none							iv
+main	SLC19A1/COL18A1	PMC12685808	yes	headline	locally advanced rectal cancer	MR with expression instruments	differential expression, cell assays	rs11701363	supplement	none		demonstrated its role in promoting LARC progression						
+main	SLC19A1/COL18A1	PMC9234438	no					rs61633029	text	preferred	encoding							pulmonary hypertension and endostatin level
+main	TIGD6/CSF1R	PMC7732298	yes	list	tuberculosis	Sherlock-type eQTL and GWAS integration	none			none		the top-ranked significant genes were SIPA1L1						
+main	PDGFRB/CSF1R	PMC13063037	yes	headline	idiopathic pulmonary fibrosis	MR, colocalisation	known drug target, docking			none		highlighted PDGFRB as a gene with strong statistical evidence of causal association with IPF susceptibility						
+main	MED16/ELANE	PMC10419549	no							none								nh: plant
+main	DSG2/TTR	PMC13510552	no							none								expression in tumours
+main	DSG2/TTR	PMC10876955	no					rs1667226	text	preferred	encoding							retinol level
+main	SCO2/TYMP	PMC10011140	yes	list	multiple sclerosis	MR with brain eQTL, colocalisation	none	rs131794	text	alternative		Prioritized genes from the MR analysis on MetaBrain eQTLs for brain-related outcomes						TYMP is in the same table for multiple sclerosis
+main	SCO2/TYMP	PMC3805522	no					rs11479	text	preferred	encoding							toxicity of fluoropyrimidines, missense variant of TYMP
+main	COL6A1/COL18A1	PMC12543048	yes	headline	intervertebral disc degeneration	MR with eQTL	expression, tissue staining			none		we identified five key genes (CD83, COL6A1, LAPTM5, NPC2, ZFAND2A) significantly associated with IVDD risk						
+main	ASCC3/GRIK2	PMC13381253	yes	headline	Alzheimer's disease	SMR, MR	differential expression, classifier			none		A five-gene predictive model comprising ATF7IP2, TWSG1, PTPRN2, ASCC3 and IGF1R						
+main	PKIG/ADA	PMC13558674	no							none								trans-eQTL
+main	SCGB3A1/FLT4	PMC12765987	yes	headline	pelvic organ prolapse	MR with eQTL	single-cell expression			none		SCGB3A1 high expression decreased it						
+main	VPS11/CBL	PMC12048161	yes	text	body mass index and brain morphology	colocalisation, SMR	none			none		this happens for the protein-coding genes VPS11 and TUFM						
+main	CPLANE2/EPHA2	PMC11043400	yes	text	hypertension (urate study)	MR with GTEx and eQTLGen	none			none		AAK1, MAPKAPK5-AS1, POLA2, RSG1, and WWP2 for hypertension						RSG1 is the former symbol of CPLANE2
+main	ILK/TPP1	PMC8358297	no							none								de
+main	ANKRD28/BTD	PMC4210471	no					rs13078881	text	preferred	encoding							biotinidase deficiency variant
+main	PLEKHH3/NAGLU	PMC7997802	no							alternative								position list
+main	GAK/IDUA	PMC12013444	no							none								fly experiment
+main	FOLR3/FOLR1	PMC13754583	no							none								no trait
+main	KCTD10/MVK	22810651	no							none								protein interaction
+main	SLC35E4/TCN2	PMC12426352	yes	list	alcohol dependence (through MPC3 level)	GTEx eQTL look-up	position	rs13053277	text	none		These SNPs represent expression quantitative trait loci (eQTL) for SLC35E4, DUSP18 and OSBP2						
+main	SLC35E4/TCN2	PMC11951703	no					rs4820885	text	preferred	encoding							acute kidney injury, protein MR
+main	SYN3/TIMP3	PMC10582065	no					rs1079734	text	preferred								GP1BA level; TIMP3 eQTL colocalises, SYN3 does not
+main	SYN3/TIMP3	PMC5271178	no					rs5754272	text	preferred	protein							
+main	LZIC/NMNAT1	PMC13365522	yes	list	childhood-onset asthma	S-PrediXcan (placenta)	none			none		Predicted expression of several genes (ACTL9, AMN, C9orf38, C11orf30, CTSE, EFCAB13, EIF4E1B, FN1, GLS2, IL6, IVL, LZIC						
+main	LZIC/NMNAT1	PMC12459491	no					rs77972069	text	preferred	encoding							intervertebral disc degeneration, methylation to NMNAT1 expression
+main	F7/F10	PMC12632137	no							alternative								pq: haemorrhagic shock; F7 and F10 proteins both named
+main	HAVCR1/HAVCR2	PMC12974536	no							none								pq: plasma protein MR
+main	HAVCR1/HAVCR2	PMC12681122	no					rs6873659	text	preferred	encoding							Alzheimer's disease, protein MR
+main	ADGRG5/ADGRG1	PMC9922991	yes	list	IgE level, asthma	measured-transcript association, MR with eQTL	differential expression			none		List of replicated gene transcripts (n=59) associated with circulating IgE levels						GPR114 is the former symbol of ADGRG5
+main	ANAPC16/PSAP	PPR647678	yes	headline	melanoma	TWAS	network			none		Transcriptome-Wide Association Study Reveals New Molecular Interactions Associated with Melanoma						
+main	F10/F7	PMC11608625	no							none								ICD code, standardised mortality ratio
+main	F10/F7	PMC4251949	no					rs3093261	text	mentioned	called							breast cancer candidate SNP labelled F10, not eQTL evidence for F10
+main	GCC2/EDAR	PMC10617779	yes	headline	kidney transplant survival	immune-cell eQTL	transcriptome, in vitro modulation	rs893403	text	none		are expression quantitative trait loci (eQTL) in immune cells for GCC2 (not LIMS1)						
+main	ITGA2/MOCS2	PMC4395341	no							none								response eQTL; disease link is a citation
+main	ITGA2/MOCS2	PMC9437448	no					rs1991013	text	none	called							carotid plaque candidate SNP labelled ITGA2, not eQTL
+main	PROZ/F10	PPR647678	yes	list	melanoma	TWAS	none			none		Transcriptome-Wide Association Study Reveals New Molecular Interactions Associated with Melanoma						
+main	ALLC/COLEC11	PMC13448146	no							none								DNA methylation QTL
+main	ALLC/COLEC11	PMC12425328	no					rs3820897	text	none	none							iv
+main	ABCA6/FAM20A	PPR364306	yes	headline	LDL cholesterol, HDL cholesterol, triglycerides	MR with expression	gene expression and knockout mice			none		We selected three putatively causal candidate genes ( ABCA6, ALDH2 , and SIDT2 ) for lipid traits						
+main	ABCA6/FAM20A	PMC13619288	no					rs740516	text	none	none							iv
+main	ITSN1/IFNGR2	PMC7778537	yes	headline	cervical cancer	multi-tissue TWAS	none	rs8130507	supplement	none		especially four novel non-MHC genes (i.e. WDR19, RP11-384K6.2, RP11-384K6.6 and ITSN1)						
+main	ITSN1/IFNGR2	PMC8522631	no					rs2834256	text	none	other							red cell volume, label AP000304.12
+main	RDH13/GP6	PMC7227211	yes	list	platelet traits	eQTL look-up at fine-mapped variants	GATA binding site	rs1654439	text	alternative	both	rs1654439 is an eQTL for GP6, NLRP2, and RDH13	near	platelet-type bleeding disorder 11		the paper marks RDH13 as a gene with known hematopoietic function (its reference, not read)	unchanged	nearest gene RDH13
+main	RDH13/GP6	PMC12628005	no					rs1654451	text	none	none							iv
+main	RFC4/HRG	PMC13523972	no							none								de: prognostic model
+main	RFC4/HRG	PMC13585789	no					rs9898	text	preferred	protein							
+main	TMEM87B/MERTK	PMC12048378	no							none								pq: plasma protein MR
+main	TMEM87B/MERTK	PMC10952302	yes	text	cluster headache	GTEx eQTL in fibroblast and artery	position, TWAS for the locus	rs13399108	text	alternative	both	modulate the expression of TMEM87B (in fibroblasts and aortic artery)	none					prioritised genes listed as MERTK, TMEM87B, FBLN7, SLC20A1
+main	ENSA/ECM1	PMC8962243	no					rs2055975	text	none								position and differential expression; type 2 diabetes and chronotype
+main	GSTT2B/CHCHD10	PMC13411056	no							none								pq: protein association
+main	GSTT2B/CHCHD10	PMC13351343	no					rs6003988	text	none	other							cardiovascular disease, label AP000350.8
+main	LTBP2/NPC2	PMC12889185	no							none								pq: plasma protein MR
+main	MKS1/MPO	PMC11403484	no					rs7208693	text	preferred	encoding							pre-eclampsia candidate SNP
+main	NCAPD3/JAM3	PPR1277419	no							none								trans-eQTL
+main	SUPT4H1/MPO	39878408	yes	list	prostate cancer	blood TWAS	measured expression in cases			none		13 genes (SCP2, LMNA, ZNF148, H2AFV, TACC1, FLII, SUPT4H1, CD300LF, MYO9B						
+main	SUPT4H1/MPO	PMC10310681	no					rs2526381	text	none	other							iv: label TSPOAP1
+main	CFAP70/PLAU	PMC12958419	yes	headline	neuroblastoma	MR with adrenal eQTL	none	rs12265144	supplement	none		TTC18 (OR 0.86, 95% CI [0.85–0.87]						TTC18 is the former symbol of CFAP70
+main	COL6A2/FTCD	PMC12034803	yes	headline	intervertebral disc degeneration	MR with eQTL	differential expression			none		4 differentially expressed hub genes (COL6A2, DCXR, GLRX, and PDGFRB)						
+main	COL6A2/FTCD	PMC11438889	no					rs369935000	text	none	none							iv
+main	IGSF9B/JAM3	PMC13646259	yes	list	schizophrenia	TWAS-implicated genes in modules	co-expression	rs329673	supplement	none		implicated neuronal and immune functions (AKT3, IGSF9B)						
+main	IGSF9B/JAM3	PMC12952675	yes	text	obesity	GTEx eQTL edge in a knowledge graph	phenome-wide associations	rs329642	text	none	called	eQTL edge (driven by Whole Blood and Sigmoid Colon tissue types) to IGSF9B	none					
+main	PRKAR1A/FAM20A	PMC4342828	yes	headline	Chiari type I malformation	blood and dura eQTL	none	rs2302234	supplement	none		these implicate genes involved in bone development (IPO8, XYLT1, and PRKAR1A)						
+main	CCNB1IP1/PNP	PMC12474747	no							none								de: classifier
+main	FAM221A/GPNMB	PMC13487309	yes	headline	oesophageal squamous cell carcinoma	SMR	differential expression, cell assays			none		mapped the hub genes interleukin 22 receptor subunit alpha 1 (IL22RA1) and family with sequence similarity 221 member A (FAM221A)						
+main	FAM221A/GPNMB	PMC12975192	no					rs75801644	text	none	none							iv
+main	OMA1/TACSTD2	PPR796964	yes	headline	hip osteoarthritis	TWAS (cortex)	none			none		alongside five genes (COLGALT2, GNL3, OMA1, PPM1M and RAD9A) connected to hip OA risk						
+main	PDE4B/LEPR	PMC12797516	yes	headline	migraine	MR with single-cell brain eQTL	none	rs4655557	supplement	none		and PDE4B in microglia						
+main	PHLDB1/HMBS	PMC8081720	yes	headline	glioma	splicing QTL	SMR	rs12803321	text	none		Eight target genes of sQTLs (C2orf80, SEC61G, TMEM25, PHLDB1						
+main	PHLDB1/HMBS	PMC7335045	no					rs527619	text	none	other							systemic lupus erythematosus, CXCR5 by chromatin contact
+main	WDR81/SERPINF2	PMC11522082	yes	headline	neuroblastoma	adrenal eQTL (Sherlock, TWAS)	expression, cell assays	rs12937244	text	none		We found that ZMYM1, CBL, GSKIP and WDR81 expression was dysregulated by NB predisposing variants						
+main	CFHR1/F13B	PMC13593046	no							none								pq: plasma protein MR
+main	FCGR3B/FCGR3A	PMC11164478	no					rs2099684	text	alternative	both							pq: primary sclerosing cholangitis; FCGR3B and FCGR3A proteins both named
+main	FCGR3B/FCGR3A	PMC13277697	no					rs2099684	text	preferred	encoding							sex-biased expression, lupus; eQTL of FCGR3A
+main	SNX14/NT5E	PMC9825467	no							none								database example
+main	SNX14/NT5E	PMC13101850	no					rs7764747	text	none	other							asthma, SNHG5
+main	BRK1/CRELD1	PPR1167118	yes	headline	chronic obstructive pulmonary disease	MR with expression instruments	expression in lung			none		Emerging evidence implicates NDUFS1, a subunit of mitochondrial complex I, and BRK1						
+extension	DOCK7/ANGPTL3	PMC13685344	yes	text	GlycA and stroke (shared)	SMR, eQTL mapping	MAGMA, position			none		genes related to GlycA and stroke (CMIP, DOCK7, FLT3LG, etc.)						
+extension	DOCK7/ANGPTL3	PMC12533223	yes	list	pancreatic cancer (through lipid levels)	SMR with eQTL	none	rs1168086	supplement	none	called	DOCK7 showed a significant increase in pancreatic cancer risk	near	amount of phospholipid; familial hypobetalipoproteinemia 2		none for pancreatic cancer; cell study: DOCK7 raises ABCA1 and cholesterol efflux in colorectal cancer cells (PMID 38385857, abstract); Dock7 mutant mice have less white adipose tissue (Open Targets 25.12 mouse phenotypes)	unchanged	
+extension	DOCK7/ANGPTL3	PMC12236031	no							none								pq: protein
+extension	DOCK7/ANGPTL3	PMC12530597	yes	list	inflammatory bowel disease and metabolic syndrome (shared factor)	TWAS	none	rs1979722	supplement	none	called	indicating that reduced predicted expression of these genes may be associated with increased risk of mvIGLMS	near	triglyceride measurement; familial hypobetalipoproteinemia 2		cell study: DOCK7 raises ABCA1 and cholesterol efflux in colorectal cancer cells (PMID 38385857, abstract); Dock7 mutant mice have less white adipose tissue (Open Targets 25.12 mouse phenotypes)	unchanged	
+extension	DOCK7/ANGPTL3	PMC12705627	no							none								de: classifier
+extension	DOCK7/ANGPTL3	PMC12048127	no					rs12030293	text	none								LDL cholesterol; position
+extension	DOCK7/ANGPTL3	PMC9698476	yes	text	omega-3 fatty acids	eQTL of the fatty acid variants	none	rs1167998	supplement	none	called	consistently large associations were observed for DOCK6 and DOCK7	direct	omega-3 polyunsaturated fatty acid measurement; familial hypobetalipoproteinemia 2		none specific to fatty acids; cell study: DOCK7 raises ABCA1 and cholesterol efflux in colorectal cancer cells (PMID 38385857, abstract); Dock7 mutant mice have less white adipose tissue (Open Targets 25.12 mouse phenotypes)	unchanged	
+extension	DOCK7/ANGPTL3	PMC7118120	no							none								position label
+extension	DOCK7/ANGPTL3	PMC7351781	yes	list	restless legs syndrome	TWAS	none	rs11806573	supplement	none		Transcriptome-wide association study for restless legs syndrome identifies new susceptibility genes						
+extension	DOCK7/ANGPTL3	PMC10480211	no							none								position label
+extension	DOCK7/ANGPTL3	PMC11510148	no							none								position label
+extension	DOCK7/ANGPTL3	PMC6371847	no					rs12130333	text	preferred								ANGPTL3 is the subject; DOCK7 is the host gene
+extension	DOCK7/ANGPTL3	PMC11138239	no							none								position label
+extension	ARL14EP/FSHB	PMC13867756	yes	text	polycystic ovary syndrome	TWAS	MAGMA			alternative		ARL14EP, FSHB, LHB, CGB3, and BMPR1B in PCOS						
+extension	ARL14EP/FSHB	PMC13696731	yes	text	eight female reproductive disorders (shared)	cross-tissue TWAS	MAGMA	rs11031006	supplement	none	called	SYNE1, ESR1, ARL14EP, ZBTB40, PDCD11, STN1, TCF19, EEFSEC, RP1-292B18.1, and AKAP12, was consistently prioritised	near	hypogonadotropic hypogonadism 24 without anosmia			unchanged	
+extension	ARL14EP/FSHB	PMC12359188	yes	list	endometriosis	SMR with splicing QTL	none	rs1222209	supplement	none		six genetically regulated splicing events in four genes (ARL14EP, GREB1, WASHC3, and RP11-624M8.1)						ARL14EP does not pass the heterogeneity test
+extension	ARL14EP/FSHB	PMC12506454	yes	text	systemic lupus erythematosus with neuropsychiatric involvement	GTEx brain eQTL	none	rs5790809	text	none		demonstrating its regulatory effects on ARL14EP						
+extension	ARL14EP/FSHB	PMC9315954	yes	list	uterine leiomyoma	SMR	none	rs12364889	text	none		The top hit probes identified in SMR analysis						former symbol C11orf46
+extension	ARL14EP/FSHB	PMC6576755	yes	headline	age at menarche, age at natural menopause	SMR	none	rs7926666	text	mentioned		we identified two genes (MSH6 and C1						former symbol C11orf46; FSHB is the reported gene in the table
+extension	ARL14EP/FSHB	PMC10932237	yes	list	fetal growth restriction	GTEx eQTL look-up	candidate SNPs named for FSHB	rs11031010	text	preferred		affect the expression of three genes such as FSHB, RP4-710M3.1, ARL14EP						
+extension	ARL14EP/FSHB	PMC9995784	yes	headline	chronotype and time in daylight	hippocampus and retina eQTL	position	rs3847634	text	alternative		additional T alleles were associated with increased ARL14EP expression in these tissues						also an eQTL of FSHB in brain
+extension	ARL14EP/FSHB	PMC9040176	no					rs11031005	text	alternative	both							endometriosis and ovarian cancer; FSHB and ARL14EP by chromatin and methylation, not eQTL
+extension	ARL14EP/FSHB	PMC9697627	yes	text	endometriosis	eQTL look-up	candidate SNPs named for FSHB	rs11031005	text	preferred	both	but also due to the effects of ARL14EP, the expression of which they control	near	hypogonadotropic hypogonadism 24 without anosmia			unchanged	
+extension	ARL14EP/FSHB	PMC10381708	no							alternative								long gene lists
+extension	ARL14EP/FSHB	PMC10759680	no							none								nh: pig
+extension	ARL14EP/FSHB	PMC12081293	no							alternative								locus labels; infertility and hormone levels
+extension	ARL14EP/FSHB	PMC7611670	yes	list	schizophrenia	prenatal brain allele-specific expression	none			none		6 (SMDT1, WBP2NL, CSPG4P11, DDHD2, PCDHA2 and ARL14EP) are also reported to be differentially cis-regulated						

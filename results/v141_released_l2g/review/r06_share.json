@@ -1,0 +1,115 @@
+{
+ "profile": [
+  {
+   "dep": false,
+   "second": 0.106,
+   "margin": 0.667,
+   "share": 0.7310000061988831,
+   "two_ge05": 0.017,
+   "score": 0.7580000162124634
+  },
+  {
+   "dep": true,
+   "second": 0.388,
+   "margin": 0.357,
+   "share": 0.4300000071525574,
+   "two_ge05": 0.303,
+   "score": 0.699999988079071
+  }
+ ],
+ "D: precision / mean score / mean share": [
+  53.3,
+  68.1,
+  49.1
+ ],
+ "I: precision / mean score / mean share": [
+  75.9,
+  74.5,
+  71.1
+ ],
+ "QTL gap standardised on runner-up margin bin (0-.1,.1-.2,.2-.4,>.4)": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   -5.5,
+   [
+    -18.3,
+    7.6
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "QTL gap standardised on margin bin x nearest": {
+  "Delta raw": [
+   -22.6,
+   [
+    -32.8,
+    -12.0
+   ]
+  ],
+  "Delta standardised": [
+   2.5,
+   [
+    -10.8,
+    15.4
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "DIST gap standardised on margin bin": {
+  "Delta raw": [
+   -38.8,
+   [
+    -48.3,
+    -29.3
+   ]
+  ],
+  "Delta standardised": [
+   -17.3,
+   [
+    -27.9,
+    -6.5
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "VEP gap standardised on margin bin": {
+  "Delta raw": [
+   -28.3,
+   [
+    -41.1,
+    -15.3
+   ]
+  ],
+  "Delta standardised": [
+   -4.9,
+   [
+    -18.2,
+    7.9
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ },
+ "E2G gap standardised on margin bin": {
+  "Delta raw": [
+   -37.6,
+   [
+    -49.3,
+    -25.0
+   ]
+  ],
+  "Delta standardised": [
+   -7.9,
+   [
+    -23.2,
+    8.3
+   ]
+  ],
+  "coverage of flagged weight": 1.0
+ }
+}

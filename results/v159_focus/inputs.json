@@ -1,0 +1,9 @@
+{
+ "assays": 1662,
+ "assays_with_outcome_snps_in_reference": 1662,
+ "strongest_snp_in_no_block": 0,
+ "region_kb_median": 1022.191,
+ "snps_in_region_median": 2764.5,
+ "genes_gencode38_median": 30.0,
+ "lift_failed": 1
+}

@@ -1,0 +1,14 @@
+{
+ "written": "2026-12-19, after v157_01_counts.py (label-free counts, bins) and before v157_02_analysis.py was written or run",
+ "go/no-go": "blocks with a single call per bin (pooled): small 339, middle 435, large 443; rule at least 150 in each: GO",
+ "bins": "terciles of sample size among the 49 blood/immune bulk datasets with any colocalisation row: small <= 96 (23 datasets; Schmiedel_2018, Naranbhai_2015, Kim-Hellmuth_2017), middle 97-200 (10), large > 200 (16; includes GTEx whole blood 670, Lepik_2017 471, Fairfax_2014, CEDAR, Kasela_2017). Ties at 96 put all Kim-Hellmuth_2017 datasets in the small bin.",
+ "sample size": "Open Targets nSamples (the release analysed); r8 metadata differs for GTEx (r8 lists GTEx v10), Lepik_2017, OneK1K and several single-cell studies (counts.json); for the blood/immune bulk bins only GTEx whole blood (670 vs 800) and Lepik_2017 (471 vs 443) differ, both large under either value",
+ "decidability": "large minus small error rate: effect worth a sentence 10 points, predicted half-width 3.8, ratio 2.6",
+ "named sentence": "Discussion / Results first subsection: whether more eQTL data would remove the errors ('a second eQTL source repeats most wrong calls'); a 'no detectable change' or 'larger maps err more' would support the sentence that the errors are not a sample-size problem.",
+ "words": {
+  "error rate, large - small (all signals; restricted to signals with a single call in every bin)": {"interval below 0": "larger maps err less", "interval above 0": "larger maps err more", "interval includes 0 and lies within -10 to +10": "no detectable change", "otherwise": "undecided"},
+  "repeat rate of wrong GTEx calls, large - small": {"interval below 0": "larger maps repeat GTEx errors less", "interval above 0": "larger maps repeat GTEx errors more", "interval includes 0 and lies within -10 to +10": "no detectable change", "otherwise": "undecided"},
+  "error rate, single-cell - bulk (blood/immune), and OneK1K - bulk": {"interval below 0": "single-cell maps err less", "interval above 0": "single-cell maps err more", "interval includes 0 and lies within -10 to +10": "no detectable change", "otherwise": "undecided"}
+ },
+ "forecast": "large - small error rate 'no detectable change' (larger maps call more and weaker signals); restricted 'no detectable change'; repeat 'no detectable change'; single-cell 'undecided'"
+}

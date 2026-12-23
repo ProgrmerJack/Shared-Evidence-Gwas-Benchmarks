@@ -1,0 +1,110 @@
+{
+ "label source": "bulk eQTL projects other than GTEx, without Lepik_2017, Kasela_2017",
+ "expected effect (points)": 2.0,
+ "stored": {
+  "F61": {
+   "signals": 1568,
+   "est": 3.1792114695340494,
+   "half_width": 1.4990661168659725
+  },
+  "F65": {
+   "signals": 2221,
+   "est": 3.4696535766872154,
+   "half_width": 1.7867266347071178
+  }
+ },
+ "sets": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "counts": {
+    "signals": 751,
+    "genes": 550,
+    "blocks": 325,
+    "labels differ (GTEx call != other-cohort call)": 96,
+    "GTEx call != encoding gene": 220,
+    "other-cohort call != encoding gene": 227,
+    "cS2G pick changes with GTEx": 62,
+    "pick changes AND other-cohort label != encoding gene (can move Delta_external)": 30,
+    "pick changes AND GTEx label != encoding gene (can move Delta_GTEx)": 32,
+    "pick changes AND the two labels differ (can move the share removed)": 9,
+    "tied picks with GTEx, %": 0.27,
+    "tied picks without GTEx, %": 0.53,
+    "cS2G silent with / without GTEx, %": [
+     6.26,
+     12.78
+    ]
+   },
+   "random-sign null": {
+    "half_width, magnitude 1 (mean over draws)": 1.703510253835222,
+    "half_width, magnitude 2": 3.407020507670444
+   },
+   "half_width, stored interval scaled": 2.1660767892182924,
+   "ratio, scaled stored half-width": 0.9233283002500445,
+   "ratio, random-sign magnitude 1": 1.1740463525225466,
+   "ratio, random-sign magnitude 2": 0.5870231762612733
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "counts": {
+    "signals": 1091,
+    "genes": 570,
+    "blocks": 300,
+    "labels differ (GTEx call != other-cohort call)": 105,
+    "GTEx call != encoding gene": 216,
+    "other-cohort call != encoding gene": 218,
+    "cS2G pick changes with GTEx": 113,
+    "pick changes AND other-cohort label != encoding gene (can move Delta_external)": 41,
+    "pick changes AND GTEx label != encoding gene (can move Delta_GTEx)": 43,
+    "pick changes AND the two labels differ (can move the share removed)": 21,
+    "tied picks with GTEx, %": 0.27,
+    "tied picks without GTEx, %": 0.82,
+    "cS2G silent with / without GTEx, %": [
+     10.54,
+     21.54
+    ]
+   },
+   "random-sign null": {
+    "half_width, magnitude 1 (mean over draws)": 1.4521123440257018,
+    "half_width, magnitude 2": 2.9042246880514035
+   },
+   "half_width, stored interval scaled": 2.54929453788092,
+   "ratio, scaled stored half-width": 0.784530767348085,
+   "ratio, random-sign magnitude 1": 1.3773039036741368,
+   "ratio, random-sign magnitude 2": 0.6886519518370684
+  },
+  "pooled": {
+   "counts": {
+    "signals": 1842,
+    "genes": 1120,
+    "blocks": 504,
+    "labels differ (GTEx call != other-cohort call)": 201,
+    "GTEx call != encoding gene": 436,
+    "other-cohort call != encoding gene": 445,
+    "cS2G pick changes with GTEx": 175,
+    "pick changes AND other-cohort label != encoding gene (can move Delta_external)": 71,
+    "pick changes AND GTEx label != encoding gene (can move Delta_GTEx)": 75,
+    "pick changes AND the two labels differ (can move the share removed)": 30,
+    "tied picks with GTEx, %": 0.27,
+    "tied picks without GTEx, %": 0.71,
+    "cS2G silent with / without GTEx, %": [
+     8.79,
+     17.97
+    ]
+   },
+   "random-sign null": {
+    "half_width, magnitude 1 (mean over draws)": 1.1329210155479132,
+    "half_width, magnitude 2": 2.2658420310958265
+   },
+   "half_width, stored interval scaled": 1.650682191485298,
+   "ratio, scaled stored half-width": 1.211620268466326,
+   "ratio, random-sign magnitude 1": 1.765348133323083,
+   "ratio, random-sign magnitude 2": 0.8826740666615415
+  }
+ },
+ "decidability": {
+  "pooled ratio (scaled stored half-width)": 1.211620268466326,
+  "pooled ratio range over the half-width estimates": [
+   0.8826740666615415,
+   1.765348133323083
+  ],
+  "proceed by the ratio rule (>= 2)": false
+ }
+}

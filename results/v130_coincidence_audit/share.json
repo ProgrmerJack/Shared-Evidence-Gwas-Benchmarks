@@ -1,0 +1,632 @@
+{
+ "v102_UKB|burden": {
+  "traits": 91,
+  "labels": 1173,
+  "share": 0.501,
+  "share_capped_per_trait": 0.501,
+  "shifted_share": 0.171,
+  "labels_with_shift_check": 1172,
+  "clump_share": 0.202,
+  "labels_with_clump_check": 1172,
+  "labels_kept": 87,
+  "traits_kept": 36,
+  "clump_share_after_filter": 0.019,
+  "labels_kept_if_clump": 751,
+  "share_after_filter": 0.107,
+  "worst_traits": [
+   {
+    "efo": "EFO_0004995",
+    "loci": 1200,
+    "set_size": 99,
+    "labels": 71,
+    "expected": 53.8
+   },
+   {
+    "efo": "EFO_0011011",
+    "loci": 1297,
+    "set_size": 74,
+    "labels": 64,
+    "expected": 44.8
+   },
+   {
+    "efo": "EFO_0004527",
+    "loci": 615,
+    "set_size": 85,
+    "labels": 54,
+    "expected": 30.7
+   },
+   {
+    "efo": "EFO_0004309",
+    "loci": 880,
+    "set_size": 56,
+    "labels": 43,
+    "expected": 27.4
+   }
+  ]
+ },
+ "v102_UKB|clingen": {
+  "traits": 22,
+  "labels": 79,
+  "share": 0.612,
+  "share_capped_per_trait": 0.552,
+  "shifted_share": 0.689,
+  "labels_with_shift_check": 76,
+  "clump_share": 0.669,
+  "labels_with_clump_check": 76,
+  "labels_kept": 28,
+  "traits_kept": 13,
+  "clump_share_after_filter": 0.128,
+  "labels_kept_if_clump": 20,
+  "share_after_filter": 0.136,
+  "worst_traits": [
+   {
+    "efo": "EFO_0000319",
+    "loci": 238,
+    "set_size": 160,
+    "labels": 20,
+    "expected": 20.0
+   },
+   {
+    "efo": "EFO_0000684",
+    "loci": 158,
+    "set_size": 82,
+    "labels": 3,
+    "expected": 7.6
+   },
+   {
+    "efo": "EFO_0000589",
+    "loci": 34,
+    "set_size": 521,
+    "labels": 11,
+    "expected": 7.0
+   },
+   {
+    "efo": "EFO_0000537",
+    "loci": 333,
+    "set_size": 13,
+    "labels": 6,
+    "expected": 2.5
+   }
+  ]
+ },
+ "v102_UKB|chembl": {
+  "traits": 52,
+  "labels": 116,
+  "share": 0.413,
+  "share_capped_per_trait": 0.399,
+  "shifted_share": 0.473,
+  "labels_with_shift_check": 112,
+  "clump_share": 0.449,
+  "labels_with_clump_check": 112,
+  "labels_kept": 46,
+  "traits_kept": 30,
+  "clump_share_after_filter": 0.1,
+  "labels_kept_if_clump": 54,
+  "share_after_filter": 0.096,
+  "worst_traits": [
+   {
+    "efo": "EFO_0000319",
+    "loci": 238,
+    "set_size": 107,
+    "labels": 20,
+    "expected": 14.2
+   },
+   {
+    "efo": "EFO_0000684",
+    "loci": 158,
+    "set_size": 66,
+    "labels": 10,
+    "expected": 6.2
+   },
+   {
+    "efo": "EFO_0000537",
+    "loci": 333,
+    "set_size": 24,
+    "labels": 6,
+    "expected": 4.6
+   },
+   {
+    "efo": "HP_0000924",
+    "loci": 1053,
+    "set_size": 5,
+    "labels": 1,
+    "expected": 2.6
+   }
+  ]
+ },
+ "v102_UKB|coding_ind": {
+  "traits": 335,
+  "labels": 2279,
+  "share": 0.609,
+  "share_capped_per_trait": 0.571,
+  "shifted_share": null,
+  "labels_with_shift_check": 2276,
+  "clump_share": 0.076,
+  "labels_with_clump_check": 2276,
+  "labels_kept": 603,
+  "traits_kept": 212,
+  "clump_share_after_filter": 0.015,
+  "labels_kept_if_clump": 2081,
+  "share_after_filter": 0.122,
+  "worst_traits": [
+   {
+    "efo": "OBA_VT0001253",
+    "loci": 1653,
+    "set_size": 185,
+    "labels": 111,
+    "expected": 124.8
+   },
+   {
+    "efo": "EFO_0011011",
+    "loci": 1297,
+    "set_size": 115,
+    "labels": 55,
+    "expected": 67.1
+   },
+   {
+    "efo": "EFO_0005106",
+    "loci": 1302,
+    "set_size": 84,
+    "labels": 37,
+    "expected": 49.6
+   },
+   {
+    "efo": "OBA_0003460",
+    "loci": 904,
+    "set_size": 91,
+    "labels": 65,
+    "expected": 46.6
+   }
+  ]
+ },
+ "v102_FinnGen|burden": {
+  "traits": 33,
+  "labels": 56,
+  "share": 0.187,
+  "share_capped_per_trait": 0.176,
+  "shifted_share": 0.171,
+  "labels_with_shift_check": 55,
+  "clump_share": 0.188,
+  "labels_with_clump_check": 55,
+  "labels_kept": 48,
+  "traits_kept": 31,
+  "clump_share_after_filter": 0.03,
+  "labels_kept_if_clump": 47,
+  "share_after_filter": 0.062,
+  "worst_traits": [
+   {
+    "efo": "EFO_0004338",
+    "loci": 545,
+    "set_size": 18,
+    "labels": 6,
+    "expected": 4.9
+   },
+   {
+    "efo": "EFO_0004340",
+    "loci": 469,
+    "set_size": 12,
+    "labels": 2,
+    "expected": 2.6
+   },
+   {
+    "efo": "MONDO_0005148",
+    "loci": 285,
+    "set_size": 3,
+    "labels": 2,
+    "expected": 0.5
+   },
+   {
+    "efo": "EFO_0000400",
+    "loci": 252,
+    "set_size": 3,
+    "labels": 2,
+    "expected": 0.4
+   }
+  ]
+ },
+ "v102_FinnGen|clingen": {
+  "traits": 54,
+  "labels": 164,
+  "share": 0.424,
+  "share_capped_per_trait": 0.421,
+  "shifted_share": 0.455,
+  "labels_with_shift_check": 155,
+  "clump_share": 0.458,
+  "labels_with_clump_check": 155,
+  "labels_kept": 58,
+  "traits_kept": 36,
+  "clump_share_after_filter": 0.084,
+  "labels_kept_if_clump": 70,
+  "share_after_filter": 0.085,
+  "worst_traits": [
+   {
+    "efo": "EFO_0009676",
+    "loci": 90,
+    "set_size": 367,
+    "labels": 20,
+    "expected": 12.6
+   },
+   {
+    "efo": "EFO_0000589",
+    "loci": 47,
+    "set_size": 521,
+    "labels": 13,
+    "expected": 10.7
+   },
+   {
+    "efo": "EFO_0000319",
+    "loci": 127,
+    "set_size": 160,
+    "labels": 14,
+    "expected": 10.3
+   },
+   {
+    "efo": "EFO_0000618",
+    "loci": 32,
+    "set_size": 880,
+    "labels": 6,
+    "expected": 6.5
+   }
+  ]
+ },
+ "v102_FinnGen|chembl": {
+  "traits": 108,
+  "labels": 226,
+  "share": 0.334,
+  "share_capped_per_trait": 0.313,
+  "shifted_share": 0.275,
+  "labels_with_shift_check": 221,
+  "clump_share": 0.28,
+  "labels_with_clump_check": 221,
+  "labels_kept": 120,
+  "traits_kept": 68,
+  "clump_share_after_filter": 0.088,
+  "labels_kept_if_clump": 131,
+  "share_after_filter": 0.112,
+  "worst_traits": [
+   {
+    "efo": "EFO_0000319",
+    "loci": 127,
+    "set_size": 107,
+    "labels": 13,
+    "expected": 7.3
+   },
+   {
+    "efo": "EFO_0000537",
+    "loci": 370,
+    "set_size": 24,
+    "labels": 9,
+    "expected": 5.1
+   },
+   {
+    "efo": "EFO_0009676",
+    "loci": 90,
+    "set_size": 102,
+    "labels": 1,
+    "expected": 4.8
+   },
+   {
+    "efo": "EFO_0005140",
+    "loci": 157,
+    "set_size": 52,
+    "labels": 6,
+    "expected": 4.6
+   }
+  ]
+ },
+ "v102_FinnGen|coding_ind": {
+  "traits": 68,
+  "labels": 130,
+  "share": 0.435,
+  "share_capped_per_trait": 0.375,
+  "shifted_share": null,
+  "labels_with_shift_check": 130,
+  "clump_share": 0.077,
+  "labels_with_clump_check": 130,
+  "labels_kept": 78,
+  "traits_kept": 57,
+  "clump_share_after_filter": 0.015,
+  "labels_kept_if_clump": 130,
+  "share_after_filter": 0.086,
+  "worst_traits": [
+   {
+    "efo": "OBA_VT0001253",
+    "loci": 1008,
+    "set_size": 76,
+    "labels": 31,
+    "expected": 37.6
+   },
+   {
+    "efo": "EFO_0004338",
+    "loci": 545,
+    "set_size": 12,
+    "labels": 2,
+    "expected": 3.3
+   },
+   {
+    "efo": "GO_0036273",
+    "loci": 199,
+    "set_size": 15,
+    "labels": 5,
+    "expected": 2.1
+   },
+   {
+    "efo": "MONDO_0005148",
+    "loci": 285,
+    "set_size": 10,
+    "labels": 4,
+    "expected": 1.6
+   }
+  ]
+ },
+ "v112|burden": {
+  "traits": 516,
+  "labels": 3339,
+  "share": 0.353,
+  "share_capped_per_trait": 0.353,
+  "shifted_share": 0.113,
+  "labels_with_shift_check": 3318,
+  "clump_share": 0.129,
+  "labels_with_clump_check": 3318,
+  "labels_kept": 1550,
+  "traits_kept": 417,
+  "clump_share_after_filter": 0.026,
+  "labels_kept_if_clump": 2633,
+  "share_after_filter": 0.078,
+  "worst_traits": [
+   {
+    "efo": "EFO_0004995",
+    "loci": 1273,
+    "set_size": 114,
+    "labels": 85,
+    "expected": 64.0
+   },
+   {
+    "efo": "EFO_0011011",
+    "loci": 1373,
+    "set_size": 96,
+    "labels": 86,
+    "expected": 59.7
+   },
+   {
+    "efo": "OBA_VT0001253",
+    "loci": 1969,
+    "set_size": 54,
+    "labels": 62,
+    "expected": 47.7
+   },
+   {
+    "efo": "EFO_0004309",
+    "loci": 1023,
+    "set_size": 67,
+    "labels": 49,
+    "expected": 37.7
+   }
+  ]
+ },
+ "v112|coding_ind": {
+  "traits": 580,
+  "labels": 2191,
+  "share": 0.855,
+  "share_capped_per_trait": 0.6,
+  "shifted_share": null,
+  "labels_with_shift_check": 2130,
+  "clump_share": 0.109,
+  "labels_with_clump_check": 2130,
+  "labels_kept": 638,
+  "traits_kept": 389,
+  "clump_share_after_filter": 0.012,
+  "labels_kept_if_clump": 1956,
+  "share_after_filter": 0.092,
+  "worst_traits": [
+   {
+    "efo": "OBA_VT0001253",
+    "loci": 1969,
+    "set_size": 232,
+    "labels": 86,
+    "expected": 175.7
+   },
+   {
+    "efo": "EFO_0011011",
+    "loci": 1373,
+    "set_size": 121,
+    "labels": 51,
+    "expected": 73.6
+   },
+   {
+    "efo": "OBA_0003460",
+    "loci": 1259,
+    "set_size": 99,
+    "labels": 40,
+    "expected": 64.0
+   },
+   {
+    "efo": "EFO_0005106",
+    "loci": 1374,
+    "set_size": 84,
+    "labels": 18,
+    "expected": 52.5
+   }
+  ]
+ },
+ "v112|mouse_mp": {
+  "traits": 35,
+  "labels": 4259,
+  "share": 0.907,
+  "share_capped_per_trait": 0.905,
+  "shifted_share": 0.931,
+  "labels_with_shift_check": 4259,
+  "clump_share": 0.935,
+  "labels_with_clump_check": 4259,
+  "labels_kept": 0,
+  "traits_kept": 0,
+  "clump_share_after_filter": 0.0,
+  "labels_kept_if_clump": 3,
+  "share_after_filter": 0.0,
+  "worst_traits": [
+   {
+    "efo": "OBA_VT0001253",
+    "loci": 1969,
+    "set_size": 520,
+    "labels": 369,
+    "expected": 314.6
+   },
+   {
+    "efo": "EFO_0004995",
+    "loci": 1273,
+    "set_size": 770,
+    "labels": 309,
+    "expected": 257.5
+   },
+   {
+    "efo": "OBA_0003460",
+    "loci": 1259,
+    "set_size": 555,
+    "labels": 258,
+    "expected": 239.0
+   },
+   {
+    "efo": "EFO_0004612",
+    "loci": 1307,
+    "set_size": 497,
+    "labels": 210,
+    "expected": 212.6
+   }
+  ]
+ },
+ "v112|mouse_impc": {
+  "traits": 112,
+  "labels": 840,
+  "share": 0.693,
+  "share_capped_per_trait": 0.687,
+  "shifted_share": 0.669,
+  "labels_with_shift_check": 834,
+  "clump_share": 0.665,
+  "labels_with_clump_check": 834,
+  "labels_kept": 45,
+  "traits_kept": 24,
+  "clump_share_after_filter": 0.162,
+  "labels_kept_if_clump": 69,
+  "share_after_filter": 0.142,
+  "worst_traits": [
+   {
+    "efo": "EFO_0000400",
+    "loci": 591,
+    "set_size": 354,
+    "labels": 99,
+    "expected": 80.0
+   },
+   {
+    "efo": "EFO_0000275",
+    "loci": 501,
+    "set_size": 378,
+    "labels": 71,
+    "expected": 72.9
+   },
+   {
+    "efo": "MONDO_0005148",
+    "loci": 627,
+    "set_size": 227,
+    "labels": 76,
+    "expected": 61.2
+   },
+   {
+    "efo": "EFO_0005140",
+    "loci": 158,
+    "set_size": 916,
+    "labels": 48,
+    "expected": 38.3
+   }
+  ]
+ },
+ "v125|protein": {
+  "traits": 563,
+  "labels": 569,
+  "share": 0.002,
+  "share_capped_per_trait": 0.002,
+  "shifted_share": 0.0,
+  "labels_with_shift_check": 102,
+  "clump_share": 0.033,
+  "labels_with_clump_check": 105,
+  "labels_kept": 569,
+  "traits_kept": 563,
+  "clump_share_after_filter": 0.006,
+  "labels_kept_if_clump": 563,
+  "share_after_filter": 0.002,
+  "worst_traits": [
+   {
+    "efo": "GCST90612867|ENSG00000276085",
+    "loci": 351,
+    "set_size": 1,
+    "labels": 1,
+    "expected": 0.2
+   },
+   {
+    "efo": "GCST90608967|ENSG00000130811",
+    "loci": 336,
+    "set_size": 1,
+    "labels": 1,
+    "expected": 0.2
+   },
+   {
+    "efo": "GCST90179306|ENSG00000130513",
+    "loci": 312,
+    "set_size": 1,
+    "labels": 1,
+    "expected": 0.1
+   },
+   {
+    "efo": "GCST90613010|ENSG00000100030",
+    "loci": 81,
+    "set_size": 1,
+    "labels": 1,
+    "expected": 0.0
+   }
+  ]
+ },
+ "v125|metabolite": {
+  "traits": 100,
+  "labels": 180,
+  "share": 0.171,
+  "share_capped_per_trait": 0.164,
+  "shifted_share": 0.126,
+  "labels_with_shift_check": 161,
+  "clump_share": 0.129,
+  "labels_with_clump_check": 161,
+  "labels_kept": 139,
+  "traits_kept": 88,
+  "clump_share_after_filter": 0.038,
+  "labels_kept_if_clump": 153,
+  "share_after_filter": 0.044,
+  "worst_traits": [
+   {
+    "efo": "triglyceride",
+    "loci": 517,
+    "set_size": 19,
+    "labels": 6,
+    "expected": 5.8
+   },
+   {
+    "efo": "urate",
+    "loci": 417,
+    "set_size": 18,
+    "labels": 8,
+    "expected": 4.3
+   },
+   {
+    "efo": "urea",
+    "loci": 430,
+    "set_size": 11,
+    "labels": 4,
+    "expected": 2.8
+   },
+   {
+    "efo": "glucose",
+    "loci": 116,
+    "set_size": 38,
+    "labels": 7,
+    "expected": 2.2
+   }
+  ]
+ }
+}

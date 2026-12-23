@@ -1,0 +1,93 @@
+{
+ "rows": [
+  1061,
+  1061
+ ],
+ "clusters": [
+  403,
+  403
+ ],
+ "per_source_rows": {
+  "burden": [
+   878,
+   878
+  ],
+  "crispri": [
+   183,
+   183
+  ],
+  "mouse_mp": [
+   192,
+   192
+  ],
+  "mouse_impc": [
+   12,
+   12
+  ]
+ },
+ "top1": {
+  "TSS": [
+   0.4057,
+   0.4057
+  ],
+  "body": [
+   0.4754,
+   0.4754
+  ],
+  "L2G": [
+   0.4821,
+   0.4821
+  ],
+  "cS2G": [
+   0.4496,
+   0.4496
+  ]
+ },
+ "L2G-body": {
+  "diff": [
+   0.67,
+   0.67
+  ],
+  "stored_ci": [
+   -1.65,
+   2.81
+  ],
+  "boot_ci_seed7": [
+   -1.75,
+   2.92
+  ],
+  "linearised_ci": [
+   -1.65,
+   2.99
+  ],
+  "word": [
+   "undecided",
+   "undecided"
+  ],
+  "word_linearised": "undecided"
+ },
+ "cS2G-body": {
+  "diff": [
+   -2.58,
+   -2.58
+  ],
+  "stored_ci": [
+   -5.66,
+   0.93
+  ],
+  "boot_ci_seed7": [
+   -6.09,
+   0.7
+  ],
+  "linearised_ci": [
+   -5.94,
+   0.78
+  ],
+  "word": [
+   "undecided",
+   "undecided"
+  ],
+  "word_linearised": "undecided"
+ },
+ "all_match": true
+}

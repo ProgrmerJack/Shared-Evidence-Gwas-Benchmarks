@@ -1,0 +1,124 @@
+{
+ "tuning_credit_against_reviewer": {
+  "settings_matched": 228,
+  "units": 5086,
+  "mean_abs_difference": 0.0
+ },
+ "L2G 25.12, free weights | disease genes (approved targets + monogenic)": {
+  "accuracy": {
+   "SHARED": 56.6,
+   "LITTLE": 61.4
+  },
+  "LITTLE - SHARED": 4.79,
+  "ci95": [
+   0.1,
+   10.29
+  ],
+  "experiments_shared": 1.77,
+  "difference_from_main": 0.24,
+  "main": [
+   4.55,
+   [
+    -0.43,
+    9.82
+   ]
+  ]
+ },
+ "L2G 25.12, free weights | CRISPRi": {
+  "accuracy": {
+   "SHARED": 54.4,
+   "LITTLE": 57.2
+  },
+  "LITTLE - SHARED": 2.8,
+  "ci95": [
+   -2.1,
+   8.33
+  ],
+  "experiments_shared": 1.84,
+  "difference_from_main": 0.09,
+  "main": [
+   2.71,
+   [
+    -2.82,
+    7.76
+   ]
+  ]
+ },
+ "L2G 25.12, jointly fitted, position kept | disease genes (approved targets + monogenic)": {
+  "accuracy": {
+   "SHARED": 62.1,
+   "LITTLE": 62.0
+  },
+  "LITTLE - SHARED": -0.14,
+  "ci95": [
+   -3.26,
+   4.07
+  ],
+  "experiments_shared": 1.61,
+  "difference_from_main": 0.28,
+  "main": [
+   0.14,
+   [
+    -3.32,
+    3.49
+   ]
+  ]
+ },
+ "L2G 25.12, jointly fitted, position kept | CRISPRi": {
+  "accuracy": {
+   "SHARED": 57.8,
+   "LITTLE": 58.0
+  },
+  "LITTLE - SHARED": 0.28,
+  "ci95": [
+   -2.94,
+   3.09
+  ],
+  "experiments_shared": 1.73,
+  "difference_from_main": 0.02,
+  "main": [
+   0.26,
+   [
+    -2.64,
+    3.25
+   ]
+  ]
+ },
+ "L2G 25.12, free weights | reach": {
+  "SHARED - LITTLE": {
+   "own": 20.5,
+   "main": 20.3
+  },
+  "two SHARED developers": {
+   "own": 8.2,
+   "main": 8.1
+  },
+  "two LITTLE developers": {
+   "own": 10.4,
+   "main": 10.5
+  },
+  "SHARED - PUBLISHED": {
+   "own": 20.3,
+   "main": 20.4
+  }
+ },
+ "L2G 25.12, jointly fitted, position kept | reach": {
+  "SHARED - LITTLE": {
+   "own": 7.3,
+   "main": 7.5
+  },
+  "two SHARED developers": {
+   "own": 6.4,
+   "main": 6.7
+  },
+  "two LITTLE developers": {
+   "own": 6.2,
+   "main": 6.2
+  },
+  "SHARED - PUBLISHED": {
+   "own": 4.5,
+   "main": 4.4
+  }
+ },
+ "all_match": true
+}

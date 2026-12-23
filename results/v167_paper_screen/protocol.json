@@ -1,0 +1,46 @@
+{
+ "fixed on": "2026-12-19, before any paper was read; the reading caps were set after the number of texts passing level 1 was known and before any passage was read",
+ "question": "How often, and in which papers, is the called gene put forward as effector, causal, risk or drug-target gene for a disease or trait on eQTL-type evidence at the same signal, where independent evidence supports the encoding gene for that disease or trait?",
+ "pairs": "Every (called, encoding) pair of the error map (v158, 1,204 calls, 851 pairs). Eligible: (a) the encoding gene has independent disease evidence: a row that passes v158_lib.evidence() (Open Targets 26.12: ClinGen, Orphanet, Gene2Phenotype, Genomics England, gene burden, UniProt variants; score and ClinGen rules of v158) or is the target of a drug at clinical phase 4 (ChEMBL evidence of Open Targets 25.06); and (b) an Open Targets 25.12 GWAS credible set holds the protein lead (tier 'lead') or only another variant of the protein credible set (tier 'weaker'). 'Trait-matched' pair: an evidence disease of the encoding gene is a trait of such a GWAS set, or both share a therapeutic area that is not generic (v158 rule). RANK: tier lead before weaker; trait-matched first; number of evidence sources (0-7); number of GWAS sets; symbol.",
+ "search": "Europe PMC, default relevance order). S1: called gene and an eQTL-type term in title or abstract. S2: open-access text with the called gene in results, discussion, tables or figures, an eQTL-type term, and the encoding gene or a genome-wide association term (any trait). S3: open-access text with an eQTL-type term and the protein lead or a proxy (r2 >= 0.8, 1000 Genomes EUR; at most 40 by r2), WITHOUT any gene name: the denominator for which gene is named at the signal. The called gene is searched under its symbol and its former HGNC symbols that hold a digit. Reviews are not screened. Kept: first 50 (S1) or 40 (S2, S3) records of trait-matched pairs, first 15 of the others.",
+ "eQTL-type terms": [
+  "eQTL",
+  "eQTLs",
+  "expression quantitative trait",
+  "colocalization",
+  "colocalisation",
+  "transcriptome-wide association",
+  "TWAS",
+  "Mendelian randomization",
+  "Mendelian randomisation",
+  "SMR"
+ ],
+ "text levels": "full text (open-access XML from PMC), else abstract; a paper counts as 'read' at the level of what was read: 'passage' = title, abstract extract and the passages extracted by level 1 from the full text; 'full text' only if the results and discussion were read; 'abstract' = title and abstract only",
+ "level 1 (automated)": "S1/S2: the called gene (case-sensitive, whole word) in one passage (paragraph, title, abstract, caption, or table row with its caption and header) with an eQTL-type term and a trait word. S3: the lead or a proxy with r2 >= 0.8 in a passage. Reference lists are removed",
+ "reading caps": {
+  "trait-matched pairs": {
+   "S1/S2": 10,
+   "S3": 8
+  },
+  "other pairs": {
+   "S1/S2": 1,
+   "S3": 1
+  },
+  "stop": 500
+ },
+ "level 2 (read by hand)": {
+  "put_forward": "yes if the paper itself presents the called gene as candidate, effector, causal, risk or drug-target gene for a disease or trait on eQTL-type evidence. Background mentions, reporting of other work, marker or pathway lists, differential expression alone and eQTL look-ups without a claim count as no",
+  "strength": "headline (title, abstract or conclusion), text (named in results or discussion), list (only a row in a table or a name in a list of significant genes)",
+  "encoding_mention": "preferred, alternative (named as a candidate too), mentioned (other context), none",
+  "quote": "exact words, at most 30",
+  "variant": "lead, instrument or index variant given by the paper for the gene or locus; never inferred"
+ },
+ "same signal": "r2 with a protein lead of the pair in 1000 Genomes EUR: >= 0.8 same; 0.2 to 0.8 partial (not a case); < 0.2 other; no variant or no reference match = not assessable. Leads of the ARIC African-American study are not used. A variant given only by position is matched by position in the build the paper states",
+ "tiers": {
+  "A": "same signal, called gene put forward, encoding gene has independent evidence for the trait or a directly related one, no independent evidence found for the called gene",
+  "B": "as A, but the called gene also has independent evidence, or the evidence for the encoding gene is for a less directly related trait",
+  "C": "the rest of the same-signal papers that put the called gene forward"
+ },
+ "denominator": "same-signal papers found by S3 (no gene in the query) that name a gene for a disease or trait at the signal: share that name the called gene, the encoding gene, both, or another gene only. Papers whose trait is the level of the encoded protein itself are counted apart",
+ "second reading": "every tier A and B case is read again from the source text; the number of changed verdicts is reported"
+}

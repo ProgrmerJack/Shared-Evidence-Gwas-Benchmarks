@@ -1,0 +1,16 @@
+protocol	method	n	wins	prec	ci_lo	ci_hi
+LOLO	canonical_XGB_dist+PoPS+MAGMA+ABC	381	221	0.5801	0.5299	0.6286
+LOLO	L2Gsubst_XGB_dist+PoPS+MAGMA+L2G	381	242	0.6352	0.5857	0.6819
+LOLO	logistic_dist+PoPS+MAGMA+ABC	381	138	0.3622	0.3155	0.4116
+LOLO	untrained_L2G_raw	381	159	0.4173	0.3689	0.4674
+LOLO	untrained_distance_raw	381	132	0.3465	0.3004	0.3956
+LOGO	canonical_XGB_dist+PoPS+MAGMA+ABC	381	129	0.3386	0.2929	0.3875
+LOGO	L2Gsubst_XGB_dist+PoPS+MAGMA+L2G	381	182	0.4777	0.428	0.5278
+LOGO	logistic_dist+PoPS+MAGMA+ABC	381	130	0.3412	0.2954	0.3902
+LOGO	untrained_L2G_raw	381	159	0.4173	0.3689	0.4674
+LOGO	untrained_distance_raw	381	132	0.3465	0.3004	0.3956
+LOGO-strict	canonical_XGB_dist+PoPS+MAGMA+ABC	48	19	0.3958	0.2702	0.5369
+LOGO-strict	L2Gsubst_XGB_dist+PoPS+MAGMA+L2G	48	24	0.5	0.3639	0.6361
+LOGO-strict	logistic_dist+PoPS+MAGMA+ABC	48	23	0.4792	0.3447	0.6167
+LOGO-strict	untrained_L2G_raw	48	24	0.5	0.3639	0.6361
+LOGO-strict	untrained_distance_raw	48	24	0.5	0.3639	0.6361

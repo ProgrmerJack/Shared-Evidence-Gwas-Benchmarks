@@ -1,0 +1,124 @@
+{
+ "2612": {
+  "A": {
+   "protein studies": 17708,
+   "metabolite studies": 4653,
+   "credible sets of these studies with released predictions": 92862
+  },
+  "B": {
+   "v129 panel rows (registered 3,795)": 3795,
+   "credible sets mapped to 26.12": 3794,
+   "rows": 3795
+  },
+  "rows": [
+   {
+    "panel": "A",
+    "sub": "metabolite",
+    "rows": 3097,
+    "genes": 212,
+    "in_training": 263,
+    "gene_training_positive": 1023
+   },
+   {
+    "panel": "A",
+    "sub": "protein",
+    "rows": 2210,
+    "genes": 842,
+    "in_training": 6,
+    "gene_training_positive": 167
+   },
+   {
+    "panel": "B",
+    "sub": "burden",
+    "rows": 2051,
+    "genes": 356,
+    "in_training": 36,
+    "gene_training_positive": 1343
+   },
+   {
+    "panel": "B",
+    "sub": "crispri",
+    "rows": 1241,
+    "genes": 252,
+    "in_training": 8,
+    "gene_training_positive": 130
+   },
+   {
+    "panel": "B",
+    "sub": "mendelian",
+    "rows": 312,
+    "genes": 223,
+    "in_training": 19,
+    "gene_training_positive": 120
+   },
+   {
+    "panel": "B",
+    "sub": "metabolite",
+    "rows": 190,
+    "genes": 141,
+    "in_training": 1,
+    "gene_training_positive": 19
+   }
+  ]
+ },
+ "2512": {
+  "A": {
+   "protein studies": 17655,
+   "metabolite studies": 4392,
+   "credible sets of these studies with released predictions": 91887
+  },
+  "B": {
+   "v129 panel rows (registered 3,795)": 3795
+  },
+  "rows": [
+   {
+    "panel": "A",
+    "sub": "metabolite",
+    "rows": 3037,
+    "genes": 210,
+    "in_training": 208,
+    "gene_training_positive": 879
+   },
+   {
+    "panel": "A",
+    "sub": "protein",
+    "rows": 2183,
+    "genes": 832,
+    "in_training": 5,
+    "gene_training_positive": 126
+   },
+   {
+    "panel": "B",
+    "sub": "burden",
+    "rows": 2051,
+    "genes": 356,
+    "in_training": 23,
+    "gene_training_positive": 1211
+   },
+   {
+    "panel": "B",
+    "sub": "crispri",
+    "rows": 1241,
+    "genes": 252,
+    "in_training": 4,
+    "gene_training_positive": 112
+   },
+   {
+    "panel": "B",
+    "sub": "mendelian",
+    "rows": 313,
+    "genes": 223,
+    "in_training": 15,
+    "gene_training_positive": 80
+   },
+   {
+    "panel": "B",
+    "sub": "metabolite",
+    "rows": 190,
+    "genes": 141,
+    "in_training": 2,
+    "gene_training_positive": 13
+   }
+  ]
+ }
+}

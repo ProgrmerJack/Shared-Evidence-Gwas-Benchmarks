@@ -1,0 +1,47 @@
+{
+ "prediction rows >= 0.05": 3897376,
+ "own FULL refit top = released top (prediction file, ties by gene id), %": 99.5113,
+ "max |own FULL top score - released top score|": 0.0,
+ "credible sets with released top >= 0.5": 859922,
+ "QTL-dependent %": 4.44,
+ "nearest-gene share of the pick: dependent / independent": [
+  0.213,
+  0.929
+ ],
+ "study types": {
+  "gwas": 859922
+ },
+ "target-disease pairs (top >= 0.5)": 302491,
+ "pairs resting only on QTL-dependent picks (own refit)": 10251,
+ "of these all pQTL-driven": 6851,
+ "of the only-QTL pairs, gene also scores >= 0.5 for the same disease at another credible set (non-top or non-dependent)": 1107,
+ "only-QTL pairs whose every study trait looks like a level/measurement (keyword rule, approximate)": 4056,
+ "only-QTL pairs whose every study is in a protein/metabolite paper (title keyword, approximate)": 4520,
+ "only-QTL pairs: top 10 diseaseIds": {
+  "OBA_VT0001253": 91,
+  "OBA_VT0005416": 79,
+  "OBA_0003460": 69,
+  "EFO_0004309": 69,
+  "EFO_0004747": 66,
+  "EFO_0004530": 65,
+  "EFO_0004587": 64,
+  "OBA_VT0000217": 63,
+  "EFO_0004612": 61,
+  "EFO_0005091": 59
+ },
+ "only-QTL pairs: share of credible sets whose pick is the nearest gene": 0.19,
+ "only-QTL pairs: median credible sets per pair": 1.0,
+ "all pairs: top 10 diseaseIds": {
+  "OBA_VT0001253": 4399,
+  "OBA_VT0005416": 2497,
+  "OBA_0003460": 2385,
+  "EFO_0004612": 2377,
+  "EFO_0004587": 2356,
+  "EFO_0004309": 2324,
+  "OBA_VT0000217": 2189,
+  "EFO_0004340": 2107,
+  "EFO_0004329": 1911,
+  "OBA_0003277": 1835
+ },
+ "D picks: mean released score, release": 0.69
+}

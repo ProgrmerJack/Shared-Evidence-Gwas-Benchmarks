@@ -1,0 +1,176 @@
+{
+ "signals": 3789,
+ "rows": {
+  "0": {
+   "signals": [
+    1480,
+    1480
+   ],
+   "gain by the label from the call": [
+    4.44,
+    2.62,
+    6.29
+   ],
+   "gain by the encoding gene": [
+    1.21,
+    -0.57,
+    3.01
+   ],
+   "overstatement": [
+    3.23,
+    1.35,
+    5.24
+   ]
+  },
+  "1": {
+   "signals": [
+    649,
+    649
+   ],
+   "gain by the label from the call": [
+    7.78,
+    4.51,
+    11.25
+   ],
+   "gain by the encoding gene": [
+    3.24,
+    0.27,
+    6.21
+   ],
+   "overstatement": [
+    4.54,
+    1.49,
+    7.64
+   ]
+  },
+  "2-3": {
+   "signals": [
+    634,
+    634
+   ],
+   "gain by the label from the call": [
+    3.67,
+    1.07,
+    6.32
+   ],
+   "gain by the encoding gene": [
+    -1.38,
+    -3.76,
+    0.87
+   ],
+   "overstatement": [
+    5.05,
+    2.51,
+    7.73
+   ]
+  },
+  "4-7": {
+   "signals": [
+    585,
+    585
+   ],
+   "gain by the label from the call": [
+    4.19,
+    1.72,
+    6.64
+   ],
+   "gain by the encoding gene": [
+    0.9,
+    -0.98,
+    2.89
+   ],
+   "overstatement": [
+    3.29,
+    0.63,
+    6.06
+   ]
+  },
+  "8 or more": {
+   "signals": [
+    441,
+    441
+   ],
+   "gain by the label from the call": [
+    3.93,
+    1.48,
+    6.83
+   ],
+   "gain by the encoding gene": [
+    1.55,
+    -0.65,
+    3.92
+   ],
+   "overstatement": [
+    2.37,
+    0.65,
+    4.68
+   ]
+  },
+  "all": {
+   "signals": [
+    3789,
+    3789
+   ],
+   "gain by the label from the call": [
+    4.44,
+    3.16,
+    5.66
+   ],
+   "gain by the encoding gene": [
+    1.11,
+    0.0,
+    2.21
+   ],
+   "overstatement": [
+    3.33,
+    2.13,
+    4.44
+   ]
+  },
+  "4 or more": {
+   "signals": [
+    1026,
+    1026
+   ],
+   "gain by the label from the call": [
+    3.91,
+    2.17,
+    5.76
+   ],
+   "gain by the encoding gene": [
+    1.08,
+    -0.39,
+    2.56
+   ],
+   "overstatement": [
+    2.83,
+    1.06,
+    4.69
+   ]
+  },
+  "fewer than 4": {
+   "signals": [
+    2763,
+    2763
+   ],
+   "gain by the label from the call": [
+    4.77,
+    3.16,
+    6.3
+   ],
+   "gain by the encoding gene": [
+    0.96,
+    -0.41,
+    2.31
+   ],
+   "overstatement": [
+    3.8,
+    2.33,
+    5.27
+   ]
+  }
+ },
+ "largest difference in an estimate": 0.0,
+ "largest difference in an interval end": 0.22,
+ "VERIFIED": true
+}

@@ -1,0 +1,195 @@
+{
+ "verdict": "DIFFERENCES",
+ "differences": [
+  "SECONDARY: nominated assays, liver-first database | at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call: interval end lo 3.85 vs 2.82"
+ ],
+ "post hoc: bootstrap spread of the differing interval ends": {
+  "SECONDARY: nominated assays, liver-first database | at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "interval low end, 5 other seeds": [
+    3.53,
+    3.08,
+    2.67,
+    3.12,
+    2.44
+   ],
+   "interval high end, 5 other seeds": [
+    26.92,
+    27.17,
+    27.14,
+    27.16,
+    27.47
+   ]
+  }
+ },
+ "recompute_of_FOCUS": {
+  "assays": 18,
+  "genes, TWAS z compared (no missing outcome SNP)": 300,
+  "TWAS z: max relative difference": 0.004648493384024325,
+  "TWAS z: rows off by more than 1% (FOCUS prints 3 digits)": 0,
+  "PIP rows compared (genes and null)": 487,
+  "PIP rows at assays where every gene's TWAS z was rebuilt here": 11,
+  "PIP: max absolute difference, all z rebuilt": 0.0002292888357863232,
+  "PIP: rows off by more than 0.005, all z rebuilt": 0,
+  "PIP: max absolute difference, other assays (FOCUS's printed z for genes with imputed SNPs)": 0.07861550973487808,
+  "assays whose top row (gene or null) differs by more than 0.005 in PIP": 0,
+  "verdict": "RECOMPUTED"
+ },
+ "recomputed": {
+  "PRIMARY: nominated assays, blood database | PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "n": 311,
+   "wa": 50.35,
+   "wb": 32.168,
+   "d": 18.182,
+   "lo": 11.721,
+   "hi": 24.085,
+   "differ": 158,
+   "a_right": 31,
+   "b_right": 83,
+   "sign": "more"
+  },
+  "PRIMARY: nominated assays, blood database | SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "n": 276,
+   "wa": 53.502,
+   "wb": 33.463,
+   "d": 20.039,
+   "lo": 12.781,
+   "hi": 26.719,
+   "differ": 158,
+   "a_right": 31,
+   "b_right": 83,
+   "sign": "more"
+  },
+  "PRIMARY: nominated assays, blood database | PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "n": 311,
+   "wa": 50.35,
+   "wb": 51.573,
+   "d": -1.224,
+   "lo": -7.759,
+   "hi": 5.264,
+   "differ": 154,
+   "a_right": 43,
+   "b_right": 38,
+   "sign": "nd"
+  },
+  "PRIMARY: nominated assays, blood database | SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "n": 276,
+   "wa": 53.502,
+   "wb": 53.113,
+   "d": 0.389,
+   "lo": -5.81,
+   "hi": 6.732,
+   "differ": 137,
+   "a_right": 33,
+   "b_right": 32,
+   "sign": "nd"
+  },
+  "PRIMARY: nominated assays, blood database | at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "n": 82,
+   "wa": 37.662,
+   "wb": 23.377,
+   "d": 14.286,
+   "lo": 3.389,
+   "hi": 26.317,
+   "differ": 36,
+   "a_right": 8,
+   "b_right": 18,
+   "sign": "more"
+  },
+  "SECONDARY: nominated assays, liver-first database | PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "n": 311,
+   "wa": 50.0,
+   "wb": 32.168,
+   "d": 17.832,
+   "lo": 10.804,
+   "hi": 24.514,
+   "differ": 169,
+   "a_right": 36,
+   "b_right": 88,
+   "sign": "more"
+  },
+  "SECONDARY: nominated assays, liver-first database | SECONDARY (silent left out): FOCUS vs nearest gene": {
+   "n": 283,
+   "wa": 52.281,
+   "wb": 33.08,
+   "d": 19.202,
+   "lo": 11.57,
+   "hi": 26.435,
+   "differ": 169,
+   "a_right": 36,
+   "b_right": 88,
+   "sign": "more"
+  },
+  "SECONDARY: nominated assays, liver-first database | PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "n": 311,
+   "wa": 50.0,
+   "wb": 51.573,
+   "d": -1.573,
+   "lo": -8.151,
+   "hi": 4.852,
+   "differ": 166,
+   "a_right": 47,
+   "b_right": 42,
+   "sign": "nd"
+  },
+  "SECONDARY: nominated assays, liver-first database | SECONDARY (silent left out): FOCUS vs MR protocol's pick": {
+   "n": 283,
+   "wa": 52.281,
+   "wb": 53.042,
+   "d": -0.76,
+   "lo": -7.396,
+   "hi": 5.824,
+   "differ": 154,
+   "a_right": 41,
+   "b_right": 37,
+   "sign": "nd"
+  },
+  "SECONDARY: nominated assays, liver-first database | at assays with a single GTEx colocalisation call: FOCUS (silent -> nearest) vs GTEx call": {
+   "n": 82,
+   "wa": 38.312,
+   "wb": 23.377,
+   "d": 14.935,
+   "lo": 3.846,
+   "hi": 27.062,
+   "differ": 37,
+   "a_right": 8,
+   "b_right": 19,
+   "sign": "more"
+  },
+  "encoding gene had a FOCUS model at the region (analogue of 'tested') | PRIMARY (silent -> nearest gene): FOCUS vs nearest gene": {
+   "n": 203,
+   "wa": 33.862,
+   "wb": 28.836,
+   "d": 5.026,
+   "lo": -2.942,
+   "hi": 12.5,
+   "differ": 86,
+   "a_right": 31,
+   "b_right": 38,
+   "sign": "nd"
+  },
+  "encoding gene had a FOCUS model at the region (analogue of 'tested') | PRIMARY (silent -> nearest gene): FOCUS vs MR protocol's pick": {
+   "n": 203,
+   "wa": 33.862,
+   "wb": 43.386,
+   "d": -9.524,
+   "lo": -16.764,
+   "hi": -2.138,
+   "differ": 82,
+   "a_right": 35,
+   "b_right": 15,
+   "sign": "less"
+  },
+  "SECONDARY: all assays tested by SMR, blood database | FOCUS vs nearest": {
+   "n": 1649,
+   "wa": 49.35,
+   "wb": 24.576,
+   "d": 24.774,
+   "lo": 21.77,
+   "hi": 27.509,
+   "differ": 758,
+   "a_right": 83,
+   "b_right": 511,
+   "sign": "more"
+  }
+ }
+}

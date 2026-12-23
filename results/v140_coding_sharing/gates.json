@@ -1,0 +1,29 @@
+{
+ "caldera": {
+  "coefficients_max_abs_diff_from_release": 3.5004328324816925e-09,
+  "AUPRC_traits_held_out": 0.6004818863740187,
+  "paper": 0.6,
+  "AUPRC_normalised": 0.6411148795600959,
+  "paper_normalised": 0.641,
+  "without_the_coding_feature": {
+   "AUPRC": 0.5882162698637198,
+   "AUPRC_normalised": 0.6169742911810809
+  },
+  "top1_on_its_own_truth_set": {
+   "with": 0.59,
+   "without_coding_feature": 0.59
+  }
+ },
+ "l2g26": {
+  "refit_on_train_plus_heldout_minus_released_booster_max_abs": 0.0,
+  "refit_on_train_top1_over_positive_rows": 0.7209944751381215,
+  "model_card_top1": 0.7209944751381215,
+  "refit_on_train_average_precision": 0.7381792787757878,
+  "model_card_average_precision": 0.7383097748746776
+ },
+ "flames": {
+  "refit_without_MAGMA_and_CADD_top1_on_training_loci_chromosome_held_out": 0.26418289585097376,
+  "nearest_gene_body": 0.2574089754445385,
+  "note": "the released FLAMES models reproduce exactly (v128); this refit is not the published model"
+ }
+}

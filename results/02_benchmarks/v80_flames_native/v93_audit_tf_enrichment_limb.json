@@ -1,0 +1,223 @@
+{
+  "cohorts": {
+    "GTEx_primary": {
+      "egene_rate": 0.381,
+      "n": 16610,
+      "unconstrained_adj_TF_OR": 0.9995,
+      "unconstrained_adj_p": 0.9949,
+      "unconstrained_n": 11284,
+      "very_unconstrained_adj_TF_OR": 1.837,
+      "very_unconstrained_adj_p": 0.0002,
+      "very_unconstrained_n": 2774,
+      "interaction": {
+        "interaction_or": 1.588,
+        "interaction_p": 4.323330655410639e-05,
+        "tf_or_at_loeuf0.3": 0.672,
+        "tf_or_at_loeuf1.5": 1.171,
+        "crossover_loeuf": 1.159
+      },
+      "binned_TF_OR": {
+        "very_constrained": {
+          "loeuf_range": [
+            0,
+            0.35
+          ],
+          "TF_OR": 0.653,
+          "p": 0.0007,
+          "n_TF": 389,
+          "n_genes": 2630
+        },
+        "constrained": {
+          "loeuf_range": [
+            0.35,
+            0.6
+          ],
+          "TF_OR": 0.585,
+          "p": 0.0001,
+          "n_TF": 316,
+          "n_genes": 2696
+        },
+        "mid": {
+          "loeuf_range": [
+            0.6,
+            1.0
+          ],
+          "TF_OR": 0.781,
+          "p": 0.0342,
+          "n_TF": 340,
+          "n_genes": 4251
+        },
+        "unconstrained": {
+          "loeuf_range": [
+            1.0,
+            1.5
+          ],
+          "TF_OR": 0.952,
+          "p": 0.6931,
+          "n_TF": 278,
+          "n_genes": 4259
+        },
+        "very_unconstrained": {
+          "loeuf_range": [
+            1.5,
+            9
+          ],
+          "TF_OR": 1.784,
+          "p": 0.0001,
+          "n_TF": 195,
+          "n_genes": 2774
+        }
+      }
+    },
+    "eQTLGen_blood": {
+      "egene_rate": 0.716,
+      "n": 16610,
+      "unconstrained_adj_TF_OR": 0.8869,
+      "unconstrained_adj_p": 0.1863,
+      "unconstrained_n": 11284,
+      "very_unconstrained_adj_TF_OR": 1.7297,
+      "very_unconstrained_adj_p": 0.0017,
+      "very_unconstrained_n": 2774,
+      "interaction": {
+        "interaction_or": 1.803,
+        "interaction_p": 5.9171110100944895e-06,
+        "tf_or_at_loeuf0.3": 0.543,
+        "tf_or_at_loeuf1.5": 1.1,
+        "crossover_loeuf": 1.338
+      },
+      "binned_TF_OR": {
+        "very_constrained": {
+          "loeuf_range": [
+            0,
+            0.35
+          ],
+          "TF_OR": 0.573,
+          "p": 0.0,
+          "n_TF": 389,
+          "n_genes": 2630
+        },
+        "constrained": {
+          "loeuf_range": [
+            0.35,
+            0.6
+          ],
+          "TF_OR": 0.359,
+          "p": 0.0,
+          "n_TF": 316,
+          "n_genes": 2696
+        },
+        "mid": {
+          "loeuf_range": [
+            0.6,
+            1.0
+          ],
+          "TF_OR": 0.686,
+          "p": 0.0027,
+          "n_TF": 340,
+          "n_genes": 4251
+        },
+        "unconstrained": {
+          "loeuf_range": [
+            1.0,
+            1.5
+          ],
+          "TF_OR": 1.016,
+          "p": 0.9044,
+          "n_TF": 278,
+          "n_genes": 4259
+        },
+        "very_unconstrained": {
+          "loeuf_range": [
+            1.5,
+            9
+          ],
+          "TF_OR": 2.11,
+          "p": 0.0,
+          "n_TF": 195,
+          "n_genes": 2774
+        }
+      }
+    },
+    "BrainMeta_cortex": {
+      "egene_rate": 0.607,
+      "n": 16610,
+      "unconstrained_adj_TF_OR": 0.6643,
+      "unconstrained_adj_p": 0.0,
+      "unconstrained_n": 11284,
+      "very_unconstrained_adj_TF_OR": 1.5976,
+      "very_unconstrained_adj_p": 0.0037,
+      "very_unconstrained_n": 2774,
+      "interaction": {
+        "interaction_or": 2.192,
+        "interaction_p": 2.9498167969569817e-12,
+        "tf_or_at_loeuf0.3": 0.374,
+        "tf_or_at_loeuf1.5": 0.96,
+        "crossover_loeuf": 1.552
+      },
+      "binned_TF_OR": {
+        "very_constrained": {
+          "loeuf_range": [
+            0,
+            0.35
+          ],
+          "TF_OR": 0.46,
+          "p": 0.0,
+          "n_TF": 389,
+          "n_genes": 2630
+        },
+        "constrained": {
+          "loeuf_range": [
+            0.35,
+            0.6
+          ],
+          "TF_OR": 0.377,
+          "p": 0.0,
+          "n_TF": 316,
+          "n_genes": 2696
+        },
+        "mid": {
+          "loeuf_range": [
+            0.6,
+            1.0
+          ],
+          "TF_OR": 0.519,
+          "p": 0.0,
+          "n_TF": 340,
+          "n_genes": 4251
+        },
+        "unconstrained": {
+          "loeuf_range": [
+            1.0,
+            1.5
+          ],
+          "TF_OR": 0.771,
+          "p": 0.0384,
+          "n_TF": 278,
+          "n_genes": 4259
+        },
+        "very_unconstrained": {
+          "loeuf_range": [
+            1.5,
+            9
+          ],
+          "TF_OR": 1.894,
+          "p": 0.0,
+          "n_TF": 195,
+          "n_genes": 2774
+        }
+      }
+    }
+  },
+  "meta_unconstrained_TF_OR": {
+    "pooled_unconstrained_TF_OR": 0.95,
+    "ci": [
+      0.846,
+      1.067
+    ],
+    "p": 0.38568223986784256,
+    "n_cohorts": 2
+  },
+  "verdict": {
+    "enrichment_limb_replicates": false
+  }
+}

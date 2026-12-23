@@ -1,0 +1,282 @@
+{
+ "training sets with DOCK7 positive and ANGPTL3 negative": {
+  "train part": 9,
+  "test part": 0
+ },
+ "scored sets": 2426,
+ "scored sets in the training table": 53,
+ "GWAS sets of 25.12 holding a variant of the signal": 2427,
+ "models": {
+  "FULL | labels as released": {
+   "all scored sets": {
+    "DOCK7": 12.4,
+    "ANGPTL3": 84.4,
+    "other": 3.2
+   },
+   "sets outside the training table": {
+    "DOCK7": 12.5,
+    "ANGPTL3": 84.3,
+    "other": 3.2
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.547,
+    "ANGPTL3": 0.183
+   }
+  },
+  "FULL | nine labels swapped": {
+   "all scored sets": {
+    "DOCK7": 10.5,
+    "ANGPTL3": 87.1,
+    "other": 2.3
+   },
+   "sets outside the training table": {
+    "DOCK7": 10.6,
+    "ANGPTL3": 87.1,
+    "other": 2.3
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 80.0,
+    "ANGPTL3": 20.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.523,
+    "ANGPTL3": 0.442
+   }
+  },
+  "FULL | nine sets left out": {
+   "all scored sets": {
+    "DOCK7": 10.6,
+    "ANGPTL3": 87.2,
+    "other": 2.3
+   },
+   "sets outside the training table": {
+    "DOCK7": 10.7,
+    "ANGPTL3": 87.1,
+    "other": 2.2
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 95.0,
+    "ANGPTL3": 5.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.551,
+    "ANGPTL3": 0.408
+   }
+  },
+  "FULL | no label from the locus": {
+   "all scored sets": {
+    "DOCK7": 51.2,
+    "ANGPTL3": 29.5,
+    "other": 19.3
+   },
+   "sets outside the training table": {
+    "DOCK7": 51.1,
+    "ANGPTL3": 29.6,
+    "other": 19.3
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.619,
+    "ANGPTL3": 0.056
+   }
+  },
+  "no_EQTL | labels as released": {
+   "all scored sets": {
+    "DOCK7": 11.9,
+    "ANGPTL3": 85.0,
+    "other": 3.2
+   },
+   "sets outside the training table": {
+    "DOCK7": 12.0,
+    "ANGPTL3": 84.9,
+    "other": 3.1
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.515,
+    "ANGPTL3": 0.184
+   }
+  },
+  "no_EQTL | nine labels swapped": {
+   "all scored sets": {
+    "DOCK7": 10.0,
+    "ANGPTL3": 87.5,
+    "other": 2.5
+   },
+   "sets outside the training table": {
+    "DOCK7": 10.1,
+    "ANGPTL3": 87.5,
+    "other": 2.4
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 90.0,
+    "ANGPTL3": 10.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.504,
+    "ANGPTL3": 0.429
+   }
+  },
+  "no_EQTL | nine sets left out": {
+   "all scored sets": {
+    "DOCK7": 10.2,
+    "ANGPTL3": 87.4,
+    "other": 2.3
+   },
+   "sets outside the training table": {
+    "DOCK7": 10.3,
+    "ANGPTL3": 87.4,
+    "other": 2.3
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 90.0,
+    "ANGPTL3": 10.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.512,
+    "ANGPTL3": 0.45
+   }
+  },
+  "no_EQTL | no label from the locus": {
+   "all scored sets": {
+    "DOCK7": 40.5,
+    "ANGPTL3": 41.3,
+    "other": 18.2
+   },
+   "sets outside the training table": {
+    "DOCK7": 40.2,
+    "ANGPTL3": 41.5,
+    "other": 18.2
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.563,
+    "ANGPTL3": 0.085
+   }
+  },
+  "no_QTL | labels as released": {
+   "all scored sets": {
+    "DOCK7": 17.1,
+    "ANGPTL3": 74.7,
+    "other": 8.2
+   },
+   "sets outside the training table": {
+    "DOCK7": 17.0,
+    "ANGPTL3": 74.8,
+    "other": 8.2
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.637,
+    "ANGPTL3": 0.09
+   }
+  },
+  "no_QTL | nine labels swapped": {
+   "all scored sets": {
+    "DOCK7": 12.3,
+    "ANGPTL3": 80.1,
+    "other": 7.5
+   },
+   "sets outside the training table": {
+    "DOCK7": 12.2,
+    "ANGPTL3": 80.3,
+    "other": 7.4
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.614,
+    "ANGPTL3": 0.113
+   }
+  },
+  "no_QTL | nine sets left out": {
+   "all scored sets": {
+    "DOCK7": 13.3,
+    "ANGPTL3": 79.1,
+    "other": 7.6
+   },
+   "sets outside the training table": {
+    "DOCK7": 13.2,
+    "ANGPTL3": 79.3,
+    "other": 7.5
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.648,
+    "ANGPTL3": 0.104
+   }
+  },
+  "no_QTL | no label from the locus": {
+   "all scored sets": {
+    "DOCK7": 40.2,
+    "ANGPTL3": 34.8,
+    "other": 25.0
+   },
+   "sets outside the training table": {
+    "DOCK7": 39.9,
+    "ANGPTL3": 35.1,
+    "other": 25.1
+   },
+   "hypertriglyceridaemia locus": {
+    "DOCK7": 100.0,
+    "ANGPTL3": 0.0,
+    "other": 0.0
+   },
+   "mean score there": {
+    "DOCK7": 0.681,
+    "ANGPTL3": 0.065
+   }
+  }
+ },
+ "training rows": {
+  "labels as released": 154523,
+  "nine labels swapped": 154523,
+  "nine sets left out": 154460,
+  "no label from the locus": 154043
+ },
+ "released model": {
+  "all scored sets": {
+   "DOCK7": 11.3,
+   "ANGPTL3": 86.7,
+   "other": 2.0
+  },
+  "sets outside the training table": {
+   "DOCK7": 11.5,
+   "ANGPTL3": 86.6,
+   "other": 1.9
+  },
+  "hypertriglyceridaemia locus": "DOCK7"
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "result": "VERIFIED",
+ "differences": [],
+ "interval end at zero, side depends on the seed": [
+  [
+   "every locus with a call | call-built labels | M0s - M0",
+   [
+    -0.64,
+    -1.28,
+    0.0
+   ],
+   [
+    -0.635,
+    -1.276,
+    -0.007
+   ]
+  ]
+ ],
+ "recomputed": {
+  "every locus with a call | call-built labels | M0": [
+   66.63,
+   63.23,
+   70.1
+  ],
+  "every locus with a call | call-built labels | M4": [
+   62.47,
+   58.85,
+   66.09
+  ],
+  "every locus with a call | call-built labels | M0s": [
+   65.99,
+   62.52,
+   69.56
+  ],
+  "every locus with a call | call-built labels | M1": [
+   64.87,
+   61.31,
+   68.36
+  ],
+  "every locus with a call | call-built labels | M2": [
+   64.46,
+   60.92,
+   68.07
+  ],
+  "every locus with a call | call-built labels | M3": [
+   64.44,
+   60.88,
+   67.9
+  ],
+  "every locus with a call | call-built labels | M0s - M0": [
+   -0.64,
+   -1.28,
+   0.0
+  ],
+  "every locus with a call | call-built labels | M1 - M0s": [
+   -1.12,
+   -2.6,
+   0.34
+  ],
+  "every locus with a call | call-built labels | M2 - M0s": [
+   -1.53,
+   -2.7,
+   -0.36
+  ],
+  "every locus with a call | call-built labels | M3 - M1": [
+   -0.44,
+   -1.5,
+   0.57
+  ],
+  "every locus with a call | call-built labels | M4 - M3": [
+   -1.96,
+   -3.34,
+   -0.59
+  ],
+  "every locus with a call | call-built labels | M4 - M0": [
+   -4.15,
+   -5.86,
+   -2.45
+  ],
+  "every locus with a call | little-shared labels | M0": [
+   57.77,
+   53.93,
+   61.56
+  ],
+  "every locus with a call | little-shared labels | M4": [
+   58.01,
+   54.25,
+   61.76
+  ],
+  "every locus with a call | little-shared labels | M0s": [
+   57.64,
+   53.83,
+   61.36
+  ],
+  "every locus with a call | little-shared labels | M1": [
+   57.5,
+   53.7,
+   61.34
+  ],
+  "every locus with a call | little-shared labels | M2": [
+   56.46,
+   52.62,
+   60.18
+  ],
+  "every locus with a call | little-shared labels | M3": [
+   57.44,
+   53.69,
+   61.17
+  ],
+  "every locus with a call | little-shared labels | M0s - M0": [
+   -0.13,
+   -0.68,
+   0.4
+  ],
+  "every locus with a call | little-shared labels | M1 - M0s": [
+   -0.15,
+   -1.48,
+   1.2
+  ],
+  "every locus with a call | little-shared labels | M2 - M0s": [
+   -1.19,
+   -2.27,
+   -0.12
+  ],
+  "every locus with a call | little-shared labels | M3 - M1": [
+   -0.06,
+   -0.89,
+   0.78
+  ],
+  "every locus with a call | little-shared labels | M4 - M3": [
+   0.57,
+   -0.62,
+   1.74
+  ],
+  "every locus with a call | little-shared labels | M4 - M0": [
+   0.24,
+   -1.45,
+   1.95
+  ],
+  "every locus with a call | call-built minus little-shared | M0s - M0": [
+   -0.51,
+   -1.35,
+   0.36
+  ],
+  "every locus with a call | call-built minus little-shared | M1 - M0s": [
+   -0.97,
+   -2.86,
+   0.93
+  ],
+  "every locus with a call | call-built minus little-shared | M2 - M0s": [
+   -0.34,
+   -1.95,
+   1.21
+  ],
+  "every locus with a call | call-built minus little-shared | M3 - M1": [
+   -0.38,
+   -1.41,
+   0.62
+  ],
+  "every locus with a call | call-built minus little-shared | M4 - M3": [
+   -2.54,
+   -4.27,
+   -0.88
+  ],
+  "every locus with a call | call-built minus little-shared | M4 - M0": [
+   -4.39,
+   -6.81,
+   -2.03
+  ],
+  "only other genes carry a call | call-built labels | M0": [
+   45.59,
+   39.93,
+   51.04
+  ],
+  "only other genes carry a call | call-built labels | M4": [
+   39.83,
+   34.08,
+   45.36
+  ],
+  "only other genes carry a call | call-built labels | M0s": [
+   44.97,
+   39.33,
+   50.45
+  ],
+  "only other genes carry a call | call-built labels | M1": [
+   43.13,
+   37.48,
+   48.64
+  ],
+  "only other genes carry a call | call-built labels | M2": [
+   44.6,
+   39.11,
+   50.06
+  ],
+  "only other genes carry a call | call-built labels | M3": [
+   43.41,
+   37.87,
+   48.75
+  ],
+  "only other genes carry a call | call-built labels | M0s - M0": [
+   -0.62,
+   -1.78,
+   0.5
+  ],
+  "only other genes carry a call | call-built labels | M1 - M0s": [
+   -1.84,
+   -4.0,
+   0.39
+  ],
+  "only other genes carry a call | call-built labels | M2 - M0s": [
+   -0.37,
+   -2.56,
+   1.93
+  ],
+  "only other genes carry a call | call-built labels | M3 - M1": [
+   0.28,
+   -1.53,
+   2.16
+  ],
+  "only other genes carry a call | call-built labels | M4 - M3": [
+   -3.59,
+   -6.6,
+   -0.8
+  ],
+  "only other genes carry a call | call-built labels | M4 - M0": [
+   -5.76,
+   -8.96,
+   -2.65
+  ],
+  "only other genes carry a call | little-shared labels | M0": [
+   23.15,
+   18.86,
+   27.56
+  ],
+  "only other genes carry a call | little-shared labels | M4": [
+   25.14,
+   20.54,
+   29.83
+  ],
+  "only other genes carry a call | little-shared labels | M0s": [
+   23.44,
+   19.02,
+   27.96
+  ],
+  "only other genes carry a call | little-shared labels | M1": [
+   23.84,
+   19.25,
+   28.54
+  ],
+  "only other genes carry a call | little-shared labels | M2": [
+   22.15,
+   17.97,
+   26.61
+  ],
+  "only other genes carry a call | little-shared labels | M3": [
+   23.75,
+   19.09,
+   28.49
+  ],
+  "only other genes carry a call | little-shared labels | M0s - M0": [
+   0.29,
+   -0.54,
+   1.11
+  ],
+  "only other genes carry a call | little-shared labels | M1 - M0s": [
+   0.4,
+   -1.45,
+   2.17
+  ],
+  "only other genes carry a call | little-shared labels | M2 - M0s": [
+   -1.29,
+   -3.29,
+   0.59
+  ],
+  "only other genes carry a call | little-shared labels | M3 - M1": [
+   -0.08,
+   -0.91,
+   0.74
+  ],
+  "only other genes carry a call | little-shared labels | M4 - M3": [
+   1.38,
+   -0.14,
+   2.98
+  ],
+  "only other genes carry a call | little-shared labels | M4 - M0": [
+   1.99,
+   -0.45,
+   4.46
+  ],
+  "only other genes carry a call | call-built minus little-shared | M0s - M0": [
+   -0.91,
+   -2.57,
+   0.77
+  ],
+  "only other genes carry a call | call-built minus little-shared | M1 - M0s": [
+   -2.24,
+   -5.4,
+   0.94
+  ],
+  "only other genes carry a call | call-built minus little-shared | M2 - M0s": [
+   0.91,
+   -2.63,
+   4.63
+  ],
+  "only other genes carry a call | call-built minus little-shared | M3 - M1": [
+   0.37,
+   -1.72,
+   2.51
+  ],
+  "only other genes carry a call | call-built minus little-shared | M4 - M3": [
+   -4.97,
+   -8.78,
+   -1.3
+  ],
+  "only other genes carry a call | call-built minus little-shared | M4 - M0": [
+   -7.75,
+   -12.42,
+   -3.2
+  ],
+  "robustness | training table (M1 - M0s) | O - ": [
+   -2.08,
+   -3.84,
+   -0.35
+  ],
+  "robustness | training table (M1 - M0s) | A - ": [
+   -2.29,
+   -3.85,
+   -0.72
+  ],
+  "robustness | training table (M1 - M0s) | B - ": [
+   -0.21,
+   -1.45,
+   1.08
+  ],
+  "robustness | without the 5 genes most in favour | O - ": [
+   -1.05,
+   -2.53,
+   0.45
+  ],
+  "robustness | without the 5 genes most in favour | A - ": [
+   -1.71,
+   -3.24,
+   -0.12
+  ],
+  "robustness | without the 5 genes most in favour | B - ": [
+   -0.66,
+   -1.76,
+   0.56
+  ],
+  "robustness | without the 10 genes most in favour | O - ": [
+   -0.31,
+   -1.66,
+   1.08
+  ],
+  "robustness | without the 10 genes most in favour | A - ": [
+   -1.19,
+   -2.59,
+   0.25
+  ],
+  "robustness | without the 10 genes most in favour | B - ": [
+   -0.88,
+   -2.0,
+   0.28
+  ],
+  "robustness | contrast without 5 genes |  - ": [
+   -2.9,
+   -4.94,
+   -0.85
+  ],
+  "robustness | contrast without 10 genes |  - ": [
+   -1.89,
+   -3.7,
+   -0.04
+  ],
+  "robustness | contrast without 20 genes |  - ": [
+   -0.44,
+   -2.05,
+   1.19
+  ]
+ }
+}

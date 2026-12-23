@@ -1,0 +1,13 @@
+{
+ "accuracy": {
+  "QTLown": 58.57120748282273,
+  "QTLsep": 58.62304621772522
+ },
+ "QTL: separation gain (QTLsep minus QTLown), all loci": {
+  "est": 0.05183873490249624,
+  "ci95": [
+   -8.805680563602454,
+   1.8166978641987714
+  ]
+ }
+}

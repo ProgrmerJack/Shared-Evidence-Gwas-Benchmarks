@@ -1,0 +1,40 @@
+{
+ "EQTL": {
+  "label_rows": 11781,
+  "label_genes": 4060,
+  "rows_with_separated_locus": 1889,
+  "genes_with_separated_locus": 1206,
+  "labelled_gene_inside_body_at_separated_locus": 0.25622022233986236,
+  "median_distance_to_body": 70632.0
+ },
+ "SQTL": {
+  "label_rows": 10214,
+  "label_genes": 3585,
+  "rows_with_separated_locus": 1489,
+  "genes_with_separated_locus": 982,
+  "labelled_gene_inside_body_at_separated_locus": 0.21423774345198118,
+  "median_distance_to_body": 86207.0
+ },
+ "PQTL": {
+  "label_rows": 2143,
+  "label_genes": 715,
+  "rows_with_separated_locus": 312,
+  "genes_with_separated_locus": 191,
+  "labelled_gene_inside_body_at_separated_locus": 0.2564102564102564,
+  "median_distance_to_body": 70447.0
+ },
+ "CODING_OWN": {
+  "label_rows": 3607,
+  "label_genes": 743,
+  "rows_with_separated_locus": 1248,
+  "genes_with_separated_locus": 394,
+  "labelled_gene_inside_body_at_separated_locus": 0.2988782051282051,
+  "median_distance_to_body": 19859.5
+ },
+ "separated_sets": 4188,
+ "rule": {
+  "window_bp": 300000,
+  "qtl_silent_h4_below": 0.8,
+  "coding_silent_vep_below": 0.66
+ }
+}

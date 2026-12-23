@@ -1,0 +1,222 @@
+{
+ "stored inputs (first set)": {
+  "share of wrong single GTEx calls": 0.379015616999488,
+  "gap at wrong calls (names called - names encoding), points": {
+   "cS2G": [
+    11.776212832550865,
+    11.776212832550865
+   ],
+   "FLAMES": [
+    11.815686274509801,
+    11.815686274509801
+   ],
+   "L2G": [
+    3.3035714285714235,
+    17.836463223787174
+   ],
+   "nearest": [
+    7.81609432426211,
+    7.81609432426211
+   ]
+  },
+  "accuracy by the encoding gene at loci with a call": {
+   "cS2G": 61.605199588625,
+   "FLAMES": 53.31469456469457,
+   "L2G": 63.99621411430804,
+   "nearest": 59.820481850868575
+  }
+ },
+ "sets": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "single GTEx calls": 1568,
+   "wrong": 578,
+   "cS2G vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "blocks": 416,
+    "picks differ (any seed)": 317,
+    "picks differ, mean over seeds, %": 20.22,
+    "picks differ AND call is not the encoding gene": 164,
+    "half-width of a difference, random-sign magnitude 1": 2.5449579115005285,
+    "half-width of the difference of differences, random-sign magnitude 1": 1.8522466899486012,
+    "expected difference of differences (stored, first set), range": [
+     1.5009467598101545,
+     1.5009467598101545
+    ],
+    "expected truth difference (stored proxy)": 1.7847177377564236,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.810338475946638,
+     0.810338475946638
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   },
+   "L2G vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "blocks": 416,
+    "picks differ (any seed)": 225,
+    "picks differ, mean over seeds, %": 12.21,
+    "picks differ AND call is not the encoding gene": 121,
+    "half-width of a difference, random-sign magnitude 1": 2.1553542126751455,
+    "half-width of the difference of differences, random-sign magnitude 1": 1.585422723129634,
+    "expected difference of differences (stored, first set), range": [
+     -1.710316649534522,
+     3.7978763010159726
+    ],
+    "expected truth difference (stored proxy)": 4.175732263439464,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.0,
+     2.3954975828269585
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   },
+   "FLAMES vs nearest": {
+    "signals": 1568,
+    "genes": 930,
+    "blocks": 416,
+    "picks differ (any seed)": 374,
+    "picks differ, mean over seeds, %": 23.85,
+    "picks differ AND call is not the encoding gene": 192,
+    "half-width of a difference, random-sign magnitude 1": 2.8973252681510973,
+    "half-width of the difference of differences, random-sign magnitude 1": 2.136322503650104,
+    "expected difference of differences (stored, first set), range": [
+     1.515907810769314,
+     1.515907810769314
+    ],
+    "expected truth difference (stored proxy)": -6.505787286174005,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.7095875309927436,
+     0.7095875309927436
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   },
+   "cS2G vs L2G": {
+    "signals": 1568,
+    "genes": 930,
+    "blocks": 416,
+    "picks differ (any seed)": 321,
+    "picks differ, mean over seeds, %": 18.75,
+    "picks differ AND call is not the encoding gene": 186,
+    "half-width of a difference, random-sign magnitude 1": 2.55713253918049,
+    "half-width of the difference of differences, random-sign magnitude 1": 1.9645585223831217,
+    "expected difference of differences (stored, first set), range": [
+     -2.2969295412058184,
+     3.211263409344676
+    ],
+    "expected truth difference (stored proxy)": -2.3910145256830404,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.0,
+     1.6345979886866542
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": true
+   },
+   "FLAMES vs L2G": {
+    "signals": 1568,
+    "genes": 930,
+    "blocks": 416,
+    "picks differ (any seed)": 408,
+    "picks differ, mean over seeds, %": 24.22,
+    "picks differ AND call is not the encoding gene": 216,
+    "half-width of a difference, random-sign magnitude 1": 2.981481635185298,
+    "half-width of the difference of differences, random-sign magnitude 1": 2.2520396767215516,
+    "expected difference of differences (stored, first set), range": [
+     -2.2819684902466584,
+     3.2262244603038357
+    ],
+    "expected truth difference (stored proxy)": -10.68151954961347,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.0,
+     1.432578872233935
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   },
+   "FLAMES vs cS2G": {
+    "signals": 1568,
+    "genes": 930,
+    "blocks": 416,
+    "picks differ (any seed)": 449,
+    "picks differ, mean over seeds, %": 28.64,
+    "picks differ AND call is not the encoding gene": 239,
+    "half-width of a difference, random-sign magnitude 1": 3.076827463336025,
+    "half-width of the difference of differences, random-sign magnitude 1": 2.275903709141289,
+    "expected difference of differences (stored, first set), range": [
+     0.014961050959159684,
+     0.014961050959159684
+    ],
+    "expected truth difference (stored proxy)": -8.290505023930429,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.006573674843565579,
+     0.006573674843565579
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   }
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "single GTEx calls": 2221,
+   "wrong": 626,
+   "cS2G vs nearest": {
+    "signals": 2221,
+    "genes": 981,
+    "blocks": 405,
+    "picks differ (any seed)": 419,
+    "picks differ, mean over seeds, %": 18.87,
+    "picks differ AND call is not the encoding gene": 196,
+    "half-width of a difference, random-sign magnitude 1": 2.421121689001855,
+    "half-width of the difference of differences, random-sign magnitude 1": 1.7210796510498696,
+    "expected difference of differences (stored, first set), range": [
+     1.5009467598101545,
+     1.5009467598101545
+    ],
+    "expected truth difference (stored proxy)": 1.7847177377564236,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.8720960467428497,
+     0.8720960467428497
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   },
+   "L2G vs nearest": {
+    "signals": 890,
+    "genes": 553,
+    "blocks": 286,
+    "picks differ (any seed)": 106,
+    "picks differ, mean over seeds, %": 10.04,
+    "picks differ AND call is not the encoding gene": 49,
+    "half-width of a difference, random-sign magnitude 1": 2.682912372505516,
+    "half-width of the difference of differences, random-sign magnitude 1": 1.8977334869829077,
+    "expected difference of differences (stored, first set), range": [
+     -1.710316649534522,
+     3.7978763010159726
+    ],
+    "expected truth difference (stored proxy)": 4.175732263439464,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.0,
+     2.001269581354117
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": false
+   },
+   "FLAMES vs nearest": "not available (no FLAMES picks in this set)",
+   "cS2G vs L2G": {
+    "signals": 890,
+    "genes": 553,
+    "blocks": 286,
+    "picks differ (any seed)": 151,
+    "picks differ, mean over seeds, %": 15.46,
+    "picks differ AND call is not the encoding gene": 80,
+    "half-width of a difference, random-sign magnitude 1": 3.3059391437193266,
+    "half-width of the difference of differences, random-sign magnitude 1": 2.5223656692229866,
+    "expected difference of differences (stored, first set), range": [
+     -2.2969295412058184,
+     3.211263409344676
+    ],
+    "expected truth difference (stored proxy)": -2.3910145256830404,
+    "ratio |expected DiD| / half-width (magnitude 1), range": [
+     0.0,
+     1.2731157296213536
+    ],
+    "flip possible by the stored numbers (DiD opposite in sign to the truth difference and larger)": true
+   },
+   "FLAMES vs L2G": "not available (no FLAMES picks in this set)",
+   "FLAMES vs cS2G": "not available (no FLAMES picks in this set)"
+  }
+ }
+}

@@ -1,0 +1,1697 @@
+{
+ "method": "l2g26",
+ "seeds": 20,
+ "boot": 300,
+ "M": 240,
+ "coefficients_mean_over_groups": null,
+ "meta": null,
+ "script_sha256": "728948aa302754454ac79d6121e841b4a8907fe66f6687c915f0fe4fff279be5",
+ "results": {
+  "tied_loci_pct": {
+   "PUB": 0.0,
+   "PUB_noC": 0.0,
+   "PUBnc": 0.0,
+   "PUBs": 0.0,
+   "PUBs_noC": 0.01,
+   "NCs": 0.0,
+   "PUBs_q": 0.04,
+   "PUBs_q_noC": 0.0,
+   "QTLs_q": 0.0,
+   "QTLs_q_noC": 0.0,
+   "CODs_q": 0.68,
+   "CODs_q_noC": 0.1
+  },
+  "sets": {
+   "NONCODING": {
+    "genes": 497,
+    "loci": 1390,
+    "clusters": 347,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 61.605002721340604,
+      "PUB_noC": 63.071073496609294,
+      "PUBnc": 61.599644546966694,
+      "PUBs": 60.334982464119975,
+      "PUBs_noC": 61.19373461355266,
+      "NCs": 60.213319580464194,
+      "PUBs_q": 59.6868374681014,
+      "PUBs_q_noC": 59.96769153601087,
+      "QTLs_q": 59.018218546208196,
+      "QTLs_q_noC": 59.23412744479602,
+      "CODs_q": 59.66246348395344,
+      "CODs_q_noC": 59.89088609634751
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.4660707752686903,
+       "ci95": [
+        0.24587044713718353,
+        2.872379963572711
+       ],
+       "sd": 0.6625977260496698,
+       "word": "published practice costs accuracy"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.005358174373910174,
+       "ci95": [
+        -1.123992134772354,
+        1.1543224348698256
+       ],
+       "sd": 0.6019459007347777,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.6686189218932057,
+       "ci95": [
+        -2.5114524015476913,
+        4.705049833594719
+       ],
+       "sd": 1.835288198916042,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.12166288365578026,
+       "ci95": [
+        -3.647204600504715,
+        3.286051009639456
+       ],
+       "sd": 1.7334510279321609,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.6442449377452419,
+       "ci95": [
+        -3.095539105891269,
+        2.941027833323076
+       ],
+       "sd": 1.623046540225533,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.2284226123940698,
+       "ci95": [
+        -0.7625802116597024,
+        3.769538052404729
+       ],
+       "sd": 1.2263218993855924,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.8587521494326822,
+       "ci95": [
+        -1.632412273273038,
+        4.651289153238215
+       ],
+       "sd": 1.636171130580074,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 58.32374114811206,
+      "PUB_noC": 59.83453192862032,
+      "PUBnc": 57.726618798329035,
+      "PUBs": 57.74820122464138,
+      "PUBs_noC": 58.92446086869287,
+      "NCs": 58.16546804291739,
+      "PUBs_q": 57.84172695833627,
+      "PUBs_q_noC": 58.70863344064719,
+      "QTLs_q": 56.874100541438,
+      "QTLs_q_noC": 57.38489197689383,
+      "CODs_q": 56.284172836985945,
+      "CODs_q_noC": 56.539568396673786
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.510790780508259,
+       "ci95": [
+        -0.36782047287072,
+        3.4198845008026293
+       ],
+       "sd": 0.9274924648657337,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.597122349783028,
+       "ci95": [
+        -1.519637510303967,
+        0.2721428066392291
+       ],
+       "sd": 0.44183350357757334,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.9676264168982698,
+       "ci95": [
+        -3.756746714940173,
+        4.860354617464578
+       ],
+       "sd": 2.231595864315673,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": 0.417266818276012,
+       "ci95": [
+        -3.037134940138331,
+        4.378708817832028
+       ],
+       "sd": 1.7748212229229798,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": 0.5899277044520517,
+       "ci95": [
+        -2.017110706634655,
+        4.119767247333467
+       ],
+       "sd": 1.6695184112920034,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.255395559687841,
+       "ci95": [
+        -0.7321428388357152,
+        4.147921617723612
+       ],
+       "sd": 1.3067941995010068,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.1762596440514912,
+       "ci95": [
+        -1.482098521006923,
+        5.387879105669466
+       ],
+       "sd": 1.7671463389289066,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "NONCODING with burden": {
+    "genes": 730,
+    "loci": 2700,
+    "clusters": 426,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 59.525391016129966,
+      "PUB_noC": 60.799671089570104,
+      "PUBnc": 59.45527512621619,
+      "PUBs": 58.92685205586357,
+      "PUBs_noC": 59.48165670898424,
+      "NCs": 58.76634867705583,
+      "PUBs_q": 58.22174686662636,
+      "PUBs_q_noC": 58.50185497064297,
+      "QTLs_q": 57.77422873753008,
+      "QTLs_q_noC": 57.985516629940896,
+      "CODs_q": 58.66815952992398,
+      "CODs_q_noC": 58.97696382021659
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.2742800734401385,
+       "ci95": [
+        0.280165452121455,
+        2.456635403436109
+       ],
+       "sd": 0.5321547844441732,
+       "word": "published practice costs accuracy"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.07011588991377238,
+       "ci95": [
+        -1.0857569376820237,
+        0.9635355977455243
+       ],
+       "sd": 0.5296539550073579,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.44751812909628086,
+       "ci95": [
+        -1.9101128834308523,
+        3.8503516842088654
+       ],
+       "sd": 1.4931726068280382,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.16050337880773924,
+       "ci95": [
+        -3.1379757649211437,
+        2.542879590345676
+       ],
+       "sd": 1.4455719321900935,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.8939307923939026,
+       "ci95": [
+        -2.8191423353031593,
+        2.809047346157316
+       ],
+       "sd": 1.4436884659842215,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.30880429029260625,
+       "ci95": [
+        -0.5692505709925051,
+        4.02472251392235
+       ],
+       "sd": 1.2727775685463785,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.5548046531206694,
+       "ci95": [
+        -1.2475636405563804,
+        3.748367679179558
+       ],
+       "sd": 1.293711539235138,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 58.85555660183093,
+      "PUB_noC": 58.53888885828632,
+      "PUBnc": 57.73703667142049,
+      "PUBs": 57.31851896644501,
+      "PUBs_noC": 58.57592652779486,
+      "NCs": 57.29814898847016,
+      "PUBs_q": 58.49074114431817,
+      "PUBs_q_noC": 60.05740782501245,
+      "QTLs_q": 57.03888866073383,
+      "QTLs_q_noC": 57.10925940661346,
+      "CODs_q": 57.1111117043291,
+      "CODs_q_noC": 57.62592641636729
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.31666774354461324,
+       "ci95": [
+        -2.805195073081829,
+        1.6814522354125112
+       ],
+       "sd": 1.214694216218911,
+       "word": "no material cost"
+      },
+      "published against the published table without its coding loci": {
+       "est": -1.118519930410443,
+       "ci95": [
+        -2.5482255183185862,
+        0.017472942507933784
+       ],
+       "sd": 0.7081543998658184,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.4518524835843394,
+       "ci95": [
+        -6.942970037270622,
+        3.0326550499601996
+       ],
+       "sd": 2.6029381708788204,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.02036997797485185,
+       "ci95": [
+        -3.564540447424671,
+        3.8236034064565594
+       ],
+       "sd": 1.9395709982029263,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.07222304359526532,
+       "ci95": [
+        -3.054131681285574,
+        6.364739531716792
+       ],
+       "sd": 2.4267785360166334,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.514814712038195,
+       "ci95": [
+        -0.4248386608123379,
+        7.551863729744271
+       ],
+       "sd": 2.2642646030950297,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.2574075613498508,
+       "ci95": [
+        -2.5662217431531205,
+        6.031460335558681
+       ],
+       "sd": 2.0486745305957377,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "NONCODING, authors' definition (PIP up to 0.5)": {
+    "genes": 497,
+    "loci": 1390,
+    "clusters": 347,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 61.605002721340604,
+      "PUB_noC": 63.071073496609294,
+      "PUBnc": 61.599644546966694,
+      "PUBs": 60.334982464119975,
+      "PUBs_noC": 61.19373461355266,
+      "NCs": 60.213319580464194,
+      "PUBs_q": 59.6868374681014,
+      "PUBs_q_noC": 59.96769153601087,
+      "QTLs_q": 59.018218546208196,
+      "QTLs_q_noC": 59.23412744479602,
+      "CODs_q": 59.66246348395344,
+      "CODs_q_noC": 59.89088609634751
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.4660707752686903,
+       "ci95": [
+        0.24587044713718353,
+        2.872379963572711
+       ],
+       "sd": 0.6625977260496698,
+       "word": "published practice costs accuracy"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.005358174373910174,
+       "ci95": [
+        -1.123992134772354,
+        1.1543224348698256
+       ],
+       "sd": 0.6019459007347777,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.6686189218932057,
+       "ci95": [
+        -2.5114524015476913,
+        4.705049833594719
+       ],
+       "sd": 1.835288198916042,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.12166288365578026,
+       "ci95": [
+        -3.647204600504715,
+        3.286051009639456
+       ],
+       "sd": 1.7334510279321609,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.6442449377452419,
+       "ci95": [
+        -3.095539105891269,
+        2.941027833323076
+       ],
+       "sd": 1.623046540225533,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.2284226123940698,
+       "ci95": [
+        -0.7625802116597024,
+        3.769538052404729
+       ],
+       "sd": 1.2263218993855924,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.8587521494326822,
+       "ci95": [
+        -1.632412273273038,
+        4.651289153238215
+       ],
+       "sd": 1.636171130580074,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 58.32374114811206,
+      "PUB_noC": 59.83453192862032,
+      "PUBnc": 57.726618798329035,
+      "PUBs": 57.74820122464138,
+      "PUBs_noC": 58.92446086869287,
+      "NCs": 58.16546804291739,
+      "PUBs_q": 57.84172695833627,
+      "PUBs_q_noC": 58.70863344064719,
+      "QTLs_q": 56.874100541438,
+      "QTLs_q_noC": 57.38489197689383,
+      "CODs_q": 56.284172836985945,
+      "CODs_q_noC": 56.539568396673786
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.510790780508259,
+       "ci95": [
+        -0.36782047287072,
+        3.4198845008026293
+       ],
+       "sd": 0.9274924648657337,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.597122349783028,
+       "ci95": [
+        -1.519637510303967,
+        0.2721428066392291
+       ],
+       "sd": 0.44183350357757334,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.9676264168982698,
+       "ci95": [
+        -3.756746714940173,
+        4.860354617464578
+       ],
+       "sd": 2.231595864315673,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": 0.417266818276012,
+       "ci95": [
+        -3.037134940138331,
+        4.378708817832028
+       ],
+       "sd": 1.7748212229229798,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": 0.5899277044520517,
+       "ci95": [
+        -2.017110706634655,
+        4.119767247333467
+       ],
+       "sd": 1.6695184112920034,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.255395559687841,
+       "ci95": [
+        -0.7321428388357152,
+        4.147921617723612
+       ],
+       "sd": 1.3067941995010068,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.1762596440514912,
+       "ci95": [
+        -1.482098521006923,
+        5.387879105669466
+       ],
+       "sd": 1.7671463389289066,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "CODING": {
+    "genes": 175,
+    "loci": 310,
+    "clusters": 144,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 63.030494635658606,
+      "PUB_noC": 60.34816872222083,
+      "PUBnc": 61.16529307248337,
+      "PUBs": 63.854003220796585,
+      "PUBs_noC": 61.56238899300141,
+      "NCs": 60.669008643499446,
+      "PUBs_q": 63.1006934940815,
+      "PUBs_q_noC": 60.31259828646268,
+      "QTLs_q": 63.45658569995846,
+      "QTLs_q_noC": 61.665881734873565,
+      "CODs_q": 64.54211164372308,
+      "CODs_q_noC": 64.86551564080375
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -2.6823259134377793,
+       "ci95": [
+        -5.088776280153181,
+        -0.7000978182472081
+       ],
+       "sd": 1.2423929055046472,
+       "word": "opposite"
+      },
+      "published against the published table without its coding loci": {
+       "est": -1.8652015631752334,
+       "ci95": [
+        -4.200533992898426,
+        0.37363886847898603
+       ],
+       "sd": 1.2144153353160967,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": 0.35589220587696246,
+       "ci95": [
+        -4.125202955624352,
+        4.626624555783531
+       ],
+       "sd": 2.462364095447414,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -3.1849945772971395,
+       "ci95": [
+        -11.662602762780924,
+        1.3546299226387652
+       ],
+       "sd": 3.3709050827196596,
+       "word": "no material cost"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -1.0855259437646154,
+       "ci95": [
+        -6.195995687387895,
+        2.834564934749983
+       ],
+       "sd": 2.256037175008203,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.3234039970806748,
+       "ci95": [
+        -1.064269605117877,
+        4.26541292193814
+       ],
+       "sd": 1.2530928723504773,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": -2.291614227795172,
+       "ci95": [
+        -7.825234251533725,
+        2.31486863408906
+       ],
+       "sd": 2.6457448319488996,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 52.9677423149828,
+      "PUB_noC": 51.46774233469078,
+      "PUBnc": 52.048387154335934,
+      "PUBs": 54.6451618672619,
+      "PUBs_noC": 54.01612978188261,
+      "NCs": 52.3064522469236,
+      "PUBs_q": 53.774194001190125,
+      "PUBs_q_noC": 52.370968214085984,
+      "QTLs_q": 55.596774556944446,
+      "QTLs_q_noC": 55.62903246632026,
+      "CODs_q": 54.70967821536526,
+      "CODs_q_noC": 54.838710331147716
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -1.4999999802920172,
+       "ci95": [
+        -4.9560826600770405,
+        1.1333897817377836
+       ],
+       "sd": 1.5908411986418993,
+       "word": "no material cost"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.919355160646866,
+       "ci95": [
+        -2.4535157556820186,
+        0.6616014385485315
+       ],
+       "sd": 0.7913223055842049,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": 1.822580555754321,
+       "ci95": [
+        -4.805509938066008,
+        8.431542242858223
+       ],
+       "sd": 3.5402248826697478,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -2.3387096203382995,
+       "ci95": [
+        -9.639323412892407,
+        3.147058892509528
+       ],
+       "sd": 3.2745085939770435,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": 0.8870963415791877,
+       "ci95": [
+        -4.908427240370434,
+        7.810480779523171
+       ],
+       "sd": 3.553049951238477,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.12903211578245788,
+       "ci95": [
+        -2.499430110907089,
+        6.382317848222748
+       ],
+       "sd": 2.0523694445264833,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": -0.6290320853792863,
+       "ci95": [
+        -5.427556800816886,
+        4.102396485937871
+       ],
+       "sd": 2.5610676321596544,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "burden, noncoding": {
+    "genes": 233,
+    "loci": 1310,
+    "clusters": 195,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 55.0894810698223,
+      "PUB_noC": 55.95466252176547,
+      "PUBnc": 54.88123391543079,
+      "PUBs": 55.923243416793035,
+      "PUBs_noC": 55.82971371082757,
+      "NCs": 55.67989142815475,
+      "PUBs_q": 55.096639446312636,
+      "PUBs_q_noC": 55.37515637412859,
+      "QTLs_q": 55.12073974648706,
+      "QTLs_q_noC": 55.322170814563215,
+      "CODs_q": 56.54726225459077,
+      "CODs_q_noC": 57.02752445868412
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 0.8651814519431724,
+       "ci95": [
+        -0.42040268387305435,
+        2.3875210935845086
+       ],
+       "sd": 0.7411867315478924,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.20824715439150765,
+       "ci95": [
+        -1.4835266585145057,
+        1.092125954840904
+       ],
+       "sd": 0.6851609899140747,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": 0.02410030017442466,
+       "ci95": [
+        -2.9459908116547204,
+        6.056586361572078
+       ],
+       "sd": 2.2583517025594637,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.24335198863828822,
+       "ci95": [
+        -4.220162027163451,
+        3.4779194614755458
+       ],
+       "sd": 2.0253539054151686,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -1.4265225081037087,
+       "ci95": [
+        -4.025091380440961,
+        3.2601048110662
+       ],
+       "sd": 2.0179747324232653,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.48026220409334996,
+       "ci95": [
+        -1.4718491733382058,
+        5.365945228526741
+       ],
+       "sd": 1.826272709815153,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": -0.09352970596546584,
+       "ci95": [
+        -2.513034969421471,
+        4.054629744211972
+       ],
+       "sd": 1.7873731349292732,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 59.41984933516622,
+      "PUB_noC": 57.164122547015886,
+      "PUBnc": 57.748090750502264,
+      "PUBs": 56.86259657034352,
+      "PUBs_noC": 58.20610764699469,
+      "NCs": 56.37786388489638,
+      "PUBs_q": 59.179389784405835,
+      "PUBs_q_noC": 61.488550110712985,
+      "QTLs_q": 57.21374017662788,
+      "QTLs_q_noC": 56.81679431295719,
+      "CODs_q": 57.988550655174116,
+      "CODs_q_noC": 58.778626910545896
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -2.2557267881503336,
+       "ci95": [
+        -6.4459860541404845,
+        0.6814705259501083
+       ],
+       "sd": 2.1490584390567107,
+       "word": "no material cost"
+      },
+      "published against the published table without its coding loci": {
+       "est": -1.671758584663955,
+       "ci95": [
+        -4.388643007183779,
+        0.18757061441417106
+       ],
+       "sd": 1.3439170189518692,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.965649607777955,
+       "ci95": [
+        -13.032146792578994,
+        5.508749234952314
+       ],
+       "sd": 4.706680153128229,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.4847326854471419,
+       "ci95": [
+        -6.8228631242778315,
+        7.818505274481274
+       ],
+       "sd": 3.434007444796295,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.774810478546236,
+       "ci95": [
+        -6.219885663351739,
+        12.318957878900061
+       ],
+       "sd": 4.29923182862644,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.7900762553717797,
+       "ci95": [
+        -0.6316064677117772,
+        13.81489141692879
+       ],
+       "sd": 4.015133770718537,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.3435110766511684,
+       "ci95": [
+        -6.862907334655091,
+        9.74953397933856
+       ],
+       "sd": 3.7267854342286735,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "burden, coding": {
+    "genes": 180,
+    "loci": 699,
+    "clusters": 159,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 79.03462326568034,
+      "PUB_noC": 74.30612956484158,
+      "PUBnc": 77.96081429968278,
+      "PUBs": 78.64570611518704,
+      "PUBs_noC": 73.14390879383103,
+      "NCs": 72.67097493116226,
+      "PUBs_q": 78.59508554865089,
+      "PUBs_q_noC": 71.28976735027715,
+      "QTLs_q": 77.3430249084615,
+      "QTLs_q_noC": 72.07396912750684,
+      "CODs_q": 77.47186629722516,
+      "CODs_q_noC": 75.16168109244771
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -4.728493700838754,
+       "ci95": [
+        -7.326680462780403,
+        -2.4261551071211143
+       ],
+       "sd": 1.274108244064712,
+       "word": "opposite"
+      },
+      "published against the published table without its coding loci": {
+       "est": -1.0738089659975572,
+       "ci95": [
+        -2.9337000635369512,
+        0.630227336584479
+       ],
+       "sd": 0.9562839578263992,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.2520606401893843,
+       "ci95": [
+        -5.042021906489,
+        3.310983413509241
+       ],
+       "sd": 2.151263275191129,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -5.974731184024776,
+       "ci95": [
+        -16.506486924307023,
+        -0.6931480872654041
+       ],
+       "sd": 4.107571442061065,
+       "word": "opposite"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.1288413887636608,
+       "ci95": [
+        -4.845050757841199,
+        3.799099317796402
+       ],
+       "sd": 2.340345748665916,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": -2.3101852047774543,
+       "ci95": [
+        -6.1826703855707885,
+        0.0
+       ],
+       "sd": 1.69808588280663,
+       "word": "no material cost"
+      },
+      "equal size, published without the coding feature": {
+       "est": -5.501797321356008,
+       "ci95": [
+        -12.195820246834801,
+        -1.8462292688923916
+       ],
+       "sd": 2.8012157254621304,
+       "word": "opposite"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 88.77682359103055,
+      "PUB_noC": 86.17310457475196,
+      "PUBnc": 88.26180200528178,
+      "PUBs": 88.24749564757312,
+      "PUBs_noC": 85.77968552655331,
+      "NCs": 83.48354782818554,
+      "PUBs_q": 88.04720998695053,
+      "PUBs_q_noC": 84.470672523856,
+      "QTLs_q": 86.65951331797588,
+      "QTLs_q_noC": 82.0028610021217,
+      "CODs_q": 86.94563736241092,
+      "CODs_q_noC": 86.09442131884279
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -2.603719016278589,
+       "ci95": [
+        -4.696485345476254,
+        -1.261424761033173
+       ],
+       "sd": 0.8408903729162149,
+       "word": "opposite"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.5150215857487694,
+       "ci95": [
+        -1.538152028480899,
+        0.3292634705860237
+       ],
+       "sd": 0.48101928840957087,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.3876966689746553,
+       "ci95": [
+        -6.191170773592362,
+        1.979564978609251
+       ],
+       "sd": 2.225150494674371,
+       "word": "no material cost"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -4.763947819387582,
+       "ci95": [
+        -21.09642378340043,
+        -0.18292686080593712
+       ],
+       "sd": 6.187411660858939,
+       "word": "opposite"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.28612404443504147,
+       "ci95": [
+        -4.83568128005351,
+        2.888192418891837
+       ],
+       "sd": 2.2732607540659733,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": -0.8512160435681295,
+       "ci95": [
+        -3.6433765945516328,
+        0.0
+       ],
+       "sd": 0.9608447744365907,
+       "word": "no material cost"
+      },
+      "equal size, published without the coding feature": {
+       "est": -2.4678101210198093,
+       "ci95": [
+        -11.250359999649694,
+        -0.676902755714322
+       ],
+       "sd": 2.7225230279073234,
+       "word": "opposite"
+      }
+     }
+    }
+   },
+   "CRISPRI, noncoding": {
+    "genes": 226,
+    "loci": 1029,
+    "clusters": 192,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 57.50635537953503,
+      "PUB_noC": 58.52263353258141,
+      "PUBnc": 57.09173303000645,
+      "PUBs": 55.799349229494354,
+      "PUBs_noC": 57.16178696932255,
+      "NCs": 55.56436980161733,
+      "PUBs_q": 56.47700281723081,
+      "PUBs_q_noC": 57.06390556261207,
+      "QTLs_q": 55.387040950559836,
+      "QTLs_q_noC": 55.850787533640826,
+      "CODs_q": 55.48313611055172,
+      "CODs_q_noC": 55.46186477671155
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.016278153046379,
+       "ci95": [
+        -0.3495229117780201,
+        2.2608665878761074
+       ],
+       "sd": 0.6758808899531776,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.4146223495285781,
+       "ci95": [
+        -1.6160367259020543,
+        1.1374413447408822
+       ],
+       "sd": 0.6611733558411224,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.0899618666709756,
+       "ci95": [
+        -4.991975117695784,
+        5.248517338526163
+       ],
+       "sd": 2.676578181616722,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.23497942787702186,
+       "ci95": [
+        -4.589026776062705,
+        4.134075034848623
+       ],
+       "sd": 2.2632072274129587,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.0960951599918829,
+       "ci95": [
+        -3.428114921619422,
+        5.31510775131428
+       ],
+       "sd": 2.1218694885620373,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": -0.021271333840168438,
+       "ci95": [
+        -1.6022426051789391,
+        4.05774316824234
+       ],
+       "sd": 1.3729852631966575,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.362437739828195,
+       "ci95": [
+        -2.4184997207820134,
+        5.667848193637143
+       ],
+       "sd": 2.187461071660635,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 55.80174935541765,
+      "PUB_noC": 57.264333638291085,
+      "PUBnc": 54.883382017058985,
+      "PUBs": 55.46647178149892,
+      "PUBs_noC": 56.773567024665454,
+      "NCs": 55.96209948536722,
+      "PUBs_q": 56.0641402783247,
+      "PUBs_q_noC": 57.283770980492626,
+      "QTLs_q": 54.81535424372006,
+      "QTLs_q_noC": 55.544217336000614,
+      "CODs_q": 53.780369272689086,
+      "CODs_q_noC": 54.06705514320595
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 1.4625842828734363,
+       "ci95": [
+        -0.5322856110593837,
+        4.081212576614431
+       ],
+       "sd": 1.1733994232688432,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.9183673383586637,
+       "ci95": [
+        -2.038580061135752,
+        0.027944442043080775
+       ],
+       "sd": 0.5052882133235573,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.2487860346046418,
+       "ci95": [
+        -5.318827354603384,
+        5.819756661125066
+       ],
+       "sd": 2.8388087713181402,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": 0.49562770386830124,
+       "ci95": [
+        -3.3882721010290937,
+        5.041779880107668
+       ],
+       "sd": 2.1576340162181227,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": 1.0349849710309726,
+       "ci95": [
+        -2.3338733891982377,
+        5.307486561131983
+       ],
+       "sd": 2.0259738813853985,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.28668587051686245,
+       "ci95": [
+        -1.0204139289593526,
+        4.892084533978418
+       ],
+       "sd": 1.5956468463280518,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.3070952431665361,
+       "ci95": [
+        -2.1198615692994567,
+        5.899831314864824
+       ],
+       "sd": 2.2371905862422503,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "METAB, noncoding": {
+    "genes": 103,
+    "loci": 138,
+    "clusters": 97,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 78.88349531923683,
+      "PUB_noC": 78.40614896448491,
+      "PUBnc": 79.53883488346072,
+      "PUBs": 75.03236274515251,
+      "PUBs_noC": 75.32901853974005,
+      "NCs": 75.11057197251945,
+      "PUBs_q": 73.8079828219217,
+      "PUBs_q_noC": 72.59708757973412,
+      "QTLs_q": 71.82847917513939,
+      "QTLs_q_noC": 71.5291264313228,
+      "CODs_q": 73.38727099224202,
+      "CODs_q_noC": 73.67853325547524
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.47734635475191567,
+       "ci95": [
+        -3.460702591818844,
+        2.615709465992347
+       ],
+       "sd": 1.5049206765207754,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": 0.6553395642238939,
+       "ci95": [
+        -1.6533844601484715,
+        3.299209815162965
+       ],
+       "sd": 1.3270448281490768,
+       "word": "undecided"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -1.9795036467823053,
+       "ci95": [
+        -8.559211416760245,
+        8.272712501932608
+       ],
+       "sd": 3.9745102124253147,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": 0.07820922736694058,
+       "ci95": [
+        -7.556423599210877,
+        6.409824046920825
+       ],
+       "sd": 3.5658584532558746,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -1.5587918171026303,
+       "ci95": [
+        -6.7462121212121176,
+        4.021212121212121
+       ],
+       "sd": 2.773088997613685,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.2912622632332216,
+       "ci95": [
+        -1.7348405570345549,
+        5.890384615384606
+       ],
+       "sd": 1.9690360783175953,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.29665579458753655,
+       "ci95": [
+        -5.585924462534992,
+        7.972718274486913
+       ],
+       "sd": 3.480703169054044,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 77.10144977638687,
+      "PUB_noC": 76.81159443235484,
+      "PUBnc": 77.49999993197297,
+      "PUBs": 73.55072625197363,
+      "PUBs_noC": 74.56521820816873,
+      "NCs": 74.7101461244882,
+      "PUBs_q": 72.68115998772176,
+      "PUBs_q_noC": 71.48550789317359,
+      "QTLs_q": 72.10145083836456,
+      "QTLs_q_noC": 71.23188542984965,
+      "CODs_q": 72.60869728482288,
+      "CODs_q_noC": 72.4637699731882
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": -0.28985534403203417,
+       "ci95": [
+        -4.188974872077815,
+        4.513937121432414
+       ],
+       "sd": 2.157729243997155,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": 0.3985501555860935,
+       "ci95": [
+        -1.6216394072815892,
+        2.638950174352242
+       ],
+       "sd": 1.0928727126294775,
+       "word": "undecided"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.5797091493571997,
+       "ci95": [
+        -6.677371559281766,
+        10.455561072492554
+       ],
+       "sd": 4.210381337833934,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": 1.159419872514576,
+       "ci95": [
+        -6.98863635770977,
+        7.281746064515672
+       ],
+       "sd": 3.609262705694208,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.5072464464583248,
+       "ci95": [
+        -5.461309536227158,
+        4.264866289176119
+       ],
+       "sd": 2.521648953236299,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": -0.14492731163467454,
+       "ci95": [
+        -2.1378078443295796,
+        4.116142799078717
+       ],
+       "sd": 1.563370692570789,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 1.0144919561951014,
+       "ci95": [
+        -5.764601931540205,
+        8.089269898980762
+       ],
+       "sd": 3.644770766868797,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "MENDEL, noncoding": {
+    "genes": 168,
+    "loci": 223,
+    "clusters": 153,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 56.525297731249815,
+      "PUB_noC": 59.787946464937356,
+      "PUBnc": 56.665426678955555,
+      "PUBs": 57.42559521459043,
+      "PUBs_noC": 57.951388918306854,
+      "NCs": 57.33382942354573,
+      "PUBs_q": 55.34722234698988,
+      "PUBs_q_noC": 56.130952473419406,
+      "QTLs_q": 56.04910718809281,
+      "QTLs_q_noC": 56.24751985139613,
+      "CODs_q": 56.8700397520193,
+      "CODs_q_noC": 57.39583348234495
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 3.2626487336875414,
+       "ci95": [
+        1.1176543943946746,
+        5.891565731946075
+       ],
+       "sd": 1.2382605405318972,
+       "word": "published practice costs accuracy"
+      },
+      "published against the published table without its coding loci": {
+       "est": 0.14012894770574036,
+       "ci95": [
+        -1.4146130946903193,
+        1.8026499645719762
+       ],
+       "sd": 0.868209201815837,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": 0.701884841102931,
+       "ci95": [
+        -4.03041159594833,
+        7.548672397558612
+       ],
+       "sd": 2.968389277071405,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.0917657910447005,
+       "ci95": [
+        -6.505344681985867,
+        5.374510824883334
+       ],
+       "sd": 2.9237032514020482,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.8209325639264904,
+       "ci95": [
+        -4.856321847358882,
+        4.747311831001312
+       ],
+       "sd": 2.5270514869968412,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.5257937303256455,
+       "ci95": [
+        -1.3117045063639512,
+        5.53985360047388
+       ],
+       "sd": 1.7686805237888672,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.525793703716424,
+       "ci95": [
+        -4.590784838995466,
+        6.118195634105552
+       ],
+       "sd": 2.8473500763225026,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 58.340807354303216,
+      "PUB_noC": 61.18834096554149,
+      "PUBnc": 58.60986566597036,
+      "PUBs": 58.49775792070301,
+      "PUBs_noC": 59.17040370571774,
+      "NCs": 58.09417060104453,
+      "PUBs_q": 56.860986759577095,
+      "PUBs_q_noC": 57.376681857913596,
+      "QTLs_q": 56.950672735948736,
+      "QTLs_q_noC": 57.30941712923114,
+      "CODs_q": 57.73542617268092,
+      "CODs_q_noC": 58.09417072967563
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 2.8475336112382763,
+       "ci95": [
+        0.9050601291963251,
+        5.256918559659832
+       ],
+       "sd": 1.137726239949154,
+       "word": "published practice costs accuracy"
+      },
+      "published against the published table without its coding loci": {
+       "est": 0.2690583116671448,
+       "ci95": [
+        -1.06774520972006,
+        1.5995177992274463
+       ],
+       "sd": 0.7226511830123683,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": 0.08968597637164066,
+       "ci95": [
+        -4.353236992663741,
+        8.340050961913496
+       ],
+       "sd": 3.2029214690143837,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.4035873196584774,
+       "ci95": [
+        -5.868723043752368,
+        5.554310344827585
+       ],
+       "sd": 2.9068548128762903,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.7847534367321813,
+       "ci95": [
+        -4.6786698520277055,
+        4.710774192442565
+       ],
+       "sd": 2.405228288641294,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.35874455699471497,
+       "ci95": [
+        -1.9852970102281673,
+        4.596438200883967
+       ],
+       "sd": 1.6418662565973947,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.6726457850147298,
+       "ci95": [
+        -4.942059212853057,
+        7.662164697005369
+       ],
+       "sd": 3.037811579218422,
+       "word": "undecided"
+      }
+     }
+    }
+   },
+   "ALL LOCI": {
+    "genes": 672,
+    "loci": 1700,
+    "clusters": 406,
+    "genes_once": {
+     "accuracy": {
+      "PUB": 61.97622457402758,
+      "PUB_noC": 62.3619837116123,
+      "PUBnc": 61.486532183819996,
+      "PUBs": 61.2513941195045,
+      "PUBs_noC": 61.28973835820077,
+      "NCs": 60.33198860729629,
+      "PUBs_q": 60.57586247486705,
+      "PUBs_q_noC": 60.05751100227436,
+      "QTLs_q": 60.17404332583066,
+      "QTLs_q_noC": 59.867396791170385,
+      "CODs_q": 60.93320519222679,
+      "CODs_q_noC": 61.186362540216315
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 0.3857591375847136,
+       "ci95": [
+        -0.786929062398894,
+        1.6358130153878103
+       ],
+       "sd": 0.6366247364610546,
+       "word": "no material cost"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.4896923902075869,
+       "ci95": [
+        -1.4700305984446773,
+        0.629083044132049
+       ],
+       "sd": 0.5215129795371954,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.4018191490363918,
+       "ci95": [
+        -2.341983281370287,
+        3.9497923132618373
+       ],
+       "sd": 1.575496159609703,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.9194055122082148,
+       "ci95": [
+        -4.462890087342971,
+        1.7627794144563216
+       ],
+       "sd": 1.5983986054388817,
+       "word": "no material cost"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": -0.759161866396127,
+       "ci95": [
+        -3.0752207664451436,
+        2.3818522986052035
+       ],
+       "sd": 1.4245235271920635,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.2531573479895286,
+       "ci95": [
+        -0.6008270093090976,
+        3.6270903101055376
+       ],
+       "sd": 1.0833894198571075,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.03834423869626846,
+       "ci95": [
+        -2.351299160190388,
+        2.650531269078599
+       ],
+       "sd": 1.3578294074305617,
+       "word": "undecided"
+      }
+     }
+    },
+    "rows_once": {
+     "accuracy": {
+      "PUB": 57.34705900795319,
+      "PUB_noC": 58.308823237962585,
+      "PUBnc": 56.69117655736559,
+      "PUBs": 57.18235287123689,
+      "PUBs_noC": 58.02941225874512,
+      "NCs": 57.09705928011852,
+      "PUBs_q": 57.10000036026844,
+      "PUBs_q_noC": 57.552941546391914,
+      "QTLs_q": 56.641176391324464,
+      "QTLs_q_noC": 57.06470583084806,
+      "CODs_q": 55.99705911186688,
+      "CODs_q_noC": 56.22941192590139
+     },
+     "contrasts": {
+      "published against the same without the coding feature": {
+       "est": 0.9617642300093934,
+       "ci95": [
+        -0.8449245553150881,
+        2.626979005533852
+       ],
+       "sd": 0.8379094974064758,
+       "word": "undecided"
+      },
+      "published against the published table without its coding loci": {
+       "est": -0.6558824505876046,
+       "ci95": [
+        -1.513991601662723,
+        0.09309616657158287
+       ],
+       "sd": 0.3860110922684771,
+       "word": "no material cost"
+      },
+      "published against QTL-built labels, equal size": {
+       "est": -0.4588239689439746,
+       "ci95": [
+        -3.1686472650475266,
+        4.770269385486911
+       ],
+       "sd": 2.042664985421258,
+       "word": "undecided"
+      },
+      "published against its loci without a coding variant, equal size": {
+       "est": -0.08529359111836499,
+       "ci95": [
+        -3.2720059642217763,
+        2.999708878664808
+       ],
+       "sd": 1.6101346819348994,
+       "word": "undecided"
+      },
+      "fully shared coding labels against QTL-built labels": {
+       "est": 0.644117279457582,
+       "ci95": [
+        -1.714195449261593,
+        4.063161987817883
+       ],
+       "sd": 1.5966222081752788,
+       "word": "undecided"
+      },
+      "fully shared: part due to the coding feature": {
+       "est": 0.23235281403450614,
+       "ci95": [
+        -0.6292372072549905,
+        4.167539610889194
+       ],
+       "sd": 1.2235229482788132,
+       "word": "undecided"
+      },
+      "equal size, published without the coding feature": {
+       "est": 0.8470593875082315,
+       "ci95": [
+        -1.5563957773982073,
+        4.326987197257074
+       ],
+       "sd": 1.517042768358873,
+       "word": "undecided"
+      }
+     }
+    }
+   }
+  }
+ }
+}

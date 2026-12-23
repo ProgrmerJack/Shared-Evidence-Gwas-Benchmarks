@@ -1,0 +1,415 @@
+{
+ "heldout": {
+  "loci": 1134,
+  "confident": 840,
+  "clusters": 54,
+  "genes": 54,
+  "pairs": {
+   "est": {
+    "prec_L2G05": 88.51,
+    "rec_L2G05": 64.55,
+    "rec_L2Gtop": 77.6,
+    "prec_TSS": 73.03,
+    "rec_TSS": 70.19,
+    "prec_TSS_S": 83.02,
+    "A_TSS": 15.49,
+    "N_TSS": 5.49,
+    "C_TSS": 9.99,
+    "Frec_TSS": 7.41,
+    "prec_body": 75.93,
+    "rec_body": 73.46,
+    "prec_body_S": 86.87,
+    "A_body": 12.58,
+    "N_body": 1.64,
+    "C_body": 10.94,
+    "Frec_body": 4.14
+   },
+   "ci95": {
+    "A_TSS": [
+     5.87,
+     36.37
+    ],
+    "N_TSS": [
+     0.83,
+     20.19
+    ],
+    "A_body": [
+     3.86,
+     31.07
+    ],
+    "N_body": [
+     -0.12,
+     5.79
+    ],
+    "Frec_TSS": [
+     1.78,
+     19.46
+    ],
+    "Frec_body": [
+     0.14,
+     12.12
+    ]
+   },
+   "max_abs_difference_est_pp": 0.005,
+   "max_abs_difference_ci_pp": 1.14,
+   "words": {
+    "TSS": "published claim holds",
+    "body": "holds as published, better naming not shown"
+   },
+   "same_words": {
+    "TSS": true,
+    "body": true
+   }
+  },
+  "gene_once": {
+   "est": {
+    "prec_L2G05": 76.32,
+    "rec_L2G05": 44.72,
+    "rec_L2Gtop": 52.46,
+    "prec_TSS": 45.32,
+    "rec_TSS": 42.34,
+    "prec_TSS_S": 64.38,
+    "A_TSS": 31.0,
+    "N_TSS": 11.94,
+    "C_TSS": 19.06,
+    "Frec_TSS": 10.12,
+    "prec_body": 50.71,
+    "rec_body": 47.54,
+    "prec_body_S": 72.3,
+    "A_body": 25.61,
+    "N_body": 4.02,
+    "C_body": 21.59,
+    "Frec_body": 4.92
+   },
+   "ci95": {
+    "A_TSS": [
+     20.29,
+     42.29
+    ],
+    "N_TSS": [
+     2.39,
+     23.04
+    ],
+    "A_body": [
+     16.45,
+     35.5
+    ],
+    "N_body": [
+     0.31,
+     11.5
+    ],
+    "Frec_TSS": [
+     3.04,
+     17.66
+    ],
+    "Frec_body": [
+     1.15,
+     10.0
+    ]
+   },
+   "max_abs_difference_est_pp": 0.005,
+   "max_abs_difference_ci_pp": 0.44,
+   "words": {
+    "TSS": "published claim holds",
+    "body": "published claim holds"
+   },
+   "same_words": {
+    "TSS": true,
+    "body": true
+   }
+  },
+  "same_sizes": true,
+  "nearest_gene_from_GENCODE": {
+   "same_gene_as_paper_feature": {
+    "TSS": 0.951,
+    "body": 0.966
+   },
+   "est": {
+    "prec_L2G05": 88.51,
+    "rec_L2G05": 64.55,
+    "rec_L2Gtop": 77.6,
+    "prec_TSS": 74.13,
+    "rec_TSS": 70.99,
+    "prec_TSS_S": 83.19,
+    "A_TSS": 14.39,
+    "N_TSS": 5.33,
+    "C_TSS": 9.06,
+    "Frec_TSS": 6.61,
+    "prec_body": 75.58,
+    "rec_body": 74.25,
+    "prec_body_S": 85.71,
+    "A_body": 12.93,
+    "N_body": 2.8,
+    "C_body": 10.13,
+    "Frec_body": 3.35
+   },
+   "ci95": {
+    "A_TSS": [
+     4.63,
+     35.32
+    ],
+    "N_TSS": [
+     0.61,
+     19.51
+    ],
+    "A_body": [
+     3.27,
+     32.11
+    ],
+    "N_body": [
+     0.33,
+     8.63
+    ]
+   },
+   "words": {
+    "TSS": "published claim holds",
+    "body": "published claim holds"
+   }
+  }
+ },
+ "indep:paper": {
+  "nearest_gene_sets_that_differ_from_v112": 0,
+  "loci": 583,
+  "confident": 353,
+  "clusters": 266,
+  "genes": 285,
+  "pairs": {
+   "est": {
+    "prec_L2G05": 57.57,
+    "rec_L2G05": 36.54,
+    "rec_L2Gtop": 47.17,
+    "prec_TSS": 39.97,
+    "rec_TSS": 39.97,
+    "prec_TSS_S": 48.73,
+    "A_TSS": 17.6,
+    "N_TSS": 8.84,
+    "C_TSS": 8.76,
+    "Frec_TSS": 7.2,
+    "prec_body": 44.94,
+    "rec_body": 48.03,
+    "prec_body_S": 55.08,
+    "A_body": 12.62,
+    "N_body": 2.49,
+    "C_body": 10.14,
+    "Frec_body": -0.86
+   },
+   "ci95": {
+    "A_TSS": [
+     10.2,
+     25.07
+    ],
+    "N_TSS": [
+     1.69,
+     17.26
+    ],
+    "A_body": [
+     6.23,
+     18.44
+    ],
+    "N_body": [
+     -1.94,
+     7.27
+    ],
+    "Frec_TSS": [
+     1.85,
+     13.15
+    ],
+    "Frec_body": [
+     -4.79,
+     2.74
+    ]
+   },
+   "max_abs_difference_est_pp": 0.005,
+   "max_abs_difference_ci_pp": 0.42,
+   "words": {
+    "TSS": "published claim holds",
+    "body": "holds as published, better naming not shown"
+   },
+   "same_words": {
+    "TSS": true,
+    "body": true
+   }
+  },
+  "gene_once": {
+   "est": {
+    "prec_L2G05": 57.14,
+    "rec_L2G05": 38.42,
+    "rec_L2Gtop": 48.07,
+    "prec_TSS": 40.23,
+    "rec_TSS": 40.23,
+    "prec_TSS_S": 48.58,
+    "A_TSS": 16.91,
+    "N_TSS": 8.56,
+    "C_TSS": 8.35,
+    "Frec_TSS": 7.84,
+    "prec_body": 45.55,
+    "rec_body": 48.93,
+    "prec_body_S": 54.44,
+    "A_body": 11.58,
+    "N_body": 2.69,
+    "C_body": 8.89,
+    "Frec_body": -0.87
+   },
+   "ci95": {
+    "A_TSS": [
+     11.57,
+     22.39
+    ],
+    "N_TSS": [
+     3.38,
+     13.8
+    ],
+    "A_body": [
+     7.44,
+     15.95
+    ],
+    "N_body": [
+     0.01,
+     5.53
+    ],
+    "Frec_TSS": [
+     3.33,
+     12.4
+    ],
+    "Frec_body": [
+     -3.47,
+     1.59
+    ]
+   },
+   "max_abs_difference_est_pp": 0.005,
+   "max_abs_difference_ci_pp": 0.33,
+   "words": {
+    "TSS": "published claim holds",
+    "body": "published claim holds"
+   },
+   "same_words": {
+    "TSS": true,
+    "body": false
+   }
+  },
+  "same_sizes": true
+ },
+ "indep:25.12": {
+  "nearest_gene_sets_that_differ_from_v112": 0,
+  "loci": 1061,
+  "confident": 702,
+  "clusters": 406,
+  "genes": 454,
+  "pairs": {
+   "est": {
+    "prec_L2G05": 56.78,
+    "rec_L2G05": 39.49,
+    "rec_L2Gtop": 48.26,
+    "prec_TSS": 40.58,
+    "rec_TSS": 40.62,
+    "prec_TSS_S": 50.64,
+    "A_TSS": 16.19,
+    "N_TSS": 6.13,
+    "C_TSS": 10.06,
+    "Frec_TSS": 7.63,
+    "prec_body": 46.02,
+    "rec_body": 49.01,
+    "prec_body_S": 56.16,
+    "A_body": 10.76,
+    "N_body": 0.62,
+    "C_body": 10.14,
+    "Frec_body": -0.75
+   },
+   "ci95": {
+    "A_TSS": [
+     10.47,
+     21.68
+    ],
+    "N_TSS": [
+     1.49,
+     10.82
+    ],
+    "A_body": [
+     6.05,
+     14.9
+    ],
+    "N_body": [
+     -2.04,
+     3.03
+    ],
+    "Frec_TSS": [
+     3.52,
+     11.91
+    ],
+    "Frec_body": [
+     -3.22,
+     1.57
+    ]
+   },
+   "max_abs_difference_est_pp": 0.005,
+   "max_abs_difference_ci_pp": 0.28,
+   "words": {
+    "TSS": "published claim holds",
+    "body": "holds as published, better naming not shown"
+   },
+   "same_words": {
+    "TSS": true,
+    "body": true
+   }
+  },
+  "gene_once": {
+   "est": {
+    "prec_L2G05": 57.13,
+    "rec_L2G05": 41.12,
+    "rec_L2Gtop": 48.92,
+    "prec_TSS": 39.84,
+    "rec_TSS": 39.93,
+    "prec_TSS_S": 49.06,
+    "A_TSS": 17.28,
+    "N_TSS": 8.07,
+    "C_TSS": 9.21,
+    "Frec_TSS": 8.98,
+    "prec_body": 45.76,
+    "rec_body": 49.38,
+    "prec_body_S": 55.59,
+    "A_body": 11.37,
+    "N_body": 1.54,
+    "C_body": 9.84,
+    "Frec_body": -0.47
+   },
+   "ci95": {
+    "A_TSS": [
+     12.8,
+     22.02
+    ],
+    "N_TSS": [
+     3.92,
+     12.45
+    ],
+    "A_body": [
+     7.97,
+     14.91
+    ],
+    "N_body": [
+     -0.71,
+     3.82
+    ],
+    "Frec_TSS": [
+     5.42,
+     12.84
+    ],
+    "Frec_body": [
+     -2.41,
+     1.44
+    ]
+   },
+   "max_abs_difference_est_pp": 0.005,
+   "max_abs_difference_ci_pp": 0.2,
+   "words": {
+    "TSS": "published claim holds",
+    "body": "holds as published, better naming not shown"
+   },
+   "same_words": {
+    "TSS": true,
+    "body": true
+   }
+  },
+  "same_sizes": true
+ },
+ "all_match": false
+}

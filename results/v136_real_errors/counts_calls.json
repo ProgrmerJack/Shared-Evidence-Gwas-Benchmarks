@@ -1,0 +1,122 @@
+{
+ "PRIMARY: one locus per gene, new genes": {
+  "loci": 1694,
+  "genes": 1694,
+  "gtex": {
+   "any call": 819,
+   "single call": 458,
+   "wrong": 117,
+   "wrong, genes": 117,
+   "wrong, blocks": 83,
+   "wrong, no altering variant": 94,
+   "several genes named": 361
+  },
+  "eother": {
+   "any call": 899,
+   "single call": 504,
+   "wrong": 130,
+   "wrong, genes": 130,
+   "wrong, blocks": 102,
+   "wrong, no altering variant": 94,
+   "several genes named": 395
+  },
+  "eqtl": {
+   "any call": 1042,
+   "single call": 520,
+   "wrong": 121,
+   "wrong, genes": 121,
+   "wrong, blocks": 91,
+   "wrong, no altering variant": 86,
+   "several genes named": 522
+  },
+  "sqtl": {
+   "any call": 732,
+   "single call": 452,
+   "wrong": 144,
+   "wrong, genes": 144,
+   "wrong, blocks": 107,
+   "wrong, no altering variant": 122,
+   "several genes named": 280
+  }
+ },
+ "one locus per gene, seen genes": {
+  "loci": 427,
+  "genes": 427,
+  "gtex": {
+   "any call": 232,
+   "single call": 145,
+   "wrong": 24,
+   "wrong, genes": 24,
+   "wrong, blocks": 22,
+   "wrong, no altering variant": 21,
+   "several genes named": 87
+  },
+  "eother": {
+   "any call": 235,
+   "single call": 125,
+   "wrong": 22,
+   "wrong, genes": 22,
+   "wrong, blocks": 22,
+   "wrong, no altering variant": 15,
+   "several genes named": 110
+  },
+  "eqtl": {
+   "any call": 277,
+   "single call": 133,
+   "wrong": 20,
+   "wrong, genes": 20,
+   "wrong, blocks": 20,
+   "wrong, no altering variant": 14,
+   "several genes named": 144
+  },
+  "sqtl": {
+   "any call": 208,
+   "single call": 135,
+   "wrong": 34,
+   "wrong, genes": 34,
+   "wrong, blocks": 24,
+   "wrong, no altering variant": 31,
+   "several genes named": 73
+  }
+ },
+ "all signals, new genes": {
+  "loci": 8368,
+  "genes": 1694,
+  "gtex": {
+   "any call": 2479,
+   "single call": 1568,
+   "wrong": 578,
+   "wrong, genes": 426,
+   "wrong, blocks": 231,
+   "wrong, no altering variant": 503,
+   "several genes named": 911
+  },
+  "eother": {
+   "any call": 2716,
+   "single call": 1672,
+   "wrong": 633,
+   "wrong, genes": 453,
+   "wrong, blocks": 247,
+   "wrong, no altering variant": 550,
+   "several genes named": 1044
+  },
+  "eqtl": {
+   "any call": 3353,
+   "single call": 1878,
+   "wrong": 677,
+   "wrong, genes": 462,
+   "wrong, blocks": 244,
+   "wrong, no altering variant": 586,
+   "several genes named": 1475
+  },
+  "sqtl": {
+   "any call": 2201,
+   "single call": 1535,
+   "wrong": 632,
+   "wrong, genes": 440,
+   "wrong, blocks": 226,
+   "wrong, no altering variant": 547,
+   "several genes named": 666
+  }
+ }
+}

@@ -1,0 +1,2144 @@
+{
+ "shared": {
+  "all new signals (DECIDES)": {
+   "loci with one call each": 762,
+   "genes": 547,
+   "same gene named": {
+    "est": 87.85801340645946,
+    "ci95": [
+     85.32812457074412,
+     90.4023513579716
+    ]
+   },
+   "both name the same WRONG gene, % of loci": {
+    "est": 21.721511273613654,
+    "ci95": [
+     18.451137945593135,
+     24.954793258205658
+    ]
+   },
+   "wrong, % of loci where both agree": {
+    "est": 25.445775116433797,
+    "ci95": [
+     21.656587285902503,
+     29.183408840279146
+    ]
+   },
+   "GTEx wrong, % of loci": {
+    "est": 30.009140767824498,
+    "ci95": [
+     26.256428646727514,
+     33.78419877819548
+    ]
+   },
+   "if GTEx is wrong, the others make the same wrong call": {
+    "est": 71.51268115942028,
+    "ci95": [
+     65.02654661461062,
+     77.90973665973665
+    ]
+   },
+   "if GTEx is wrong, the others name the true gene": {
+    "est": 13.224637681159418,
+    "ci95": [
+     8.789307538394981,
+     17.972028563692973
+    ]
+   },
+   "counts": {
+    "both same wrong": 162,
+    "GTEx wrong": 228,
+    "others wrong": 230
+   },
+   "word": "between 10% and 25%, or not settled",
+   "same or different wrong genes expected if errors were independent, % of loci (upper limit for the same one)": 9.031351396036126,
+   "highest lower bound the shared share can reach": 26.256428646727514
+  },
+  "no altering variant in the encoding gene": {
+   "loci with one call each": 687,
+   "genes": 499,
+   "same gene named": {
+    "est": 87.97595190380761,
+    "ci95": [
+     85.04489617689826,
+     90.69591039204703
+    ]
+   },
+   "both name the same WRONG gene, % of loci": {
+    "est": 23.38009352037408,
+    "ci95": [
+     19.961941298258427,
+     26.919417024647352
+    ]
+   },
+   "wrong, % of loci where both agree": {
+    "est": 27.24780701754386,
+    "ci95": [
+     23.22244491333007,
+     31.25403996871129
+    ]
+   },
+   "GTEx wrong, % of loci": {
+    "est": 31.947227788911153,
+    "ci95": [
+     28.00197125793549,
+     36.01096198127392
+    ]
+   },
+   "if GTEx is wrong, the others make the same wrong call": {
+    "est": 72.72727272727273,
+    "ci95": [
+     66.15772632388486,
+     79.33341836734694
+    ]
+   },
+   "if GTEx is wrong, the others name the true gene": {
+    "est": 12.02651515151515,
+    "ci95": [
+     7.394972804442322,
+     16.757805304844357
+    ]
+   },
+   "counts": {
+    "both same wrong": 156,
+    "GTEx wrong": 215,
+    "others wrong": 217
+   },
+   "word": "between 10% and 25%, or not settled",
+   "same or different wrong genes expected if errors were independent, % of loci (upper limit for the same one)": 9.885183137028069,
+   "highest lower bound the shared share can reach": 28.00197125793549
+  },
+  "strongest signal per gene": {
+   "loci with one call each": 255,
+   "genes": 255,
+   "same gene named": {
+    "est": 88.23529411764706,
+    "ci95": [
+     83.71212121212123,
+     92.15686274509804
+    ]
+   },
+   "both name the same WRONG gene, % of loci": {
+    "est": 12.941176470588236,
+    "ci95": [
+     9.05511811023622,
+     17.20486581729465
+    ]
+   },
+   "wrong, % of loci where both agree": {
+    "est": 14.666666666666666,
+    "ci95": [
+     10.344471359361641,
+     19.38391048160746
+    ]
+   },
+   "GTEx wrong, % of loci": {
+    "est": 20.0,
+    "ci95": [
+     15.139442231075698,
+     25.291828793774318
+    ]
+   },
+   "if GTEx is wrong, the others make the same wrong call": {
+    "est": 64.70588235294117,
+    "ci95": [
+     50.00000000000001,
+     77.77777777777777
+    ]
+   },
+   "if GTEx is wrong, the others name the true gene": {
+    "est": 19.607843137254903,
+    "ci95": [
+     8.888888888888891,
+     31.57894736842105
+    ]
+   },
+   "counts": {
+    "both same wrong": 33,
+    "GTEx wrong": 51,
+    "others wrong": 53
+   },
+   "word": "between 10% and 25%, or not settled",
+   "same or different wrong genes expected if errors were independent, % of loci (upper limit for the same one)": 4.1568627450980395,
+   "highest lower bound the shared share can reach": 15.139442231075698
+  }
+ },
+ "value at all loci": {
+  "cS2G, GTEx": {
+   "all new signals": {
+    "loci": 8368,
+    "gain by the true gene": {
+     "est": 0.06449224568673485,
+     "ci95": [
+      -0.6905879976574502,
+      0.8178193775385494
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 63.29932563846859,
+     "ci95": [
+      61.270158589914274,
+      65.4693101459246
+     ]
+    },
+    "accuracy with E": {
+     "est": 63.3638178841553,
+     "ci95": [
+      61.29921348377643,
+      65.46237458877192
+     ]
+    },
+    "nearest gene body": {
+     "est": 62.43350884537448,
+     "ci95": [
+      60.25805182149491,
+      64.64795875097604
+     ]
+    },
+    "loci with a call": {
+     "loci": 2479,
+     "gain": {
+      "est": 0.6034781232097727,
+      "ci95": [
+       -0.7060773193584265,
+       1.985896644153065
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 5889,
+     "gain": {
+      "est": -0.12843719680929983,
+      "ci95": [
+       -0.705138284470301,
+       0.4739054355590562
+      ]
+     }
+    }
+   },
+   "strongest signal per gene": {
+    "loci": 1694,
+    "gain by the true gene": {
+     "est": -0.1770956316410862,
+     "ci95": [
+      -1.4486387806984542,
+      1.0607291069993965
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 72.49114521841794,
+     "ci95": [
+      70.03271601347006,
+      74.95363754786247
+     ]
+    },
+    "accuracy with E": {
+     "est": 72.31404958677686,
+     "ci95": [
+      69.87717977011847,
+      74.73632403678201
+     ]
+    },
+    "nearest gene body": {
+     "est": 71.7827626918536,
+     "ci95": [
+      69.22090486785713,
+      74.27098847976306
+     ]
+    },
+    "loci with a call": {
+     "loci": 819,
+     "gain": {
+      "est": 0.1221001221001221,
+      "ci95": [
+       -2.1622597326568447,
+       2.4020683409510837
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 875,
+     "gain": {
+      "est": -0.45714285714285713,
+      "ci95": [
+       -1.5687104345970555,
+       0.6130604113477098
+      ]
+     }
+    }
+   },
+   "all new signals, no altering variant in the encoding gene": {
+    "loci": 7081,
+    "gain by the true gene": {
+     "est": 0.2752550820266281,
+     "ci95": [
+      -0.5930279922757601,
+      1.0808379883531436
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 56.656809544880375,
+     "ci95": [
+      54.55895638661035,
+      58.91527902982944
+     ]
+    },
+    "accuracy with E": {
+     "est": 56.932064626907,
+     "ci95": [
+      54.856762229561134,
+      59.249860936287874
+     ]
+    },
+    "nearest gene body": {
+     "est": 56.19179894379786,
+     "ci95": [
+      53.97406562942831,
+      58.52144969260317
+     ]
+    },
+    "loci with a call": {
+     "loci": 2229,
+     "gain": {
+      "est": 0.9194444750944327,
+      "ci95": [
+       -0.5862084783458646,
+       2.329732787327952
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 4852,
+     "gain": {
+      "est": -0.23370185727865656,
+      "ci95": [
+       -1.004713105051877,
+       0.5289688732459222
+      ]
+     }
+    }
+   }
+  },
+  "L2G, eQTL": {
+   "all new signals": {
+    "loci": 8368,
+    "gain by the true gene": {
+     "est": 0.3608124628414322,
+     "ci95": [
+      -0.02041915185269595,
+      0.7475895036285931
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 64.92478148972297,
+     "ci95": [
+      62.83199097012272,
+      67.13122061751388
+     ]
+    },
+    "accuracy with E": {
+     "est": 65.2855939525644,
+     "ci95": [
+      63.19384220410206,
+      67.44516184718066
+     ]
+    },
+    "nearest gene body": {
+     "est": 62.43350884537448,
+     "ci95": [
+      60.25805182149491,
+      64.64795875097604
+     ]
+    },
+    "loci with a call": {
+     "loci": 3353,
+     "gain": {
+      "est": 0.506830339703268,
+      "ci95": [
+       0.0014591513345775095,
+       1.0496412671807276
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 5015,
+     "gain": {
+      "est": -0.03291224048196159,
+      "ci95": [
+       -0.27354336214277486,
+       0.21085511827281067
+      ]
+     }
+    }
+   },
+   "strongest signal per gene": {
+    "loci": 1694,
+    "gain by the true gene": {
+     "est": 0.1770956316410862,
+     "ci95": [
+      -0.34307875894988066,
+      0.7125130745433116
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 74.40377804014167,
+     "ci95": [
+      71.8117868699311,
+      76.88844988566619
+     ]
+    },
+    "accuracy with E": {
+     "est": 74.58087367178277,
+     "ci95": [
+      72.02074144271788,
+      77.0310000907615
+     ]
+    },
+    "nearest gene body": {
+     "est": 71.7827626918536,
+     "ci95": [
+      69.22090486785713,
+      74.27098847976306
+     ]
+    },
+    "loci with a call": {
+     "loci": 1042,
+     "gain": {
+      "est": 0.44145873320537427,
+      "ci95": [
+       -0.2808685993284845,
+       1.2241018638128627
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 652,
+     "gain": {
+      "est": -0.24539877300613497,
+      "ci95": [
+       -0.7891166222586598,
+       0.22728196600147804
+      ]
+     }
+    }
+   },
+   "all new signals, no altering variant in the encoding gene": {
+    "loci": 7081,
+    "gain by the true gene": {
+     "est": 0.497145285876476,
+     "ci95": [
+      0.10585444696040398,
+      0.9235006833024182
+     ]
+    },
+    "word": "helps, less than 2 points",
+    "accuracy without E": {
+     "est": 57.7095674181327,
+     "ci95": [
+      55.498125803933206,
+      60.06443256709837
+     ]
+    },
+    "accuracy with E": {
+     "est": 58.20671270400916,
+     "ci95": [
+      56.00377105468468,
+      60.54315890677006
+     ]
+    },
+    "nearest gene body": {
+     "est": 56.19179894379786,
+     "ci95": [
+      53.97406562942831,
+      58.52144969260317
+     ]
+    },
+    "loci with a call": {
+     "loci": 2992,
+     "gain": {
+      "est": 0.6980207753841432,
+      "ci95": [
+       0.1616133720593344,
+       1.2685253927972977
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 4089,
+     "gain": {
+      "est": -0.14652590441944402,
+      "ci95": [
+       -0.503260956775691,
+       0.15856557831273357
+      ]
+     }
+    }
+   }
+  },
+  "L2G, sQTL": {
+   "all new signals": {
+    "loci": 8368,
+    "gain by the true gene": {
+     "est": -0.0821119388201669,
+     "ci95": [
+      -0.40085744732799117,
+      0.258632303784915
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 65.36770589138457,
+     "ci95": [
+      63.30374214360467,
+      67.47453463508427
+     ]
+    },
+    "accuracy with E": {
+     "est": 65.2855939525644,
+     "ci95": [
+      63.19384220410206,
+      67.44516184718066
+     ]
+    },
+    "nearest gene body": {
+     "est": 62.43350884537448,
+     "ci95": [
+      60.25805182149491,
+      64.64795875097604
+     ]
+    },
+    "loci with a call": {
+     "loci": 2201,
+     "gain": {
+      "est": -0.2546319102353585,
+      "ci95": [
+       -0.9088488400673158,
+       0.4202284888239595
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 6167,
+     "gain": {
+      "est": -0.010647209097951766,
+      "ci95": [
+       -0.24424307681864363,
+       0.2511765146511566
+      ]
+     }
+    }
+   },
+   "strongest signal per gene": {
+    "loci": 1694,
+    "gain by the true gene": {
+     "est": -0.3512396694214876,
+     "ci95": [
+      -0.8631500251247043,
+      0.15139806383127954
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 74.93211334120426,
+     "ci95": [
+      72.42635471409018,
+      77.32508947507209
+     ]
+    },
+    "accuracy with E": {
+     "est": 74.58087367178277,
+     "ci95": [
+      72.02074144271788,
+      77.0310000907615
+     ]
+    },
+    "nearest gene body": {
+     "est": 71.7827626918536,
+     "ci95": [
+      69.22090486785713,
+      74.27098847976306
+     ]
+    },
+    "loci with a call": {
+     "loci": 732,
+     "gain": {
+      "est": -0.7103825136612022,
+      "ci95": [
+       -1.8421935711762627,
+       0.45275844993400655
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 962,
+     "gain": {
+      "est": -0.07796257796257797,
+      "ci95": [
+       -0.39142463203484607,
+       0.22305590914350856
+      ]
+     }
+    }
+   },
+   "all new signals, no altering variant in the encoding gene": {
+    "loci": 7081,
+    "gain by the true gene": {
+     "est": -0.2207748743316459,
+     "ci95": [
+      -0.6344323770561513,
+      0.19664871066446774
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 58.427487578340816,
+     "ci95": [
+      56.28428397506064,
+      60.71607290870829
+     ]
+    },
+    "accuracy with E": {
+     "est": 58.20671270400916,
+     "ci95": [
+      56.00377105468468,
+      60.54315890677006
+     ]
+    },
+    "nearest gene body": {
+     "est": 56.19179894379786,
+     "ci95": [
+      53.97406562942831,
+      58.52144969260317
+     ]
+    },
+    "loci with a call": {
+     "loci": 1922,
+     "gain": {
+      "est": -0.415177176775115,
+      "ci95": [
+       -1.1695648563585346,
+       0.34804446221144747
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 5159,
+     "gain": {
+      "est": -0.1276119322441116,
+      "ci95": [
+       -0.41266960799771024,
+       0.15955318807362948
+      ]
+     }
+    }
+   }
+  },
+  "L2G, eQTL features from GTEx only": {
+   "all new signals": {
+    "loci": 8368,
+    "gain by the true gene": {
+     "est": 0.23001889569720488,
+     "ci95": [
+      -0.0782235712006045,
+      0.5477905388494497
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 64.92478148972297,
+     "ci95": [
+      62.83199097012272,
+      67.13122061751388
+     ]
+    },
+    "accuracy with E": {
+     "est": 65.15480038542017,
+     "ci95": [
+      62.999126958057076,
+      67.34938490468012
+     ]
+    },
+    "nearest gene body": {
+     "est": 62.43350884537448,
+     "ci95": [
+      60.25805182149491,
+      64.64795875097604
+     ]
+    },
+    "loci with a call": {
+     "loci": 2479,
+     "gain": {
+      "est": 0.2789975524782155,
+      "ci95": [
+       -0.31811875023559183,
+       0.8950760193286704
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 5889,
+     "gain": {
+      "est": -0.03428814494910045,
+      "ci95": [
+       -0.23729351117242392,
+       0.17268309646998808
+      ]
+     }
+    }
+   },
+   "strongest signal per gene": {
+    "loci": 1694,
+    "gain by the true gene": {
+     "est": 0.06493506493506493,
+     "ci95": [
+      -0.371722609798291,
+      0.4827152882585577
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 74.40377804014167,
+     "ci95": [
+      71.8117868699311,
+      76.88844988566619
+     ]
+    },
+    "accuracy with E": {
+     "est": 74.46871310507674,
+     "ci95": [
+      71.85675869735444,
+      76.95265337641362
+     ]
+    },
+    "nearest gene body": {
+     "est": 71.7827626918536,
+     "ci95": [
+      69.22090486785713,
+      74.27098847976306
+     ]
+    },
+    "loci with a call": {
+     "loci": 819,
+     "gain": {
+      "est": 0.29914529914529914,
+      "ci95": [
+       -0.5228753810975609,
+       1.0813106567215356
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 875,
+     "gain": {
+      "est": -0.15428571428571428,
+      "ci95": [
+       -0.5041556687808871,
+       0.15594663568332542
+      ]
+     }
+    }
+   },
+   "all new signals, no altering variant in the encoding gene": {
+    "loci": 7081,
+    "gain by the true gene": {
+     "est": 0.28644281115211345,
+     "ci95": [
+      -0.053314642618083656,
+      0.6385669647619082
+     ]
+    },
+    "word": "no material gain",
+    "accuracy without E": {
+     "est": 57.7095674181327,
+     "ci95": [
+      55.498125803933206,
+      60.06443256709837
+     ]
+    },
+    "accuracy with E": {
+     "est": 57.9960102292848,
+     "ci95": [
+      55.75418260625427,
+      60.353542061286014
+     ]
+    },
+    "nearest gene body": {
+     "est": 56.19179894379786,
+     "ci95": [
+      53.97406562942831,
+      58.52144969260317
+     ]
+    },
+    "loci with a call": {
+     "loci": 2229,
+     "gain": {
+      "est": 0.38212888074825196,
+      "ci95": [
+       -0.24273239111794728,
+       1.0167754670562523
+      ]
+     }
+    },
+    "loci without a call": {
+     "loci": 4852,
+     "gain": {
+      "est": -0.03939866256192788,
+      "ci95": [
+       -0.2898717838867836,
+       0.20498643680748435
+      ]
+     }
+    }
+   }
+  }
+ },
+ "errors": {
+  "strongest signal per gene (LEADS)": {
+   "gtex": {
+    "wrong, % of single calls": {
+     "est": 25.54585152838428,
+     "ci95": [
+      20.843091334894616,
+      30.32306313757926
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 14.857142857142858,
+     "ci95": [
+      10.670356857257097,
+      19.178762587317415
+     ]
+    },
+    "wrong where it is not": {
+     "est": 60.18518518518518,
+     "ci95": [
+      50.00000000000001,
+      69.56608695652174
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 23.580786026200872,
+     "ci95": [
+      19.730865440346545,
+      27.682492107970063
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 35.042735042735046,
+     "ci95": [
+      25.9836841308298,
+      44.538006111535516
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 15.129151291512915,
+     "ci95": [
+      10.611956443354728,
+      19.811989152853094
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 36.36363636363637,
+     "ci95": [
+      27.49952290076336,
+      45.20577724836213
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 50.90909090909091,
+     "ci95": [
+      36.36363636363637,
+      64.5841346153846
+     ]
+    },
+    "pairs": {
+     "named genes": 1504,
+     "precision_pct": 41.95478723404255,
+     "true gene named, % of all loci": 37.24911452184179,
+     "nearest gene right, % of all loci": 71.78276269185359
+    },
+    "rows": {
+     "single": 458,
+     "any": 819
+    }
+   },
+   "eother": {
+    "wrong, % of single calls": {
+     "est": 25.793650793650794,
+     "ci95": [
+      21.54811715481172,
+      29.96389891696751
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 16.581632653061224,
+     "ci95": [
+      12.529944717444716,
+      20.868015227771316
+     ]
+    },
+    "wrong where it is not": {
+     "est": 58.035714285714285,
+     "ci95": [
+      48.71794871794872,
+      67.14339019189765
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 22.22222222222222,
+     "ci95": [
+      18.70967741935484,
+      25.786194473332348
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 34.61538461538461,
+     "ci95": [
+      26.270435148455345,
+      43.925233644859816
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 18.30065359477124,
+     "ci95": [
+      13.467989349078175,
+      23.443349753694584
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 30.92105263157895,
+     "ci95": [
+      23.48414702581369,
+      38.41580675422137
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 58.69565217391305,
+     "ci95": [
+      43.90243902439025,
+      73.07692307692308
+     ]
+    },
+    "pairs": {
+     "named genes": 1647,
+     "precision_pct": 41.16575591985428,
+     "true gene named, % of all loci": 40.023612750885476,
+     "nearest gene right, % of all loci": 71.78276269185359
+    },
+    "rows": {
+     "single": 504,
+     "any": 899
+    }
+   },
+   "eqtl": {
+    "wrong, % of single calls": {
+     "est": 23.26923076923077,
+     "ci95": [
+      19.056740574422303,
+      27.62454794415977
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 14.320388349514563,
+     "ci95": [
+      10.309278350515465,
+      18.518725198412696
+     ]
+    },
+    "wrong where it is not": {
+     "est": 57.407407407407405,
+     "ci95": [
+      47.47474747474748,
+      67.3076923076923
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 20.76923076923077,
+     "ci95": [
+      17.187260352760735,
+      24.691358024691358
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 32.231404958677686,
+     "ci95": [
+      23.076923076923077,
+      41.88095238095237
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 15.9375,
+     "ci95": [
+      11.603848246525205,
+      20.529949148533586
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 29.801324503311257,
+     "ci95": [
+      22.2972972972973,
+      37.76625295508274
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 51.02040816326531,
+     "ci95": [
+      34.99801587301587,
+      66.0377358490566
+     ]
+    },
+    "pairs": {
+     "named genes": 2198,
+     "precision_pct": 37.76160145586897,
+     "true gene named, % of all loci": 48.99645808736718,
+     "nearest gene right, % of all loci": 71.78276269185359
+    },
+    "rows": {
+     "single": 520,
+     "any": 1042
+    }
+   },
+   "sqtl": {
+    "wrong, % of single calls": {
+     "est": 31.858407079646017,
+     "ci95": [
+      27.736923582523264,
+      36.11721328035558
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 18.34319526627219,
+     "ci95": [
+      14.284805525263542,
+      22.259760871375814
+     ]
+    },
+    "wrong where it is not": {
+     "est": 71.9298245614035,
+     "ci95": [
+      64.35643564356435,
+      79.24528301886792
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 25.221238938053098,
+     "ci95": [
+      21.25800103849719,
+      29.435762782098692
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 31.25,
+     "ci95": [
+      23.80952380952381,
+      38.92225615882329
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 16.370106761565836,
+     "ci95": [
+      12.230015987210232,
+      20.477815699658702
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 47.58064516129032,
+     "ci95": [
+      38.921324018629406,
+      56.71641791044776
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 82.97872340425532,
+     "ci95": [
+      71.66666666666666,
+      92.85714285714286
+     ]
+    },
+    "pairs": {
+     "named genes": 1239,
+     "precision_pct": 40.839386602098465,
+     "true gene named, % of all loci": 29.87012987012987,
+     "nearest gene right, % of all loci": 71.78276269185359
+    },
+    "rows": {
+     "single": 452,
+     "any": 732
+    }
+   }
+  },
+  "all new signals": {
+   "gtex": {
+    "wrong, % of single calls": {
+     "est": 37.9015616999488,
+     "ci95": [
+      34.72200840244551,
+      41.06996867192861
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 20.0,
+     "ci95": [
+      16.817502049863403,
+      23.18912059550826
+     ]
+    },
+    "wrong where it is not": {
+     "est": 72.54552652414884,
+     "ci95": [
+      68.51409116818927,
+      76.35375883590434
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 35.22772657450077,
+     "ci95": [
+      32.167846208609134,
+      38.139433310131594
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 41.99530516431925,
+     "ci95": [
+      37.6955427262277,
+      46.34773920305416
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 18.553178847296493,
+     "ci95": [
+      15.243050151879325,
+      21.8457556824688
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 48.03921568627451,
+     "ci95": [
+      42.939822976470026,
+      53.16098605789698
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 74.70887918486171,
+     "ci95": [
+      69.4876039336579,
+      79.78888415269489
+     ]
+    },
+    "pairs": {
+     "named genes": 4073,
+     "precision_pct": 40.019641541861034,
+     "true gene named, % of all loci": 19.478967495219884,
+     "nearest gene right, % of all loci": 57.516730401529635
+    },
+    "rows": {
+     "single": 1568,
+     "any": 2479
+    }
+   },
+   "eother": {
+    "wrong, % of single calls": {
+     "est": 38.43463472345459,
+     "ci95": [
+      35.203532222304375,
+      41.65886764858404
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 22.631578947368414,
+     "ci95": [
+      19.1061829538546,
+      26.346854183624068
+     ]
+    },
+    "wrong where it is not": {
+     "est": 68.60446570972886,
+     "ci95": [
+      64.3104325050598,
+      72.71646951506592
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 34.817854678103124,
+     "ci95": [
+      32.085588779493,
+      37.63053533966886
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 35.45989698307579,
+     "ci95": [
+      30.611710527403666,
+      40.43155814437279
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 22.76909722222222,
+     "ci95": [
+      19.10915668662675,
+      26.645874393244227
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 42.38267355134825,
+     "ci95": [
+      37.72384814104612,
+      47.137750383172126
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 73.98030942334739,
+     "ci95": [
+      68.60628007217322,
+      79.23979871553884
+     ]
+    },
+    "pairs": {
+     "named genes": 4595,
+     "precision_pct": 38.49836779107726,
+     "true gene named, % of all loci": 21.140057361376673,
+     "nearest gene right, % of all loci": 57.516730401529635
+    },
+    "rows": {
+     "single": 1672,
+     "any": 2716
+    }
+   },
+   "eqtl": {
+    "wrong, % of single calls": {
+     "est": 36.642387989678625,
+     "ci95": [
+      33.44295189698105,
+      39.856280734708044
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 22.121993127147768,
+     "ci95": [
+      18.673097889920435,
+      25.711537448689715
+     ]
+    },
+    "wrong where it is not": {
+     "est": 68.4703196347032,
+     "ci95": [
+      64.20166668679391,
+      72.62957403493138
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 32.818320431620926,
+     "ci95": [
+      30.047735832077443,
+      35.72109080897595
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 35.7070707070707,
+     "ci95": [
+      31.434604884561878,
+      40.0836366257329
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 22.124284971398858,
+     "ci95": [
+      18.43812411536864,
+      26.00558557604012
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 40.78808446455505,
+     "ci95": [
+      36.323960104560584,
+      45.1470740507137
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 71.75032175032175,
+     "ci95": [
+      66.06418194144098,
+      77.18861926033242
+     ]
+    },
+    "pairs": {
+     "named genes": 6328,
+     "precision_pct": 36.21997471554994,
+     "true gene named, % of all loci": 27.390057361376673,
+     "nearest gene right, % of all loci": 57.516730401529635
+    },
+    "rows": {
+     "single": 1878,
+     "any": 3353
+    }
+   },
+   "sqtl": {
+    "wrong, % of single calls": {
+     "est": 41.00776397515528,
+     "ci95": [
+      37.74163248382113,
+      43.973092438736124
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 23.204556711243193,
+     "ci95": [
+      19.832450585350667,
+      26.419675861326123
+     ]
+    },
+    "wrong where it is not": {
+     "est": 76.58730158730158,
+     "ci95": [
+      72.81567457451673,
+      80.12505103322655
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 35.07479296066252,
+     "ci95": [
+      32.115633467750534,
+      38.02456063533909
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 37.29924242424242,
+     "ci95": [
+      32.66728548663089,
+      42.07310832988645
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 20.272518646012625,
+     "ci95": [
+      16.973364301801805,
+      23.59755903435857
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 56.59176029962546,
+     "ci95": [
+      51.676405691242486,
+      61.16186356244035
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 84.11716171617161,
+     "ci95": [
+      79.375,
+      88.54654760380659
+     ]
+    },
+    "pairs": {
+     "named genes": 3345,
+     "precision_pct": 39.37219730941704,
+     "true gene named, % of all loci": 15.73852772466539,
+     "nearest gene right, % of all loci": 57.516730401529635
+    },
+    "rows": {
+     "single": 1535,
+     "any": 2201
+    }
+   }
+  },
+  "no altering variant in the encoding gene": {
+   "gtex": {
+    "wrong, % of single calls": {
+     "est": 39.35048613412882,
+     "ci95": [
+      35.994598298125936,
+      42.78638972229737
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 19.532115171650055,
+     "ci95": [
+      16.187931378959608,
+      22.933625719715025
+     ]
+    },
+    "wrong where it is not": {
+     "est": 72.926731078905,
+     "ci95": [
+      68.93393923850995,
+      76.73321055787869
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 38.667964865760695,
+     "ci95": [
+      35.36210749191312,
+      41.9402320529982
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 44.660876757650946,
+     "ci95": [
+      40.20177761455596,
+      49.181993212271905
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 18.061366806136682,
+     "ci95": [
+      14.53524832080474,
+      21.554171417156336
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 48.36427939876216,
+     "ci95": [
+      43.19156598171504,
+      53.46120034796245
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 75.70058997050148,
+     "ci95": [
+      70.49256796432881,
+      80.79748203629276
+     ]
+    },
+    "pairs": {
+     "named genes": 3653,
+     "precision_pct": 39.41965507801807,
+     "true gene named, % of all loci": 20.336110718825022,
+     "nearest gene right, % of all loci": 51.46165795791555
+    },
+    "rows": {
+     "single": 1410,
+     "any": 2229
+    }
+   },
+   "eother": {
+    "wrong, % of single calls": {
+     "est": 39.27739303162077,
+     "ci95": [
+      36.09449241848757,
+      42.44779537191994
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 21.117486338797814,
+     "ci95": [
+      17.48386569681637,
+      24.70539267566732
+     ]
+    },
+    "wrong where it is not": {
+     "est": 69.457928802589,
+     "ci95": [
+      65.11142030248413,
+      73.73449831204749
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 38.57813926021366,
+     "ci95": [
+      35.48067505411255,
+      41.55365994728432
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 38.666666666666664,
+     "ci95": [
+      33.85237625731904,
+      44.01117466291492
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 20.5979381443299,
+     "ci95": [
+      16.775691946920713,
+      24.37030758539975
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 42.95416666666666,
+     "ci95": [
+      37.95733435554315,
+      47.86804065970731
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 75.14245014245014,
+     "ci95": [
+      69.82502880184332,
+      80.43141729369681
+     ]
+    },
+    "pairs": {
+     "named genes": 4085,
+     "precision_pct": 37.74785801713586,
+     "true gene named, % of all loci": 21.776585228075128,
+     "nearest gene right, % of all loci": 51.46165795791555
+    },
+    "rows": {
+     "single": 1484,
+     "any": 2417
+    }
+   },
+   "eqtl": {
+    "wrong, % of single calls": {
+     "est": 37.11459771878677,
+     "ci95": [
+      33.86036798176967,
+      40.08330004718619
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 19.87141444114738,
+     "ci95": [
+      16.397091094343452,
+      23.230016462055726
+     ]
+    },
+    "wrong where it is not": {
+     "est": 69.1355140186916,
+     "ci95": [
+      64.8249172825381,
+      73.31092776395238
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 36.45248324893868,
+     "ci95": [
+      33.4356373116048,
+      39.48668690873489
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 39.13112164296999,
+     "ci95": [
+      34.56083168270139,
+      43.856673650179715
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 19.405204460966544,
+     "ci95": [
+      15.904129723951455,
+      22.92274796616562
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 40.893832943013265,
+     "ci95": [
+      36.28957395776925,
+      45.405293421372825
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 72.87581699346404,
+     "ci95": [
+      67.25139814602007,
+      78.27005214552983
+     ]
+    },
+    "pairs": {
+     "named genes": 5632,
+     "precision_pct": 35.68892045454545,
+     "true gene named, % of all loci": 28.385821211693262,
+     "nearest gene right, % of all loci": 51.46165795791555
+    },
+    "rows": {
+     "single": 1666,
+     "any": 2992
+    }
+   },
+   "sqtl": {
+    "wrong, % of single calls": {
+     "est": 44.0083135391924,
+     "ci95": [
+      40.639948854486896,
+      47.24805747119178
+     ]
+    },
+    "wrong where the nearest gene is the true one": {
+     "est": 24.034157832744405,
+     "ci95": [
+      20.174630773756988,
+      27.722451721927975
+     ]
+    },
+    "wrong where it is not": {
+     "est": 77.78491859468723,
+     "ci95": [
+      73.93207106963388,
+      81.42257135977584
+     ]
+    },
+    "nearest gene wrong at the same loci": {
+     "est": 39.50514647664291,
+     "ci95": [
+      36.26867136851204,
+      42.73529898680509
+     ]
+    },
+    "called gene is the nearest, % of wrong calls": {
+     "est": 39.42971887550201,
+     "ci95": [
+      34.46499621495818,
+      44.62502315272153
+     ]
+    },
+    "wrong, lead inside the true gene": {
+     "est": 20.670903954802263,
+     "ci95": [
+      16.838062296012488,
+      24.486590994606797
+     ]
+    },
+    "wrong, lead within 50 kb": {
+     "est": 58.12623274161736,
+     "ci95": [
+      53.13366702371727,
+      62.7408109492186
+     ]
+    },
+    "wrong, lead farther": {
+     "est": 85.13400335008374,
+     "ci95": [
+      80.39153373213692,
+      89.6306981828655
+     ]
+    },
+    "pairs": {
+     "named genes": 2939,
+     "precision_pct": 37.4276964954066,
+     "true gene named, % of all loci": 15.534529021324673,
+     "nearest gene right, % of all loci": 51.46165795791555
+    },
+    "rows": {
+     "single": 1327,
+     "any": 1922
+    }
+   }
+  }
+ },
+ "sensitivity": {
+  "cS2G, GTEx": {
+   "clean, and no altering variant in any signal of the encoding gene": {
+    "wrong rows": 213,
+    "genes": 165,
+    "A": {
+     "est": 4.444444444444444,
+     "ci95": [
+      0.4869833200425305,
+      8.592382955987441
+     ]
+    },
+    "B": {
+     "est": -2.323232323232323,
+     "ci95": [
+      -5.308958054439983,
+      0.3311258278145696
+     ]
+    },
+    "word": "real errors are rewarded; a cost by the true gene is not shown"
+   },
+   "clean, not a trans signal of another protein": {
+    "wrong rows": 395,
+    "genes": 312,
+    "A": {
+     "est": 7.6923076923076925,
+     "ci95": [
+      4.534937431762829,
+      10.796109018769082
+     ]
+    },
+    "B": {
+     "est": -2.1901709401709395,
+     "ci95": [
+      -4.612219080982524,
+      0.22526352883495682
+     ]
+    },
+    "word": "real errors are rewarded; a cost by the true gene is not shown"
+   },
+   "clean, first or second signal of the protein": {
+    "wrong rows": 164,
+    "genes": 148,
+    "A": {
+     "est": 6.756756756756757,
+     "ci95": [
+      1.7123287671232876,
+      11.832312173563677
+     ]
+    },
+    "B": {
+     "est": -3.0405405405405403,
+     "ci95": [
+      -7.692307692307695,
+      1.460122370115926
+     ]
+    },
+    "word": "real errors are rewarded; a cost by the true gene is not shown"
+   },
+   "clean, third or later signal": {
+    "wrong rows": 262,
+    "genes": 214,
+    "A": {
+     "est": 6.580996884735202,
+     "ci95": [
+      2.884435724962631,
+      10.378513984345163
+     ]
+    },
+    "B": {
+     "est": -1.985981308411215,
+     "ci95": [
+      -4.1866332305151435,
+      0.0
+     ]
+    },
+    "word": "real errors are rewarded; a cost by the true gene is not shown"
+   },
+   "clean, nearest gene is the true one": {
+    "wrong rows": 122,
+    "genes": 111,
+    "A": {
+     "est": 9.90990990990991,
+     "ci95": [
+      4.545454545454547,
+      15.726179808841097
+     ]
+    },
+    "B": {
+     "est": -9.00900900900901,
+     "ci95": [
+      -14.000877192982456,
+      -4.25531914893617
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is not the true one": {
+    "wrong rows": 304,
+    "genes": 254,
+    "A": {
+     "est": 5.643044619422572,
+     "ci95": [
+      2.03610712577714,
+      9.397958000728694
+     ]
+    },
+    "B": {
+     "est": 0.5249343832020997,
+     "ci95": [
+      -1.5903307888040712,
+      2.789086192543257
+     ]
+    },
+    "word": "real errors are rewarded; a cost by the true gene is not shown"
+   }
+  },
+  "L2G, eQTL": {
+   "clean, and no altering variant in any signal of the encoding gene": {
+    "wrong rows": 251,
+    "genes": 182,
+    "A": {
+     "est": 2.3763736263736264,
+     "ci95": [
+      0.8942645164156557,
+      4.1621171268334765
+     ]
+    },
+    "B": {
+     "est": -1.5407509157509156,
+     "ci95": [
+      -3.392078533990333,
+      -0.19077297308806015
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, not a trans signal of another protein": {
+    "wrong rows": 465,
+    "genes": 343,
+    "A": {
+     "est": 3.0442176870748296,
+     "ci95": [
+      1.6127042483660137,
+      4.654276399008294
+     ]
+    },
+    "B": {
+     "est": -1.6120019436345965,
+     "ci95": [
+      -2.968413100840234,
+      -0.5544195334830546
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, first or second signal of the protein": {
+    "wrong rows": 165,
+    "genes": 153,
+    "A": {
+     "est": 3.496732026143791,
+     "ci95": [
+      1.469745088075881,
+      5.810900389025388
+     ]
+    },
+    "B": {
+     "est": -1.9172113289760346,
+     "ci95": [
+      -3.8393300614947967,
+      -0.5336787780067819
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, third or later signal": {
+    "wrong rows": 340,
+    "genes": 245,
+    "A": {
+     "est": 2.3537414965986394,
+     "ci95": [
+      0.9893190175991596,
+      3.9497245179063363
+     ]
+    },
+    "B": {
+     "est": -1.1802721088435373,
+     "ci95": [
+      -2.4460663287551774,
+      -0.19580470604664227
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is the true one": {
+    "wrong rows": 150,
+    "genes": 137,
+    "A": {
+     "est": 3.321167883211679,
+     "ci95": [
+      0.9734205998033434,
+      6.148160660660659
+     ]
+    },
+    "B": {
+     "est": -2.9927007299270074,
+     "ci95": [
+      -5.7443687263328735,
+      -0.7533898541040212
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is not the true one": {
+    "wrong rows": 355,
+    "genes": 266,
+    "A": {
+     "est": 2.446741854636591,
+     "ci95": [
+      1.180531103286385,
+      3.861336002372476
+     ]
+    },
+    "B": {
+     "est": -0.7158521303258146,
+     "ci95": [
+      -1.5923216482164826,
+      -0.07785382979009871
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   }
+  },
+  "L2G, sQTL": {
+   "clean, and no altering variant in any signal of the encoding gene": {
+    "wrong rows": 240,
+    "genes": 181,
+    "A": {
+     "est": 6.600368324125229,
+     "ci95": [
+      3.949408184780526,
+      9.595201164874547
+     ]
+    },
+    "B": {
+     "est": -2.0741252302025783,
+     "ci95": [
+      -4.17101417824074,
+      -0.3969590123730998
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, not a trans signal of another protein": {
+    "wrong rows": 439,
+    "genes": 326,
+    "A": {
+     "est": 7.014570552147239,
+     "ci95": [
+      4.912818708341422,
+      9.19590721909118
+     ]
+    },
+    "B": {
+     "est": -2.8642638036809815,
+     "ci95": [
+      -4.425390126117496,
+      -1.5695447437316628
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, first or second signal of the protein": {
+    "wrong rows": 212,
+    "genes": 189,
+    "A": {
+     "est": 7.156084656084656,
+     "ci95": [
+      4.038388324873097,
+      10.507607746068722
+     ]
+    },
+    "B": {
+     "est": -3.994708994708995,
+     "ci95": [
+      -6.729833260680035,
+      -1.6396564068123105
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, third or later signal": {
+    "wrong rows": 250,
+    "genes": 191,
+    "A": {
+     "est": 6.601657940663175,
+     "ci95": [
+      4.042367209252517,
+      9.341102778892454
+     ]
+    },
+    "B": {
+     "est": -1.7015706806282722,
+     "ci95": [
+      -2.9674252154269367,
+      -0.5265507518796992
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is the true one": {
+    "wrong rows": 147,
+    "genes": 126,
+    "A": {
+     "est": 6.884920634920635,
+     "ci95": [
+      3.3695203018325546,
+      11.00846501644136
+     ]
+    },
+    "B": {
+     "est": -4.404761904761905,
+     "ci95": [
+      -7.797207735767056,
+      -1.576542243462976
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is not the true one": {
+    "wrong rows": 315,
+    "genes": 250,
+    "A": {
+     "est": 7.131666666666666,
+     "ci95": [
+      4.64406932476841,
+      9.716075102880659
+     ]
+    },
+    "B": {
+     "est": -2.481666666666667,
+     "ci95": [
+      -4.090121047308963,
+      -1.0660304607673041
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   }
+  },
+  "L2G, eQTL features from GTEx only": {
+   "clean, and no altering variant in any signal of the encoding gene": {
+    "wrong rows": 213,
+    "genes": 165,
+    "A": {
+     "est": 2.1717171717171717,
+     "ci95": [
+      -0.020624791458124805,
+      4.618311458482546
+     ]
+    },
+    "B": {
+     "est": -1.0404040404040404,
+     "ci95": [
+      -2.3406000363108204,
+      -0.16337216704863802
+     ]
+    },
+    "word": "reward for real errors not shown"
+   },
+   "clean, not a trans signal of another protein": {
+    "wrong rows": 395,
+    "genes": 312,
+    "A": {
+     "est": 4.038461538461538,
+     "ci95": [
+      2.123324051155116,
+      6.228712022351602
+     ]
+    },
+    "B": {
+     "est": -1.1137820512820513,
+     "ci95": [
+      -2.078927160173772,
+      -0.3262987012987019
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, first or second signal of the protein": {
+    "wrong rows": 164,
+    "genes": 148,
+    "A": {
+     "est": 1.9988738738738738,
+     "ci95": [
+      -0.03788870323958028,
+      4.2859209656084625
+     ]
+    },
+    "B": {
+     "est": -1.2443693693693694,
+     "ci95": [
+      -2.677448156682028,
+      -0.2098162651597782
+     ]
+    },
+    "word": "reward for real errors not shown"
+   },
+   "clean, third or later signal": {
+    "wrong rows": 262,
+    "genes": 214,
+    "A": {
+     "est": 4.357476635514018,
+     "ci95": [
+      2.2523374554054594,
+      6.90282738095238
+     ]
+    },
+    "B": {
+     "est": -1.0630841121495327,
+     "ci95": [
+      -2.2094674947145876,
+      -0.14759311100292244
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is the true one": {
+    "wrong rows": 122,
+    "genes": 111,
+    "A": {
+     "est": 5.472972972972973,
+     "ci95": [
+      2.023652882205514,
+      9.6484765625
+     ]
+    },
+    "B": {
+     "est": -3.033033033033033,
+     "ci95": [
+      -6.00040650406504,
+      -0.5940384292666556
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   },
+   "clean, nearest gene is not the true one": {
+    "wrong rows": 304,
+    "genes": 254,
+    "A": {
+     "est": 2.877296587926509,
+     "ci95": [
+      0.9064885496183206,
+      5.006316178191178
+     ]
+    },
+    "B": {
+     "est": -0.5511811023622047,
+     "ci95": [
+      -1.2686943307655274,
+      -0.05974914570965169
+     ]
+    },
+    "word": "real errors are rewarded and cost accuracy"
+   }
+  }
+ },
+ "wrong GTEx calls by signal rank": {
+  "UKB_PPP_EUR": {
+   "1": [
+    381,
+    27.3
+   ],
+   "2": [
+    273,
+    32.2
+   ],
+   "3": [
+    192,
+    40.6
+   ],
+   "4": [
+    133,
+    51.1
+   ],
+   "5": [
+    77,
+    49.4
+   ],
+   "6": [
+    252,
+    56.7
+   ]
+  },
+  "Sun_2018": {
+   "1": [
+    155,
+    18.7
+   ],
+   "2": [
+    59,
+    23.7
+   ],
+   "3": [
+    27,
+    25.9
+   ],
+   "4": [
+    9,
+    44.4
+   ],
+   "5": [
+    3,
+    0.0
+   ],
+   "6": [
+    7,
+    71.4
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "file_path": "C:\\Users\\Jack0\\Flames-Analysis\\results\\revision_v3\\ot_gold_standard_benchmark.tsv",
+  "n_loci": 145,
+  "n_unique_genes": 8,
+  "all_genes": [
+    "FADS1",
+    "GATA2",
+    "GMPR",
+    "ISYNA1",
+    "SCARB1",
+    "STARD3",
+    "TFR2",
+    "THEM4"
+  ],
+  "precision": {
+    "ensemble_precision": 0.19310344827586207,
+    "ensemble_ci": [
+      0.1310344827586207,
+      0.2620689655172414
+    ],
+    "distance_precision": 0.296551724137931,
+    "distance_ci": [
+      0.2206896551724138,
+      0.3724137931034483
+    ],
+    "n_loci": 145
+  },
+  "diagnosis": {
+    "ensemble_correct_genes": [
+      "GATA2",
+      "SCARB1",
+      "TFR2",
+      "THEM4"
+    ],
+    "n_ensemble_correct_genes": 4,
+    "blood_trait_genes": [
+      "FADS1",
+      "GATA2",
+      "GMPR",
+      "ISYNA1",
+      "SCARB1",
+      "TFR2",
+      "THEM4"
+    ],
+    "n_blood_genes": 7,
+    "single_gene_loci_count": 145,
+    "hypothesis": "The 8-gene claim likely refers to ensemble-correct genes (8 loci where ensemble = OT gene)"
+  }
+}

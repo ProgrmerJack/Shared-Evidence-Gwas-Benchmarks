@@ -1,0 +1,78 @@
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.prefix, expected .venv, got results/v125_qtl_new_labels/review/../../../.venv
+<frozen site>:101: RuntimeWarning: Unexpected value in sys.exec_prefix, expected .venv, got results/v125_qtl_new_labels/review/../../../.venv
+results/v125_qtl_new_labels/review/r7_compare.py:22: RuntimeWarning: divide by zero encountered in divide
+  x=r[:,J[a],0]/r[:,J[b],qb]; print(f'ratio {a} / {b}: {e[J[a],0]/e[J[b],qb]:.1f}  95% {ci(x)}  denominator<=0 in {100*(r[:,J[b],qb]<=0).mean():.1f}% of replicates')
+results/v125_qtl_new_labels/review/r7_compare.py:23: RuntimeWarning: divide by zero encountered in divide
+  x=rq/r[:,J[b],qb]; print(f'ratio mean of three / {b}: {mq/e[J[b],qb]:.1f} {ci(x)}')
+label-gene clusters, seeds resampled; points
+panel                                      n=   749 genes=  672  all12: +5.35 [+3.51, +7.28] | eQTL+sQTL (no pQTL in either): +2.10 [+0.73, +3.45] | registered base: +2.59 [+1.14, +4.17]
+protein                                    n=   569 genes=  560  all12: +6.24 [+4.14, +8.42] | eQTL+sQTL (no pQTL in either): +2.60 [+1.02, +4.24] | registered base: +2.60 [+1.02, +4.24]
+metabolite                                 n=   180 genes=  121  all12: +2.56 [-0.55, +6.08] | eQTL+sQTL (no pQTL in either): +0.53 [-1.54, +2.80] | registered base: +2.56 [-0.55, +6.08]
+metabolite_ext                             n=   296 genes=  198  all12: +0.91 [-1.07, +2.96] | eQTL+sQTL (no pQTL in either): -0.08 [-1.54, +1.41] | registered base: +0.91 [-1.07, +2.96]
+burden+CRISPRi v117                        n=  1326 genes=  558  all12: +0.18 [-0.96, +1.42] | eQTL+sQTL (no pQTL in either): +0.23 [-0.73, +1.31] | registered base: +0.18 [-0.96, +1.42]
+burden                                     n=  1173 genes=  518  all12: +0.22 [-0.99, +1.55] | eQTL+sQTL (no pQTL in either): +0.11 [-0.87, +1.24] | registered base: +0.22 [-0.99, +1.55]
+CRISPRi                                    n=   153 genes=   42  all12: -0.07 [-3.75, +3.74] | eQTL+sQTL (no pQTL in either): +1.18 [-1.99, +4.93] | registered base: -0.07 [-3.75, +3.74]
+burden+CRISPRi v112 (no training genes)    n=  1061 genes=  454  all12: -0.51 [-2.01, +1.08] | eQTL+sQTL (no pQTL in either): -0.32 [-1.73, +1.24] | registered base: -0.51 [-2.01, +1.08]
+new CRISPRi v124                           n=   629 genes=  137  all12: +0.91 [-1.41, +3.41] | eQTL+sQTL (no pQTL in either): +0.97 [-1.06, +3.12] | registered base: +0.91 [-1.41, +3.41]
+all CRISPRi + burden (v117 + v124)         n=  1955 genes=  686  all12: +0.42 [-0.63, +1.50] | eQTL+sQTL (no pQTL in either): +0.47 [-0.45, +1.40] | registered base: +0.42 [-0.63, +1.50]
+coding_ind                                 n=  2279 genes=  729  all12: +0.87 [-0.12, +1.99] | eQTL+sQTL (no pQTL in either): -0.02 [-0.73, +0.76] | registered base: +0.87 [-0.12, +1.99]
+pQTL coloc                                 n=  5691 genes=  804  all12: +17.95 [+13.38, +23.09] | eQTL+sQTL (no pQTL in either): +2.57 [+0.29, +5.35] | registered base: +17.95 [+13.38, +23.09]
+eQTL coloc                                 n= 18648 genes= 4058  all12: +3.63 [+3.01, +4.35] | eQTL+sQTL (no pQTL in either): +3.43 [+2.94, +3.97] | registered base: +3.63 [+3.01, +4.35]
+sQTL coloc                                 n= 11899 genes= 2750  all12: +6.89 [+5.86, +7.92] | eQTL+sQTL (no pQTL in either): +5.83 [+4.70, +6.91] | registered base: +6.89 [+5.86, +7.92]
+
+Differences
+panel (registered base) - burden+CRISPRi v117 (all12): +2.41 [+0.46, +4.31]
+panel (eQTL+sQTL (no pQTL in either)) - burden+CRISPRi v117 (eQTL+sQTL (no pQTL in either)): +1.87 [+0.17, +3.55]
+protein (eQTL+sQTL (no pQTL in either)) - burden+CRISPRi v117 (eQTL+sQTL (no pQTL in either)): +2.37 [+0.45, +4.30]
+metabolite (all12) - burden+CRISPRi v117 (all12): +2.37 [-1.08, +6.06]
+panel (registered base) - burden+CRISPRi v112 (no training genes) (all12): +3.10 [+0.89, +5.24]
+protein (eQTL+sQTL (no pQTL in either)) - pQTL coloc (eQTL+sQTL (no pQTL in either)): +0.03 [-3.02, +2.85]
+protein (all12) - pQTL coloc (all12): -11.71 [-17.10, -6.71]
+pQTL coloc (eQTL+sQTL (no pQTL in either)) - burden+CRISPRi v117 (eQTL+sQTL (no pQTL in either)): +2.34 [-0.23, +5.21]
+protein (eQTL+sQTL (no pQTL in either)) - metabolite (eQTL+sQTL (no pQTL in either)): +2.07 [-0.63, +4.71]
+pQTL coloc (all12) - panel (registered base): +15.36 [+10.47, +20.67]
+eQTL coloc (all12) - panel (registered base): +1.04 [-0.67, +2.72]
+sQTL coloc (all12) - panel (registered base): +4.30 [+2.44, +6.15]
+panel (registered base) - new CRISPRi v124 (all12): +1.68 [-1.16, +4.45]
+new CRISPRi v124 (all12) - burden+CRISPRi v117 (all12): +0.72 [-1.97, +3.54]
+panel (registered base) - all CRISPRi + burden (v117 + v124) (all12): +2.17 [+0.27, +4.03]
+pQTL coloc (all12) - new CRISPRi v124 (all12): +17.04 [+11.84, +22.78]
+eQTL coloc (all12) - new CRISPRi v124 (all12): +2.73 [+0.20, +5.13]
+sQTL coloc (all12) - new CRISPRi v124 (all12): +5.98 [+3.32, +8.43]
+pQTL coloc (all12) - burden+CRISPRi v117 (all12): +17.76 [+12.95, +23.08]
+eQTL coloc (all12) - burden+CRISPRi v117 (all12): +3.45 [+2.03, +4.77]
+sQTL coloc (all12) - burden+CRISPRi v117 (all12): +6.70 [+5.07, +8.30]
+mean of the three QTL label sets, all12: +9.49 [+7.74, +11.39]  minus panel: +6.90 [+4.68, +9.21]  minus burden+CRISPRi: +9.31 [+7.19, +11.52]
+ratio pQTL coloc / panel: 6.9  95% [4.01, 16.29]  denominator<=0 in 0.0% of replicates
+ratio eQTL coloc / panel: 1.4  95% [0.83, 3.32]  denominator<=0 in 0.0% of replicates
+ratio sQTL coloc / panel: 2.7  95% [1.62, 6.14]  denominator<=0 in 0.0% of replicates
+ratio mean of three / panel: 3.7 [2.22, 8.37]
+ratio pQTL coloc / burden+CRISPRi v117: 97.1  95% [-457.12, 504.68]  denominator<=0 in 39.1% of replicates
+ratio eQTL coloc / burden+CRISPRi v117: 19.7  95% [-83.06, 99.36]  denominator<=0 in 39.1% of replicates
+ratio sQTL coloc / burden+CRISPRi v117: 37.3  95% [-165.97, 187.71]  denominator<=0 in 39.1% of replicates
+ratio mean of three / burden+CRISPRi v117: 51.4 [-235.91, 263.39]
+ratio pQTL coloc / new CRISPRi v124: 19.8  95% [-185.5, 169.57]  denominator<=0 in 23.1% of replicates
+ratio eQTL coloc / new CRISPRi v124: 4.0  95% [-38.35, 33.62]  denominator<=0 in 23.1% of replicates
+ratio sQTL coloc / new CRISPRi v124: 7.6  95% [-74.42, 63.81]  denominator<=0 in 23.1% of replicates
+ratio mean of three / new CRISPRi v124: 10.5 [-98.62, 90.02]
+ratio pQTL coloc / all CRISPRi + burden (v117 + v124): 43.1  95% [-345.83, 428.48]  denominator<=0 in 23.3% of replicates
+ratio eQTL coloc / all CRISPRi + burden (v117 + v124): 8.7  95% [-67.7, 88.47]  denominator<=0 in 23.3% of replicates
+ratio sQTL coloc / all CRISPRi + burden (v117 + v124): 16.5  95% [-139.33, 163.9]  denominator<=0 in 23.3% of replicates
+ratio mean of three / all CRISPRi + burden (v117 + v124): 22.8 [-176.64, 224.24]
+
+Each gene once
+panel                                      all12: +5.95 [+4.09, +7.84] | eQTL+sQTL (no pQTL in either): +2.43 [+1.06, +3.92] | registered base: +2.90 [+1.46, +4.38]
+protein                                    all12: +6.30 [+4.33, +8.47] | eQTL+sQTL (no pQTL in either): +2.64 [+1.13, +4.36] | registered base: +2.64 [+1.13, +4.36]
+metabolite                                 all12: +4.51 [+0.55, +8.88] | eQTL+sQTL (no pQTL in either): +1.43 [-0.99, +4.44] | registered base: +4.51 [+0.55, +8.88]
+metabolite_ext                             all12: +0.97 [-1.37, +3.43] | eQTL+sQTL (no pQTL in either): -0.48 [-2.51, +1.41] | registered base: +0.97 [-1.37, +3.43]
+burden+CRISPRi v117                        all12: -0.48 [-1.72, +0.72] | eQTL+sQTL (no pQTL in either): -0.57 [-1.61, +0.44] | registered base: -0.48 [-1.72, +0.72]
+burden                                     all12: -0.44 [-1.73, +0.74] | eQTL+sQTL (no pQTL in either): -0.65 [-1.83, +0.33] | registered base: -0.44 [-1.73, +0.74]
+CRISPRi                                    all12: -1.36 [-6.20, +2.70] | eQTL+sQTL (no pQTL in either): +0.04 [-4.11, +3.32] | registered base: -1.36 [-6.20, +2.70]
+burden+CRISPRi v112 (no training genes)    all12: -1.35 [-2.90, +0.05] | eQTL+sQTL (no pQTL in either): -1.19 [-2.52, +0.01] | registered base: -1.35 [-2.90, +0.05]
+new CRISPRi v124                           all12: +1.32 [-0.39, +3.49] | eQTL+sQTL (no pQTL in either): +1.38 [-0.29, +3.56] | registered base: +1.32 [-0.39, +3.49]
+all CRISPRi + burden (v117 + v124)         all12: -0.23 [-1.35, +0.77] | eQTL+sQTL (no pQTL in either): -0.27 [-1.19, +0.58] | registered base: -0.23 [-1.35, +0.77]
+coding_ind                                 all12: +0.96 [+0.05, +1.95] | eQTL+sQTL (no pQTL in either): -0.10 [-0.79, +0.62] | registered base: +0.96 [+0.05, +1.95]
+pQTL coloc                                 all12: +17.98 [+15.72, +20.25] | eQTL+sQTL (no pQTL in either): +1.01 [-0.04, +2.07] | registered base: +17.98 [+15.72, +20.25]
+eQTL coloc                                 all12: +3.97 [+3.45, +4.50] | eQTL+sQTL (no pQTL in either): +4.06 [+3.60, +4.54] | registered base: +3.97 [+3.45, +4.50]
+sQTL coloc                                 all12: +6.63 [+5.86, +7.46] | eQTL+sQTL (no pQTL in either): +5.80 [+5.04, +6.58] | registered base: +6.63 [+5.86, +7.46]
+panel - R, each gene once (sets resampled independently): +3.38 [+1.46, +5.29]

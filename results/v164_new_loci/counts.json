@@ -1,0 +1,39 @@
+{
+ "new GWAS studies": 32715,
+ "their credible sets": 82824,
+ "clean loci": {
+  "loci": 1575,
+  "genes": 336,
+  "studies": 507
+ },
+ "by type": {
+  "metabolite": {
+   "loci": 33,
+   "genes": 33,
+   "studies": 16
+  },
+  "mendelian": {
+   "loci": 142,
+   "genes": 105,
+   "studies": 80
+  },
+  "burden": {
+   "loci": 1400,
+   "genes": 234,
+   "studies": 434
+  }
+ },
+ "dropped, labels disagree": 3,
+ "gene not used in F63": {
+  "loci": 415,
+  "genes": 228,
+  "studies": 245
+ },
+ "gene not judged in F88": {
+  "loci": 484,
+  "genes": 258,
+  "studies": 275
+ },
+ "mean coincidental share": 0.07800364271191666,
+ "sha256 of loci (id, gene)": "31fe2db03f0740e9c10aec2df9cbf695d9ea0d3220213b89dc9f5f3f91b765d4"
+}

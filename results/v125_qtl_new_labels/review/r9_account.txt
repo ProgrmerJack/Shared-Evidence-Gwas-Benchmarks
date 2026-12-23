@@ -1,0 +1,30 @@
+           grp                               part  size      sum    mean  share  points
+0            R     QTL gene is label, not nearest    35    655.0  18.714  0.026   0.494
+1            R  QTL gene neither/nearest is label   231   -110.0  -0.476  0.174  -0.083
+2            R             no discordant QTL gene  1060   -235.0  -0.222  0.799  -0.177
+3   metabolite     QTL gene is label, not nearest     9    105.0  11.667  0.050   0.583
+4   metabolite  QTL gene neither/nearest is label    32    105.0   3.281  0.178   0.583
+5   metabolite             no discordant QTL gene   139   -115.0  -0.827  0.772  -0.639
+6    pQTLcoloc     QTL gene is label, not nearest   410   6865.0  16.744  0.072   1.206
+7    pQTLcoloc  QTL gene neither/nearest is label  1162  -3685.0  -3.171  0.204  -0.648
+8    pQTLcoloc             no discordant QTL gene  4119  11455.0   2.781  0.724   2.013
+9      protein     QTL gene is label, not nearest    48    780.0  16.250  0.084   1.371
+10     protein  QTL gene neither/nearest is label    77     30.0   0.390  0.135   0.053
+11     protein             no discordant QTL gene   444    670.0   1.509  0.780   1.178
+gap protein-R 2.37
+                                   share effect (mean of the two rates)  rate effect (mean of the two shares)
+part                                                                                                         
+QTL gene is label, not nearest                                     1.01                                 -0.14
+QTL gene neither/nearest is label                                  0.00                                  0.13
+no discordant QTL gene                                            -0.01                                  1.37
+{'share effect (mean of the two rates)': 1.0, 'rate effect (mean of the two shares)': 1.36}
+share of loci where a QTL gene other than the nearest is the label R +2.64 [+1.72, +3.63]
+share of loci where a QTL gene other than the nearest is the label protein +8.44 [+6.10, +10.82]
+share of loci where a QTL gene other than the nearest is the label metabolite +5.00 [+1.91, +8.33]
+share of loci where a QTL gene other than the nearest is the label pQTLcoloc +7.20 [+4.37, +10.86]
+protein - R +5.80 [+3.26, +8.31]  metabolite - R +2.36 [-0.78, +5.80]
+dilution share implied by nearest-body accuracy 0.21; protein gain after dilution 2.05; R minus that -1.82 [-3.46, -0.20]
+genes shared by protein panel and R: 22  metabolite and R: 20
+  same genes only, protein: n=23 +0.00 [+0.00, +0.00]
+  same genes only, metabolite: n=37 +0.00 [-7.50, +8.33]
+  same genes only, R: n=97 -1.55 [-4.20, +0.55]

@@ -1,0 +1,87 @@
+{
+  "n_sig_p05": {
+    "metric": "n_sig_p05",
+    "top25_threshold": 1652.0,
+    "rescued_n": 25,
+    "rescued_in_top25": 6,
+    "rescued_top25_rate": 0.24,
+    "expected_rate": 0.25,
+    "binom_p_one_sided_greater": 0.6217214883623932,
+    "wilson_ci95": [
+      0.11496313693401444,
+      0.4342968335542908
+    ],
+    "rescued_median": 1461.0,
+    "library_median": 1453.0,
+    "rescued_mean": 1554.44,
+    "library_mean": 1642.9285424690856
+  },
+  "n_medium_lfc05": {
+    "metric": "n_medium_lfc05",
+    "top25_threshold": 480.0,
+    "rescued_n": 25,
+    "rescued_in_top25": 5,
+    "rescued_top25_rate": 0.2,
+    "expected_rate": 0.25,
+    "binom_p_one_sided_greater": 0.7862590765611852,
+    "wilson_ci95": [
+      0.08860584686802575,
+      0.39130950369540335
+    ],
+    "rescued_median": 245.0,
+    "library_median": 238.0,
+    "rescued_mean": 304.8,
+    "library_mean": 377.83802959659437
+  },
+  "n_strong_lfc1": {
+    "metric": "n_strong_lfc1",
+    "top25_threshold": 28.0,
+    "rescued_n": 25,
+    "rescued_in_top25": 6,
+    "rescued_top25_rate": 0.24,
+    "expected_rate": 0.25,
+    "binom_p_one_sided_greater": 0.6217214883623932,
+    "wilson_ci95": [
+      0.11496313693401444,
+      0.4342968335542908
+    ],
+    "rescued_median": 10.0,
+    "library_median": 9.0,
+    "rescued_mean": 25.56,
+    "library_mean": 49.139164808433
+  },
+  "max_abs_lfc": {
+    "metric": "max_abs_lfc",
+    "top25_threshold": 2.8329938511209702,
+    "rescued_n": 25,
+    "rescued_in_top25": 3,
+    "rescued_top25_rate": 0.12,
+    "expected_rate": 0.25,
+    "binom_p_one_sided_greater": 0.9678914791182933,
+    "wilson_ci95": [
+      0.041668171504403606,
+      0.29955793920927326
+    ],
+    "rescued_median": 1.81269669608858,
+    "library_median": 2.1482842179918,
+    "rescued_mean": 1.9884532181077454,
+    "library_mean": 2.2639189367876424
+  },
+  "top1pct_mean_lfc": {
+    "metric": "top1pct_mean_lfc",
+    "top25_threshold": 0.999389861725827,
+    "rescued_n": 25,
+    "rescued_in_top25": 6,
+    "rescued_top25_rate": 0.24,
+    "expected_rate": 0.25,
+    "binom_p_one_sided_greater": 0.6217214883623932,
+    "wilson_ci95": [
+      0.11496313693401444,
+      0.4342968335542908
+    ],
+    "rescued_median": 0.830361159962854,
+    "library_median": 0.8120231890559942,
+    "rescued_mean": 0.8386723696425823,
+    "library_mean": 0.8848569756374096
+  }
+}

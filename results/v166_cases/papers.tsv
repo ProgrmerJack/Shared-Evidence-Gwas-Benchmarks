@@ -1,0 +1,8 @@
+called gene	encoding gene	pmid	trait	evidence	variant	max r2 with a protein lead	mentions of the called gene	mentions of the encoding gene	verdict
+ARL14EP	FSHB	41578317	endometriosis and bipolar disorder	SMR, MAGMA, fastBAT	rs11031047	0.828	14.0	0.0	case
+ARL14EP	FSHB	36720993	polycystic ovary syndrome	TWAS					not assessable: variant not given in the text read
+ARL14EP	FSHB	39299614	fibrinogen and C-reactive protein	colocalisation	rs1228479	0.086	8.0	2.0	another signal
+PFKM	COL2A1	40079200	osteoarthritis	TWAS, colocalisation			6.0	0.0	not assessable: variant not given in the text read
+UBXN4	LCT	39999931	obesity and metabolic disorders	cross-trait GWAS					not assessable: variant not given in the text read
+UBXN4	LCT	41695715	inflammatory bowel disease (names both genes)	multi-omic					not assessable: variant not given in the text read
+TMEM50B	IFNGR2	PPR853512	Sjogren's syndrome (preprint)	SMR, colocalisation					not assessable: variant not given in the text read

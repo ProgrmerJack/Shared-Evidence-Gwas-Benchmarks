@@ -1,0 +1,105 @@
+{
+  "design": "unique-gene (reuse=1) loci only; non-L2G functional model; gene-blocked LOGO",
+  "benchmarks": {
+    "FinnGen_unique": {
+      "n_unique_loci": 48,
+      "top1": {
+        "n": 48,
+        "int": 0.4375,
+        "dist": 0.5,
+        "adv_pp": -6.25,
+        "boot95_pp": [
+          -20.83,
+          8.33
+        ],
+        "p_greater": 0.8665771484375,
+        "MDE80_pp": 20.2
+      },
+      "top3": {
+        "n": 48,
+        "int": 0.8958,
+        "dist": 0.9375,
+        "adv_pp": -4.17,
+        "boot95_pp": [
+          -16.67,
+          8.33
+        ],
+        "p_greater": 0.85546875,
+        "MDE80_pp": 9.8
+      },
+      "mrr": {
+        "n": 48,
+        "int": 0.6582,
+        "dist": 0.704,
+        "adv_pp": -4.58,
+        "boot95_pp": [
+          -13.54,
+          4.19
+        ],
+        "p_greater": 0.8443883017443405,
+        "MDE80_pp": 18.4
+      },
+      "pair_auc": {
+        "auc_integrator": 0.5097,
+        "auc_distance": 0.4391,
+        "delta_auc": 0.0706,
+        "n_pairs": 166
+      }
+    },
+    "E2G_unique": {
+      "n_unique_loci": 82,
+      "top1": {
+        "n": 82,
+        "int": 0.439,
+        "dist": 0.4512,
+        "adv_pp": -1.22,
+        "boot95_pp": [
+          -9.76,
+          7.32
+        ],
+        "p_greater": 0.696380615234375,
+        "MDE80_pp": 15.4
+      },
+      "top3": {
+        "n": 82,
+        "int": 0.7195,
+        "dist": 0.6463,
+        "adv_pp": 7.32,
+        "boot95_pp": [
+          -3.66,
+          18.29
+        ],
+        "p_greater": 0.13158798217773438,
+        "MDE80_pp": 14.8
+      },
+      "mrr": {
+        "n": 82,
+        "int": 0.6231,
+        "dist": 0.599,
+        "adv_pp": 2.41,
+        "boot95_pp": [
+          -3.92,
+          8.75
+        ],
+        "p_greater": 0.21506875870105518,
+        "MDE80_pp": 15.2
+      },
+      "pair_auc": {
+        "auc_integrator": 0.9445,
+        "auc_distance": 0.8692,
+        "delta_auc": 0.0753,
+        "n_pairs": 2726
+      }
+    }
+  },
+  "pooled": {
+    "top1": {
+      "pooled_n": 130,
+      "pooled_adv_pp": -3.08
+    },
+    "mrr": {
+      "pooled_n": 130,
+      "pooled_adv_pp": -0.17
+    }
+  }
+}

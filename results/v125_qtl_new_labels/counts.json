@@ -1,0 +1,270 @@
+{
+ "pooled": {
+  "loci": 749,
+  "genes": 672,
+  "clusters": 647,
+  "coding": 180,
+  "has_P": 0.401,
+  "has_E": 0.672,
+  "has_S": 0.511,
+  "families": {
+   "ALL": {
+    "share_of_loci_changed": 0.0739,
+    "loci_changed_in_most_seeds": 52,
+    "worst_case_half_width_pp": 1.86,
+    "half_width_if_60pct_informative_pp": 1.44,
+    "margin_over_that": 1.39,
+    "largest_possible_gain_pp": 7.4
+   },
+   "EQTL": {
+    "share_of_loci_changed": 0.0421,
+    "loci_changed_in_most_seeds": 25,
+    "worst_case_half_width_pp": 1.18,
+    "half_width_if_60pct_informative_pp": 0.91,
+    "margin_over_that": 2.19,
+    "largest_possible_gain_pp": 4.2
+   },
+   "SQTL": {
+    "share_of_loci_changed": 0.0412,
+    "loci_changed_in_most_seeds": 26,
+    "worst_case_half_width_pp": 1.24,
+    "half_width_if_60pct_informative_pp": 0.96,
+    "margin_over_that": 2.09,
+    "largest_possible_gain_pp": 4.1
+   },
+   "PQTL": {
+    "share_of_loci_changed": 0.0728,
+    "loci_changed_in_most_seeds": 47,
+    "worst_case_half_width_pp": 1.83,
+    "half_width_if_60pct_informative_pp": 1.42,
+    "margin_over_that": 1.41,
+    "largest_possible_gain_pp": 7.3
+   },
+   "ALL_with_pQTL": {
+    "share_of_loci_changed": 0.1001,
+    "loci_changed_in_most_seeds": 70,
+    "worst_case_half_width_pp": 2.22,
+    "half_width_if_60pct_informative_pp": 1.72,
+    "margin_over_that": 1.17,
+    "largest_possible_gain_pp": 10.0
+   },
+   "EQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0342,
+    "loci_changed_in_most_seeds": 15,
+    "worst_case_half_width_pp": 0.97,
+    "half_width_if_60pct_informative_pp": 0.75,
+    "margin_over_that": 2.67,
+    "largest_possible_gain_pp": 3.4
+   },
+   "SQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0369,
+    "loci_changed_in_most_seeds": 16,
+    "worst_case_half_width_pp": 1.13,
+    "half_width_if_60pct_informative_pp": 0.88,
+    "margin_over_that": 2.28,
+    "largest_possible_gain_pp": 3.7
+   }
+  }
+ },
+ "metabolite": {
+  "loci": 180,
+  "genes": 121,
+  "clusters": 118,
+  "coding": 49,
+  "has_P": 0.144,
+  "has_E": 0.639,
+  "has_S": 0.5,
+  "families": {
+   "ALL": {
+    "share_of_loci_changed": 0.0756,
+    "loci_changed_in_most_seeds": 13,
+    "worst_case_half_width_pp": 3.98,
+    "half_width_if_60pct_informative_pp": 3.08,
+    "margin_over_that": 0.65,
+    "largest_possible_gain_pp": 7.6
+   },
+   "EQTL": {
+    "share_of_loci_changed": 0.0244,
+    "loci_changed_in_most_seeds": 1,
+    "worst_case_half_width_pp": 1.47,
+    "half_width_if_60pct_informative_pp": 1.14,
+    "margin_over_that": 1.76,
+    "largest_possible_gain_pp": 2.4
+   },
+   "SQTL": {
+    "share_of_loci_changed": 0.0367,
+    "loci_changed_in_most_seeds": 6,
+    "worst_case_half_width_pp": 2.8,
+    "half_width_if_60pct_informative_pp": 2.17,
+    "margin_over_that": 0.92,
+    "largest_possible_gain_pp": 3.7
+   },
+   "PQTL": {
+    "share_of_loci_changed": 0.0472,
+    "loci_changed_in_most_seeds": 7,
+    "worst_case_half_width_pp": 3.29,
+    "half_width_if_60pct_informative_pp": 2.55,
+    "margin_over_that": 0.79,
+    "largest_possible_gain_pp": 4.7
+   },
+   "ALL_with_pQTL": {
+    "share_of_loci_changed": 0.0756,
+    "loci_changed_in_most_seeds": 13,
+    "worst_case_half_width_pp": 3.98,
+    "half_width_if_60pct_informative_pp": 3.08,
+    "margin_over_that": 0.65,
+    "largest_possible_gain_pp": 7.6
+   },
+   "EQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0244,
+    "loci_changed_in_most_seeds": 1,
+    "worst_case_half_width_pp": 1.47,
+    "half_width_if_60pct_informative_pp": 1.14,
+    "margin_over_that": 1.76,
+    "largest_possible_gain_pp": 2.4
+   },
+   "SQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0367,
+    "loci_changed_in_most_seeds": 6,
+    "worst_case_half_width_pp": 2.8,
+    "half_width_if_60pct_informative_pp": 2.17,
+    "margin_over_that": 0.92,
+    "largest_possible_gain_pp": 3.7
+   }
+  }
+ },
+ "protein": {
+  "loci": 569,
+  "genes": 560,
+  "clusters": 541,
+  "coding": 131,
+  "has_P": 0.482,
+  "has_E": 0.682,
+  "has_S": 0.515,
+  "families": {
+   "ALL": {
+    "share_of_loci_changed": 0.0734,
+    "loci_changed_in_most_seeds": 39,
+    "worst_case_half_width_pp": 2.02,
+    "half_width_if_60pct_informative_pp": 1.56,
+    "margin_over_that": 1.28,
+    "largest_possible_gain_pp": 7.3
+   },
+   "EQTL": {
+    "share_of_loci_changed": 0.0476,
+    "loci_changed_in_most_seeds": 24,
+    "worst_case_half_width_pp": 1.47,
+    "half_width_if_60pct_informative_pp": 1.14,
+    "margin_over_that": 1.75,
+    "largest_possible_gain_pp": 4.8
+   },
+   "SQTL": {
+    "share_of_loci_changed": 0.0426,
+    "loci_changed_in_most_seeds": 20,
+    "worst_case_half_width_pp": 1.36,
+    "half_width_if_60pct_informative_pp": 1.06,
+    "margin_over_that": 1.89,
+    "largest_possible_gain_pp": 4.3
+   },
+   "PQTL": {
+    "share_of_loci_changed": 0.0808,
+    "loci_changed_in_most_seeds": 40,
+    "worst_case_half_width_pp": 2.11,
+    "half_width_if_60pct_informative_pp": 1.63,
+    "margin_over_that": 1.22,
+    "largest_possible_gain_pp": 8.1
+   },
+   "ALL_with_pQTL": {
+    "share_of_loci_changed": 0.1078,
+    "loci_changed_in_most_seeds": 57,
+    "worst_case_half_width_pp": 2.55,
+    "half_width_if_60pct_informative_pp": 1.97,
+    "margin_over_that": 1.01,
+    "largest_possible_gain_pp": 10.8
+   },
+   "EQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0373,
+    "loci_changed_in_most_seeds": 14,
+    "worst_case_half_width_pp": 1.19,
+    "half_width_if_60pct_informative_pp": 0.92,
+    "margin_over_that": 2.18,
+    "largest_possible_gain_pp": 3.7
+   },
+   "SQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.037,
+    "loci_changed_in_most_seeds": 10,
+    "worst_case_half_width_pp": 1.2,
+    "half_width_if_60pct_informative_pp": 0.93,
+    "margin_over_that": 2.15,
+    "largest_possible_gain_pp": 3.7
+   }
+  }
+ },
+ "metabolite_ext": {
+  "loci": 296,
+  "genes": 198,
+  "clusters": 191,
+  "coding": 74,
+  "has_P": 0.142,
+  "has_E": 0.547,
+  "has_S": 0.453,
+  "families": {
+   "ALL": {
+    "share_of_loci_changed": 0.0671,
+    "loci_changed_in_most_seeds": 17,
+    "worst_case_half_width_pp": 2.95,
+    "half_width_if_60pct_informative_pp": 2.28,
+    "margin_over_that": 0.88,
+    "largest_possible_gain_pp": 6.7
+   },
+   "EQTL": {
+    "share_of_loci_changed": 0.0306,
+    "loci_changed_in_most_seeds": 8,
+    "worst_case_half_width_pp": 1.6,
+    "half_width_if_60pct_informative_pp": 1.24,
+    "margin_over_that": 1.61,
+    "largest_possible_gain_pp": 3.1
+   },
+   "SQTL": {
+    "share_of_loci_changed": 0.0365,
+    "loci_changed_in_most_seeds": 8,
+    "worst_case_half_width_pp": 1.84,
+    "half_width_if_60pct_informative_pp": 1.42,
+    "margin_over_that": 1.41,
+    "largest_possible_gain_pp": 3.6
+   },
+   "PQTL": {
+    "share_of_loci_changed": 0.0471,
+    "loci_changed_in_most_seeds": 13,
+    "worst_case_half_width_pp": 2.32,
+    "half_width_if_60pct_informative_pp": 1.8,
+    "margin_over_that": 1.11,
+    "largest_possible_gain_pp": 4.7
+   },
+   "ALL_with_pQTL": {
+    "share_of_loci_changed": 0.0671,
+    "loci_changed_in_most_seeds": 17,
+    "worst_case_half_width_pp": 2.95,
+    "half_width_if_60pct_informative_pp": 2.28,
+    "margin_over_that": 0.88,
+    "largest_possible_gain_pp": 6.7
+   },
+   "EQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0306,
+    "loci_changed_in_most_seeds": 8,
+    "worst_case_half_width_pp": 1.6,
+    "half_width_if_60pct_informative_pp": 1.24,
+    "margin_over_that": 1.61,
+    "largest_possible_gain_pp": 3.1
+   },
+   "SQTL_next_to_pQTL": {
+    "share_of_loci_changed": 0.0365,
+    "loci_changed_in_most_seeds": 8,
+    "worst_case_half_width_pp": 1.84,
+    "half_width_if_60pct_informative_pp": 1.42,
+    "margin_over_that": 1.41,
+    "largest_possible_gain_pp": 3.6
+   }
+  }
+ }
+}

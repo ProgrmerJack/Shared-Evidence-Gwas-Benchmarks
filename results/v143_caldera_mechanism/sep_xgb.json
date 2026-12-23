@@ -1,0 +1,265 @@
+{
+ "model": "xgb",
+ "sets": {
+  "ALL LOCI": {
+   "genes": 747,
+   "accuracy": {
+    "LITTLE": 63.76815105987889,
+    "QTLown": 59.0273223394326,
+    "QTLsep": 59.21905166090503,
+    "CODown": 62.06941372328445,
+    "CODsep": 62.516193424153286
+   },
+   "contrasts": {
+    "QTL: separation gain (QTLsep minus QTLown)": {
+     "est": 0.19172932147241822,
+     "ci95": [
+      -9.682007828552011,
+      1.4551574495564468
+     ],
+     "word": "no material gain"
+    },
+    "QTL: cost left after separation (LITTLE minus QTLsep)": {
+     "est": 4.5490993989738735,
+     "ci95": [
+      3.5295577391107624,
+      13.868791638132304
+     ],
+     "word": "cost shown"
+    },
+    "QTL: cost at the own locus (LITTLE minus QTLown, Amendment 39's contrast on these genes)": {
+     "est": 4.7408287204462916,
+     "ci95": [
+      1.3901084570309012,
+      7.14576561466592
+     ],
+     "word": "cost shown"
+    },
+    "coding: separation gain (CODsep minus CODown)": {
+     "est": 0.44677970086883934,
+     "ci95": [
+      -3.716033969460925,
+      2.4029937469977356
+     ],
+     "word": "undecided"
+    },
+    "coding: cost left after separation (LITTLE minus CODsep)": {
+     "est": 1.251957635725617,
+     "ci95": [
+      -0.991240840276294,
+      5.021379403084851
+     ],
+     "word": "undecided"
+    }
+   }
+  },
+  "NONCODING units (coding share < 0.5)": {
+   "genes": 503,
+   "accuracy": {
+    "LITTLE": 62.05332779921739,
+    "QTLown": 58.69961772578773,
+    "QTLsep": 55.52359286475386,
+    "CODown": 58.73354347143137,
+    "CODsep": 60.371720144677
+   },
+   "contrasts": {
+    "QTL: separation gain (QTLsep minus QTLown)": {
+     "est": -3.1760248610338806,
+     "ci95": [
+      -14.541022123897505,
+      -1.7505295348094596
+     ],
+     "word": "separation hurts"
+    },
+    "QTL: cost left after separation (LITTLE minus QTLsep)": {
+     "est": 6.529734934463534,
+     "ci95": [
+      4.77677046923997,
+      17.289307611345038
+     ],
+     "word": "cost shown"
+    },
+    "QTL: cost at the own locus (LITTLE minus QTLown, Amendment 39's contrast on these genes)": {
+     "est": 3.353710073429654,
+     "ci95": [
+      -0.18822674099298073,
+      6.199524607906543
+     ],
+     "word": "undecided"
+    },
+    "coding: separation gain (CODsep minus CODown)": {
+     "est": 1.6381766732456249,
+     "ci95": [
+      -2.7205744878500475,
+      4.449657311833735
+     ],
+     "word": "undecided"
+    },
+    "coding: cost left after separation (LITTLE minus CODsep)": {
+     "est": 1.6816076545403988,
+     "ci95": [
+      -0.9262477724234143,
+      6.181711422423192
+     ],
+     "word": "undecided"
+    }
+   }
+  },
+  "BURDEN": {
+   "genes": 354,
+   "accuracy": {
+    "LITTLE": 66.3818991391809,
+    "QTLown": 62.189984145195425,
+    "QTLsep": 63.6556184357874,
+    "CODown": 66.52774280260743,
+    "CODsep": 65.85341323269688
+   },
+   "contrasts": {
+    "QTL: separation gain (QTLsep minus QTLown)": {
+     "est": 1.4656342905919757,
+     "ci95": [
+      -9.142934897224634,
+      4.081676396732636
+     ],
+     "word": "undecided"
+    },
+    "QTL: cost left after separation (LITTLE minus QTLsep)": {
+     "est": 2.7262807033935017,
+     "ci95": [
+      0.028488391181441773,
+      13.022824357849737
+     ],
+     "word": "cost shown"
+    },
+    "QTL: cost at the own locus (LITTLE minus QTLown, Amendment 39's contrast on these genes)": {
+     "est": 4.191914993985478,
+     "ci95": [
+      -0.09743425324712297,
+      7.815836101798278
+     ],
+     "word": "undecided"
+    },
+    "coding: separation gain (CODsep minus CODown)": {
+     "est": -0.6743295699105432,
+     "ci95": [
+      -5.368838716975514,
+      2.0638210167266844
+     ],
+     "word": "undecided"
+    },
+    "coding: cost left after separation (LITTLE minus CODsep)": {
+     "est": 0.5284859064840177,
+     "ci95": [
+      -2.7966942119711993,
+      4.996604861383357
+     ],
+     "word": "undecided"
+    }
+   }
+  },
+  "CRISPRI": {
+   "genes": 252,
+   "accuracy": {
+    "LITTLE": 53.52757886835625,
+    "QTLown": 49.41066954698828,
+    "QTLsep": 46.94571601382146,
+    "CODown": 49.603297988928496,
+    "CODsep": 51.266487562947624
+   },
+   "contrasts": {
+    "QTL: separation gain (QTLsep minus QTLown)": {
+     "est": -2.464953533166812,
+     "ci95": [
+      -12.993055063406917,
+      1.7193160428930734
+     ],
+     "word": "no material gain"
+    },
+    "QTL: cost left after separation (LITTLE minus QTLsep)": {
+     "est": 6.581862854534789,
+     "ci95": [
+      3.2114233234463563,
+      16.896507874980927
+     ],
+     "word": "cost shown"
+    },
+    "QTL: cost at the own locus (LITTLE minus QTLown, Amendment 39's contrast on these genes)": {
+     "est": 4.116909321367977,
+     "ci95": [
+      -0.8330975977430743,
+      8.86130161589239
+     ],
+     "word": "undecided"
+    },
+    "coding: separation gain (CODsep minus CODown)": {
+     "est": 1.6631895740191254,
+     "ci95": [
+      -5.013299244841127,
+      5.150752746920559
+     ],
+     "word": "undecided"
+    },
+    "coding: cost left after separation (LITTLE minus CODsep)": {
+     "est": 2.2610913054086277,
+     "ci95": [
+      -1.0437988169734032,
+      8.18359330549593
+     ],
+     "word": "undecided"
+    }
+   }
+  },
+  "METAB": {
+   "genes": 141,
+   "accuracy": {
+    "LITTLE": 75.50827426690581,
+    "QTLown": 68.27423173273709,
+    "QTLsep": 70.01576048896668,
+    "CODown": 73.15602841106713,
+    "CODsep": 74.24349884826242
+   },
+   "contrasts": {
+    "QTL: separation gain (QTLsep minus QTLown)": {
+     "est": 1.7415287562295916,
+     "ci95": [
+      -16.025677112585914,
+      5.655458049293151
+     ],
+     "word": "undecided"
+    },
+    "QTL: cost left after separation (LITTLE minus QTLsep)": {
+     "est": 5.492513777939138,
+     "ci95": [
+      1.2496141786342143,
+      21.29947348561722
+     ],
+     "word": "cost shown"
+    },
+    "QTL: cost at the own locus (LITTLE minus QTLown, Amendment 39's contrast on these genes)": {
+     "est": 7.234042534168729,
+     "ci95": [
+      -1.3645625491574365,
+      12.851177131073895
+     ],
+     "word": "undecided"
+    },
+    "coding: separation gain (CODsep minus CODown)": {
+     "est": 1.087470437195286,
+     "ci95": [
+      -5.6847532346036544,
+      5.623386679933618
+     ],
+     "word": "undecided"
+    },
+    "coding: cost left after separation (LITTLE minus CODsep)": {
+     "est": 1.2647754186434057,
+     "ci95": [
+      -3.430022644318583,
+      7.674543138400276
+     ],
+     "word": "undecided"
+    }
+   }
+  }
+ }
+}

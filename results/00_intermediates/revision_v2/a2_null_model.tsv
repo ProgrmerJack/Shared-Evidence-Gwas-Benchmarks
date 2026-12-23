@@ -1,0 +1,2 @@
+observed_fraction	observed_count	n_loci	expected_mean_permutation	expected_sd_permutation	analytical_expected	enrichment_ratio	z_score	p_value	n_permutations
+0.3464566929133858	132	381	0.31167322834645667	0.02227382380662728	0.3113970318580656	1.111602349523148	1.561629690030133	0.0672	10000

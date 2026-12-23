@@ -1,0 +1,1052 @@
+{
+ "tau=0.15, without top hits": {
+  "conflict_rows_removed": 0,
+  "pooled": {
+   "rows": 3058,
+   "genes": 615,
+   "clusters": 575,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.026,
+   "ALL": {
+    "pick_changes_pct": 8.9,
+    "half_width": 1.63,
+    "half_width_corrected": 1.67
+   },
+   "ES": {
+    "pick_changes_pct": 6.9,
+    "half_width": 1.32,
+    "half_width_corrected": 1.36
+   }
+  },
+  "burden": {
+   "rows": 1542,
+   "genes": 248,
+   "clusters": 242,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.044,
+   "ALL": {
+    "pick_changes_pct": 7.4,
+    "half_width": 2.39,
+    "half_width_corrected": 2.5
+   },
+   "ES": {
+    "pick_changes_pct": 5.8,
+    "half_width": 1.99,
+    "half_width_corrected": 2.08
+   }
+  },
+  "metabolite": {
+   "rows": 120,
+   "genes": 92,
+   "clusters": 91,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.029,
+   "ALL": {
+    "pick_changes_pct": 7.1,
+    "half_width": 3.77,
+    "half_width_corrected": 3.89
+   },
+   "ES": {
+    "pick_changes_pct": 2.2,
+    "half_width": 1.91,
+    "half_width_corrected": 1.96
+   }
+  },
+  "mendelian": {
+   "rows": 154,
+   "genes": 117,
+   "clusters": 115,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.049,
+   "ALL": {
+    "pick_changes_pct": 8.6,
+    "half_width": 3.65,
+    "half_width_corrected": 3.83
+   },
+   "ES": {
+    "pick_changes_pct": 6.2,
+    "half_width": 2.95,
+    "half_width_corrected": 3.11
+   }
+  },
+  "crispri": {
+   "rows": 1242,
+   "genes": 252,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.61,
+    "half_width_corrected": 2.61
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.25,
+    "half_width_corrected": 2.25
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 114,
+   "genes": 79,
+   "clusters": 78,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.041,
+   "ALL": {
+    "pick_changes_pct": 6.2,
+    "half_width": 3.34,
+    "half_width_corrected": 3.48
+   },
+   "ES": {
+    "pick_changes_pct": 7.3,
+    "half_width": 3.77,
+    "half_width_corrected": 3.93
+   }
+  }
+ },
+ "tau=0.25, without top hits": {
+  "conflict_rows_removed": 2,
+  "pooled": {
+   "rows": 3314,
+   "genes": 714,
+   "clusters": 658,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.055,
+   "ALL": {
+    "pick_changes_pct": 8.7,
+    "half_width": 1.5,
+    "half_width_corrected": 1.59
+   },
+   "ES": {
+    "pick_changes_pct": 6.6,
+    "half_width": 1.19,
+    "half_width_corrected": 1.25
+   }
+  },
+  "burden": {
+   "rows": 1715,
+   "genes": 312,
+   "clusters": 298,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.083,
+   "ALL": {
+    "pick_changes_pct": 7.5,
+    "half_width": 2.18,
+    "half_width_corrected": 2.38
+   },
+   "ES": {
+    "pick_changes_pct": 5.9,
+    "half_width": 1.79,
+    "half_width_corrected": 1.96
+   }
+  },
+  "metabolite": {
+   "rows": 138,
+   "genes": 105,
+   "clusters": 103,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.053,
+   "ALL": {
+    "pick_changes_pct": 7.8,
+    "half_width": 3.73,
+    "half_width_corrected": 3.94
+   },
+   "ES": {
+    "pick_changes_pct": 2.2,
+    "half_width": 1.75,
+    "half_width_corrected": 1.84
+   }
+  },
+  "mendelian": {
+   "rows": 220,
+   "genes": 165,
+   "clusters": 163,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.099,
+   "ALL": {
+    "pick_changes_pct": 8.5,
+    "half_width": 3.03,
+    "half_width_corrected": 3.36
+   },
+   "ES": {
+    "pick_changes_pct": 5.9,
+    "half_width": 2.37,
+    "half_width_corrected": 2.63
+   }
+  },
+  "crispri": {
+   "rows": 1241,
+   "genes": 252,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.61,
+    "half_width_corrected": 2.61
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.25,
+    "half_width_corrected": 2.25
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 158,
+   "genes": 118,
+   "clusters": 116,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.096,
+   "ALL": {
+    "pick_changes_pct": 9.2,
+    "half_width": 3.61,
+    "half_width_corrected": 3.99
+   },
+   "ES": {
+    "pick_changes_pct": 7.7,
+    "half_width": 3.13,
+    "half_width_corrected": 3.46
+   }
+  }
+ },
+ "tau=0.33, without top hits": {
+  "conflict_rows_removed": 6,
+  "pooled": {
+   "rows": 3491,
+   "genes": 784,
+   "clusters": 719,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.079,
+   "ALL": {
+    "pick_changes_pct": 8.7,
+    "half_width": 1.46,
+    "half_width_corrected": 1.59
+   },
+   "ES": {
+    "pick_changes_pct": 6.8,
+    "half_width": 1.17,
+    "half_width_corrected": 1.27
+   }
+  },
+  "burden": {
+   "rows": 1803,
+   "genes": 348,
+   "clusters": 331,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.11,
+   "ALL": {
+    "pick_changes_pct": 7.5,
+    "half_width": 2.06,
+    "half_width_corrected": 2.32
+   },
+   "ES": {
+    "pick_changes_pct": 5.9,
+    "half_width": 1.68,
+    "half_width_corrected": 1.89
+   }
+  },
+  "metabolite": {
+   "rows": 141,
+   "genes": 106,
+   "clusters": 104,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.056,
+   "ALL": {
+    "pick_changes_pct": 7.7,
+    "half_width": 3.69,
+    "half_width_corrected": 3.91
+   },
+   "ES": {
+    "pick_changes_pct": 2.7,
+    "half_width": 1.87,
+    "half_width_corrected": 1.98
+   }
+  },
+  "mendelian": {
+   "rows": 306,
+   "genes": 213,
+   "clusters": 211,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.144,
+   "ALL": {
+    "pick_changes_pct": 8.3,
+    "half_width": 2.64,
+    "half_width_corrected": 3.09
+   },
+   "ES": {
+    "pick_changes_pct": 6.3,
+    "half_width": 2.21,
+    "half_width_corrected": 2.58
+   }
+  },
+  "crispri": {
+   "rows": 1241,
+   "genes": 252,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.61,
+    "half_width_corrected": 2.61
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.25,
+    "half_width_corrected": 2.25
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 211,
+   "genes": 158,
+   "clusters": 156,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.144,
+   "ALL": {
+    "pick_changes_pct": 8.7,
+    "half_width": 3.09,
+    "half_width_corrected": 3.61
+   },
+   "ES": {
+    "pick_changes_pct": 7.9,
+    "half_width": 2.84,
+    "half_width_corrected": 3.32
+   }
+  }
+ },
+ "tau=0.50, without top hits": {
+  "conflict_rows_removed": 8,
+  "pooled": {
+   "rows": 3945,
+   "genes": 986,
+   "clusters": 878,
+   "largest_cluster_genes": 6,
+   "chance_share": 0.163,
+   "ALL": {
+    "pick_changes_pct": 9.1,
+    "half_width": 1.43,
+    "half_width_corrected": 1.71
+   },
+   "ES": {
+    "pick_changes_pct": 7.1,
+    "half_width": 1.2,
+    "half_width_corrected": 1.43
+   }
+  },
+  "burden": {
+   "rows": 2156,
+   "genes": 516,
+   "clusters": 481,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.229,
+   "ALL": {
+    "pick_changes_pct": 7.8,
+    "half_width": 1.7,
+    "half_width_corrected": 2.2
+   },
+   "ES": {
+    "pick_changes_pct": 6.0,
+    "half_width": 1.39,
+    "half_width_corrected": 1.81
+   }
+  },
+  "metabolite": {
+   "rows": 167,
+   "genes": 127,
+   "clusters": 125,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.119,
+   "ALL": {
+    "pick_changes_pct": 8.3,
+    "half_width": 3.65,
+    "half_width_corrected": 4.14
+   },
+   "ES": {
+    "pick_changes_pct": 3.8,
+    "half_width": 2.3,
+    "half_width_corrected": 2.61
+   }
+  },
+  "mendelian": {
+   "rows": 382,
+   "genes": 259,
+   "clusters": 251,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.201,
+   "ALL": {
+    "pick_changes_pct": 9.8,
+    "half_width": 2.59,
+    "half_width_corrected": 3.24
+   },
+   "ES": {
+    "pick_changes_pct": 7.9,
+    "half_width": 2.25,
+    "half_width_corrected": 2.82
+   }
+  },
+  "crispri": {
+   "rows": 1240,
+   "genes": 252,
+   "clusters": 242,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.71,
+    "half_width_corrected": 2.71
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.32,
+    "half_width_corrected": 2.32
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 280,
+   "genes": 213,
+   "clusters": 206,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.221,
+   "ALL": {
+    "pick_changes_pct": 10.4,
+    "half_width": 2.93,
+    "half_width_corrected": 3.76
+   },
+   "ES": {
+    "pick_changes_pct": 9.3,
+    "half_width": 2.7,
+    "half_width_corrected": 3.47
+   }
+  }
+ },
+ "tau=9.00, without top hits": {
+  "conflict_rows_removed": 40,
+  "pooled": {
+   "rows": 6105,
+   "genes": 1598,
+   "clusters": 1299,
+   "largest_cluster_genes": 9,
+   "chance_share": 0.419,
+   "ALL": {
+    "pick_changes_pct": 9.0,
+    "half_width": 1.13,
+    "half_width_corrected": 1.94
+   },
+   "ES": {
+    "pick_changes_pct": 7.5,
+    "half_width": 0.96,
+    "half_width_corrected": 1.65
+   }
+  },
+  "burden": {
+   "rows": 3943,
+   "genes": 1048,
+   "clusters": 900,
+   "largest_cluster_genes": 7,
+   "chance_share": 0.517,
+   "ALL": {
+    "pick_changes_pct": 8.1,
+    "half_width": 1.19,
+    "half_width_corrected": 2.47
+   },
+   "ES": {
+    "pick_changes_pct": 7.0,
+    "half_width": 1.04,
+    "half_width_corrected": 2.15
+   }
+  },
+  "metabolite": {
+   "rows": 213,
+   "genes": 156,
+   "clusters": 151,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.246,
+   "ALL": {
+    "pick_changes_pct": 7.5,
+    "half_width": 3.07,
+    "half_width_corrected": 4.07
+   },
+   "ES": {
+    "pick_changes_pct": 4.2,
+    "half_width": 2.23,
+    "half_width_corrected": 2.96
+   }
+  },
+  "mendelian": {
+   "rows": 718,
+   "genes": 400,
+   "clusters": 370,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.443,
+   "ALL": {
+    "pick_changes_pct": 10.0,
+    "half_width": 2.17,
+    "half_width_corrected": 3.89
+   },
+   "ES": {
+    "pick_changes_pct": 8.0,
+    "half_width": 1.84,
+    "half_width_corrected": 3.31
+   }
+  },
+  "crispri": {
+   "rows": 1231,
+   "genes": 248,
+   "clusters": 234,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.1,
+    "half_width": 2.69,
+    "half_width_corrected": 2.69
+   },
+   "ES": {
+    "pick_changes_pct": 9.3,
+    "half_width": 2.3,
+    "half_width_corrected": 2.3
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 665,
+   "genes": 466,
+   "clusters": 428,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.537,
+   "ALL": {
+    "pick_changes_pct": 9.2,
+    "half_width": 1.91,
+    "half_width_corrected": 4.14
+   },
+   "ES": {
+    "pick_changes_pct": 8.1,
+    "half_width": 1.67,
+    "half_width_corrected": 3.62
+   }
+  }
+ },
+ "tau=0.15, with top hits": {
+  "conflict_rows_removed": 0,
+  "pooled": {
+   "rows": 3386,
+   "genes": 702,
+   "clusters": 651,
+   "largest_cluster_genes": 5,
+   "chance_share": 0.03,
+   "ALL": {
+    "pick_changes_pct": 8.7,
+    "half_width": 1.53,
+    "half_width_corrected": 1.58
+   },
+   "ES": {
+    "pick_changes_pct": 6.8,
+    "half_width": 1.24,
+    "half_width_corrected": 1.28
+   }
+  },
+  "burden": {
+   "rows": 1755,
+   "genes": 282,
+   "clusters": 274,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.048,
+   "ALL": {
+    "pick_changes_pct": 7.2,
+    "half_width": 2.17,
+    "half_width_corrected": 2.28
+   },
+   "ES": {
+    "pick_changes_pct": 5.7,
+    "half_width": 1.85,
+    "half_width_corrected": 1.94
+   }
+  },
+  "metabolite": {
+   "rows": 171,
+   "genes": 127,
+   "clusters": 125,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.029,
+   "ALL": {
+    "pick_changes_pct": 7.0,
+    "half_width": 3.48,
+    "half_width_corrected": 3.58
+   },
+   "ES": {
+    "pick_changes_pct": 3.5,
+    "half_width": 1.83,
+    "half_width_corrected": 1.89
+   }
+  },
+  "mendelian": {
+   "rows": 218,
+   "genes": 158,
+   "clusters": 155,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.051,
+   "ALL": {
+    "pick_changes_pct": 8.1,
+    "half_width": 2.97,
+    "half_width_corrected": 3.13
+   },
+   "ES": {
+    "pick_changes_pct": 6.1,
+    "half_width": 2.52,
+    "half_width_corrected": 2.66
+   }
+  },
+  "crispri": {
+   "rows": 1242,
+   "genes": 252,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.61,
+    "half_width_corrected": 2.61
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.25,
+    "half_width_corrected": 2.25
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 177,
+   "genes": 126,
+   "clusters": 125,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.048,
+   "ALL": {
+    "pick_changes_pct": 6.4,
+    "half_width": 2.76,
+    "half_width_corrected": 2.9
+   },
+   "ES": {
+    "pick_changes_pct": 6.0,
+    "half_width": 2.69,
+    "half_width_corrected": 2.82
+   }
+  }
+ },
+ "tau=0.25, with top hits": {
+  "conflict_rows_removed": 2,
+  "pooled": {
+   "rows": 3795,
+   "genes": 826,
+   "clusters": 754,
+   "largest_cluster_genes": 5,
+   "chance_share": 0.061,
+   "ALL": {
+    "pick_changes_pct": 8.4,
+    "half_width": 1.38,
+    "half_width_corrected": 1.47
+   },
+   "ES": {
+    "pick_changes_pct": 6.5,
+    "half_width": 1.1,
+    "half_width_corrected": 1.17
+   }
+  },
+  "burden": {
+   "rows": 2051,
+   "genes": 356,
+   "clusters": 336,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.088,
+   "ALL": {
+    "pick_changes_pct": 7.1,
+    "half_width": 1.94,
+    "half_width_corrected": 2.13
+   },
+   "ES": {
+    "pick_changes_pct": 5.6,
+    "half_width": 1.62,
+    "half_width_corrected": 1.78
+   }
+  },
+  "metabolite": {
+   "rows": 190,
+   "genes": 141,
+   "clusters": 138,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.048,
+   "ALL": {
+    "pick_changes_pct": 7.5,
+    "half_width": 3.39,
+    "half_width_corrected": 3.56
+   },
+   "ES": {
+    "pick_changes_pct": 3.4,
+    "half_width": 1.69,
+    "half_width_corrected": 1.78
+   }
+  },
+  "mendelian": {
+   "rows": 313,
+   "genes": 223,
+   "clusters": 220,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.101,
+   "ALL": {
+    "pick_changes_pct": 8.2,
+    "half_width": 2.47,
+    "half_width_corrected": 2.75
+   },
+   "ES": {
+    "pick_changes_pct": 6.0,
+    "half_width": 2.02,
+    "half_width_corrected": 2.25
+   }
+  },
+  "crispri": {
+   "rows": 1241,
+   "genes": 252,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.61,
+    "half_width_corrected": 2.61
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.25,
+    "half_width_corrected": 2.25
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 244,
+   "genes": 184,
+   "clusters": 182,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.098,
+   "ALL": {
+    "pick_changes_pct": 8.4,
+    "half_width": 2.7,
+    "half_width_corrected": 3.0
+   },
+   "ES": {
+    "pick_changes_pct": 6.6,
+    "half_width": 2.26,
+    "half_width_corrected": 2.51
+   }
+  }
+ },
+ "tau=0.33, with top hits": {
+  "conflict_rows_removed": 6,
+  "pooled": {
+   "rows": 4118,
+   "genes": 923,
+   "clusters": 840,
+   "largest_cluster_genes": 5,
+   "chance_share": 0.089,
+   "ALL": {
+    "pick_changes_pct": 8.2,
+    "half_width": 1.31,
+    "half_width_corrected": 1.44
+   },
+   "ES": {
+    "pick_changes_pct": 6.5,
+    "half_width": 1.05,
+    "half_width_corrected": 1.15
+   }
+  },
+  "burden": {
+   "rows": 2256,
+   "genes": 405,
+   "clusters": 382,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.118,
+   "ALL": {
+    "pick_changes_pct": 6.8,
+    "half_width": 1.75,
+    "half_width_corrected": 1.99
+   },
+   "ES": {
+    "pick_changes_pct": 5.5,
+    "half_width": 1.47,
+    "half_width_corrected": 1.66
+   }
+  },
+  "metabolite": {
+   "rows": 197,
+   "genes": 146,
+   "clusters": 143,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.057,
+   "ALL": {
+    "pick_changes_pct": 7.3,
+    "half_width": 3.27,
+    "half_width_corrected": 3.47
+   },
+   "ES": {
+    "pick_changes_pct": 3.6,
+    "half_width": 1.71,
+    "half_width_corrected": 1.82
+   }
+  },
+  "mendelian": {
+   "rows": 424,
+   "genes": 281,
+   "clusters": 275,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.145,
+   "ALL": {
+    "pick_changes_pct": 8.1,
+    "half_width": 2.19,
+    "half_width_corrected": 2.56
+   },
+   "ES": {
+    "pick_changes_pct": 6.2,
+    "half_width": 1.85,
+    "half_width_corrected": 2.17
+   }
+  },
+  "crispri": {
+   "rows": 1241,
+   "genes": 252,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.61,
+    "half_width_corrected": 2.61
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.25,
+    "half_width_corrected": 2.25
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 328,
+   "genes": 245,
+   "clusters": 243,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.148,
+   "ALL": {
+    "pick_changes_pct": 8.1,
+    "half_width": 2.31,
+    "half_width_corrected": 2.71
+   },
+   "ES": {
+    "pick_changes_pct": 6.6,
+    "half_width": 2.01,
+    "half_width_corrected": 2.36
+   }
+  }
+ },
+ "tau=0.50, with top hits": {
+  "conflict_rows_removed": 8,
+  "pooled": {
+   "rows": 4879,
+   "genes": 1177,
+   "clusters": 1036,
+   "largest_cluster_genes": 6,
+   "chance_share": 0.177,
+   "ALL": {
+    "pick_changes_pct": 8.6,
+    "half_width": 1.3,
+    "half_width_corrected": 1.58
+   },
+   "ES": {
+    "pick_changes_pct": 6.9,
+    "half_width": 1.11,
+    "half_width_corrected": 1.35
+   }
+  },
+  "burden": {
+   "rows": 2877,
+   "genes": 612,
+   "clusters": 566,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.242,
+   "ALL": {
+    "pick_changes_pct": 7.0,
+    "half_width": 1.4,
+    "half_width_corrected": 1.85
+   },
+   "ES": {
+    "pick_changes_pct": 5.6,
+    "half_width": 1.19,
+    "half_width_corrected": 1.56
+   }
+  },
+  "metabolite": {
+   "rows": 235,
+   "genes": 174,
+   "clusters": 168,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.122,
+   "ALL": {
+    "pick_changes_pct": 9.0,
+    "half_width": 3.44,
+    "half_width_corrected": 3.92
+   },
+   "ES": {
+    "pick_changes_pct": 5.6,
+    "half_width": 2.3,
+    "half_width_corrected": 2.62
+   }
+  },
+  "mendelian": {
+   "rows": 527,
+   "genes": 339,
+   "clusters": 325,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.2,
+   "ALL": {
+    "pick_changes_pct": 9.1,
+    "half_width": 2.06,
+    "half_width_corrected": 2.57
+   },
+   "ES": {
+    "pick_changes_pct": 7.3,
+    "half_width": 1.81,
+    "half_width_corrected": 2.26
+   }
+  },
+  "crispri": {
+   "rows": 1240,
+   "genes": 252,
+   "clusters": 242,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.4,
+    "half_width": 2.71,
+    "half_width_corrected": 2.71
+   },
+   "ES": {
+    "pick_changes_pct": 9.5,
+    "half_width": 2.32,
+    "half_width_corrected": 2.32
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 444,
+   "genes": 334,
+   "clusters": 325,
+   "largest_cluster_genes": 2,
+   "chance_share": 0.227,
+   "ALL": {
+    "pick_changes_pct": 9.0,
+    "half_width": 2.08,
+    "half_width_corrected": 2.7
+   },
+   "ES": {
+    "pick_changes_pct": 7.7,
+    "half_width": 1.88,
+    "half_width_corrected": 2.44
+   }
+  }
+ },
+ "tau=9.00, with top hits": {
+  "conflict_rows_removed": 44,
+  "pooled": {
+   "rows": 7715,
+   "genes": 1926,
+   "clusters": 1497,
+   "largest_cluster_genes": 10,
+   "chance_share": 0.452,
+   "ALL": {
+    "pick_changes_pct": 9.0,
+    "half_width": 1.06,
+    "half_width_corrected": 1.94
+   },
+   "ES": {
+    "pick_changes_pct": 7.5,
+    "half_width": 0.91,
+    "half_width_corrected": 1.65
+   }
+  },
+  "burden": {
+   "rows": 5114,
+   "genes": 1195,
+   "clusters": 991,
+   "largest_cluster_genes": 8,
+   "chance_share": 0.537,
+   "ALL": {
+    "pick_changes_pct": 8.0,
+    "half_width": 1.1,
+    "half_width_corrected": 2.38
+   },
+   "ES": {
+    "pick_changes_pct": 6.9,
+    "half_width": 0.95,
+    "half_width_corrected": 2.04
+   }
+  },
+  "metabolite": {
+   "rows": 339,
+   "genes": 237,
+   "clusters": 223,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.321,
+   "ALL": {
+    "pick_changes_pct": 10.1,
+    "half_width": 3.16,
+    "half_width_corrected": 4.66
+   },
+   "ES": {
+    "pick_changes_pct": 7.4,
+    "half_width": 2.46,
+    "half_width_corrected": 3.63
+   }
+  },
+  "mendelian": {
+   "rows": 1031,
+   "genes": 561,
+   "clusters": 496,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.481,
+   "ALL": {
+    "pick_changes_pct": 9.4,
+    "half_width": 1.68,
+    "half_width_corrected": 3.23
+   },
+   "ES": {
+    "pick_changes_pct": 7.6,
+    "half_width": 1.47,
+    "half_width_corrected": 2.83
+   }
+  },
+  "crispri": {
+   "rows": 1231,
+   "genes": 248,
+   "clusters": 231,
+   "largest_cluster_genes": 3,
+   "chance_share": 0.0,
+   "ALL": {
+    "pick_changes_pct": 11.1,
+    "half_width": 2.69,
+    "half_width_corrected": 2.69
+   },
+   "ES": {
+    "pick_changes_pct": 9.3,
+    "half_width": 2.3,
+    "half_width_corrected": 2.3
+   }
+  },
+  "pooled, gene in no earlier panel": {
+   "rows": 1083,
+   "genes": 730,
+   "clusters": 656,
+   "largest_cluster_genes": 4,
+   "chance_share": 0.567,
+   "ALL": {
+    "pick_changes_pct": 8.8,
+    "half_width": 1.44,
+    "half_width_corrected": 3.34
+   },
+   "ES": {
+    "pick_changes_pct": 7.5,
+    "half_width": 1.27,
+    "half_width_corrected": 2.92
+   }
+  }
+ }
+}

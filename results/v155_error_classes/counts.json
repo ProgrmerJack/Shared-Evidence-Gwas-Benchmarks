@@ -1,0 +1,258 @@
+{
+ "rules": "v155 shared definitions: why are the single GTEx calls wrong? Every wrong single GTEx call of the first set (v136 new genes, all signals: 578) and of the replication set (v138 corrected primary: 626) is put in ONE class,\nby rules fixed before any repeat rate per class is computed. T = encoding gene; 'eQTL' = Open Targets 25.12 QTL credible sets of kind eqtl or sceqtl (GTEx and eQTL Catalogue datasets; gene expression, exon and microarray\nquantifications), not flagged trans. Eo = rows of the stage's coloc.parquet at the signal for gene T, kind eqtl/sceqtl, cis (an eQTL credible set of T sharing at least one variant with the pQTL credible set; h4 as stored).\nE = all cis eQTL credible sets of T in the release (credible-set table under the external root).\nRules, applied in this order:\n  d  unclassifiable: no lead position for the signal, or T has coloc rows of kind eqtl/sceqtl at the signal flagged only as not cis;\n  e  'encoding gene colocalises outside GTEx': max h4 over Eo >= 0.8 (cannot be a GTEx dataset, or GTEx would have named T as well);\n  b  'encoding gene loses': Eo not empty, max h4 over Eo < 0.8 (subcount: an overlapping GTEx set exists or not);\n  c  'distinct credible set': Eo empty, and E has a set whose lead lies within 1 Mb of the pQTL lead (same chromosome);\n  a  'no eQTL credible set near the signal': Eo empty and no set of E within 1 Mb of the pQTL lead (subcount: T has no cis eQTL credible set anywhere in the release).\nRepeat rates per class (the outcome; computed only in v155_02): other cohorts = all bulk eQTL projects other than GTEx (stored calls, source 'eother', the v136/v138 definition): (i) where the others name exactly one gene,\nshare naming the same wrong gene (F62: 71.5%); (ii) over all wrong calls, share where the others name the called gene alone or among several (F62: 46.1%).\n",
+ "sets": {
+  "first protein set (UKB-PPP, Sun 2018)": {
+   "wrong calls": 578,
+   "genes": 426,
+   "blocks": 231,
+   "classes": {
+    "a": {
+     "label": "no eQTL credible set of the encoding gene near the signal",
+     "calls": 30,
+     "share, % (gene-weighted)": {
+      "est": 4.694835680751174,
+      "ci95": [
+       2.7431421446384046,
+       6.8967320732938955
+      ]
+     },
+     "others name exactly one gene": 16,
+     "others name any gene": 18,
+     "of which the encoding gene has no cis eQTL credible set anywhere in the release": 30,
+     "predicted half-width of repeat rate (i), points": 24.348216053748178
+    },
+    "b": {
+     "label": "encoding gene has an overlapping eQTL credible set but loses (h4 < 0.8)",
+     "calls": 36,
+     "share, % (gene-weighted)": {
+      "est": 6.103286384976526,
+      "ci95": [
+       4.108932720437827,
+       8.370943759293274
+      ]
+     },
+     "others name exactly one gene": 22,
+     "others name any gene": 26,
+     "of which an overlapping GTEx eQTL set exists": 22,
+     "predicted half-width of repeat rate (i), points": 20.764228418561142
+    },
+    "c": {
+     "label": "encoding gene has an eQTL credible set near the signal that shares no variant with the pQTL set",
+     "calls": 421,
+     "share, % (gene-weighted)": {
+      "est": 74.37402190923318,
+      "ci95": [
+       70.22640301231613,
+       78.57431718550123
+      ]
+     },
+     "others name exactly one gene": 156,
+     "others name any gene": 216,
+     "distance of the nearest set of the encoding gene, kb (median)": 13.729,
+     "predicted half-width of repeat rate (i), points": 7.797669770268159
+    },
+    "e": {
+     "label": "encoding gene colocalises (h4 >= 0.8) outside GTEx only",
+     "calls": 91,
+     "share, % (gene-weighted)": {
+      "est": 14.827856025039122,
+      "ci95": [
+       11.436285297047021,
+       18.426802136932647
+      ]
+     },
+     "others name exactly one gene": 34,
+     "others name any gene": 90,
+     "predicted half-width of repeat rate (i), points": 16.70273841584773
+    },
+    "d": {
+     "label": "unclassifiable",
+     "calls": 0,
+     "share, % (gene-weighted)": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "others name exactly one gene": 0,
+     "others name any gene": 0,
+     "predicted half-width of repeat rate (i), points": null
+    }
+   },
+   "unclassifiable, %": 0.0,
+   "go (unclassifiable <= 40%)": true
+  },
+  "replication (ARIC, MESA, EPIC)": {
+   "wrong calls": 626,
+   "genes": 395,
+   "blocks": 197,
+   "classes": {
+    "a": {
+     "label": "no eQTL credible set of the encoding gene near the signal",
+     "calls": 38,
+     "share, % (gene-weighted)": {
+      "est": 4.810126582278481,
+      "ci95": [
+       2.769891798411411,
+       6.994891753119919
+      ]
+     },
+     "others name exactly one gene": 14,
+     "others name any gene": 15,
+     "of which the encoding gene has no cis eQTL credible set anywhere in the release": 37,
+     "predicted half-width of repeat rate (i), points": 26.02933784350707
+    },
+    "b": {
+     "label": "encoding gene has an overlapping eQTL credible set but loses (h4 < 0.8)",
+     "calls": 34,
+     "share, % (gene-weighted)": {
+      "est": 5.864978902953586,
+      "ci95": [
+       3.8950362157435365,
+       8.188865951004683
+      ]
+     },
+     "others name exactly one gene": 17,
+     "others name any gene": 19,
+     "of which an overlapping GTEx eQTL set exists": 22,
+     "predicted half-width of repeat rate (i), points": 23.621239196461964
+    },
+    "c": {
+     "label": "encoding gene has an eQTL credible set near the signal that shares no variant with the pQTL set",
+     "calls": 418,
+     "share, % (gene-weighted)": {
+      "est": 68.62869198312237,
+      "ci95": [
+       64.28813164693865,
+       72.90381017760221
+      ]
+     },
+     "others name exactly one gene": 149,
+     "others name any gene": 212,
+     "distance of the nearest set of the encoding gene, kb (median)": 4.145,
+     "predicted half-width of repeat rate (i), points": 7.978734319569861
+    },
+    "e": {
+     "label": "encoding gene colocalises (h4 >= 0.8) outside GTEx only",
+     "calls": 136,
+     "share, % (gene-weighted)": {
+      "est": 20.696202531645568,
+      "ci95": [
+       17.054705088293233,
+       24.447235663375405
+      ]
+     },
+     "others name exactly one gene": 39,
+     "others name any gene": 134,
+     "predicted half-width of repeat rate (i), points": 15.595339540536319
+    },
+    "d": {
+     "label": "unclassifiable",
+     "calls": 0,
+     "share, % (gene-weighted)": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "others name exactly one gene": 0,
+     "others name any gene": 0,
+     "predicted half-width of repeat rate (i), points": null
+    }
+   },
+   "unclassifiable, %": 0.0,
+   "go (unclassifiable <= 40%)": true
+  },
+  "pooled": {
+   "wrong calls": 1204,
+   "genes": 821,
+   "blocks": 354,
+   "classes": {
+    "a": {
+     "label": "no eQTL credible set of the encoding gene near the signal",
+     "calls": 68,
+     "share, % (gene-weighted)": {
+      "est": 4.750304506699147,
+      "ci95": [
+       3.0074753357381887,
+       6.641694670760502
+      ]
+     },
+     "others name exactly one gene": 30,
+     "others name any gene": 33,
+     "of which the encoding gene has no cis eQTL credible set anywhere in the release": 67,
+     "predicted half-width of repeat rate (i), points": 17.781422890196392
+    },
+    "b": {
+     "label": "encoding gene has an overlapping eQTL credible set but loses (h4 < 0.8)",
+     "calls": 70,
+     "share, % (gene-weighted)": {
+      "est": 5.988631749898497,
+      "ci95": [
+       4.438807657112725,
+       7.744167022336036
+      ]
+     },
+     "others name exactly one gene": 39,
+     "others name any gene": 45,
+     "of which an overlapping GTEx eQTL set exists": 44,
+     "predicted half-width of repeat rate (i), points": 15.595339540536319
+    },
+    "c": {
+     "label": "encoding gene has an eQTL credible set near the signal that shares no variant with the pQTL set",
+     "calls": 839,
+     "share, % (gene-weighted)": {
+      "est": 71.60982541615915,
+      "ci95": [
+       68.1316242958922,
+       74.89353779668383
+      ]
+     },
+     "others name exactly one gene": 305,
+     "others name any gene": 428,
+     "distance of the nearest set of the encoding gene, kb (median)": 7.462,
+     "predicted half-width of repeat rate (i), points": 5.576699182356157
+    },
+    "e": {
+     "label": "encoding gene colocalises (h4 >= 0.8) outside GTEx only",
+     "calls": 227,
+     "share, % (gene-weighted)": {
+      "est": 17.6512383272432,
+      "ci95": [
+       14.858391626865044,
+       20.506731895150708
+      ]
+     },
+     "others name exactly one gene": 73,
+     "others name any gene": 224,
+     "predicted half-width of repeat rate (i), points": 11.39897255643972
+    },
+    "d": {
+     "label": "unclassifiable",
+     "calls": 0,
+     "share, % (gene-weighted)": {
+      "est": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "others name exactly one gene": 0,
+     "others name any gene": 0,
+     "predicted half-width of repeat rate (i), points": null
+    }
+   },
+   "unclassifiable, %": 0.0,
+   "go (unclassifiable <= 40%)": true
+  }
+ },
+ "decidability": {
+  "contrast": "repeat rate (i), class c minus class e (the two classes with most denominators, pooled)",
+  "effect worth a sentence, points": 20.0,
+  "predicted half-width": 12.690001935104569,
+  "ratio": 1.5760438889038826
+ },
+ "go": true
+}

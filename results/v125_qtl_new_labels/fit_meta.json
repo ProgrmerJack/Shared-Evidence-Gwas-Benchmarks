@@ -1,0 +1,67 @@
+{
+ "panel": {
+  "metabolite": {
+   "loci": 180,
+   "genes": 121,
+   "has_P": 0.144,
+   "has_E": 0.639,
+   "has_S": 0.5,
+   "coding": 0.2722222222222222,
+   "training_positive": 0.667
+  },
+  "metabolite_ext": {
+   "loci": 296,
+   "genes": 198,
+   "has_P": 0.142,
+   "has_E": 0.547,
+   "has_S": 0.453,
+   "coding": 0.25,
+   "training_positive": 0.588
+  },
+  "protein": {
+   "loci": 569,
+   "genes": 560,
+   "has_P": 0.482,
+   "has_E": 0.682,
+   "has_S": 0.515,
+   "coding": 0.23022847100175747,
+   "training_positive": 0.232
+  }
+ },
+ "metabolite_ext_loci_before_label": 10017,
+ "metabolite_ext_susie": 0.25675675675675674,
+ "credible_sets_without_features": 0,
+ "features": {
+  "FULL": 27,
+  "no_P": 23,
+  "no_E": 23,
+  "no_S": 23,
+  "no_PE": 19,
+  "no_PS": 19,
+  "no_Q": 15,
+  "GEOMVEP": 14,
+  "GEOM": 10
+ },
+ "seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
+  115,
+  116,
+  117,
+  118,
+  119,
+  120
+ ]
+}

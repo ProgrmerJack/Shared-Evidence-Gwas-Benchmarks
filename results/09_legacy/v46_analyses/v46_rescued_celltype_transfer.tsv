@@ -1,0 +1,6 @@
+cell_type	n_tested_total	n_sig_total	rescued_tested	rescued_sig	bg_sig_rate	resc_sig_rate	odds_ratio	p_fisher	rescued_sig_genes
+GM12878	9	8	0	0	0.8888888888888888				
+HCT116	5	5	0	0	1.0				
+Jurkat	6	5	0	0	0.8333333333333334				
+K562	424	142	1	1	0.3333333333333333	1.0	inf	0.33490566037735847	JAK2
+WTC11	117	19	0	0	0.1623931623931624				

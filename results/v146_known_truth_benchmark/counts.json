@@ -1,0 +1,34 @@
+{
+ "A1": {
+  "loci": 7457,
+  "label units": 1457,
+  "blocks": 557,
+  "loci with L2G features": 7457,
+  "median candidates": 11.0,
+  "nearest gene distance 0": 0.677
+ },
+ "A2": {
+  "loci": 13605,
+  "label units": 2055,
+  "blocks": 627,
+  "loci with L2G features": 2849,
+  "median candidates": 13.0,
+  "nearest gene distance 0": 0.711
+ },
+ "B": {
+  "loci": 21737,
+  "label units": 7668,
+  "blocks": 655,
+  "loci with L2G features": 21737,
+  "median candidates": 9.0,
+  "nearest gene distance 0": 0.694
+ },
+ "C": {
+  "loci": 3624,
+  "label units": 822,
+  "blocks": 478,
+  "loci with L2G features": 3624,
+  "median candidates": 12.0,
+  "nearest gene distance 0": 0.721
+ }
+}

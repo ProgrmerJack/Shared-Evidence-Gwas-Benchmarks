@@ -1,0 +1,161 @@
+{
+ "labels": {
+  "25.12": {
+   "GWAS credible sets with a positive label and an error-map variant": 101,
+   "positive is the wrongly called gene": 27,
+   "positive is the encoding gene": 40,
+   "wrongly called genes labelled positive": {
+    "DOCK7 / ANGPTL3": {
+     "sets": 6,
+     "encoding gene labelled negative": 6
+    },
+    "FCRL3 / FCRL4": {
+     "sets": 2,
+     "encoding gene labelled negative": 2
+    },
+    "PPARG / TIMP4": {
+     "sets": 19,
+     "encoding gene labelled negative": 19
+    }
+   },
+   "DOCK7 positive and ANGPTL3 negative, whole table": 6,
+   "ANGPTL3 positive and DOCK7 negative, whole table": 41
+  },
+  "26.12": {
+   "GWAS credible sets with a positive label and an error-map variant": 215,
+   "positive is the wrongly called gene": 53,
+   "positive is the encoding gene": 59,
+   "wrongly called genes labelled positive": {
+    "DOCK7 / ANGPTL3": {
+     "sets": 9,
+     "encoding gene labelled negative": 9
+    },
+    "FCRL3 / FCRL4": {
+     "sets": 4,
+     "encoding gene labelled negative": 4
+    },
+    "PPARG / TIMP4": {
+     "sets": 40,
+     "encoding gene labelled negative": 40
+    }
+   },
+   "DOCK7 positive and ANGPTL3 negative, whole table": 9,
+   "ANGPTL3 positive and DOCK7 negative, whole table": 60
+  }
+ },
+ "r2": {
+  "ANGPTL3 protein lead with the lead variants of the DOCK7-positive sets, 25.12": {
+   "1_62503731_G_A": 0.955,
+   "1_62620330_T_A": 0.9
+  },
+  "ANGPTL3 protein lead with the lead variants of the DOCK7-positive sets, 26.12": {
+   "1_62471241_T_C": 0.904,
+   "1_62503731_G_A": 0.955,
+   "1_62620326_T_A": 0.905,
+   "1_62620330_T_A": 0.9
+  }
+ },
+ "papers": {
+  "records read": 35,
+  "genes searched": 14,
+  "candidates": 7,
+  "cases": 1,
+  "query": "(TITLE:\"<gene>\" OR ABSTRACT:\"<gene>\") AND (TITLE:(<terms>) OR ABSTRACT:(<terms>))",
+  "terms": [
+   "eQTL",
+   "expression quantitative",
+   "colocalization",
+   "colocalisation",
+   "transcriptome-wide association",
+   "TWAS",
+   "Mendelian randomization",
+   "Mendelian randomisation"
+  ],
+  "rows": [
+   {
+    "called gene": "ARL14EP",
+    "encoding gene": "FSHB",
+    "pmid": "41578317",
+    "trait": "endometriosis and bipolar disorder",
+    "evidence": "SMR, MAGMA, fastBAT",
+    "variant": "rs11031047",
+    "max r2 with a protein lead": 0.828,
+    "mentions of the called gene": 14,
+    "mentions of the encoding gene": 0,
+    "verdict": "case"
+   },
+   {
+    "called gene": "ARL14EP",
+    "encoding gene": "FSHB",
+    "pmid": "36720993",
+    "trait": "polycystic ovary syndrome",
+    "evidence": "TWAS",
+    "variant": null,
+    "max r2 with a protein lead": null,
+    "mentions of the called gene": null,
+    "mentions of the encoding gene": null,
+    "verdict": "not assessable: variant not given in the text read"
+   },
+   {
+    "called gene": "ARL14EP",
+    "encoding gene": "FSHB",
+    "pmid": "39299614",
+    "trait": "fibrinogen and C-reactive protein",
+    "evidence": "colocalisation",
+    "variant": "rs1228479",
+    "max r2 with a protein lead": 0.086,
+    "mentions of the called gene": 8,
+    "mentions of the encoding gene": 2,
+    "verdict": "another signal"
+   },
+   {
+    "called gene": "PFKM",
+    "encoding gene": "COL2A1",
+    "pmid": "40079200",
+    "trait": "osteoarthritis",
+    "evidence": "TWAS, colocalisation",
+    "variant": null,
+    "max r2 with a protein lead": null,
+    "mentions of the called gene": 6,
+    "mentions of the encoding gene": 0,
+    "verdict": "not assessable: variant not given in the text read"
+   },
+   {
+    "called gene": "UBXN4",
+    "encoding gene": "LCT",
+    "pmid": "39999931",
+    "trait": "obesity and metabolic disorders",
+    "evidence": "cross-trait GWAS",
+    "variant": null,
+    "max r2 with a protein lead": null,
+    "mentions of the called gene": null,
+    "mentions of the encoding gene": null,
+    "verdict": "not assessable: variant not given in the text read"
+   },
+   {
+    "called gene": "UBXN4",
+    "encoding gene": "LCT",
+    "pmid": "41695715",
+    "trait": "inflammatory bowel disease (names both genes)",
+    "evidence": "multi-omic",
+    "variant": null,
+    "max r2 with a protein lead": null,
+    "mentions of the called gene": null,
+    "mentions of the encoding gene": null,
+    "verdict": "not assessable: variant not given in the text read"
+   },
+   {
+    "called gene": "TMEM50B",
+    "encoding gene": "IFNGR2",
+    "pmid": "PPR853512",
+    "trait": "Sjogren's syndrome (preprint)",
+    "evidence": "SMR, colocalisation",
+    "variant": null,
+    "max r2 with a protein lead": null,
+    "mentions of the called gene": null,
+    "mentions of the encoding gene": null,
+    "verdict": "not assessable: variant not given in the text read"
+   }
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+release	gwas_set	gwas_study	trait	via_lead	called symbol	encoding symbol	variantId	encoding gene is a labelled negative	L2G top is the called (wrong) gene
+25.12	31799421d232f6c51daf2978dc9113a7	GCST90092910	Total lipid levels in medium LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+25.12	7096c12fdb3f24c5f487d490d3f565e7	GCST90092862	Total lipid levels in large LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+25.12	86c5ddef964c0782d5d2c5cbcbca6249	GCST90092886	Total lipid levels in LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+25.12	8d517a9b573b1e7c5f332dc326cb71a8	GCST001392	Lipid metabolism phenotypes	True	DOCK7	ANGPTL3	1_62503731_G_A	True	False
+25.12	8dab78062a18162ff3ca7caa2ad34069	GCST90092999	Total lipid levels in VLDL	False	DOCK7	ANGPTL3	1_62503731_G_A	True	False
+25.12	af557d91967306d454855cb89e742190	GCST90092962	Total lipid levels in small LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+25.12	4f50cec2f93c6941ff5bd1ee07ab24d1	GCST006048	Rheumatoid arthritis (ACPA-positive)	True	FCRL3	FCRL4	1_157699488_C_T	True	True
+25.12	d4b802d1d37e5ed4bc5f8caf1bc231fe	GCST006959	Rheumatoid arthritis	True	FCRL3	FCRL4	1_157705207_G_T	True	True
+25.12	08e026d8423fefa750d1fb42dd6fad0f	GCST90492734	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	32110bd9afdbb04841f7ac3aacbc3ffa	GCST011329	Body mass index and type 2 diabetes (pairwise)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+25.12	3726a0e94ec3e3456cf6800467518203	GCST90132183	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	37443913adc9441236eeec197499ba95	GCST90029024	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	3d527dce50d6aa0652780d8b8381f159	GCST011321	Waist-hip ratio and type 2 diabetes (pairwise)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+25.12	4012ccd0ee9da4e70facfccc9b444bb8	GCST010557	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	5cb9dc147b565ea55c031796256bed21	FINNGEN_R12_T2D	Type 2 diabetes, definitions combined	False	PPARG	TIMP4	3_12334457_C_T	True	True
+25.12	67ae13d9a32ab26f6832ca088c6540fa	GCST007077	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	6956bf4e0e3ff26df49c7efe4e126c8a	GCST006867	Type 2 diabetes	False	PPARG	TIMP4	3_12353341_C_T	True	True
+25.12	78b9266fa324e895bb674b092a094957	GCST90132184	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	864bba24c5f01049106ebc7d28a04261	FINNGEN_R12_KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	False	PPARG	TIMP4	3_12351626_C_G	True	True
+25.12	8e56fe0415486a0912107e376eb4bfe2	GCST90296698	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	93c68e689259945edce9817777b138d8	GCST90296699	Type 2 diabetes (with history of pregnancy)	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	ac60b83c3f27b9a0cb186780cc9656f4	GCST90093110	Type 2 diabetes (adjusted for BMI)	False	PPARG	TIMP4	3_12334457_C_T	True	True
+25.12	cfe457cc7ffd6123fc38df4351cb3f8e	GCST004894	Type 2 diabetes	False	PPARG	TIMP4	3_12351626_C_G	True	True
+25.12	e33bb6e8c95e39c745d0305a2a89fb76	GCST002352	Type 2 diabetes	False	PPARG	TIMP4	3_12351626_C_G	True	True
+25.12	eaf8500dff8a4f9a496b7161fae8ff5f	FINNGEN_R12_T2D_WIDE	Type 2 diabetes, wide definition	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	fd84d87c3c43b136153793a8ba2c26ad	GCST010555	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+25.12	fdb8626c771b071cfdaee04d4c1ebbcd	GCST011337	Body fat percentage and type 2 diabetes (pairwise)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+26.12	31799421d232f6c51daf2978dc9113a7	GCST90092910	Total lipid levels in medium LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+26.12	38b41dab4dced1efa959fe39405bd90b	GCST90092974	Total lipid levels in small VLDL	False	DOCK7	ANGPTL3	1_62620326_T_A	True	True
+26.12	7096c12fdb3f24c5f487d490d3f565e7	GCST90092862	Total lipid levels in large LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+26.12	86c5ddef964c0782d5d2c5cbcbca6249	GCST90092886	Total lipid levels in LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+26.12	8d517a9b573b1e7c5f332dc326cb71a8	GCST001392	Lipid metabolism phenotypes	True	DOCK7	ANGPTL3	1_62503731_G_A	True	False
+26.12	8dab78062a18162ff3ca7caa2ad34069	GCST90092999	Total lipid levels in VLDL	False	DOCK7	ANGPTL3	1_62503731_G_A	True	False
+26.12	af557d91967306d454855cb89e742190	GCST90092962	Total lipid levels in small LDL	False	DOCK7	ANGPTL3	1_62620330_T_A	True	True
+26.12	ce5525580eb971ff5a0ef1fc5095879e	GCST90092922	Total lipid levels in medium VLDL	False	DOCK7	ANGPTL3	1_62620326_T_A	True	True
+26.12	e12a33fab2341e1b5309554a79bdc92f	GCST90302168	Total lipid levels in chylomicrons and extremely large VLDL	False	DOCK7	ANGPTL3	1_62471241_T_C	True	False
+26.12	03056a50e57f31addf7ad366c3232489	GCST90132222	Rheumatoid arthritis	True	FCRL3	FCRL4	1_157716547_G_T	True	True
+26.12	44db52123c7cb7f73bcebee086af7144	GCST90013534	Rheumatoid arthritis	True	FCRL3	FCRL4	1_157699488_C_T	True	True
+26.12	4f50cec2f93c6941ff5bd1ee07ab24d1	GCST006048	Rheumatoid arthritis (ACPA-positive)	True	FCRL3	FCRL4	1_157699488_C_T	True	True
+26.12	8c4c0f47bc819802be12f427acd39eb6	GCST90132225	Rheumatoid arthritis (rheumatoid factor and/or anti-cyclic citrullinated peptide seropositive)	True	FCRL3	FCRL4	1_157716547_G_T	True	True
+26.12	00302aa6b6d2842daed21f77a0992420	GCST90692860	Diabetes diagnosed by doctor (UKB data field 2443)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+26.12	028bbfa7b3606039e9c756f68c54b67c	GCST90475265	"Diabetes / ""Sugar"""	False	PPARG	TIMP4	3_12351626_C_G	True	True
+26.12	08e026d8423fefa750d1fb42dd6fad0f	GCST90492734	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	1f247c7c66d033a66df34119f027be56	GCST90473174	ICD10 E11: Non-insulin-dependent diabetes mellitus	False	PPARG	TIMP4	3_12334457_C_T	True	True
+26.12	2231b208e3f18135a825d703aa85a8bb	GCST90475658	Diabetes mellitus (PheCode 250)	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	2b3aa6c89ebbd3a3ad99dcb97b3c62e9	GCST009379	Type 2 diabetes	False	PPARG	TIMP4	3_12295008_G_A	True	True
+26.12	32110bd9afdbb04841f7ac3aacbc3ffa	GCST011329	Body mass index and type 2 diabetes (pairwise)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+26.12	3726a0e94ec3e3456cf6800467518203	GCST90132183	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	37443913adc9441236eeec197499ba95	GCST90029024	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	3b0282494e327f4b8e6a71e9d692d67f	GCST90691927	ICD10 E11: Non-insulin-dependent diabetes mellitus	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	3d527dce50d6aa0652780d8b8381f159	GCST011321	Waist-hip ratio and type 2 diabetes (pairwise)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+26.12	4012ccd0ee9da4e70facfccc9b444bb8	GCST010557	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	471b366e1b0cf164295cc308680131a3	GCST90018926	Type 2 diabetes	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	59add7b409dc45b96cc754517ebd9568	GCST90692417	Type 2 diabetes (PheCode 250.2)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	5cb9dc147b565ea55c031796256bed21	FINNGEN_R12_T2D	Type 2 diabetes, definitions combined	False	PPARG	TIMP4	3_12334457_C_T	True	True
+26.12	61aa8bd0b5069555eb9b837bf28734ac	GCST90668071	T2D (Phecode: 250.2)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	67ae13d9a32ab26f6832ca088c6540fa	GCST007077	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	6956bf4e0e3ff26df49c7efe4e126c8a	GCST006867	Type 2 diabetes	False	PPARG	TIMP4	3_12353341_C_T	True	True
+26.12	78b9266fa324e895bb674b092a094957	GCST90132184	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	79310eb24cacd62b9e88439c6e5ac623	GCST90691658	Diabetes diagnosed by doctor (UKB data field 2443)	False	PPARG	TIMP4	3_12355456_G_A	True	True
+26.12	797ff283b3d0a660dc78f3cb283c7754	GCST90692403	ICD10 E11: Non-insulin-dependent diabetes mellitus	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	7b025c564d9ed2c985bccf2709c9a31e	GCST90691951	Diabetes mellitus (PheCode 250)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	840dfdae06527ac6b2e09c7a67fe0aa4	GCST90692416	Diabetes mellitus (PheCode 250)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	864bba24c5f01049106ebc7d28a04261	FINNGEN_R12_KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	False	PPARG	TIMP4	3_12351626_C_G	True	True
+26.12	8e56fe0415486a0912107e376eb4bfe2	GCST90296698	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	93c68e689259945edce9817777b138d8	GCST90296699	Type 2 diabetes (with history of pregnancy)	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	9f94c543e58f0f5c0a01f0b299001870	GCST90692999	Diabetes mellitus (PheCode 250)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	ac60b83c3f27b9a0cb186780cc9656f4	GCST90093110	Type 2 diabetes (adjusted for BMI)	False	PPARG	TIMP4	3_12334457_C_T	True	True
+26.12	b017901934d65197823daa8debc845a2	GCST90691952	Type 2 diabetes (PheCode 250.2)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	c0b15c6a24da219f6b8d9b94fe187ef0	GCST90475667	Type 2 diabetes (PheCode 250.2)	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	cfe457cc7ffd6123fc38df4351cb3f8e	GCST004894	Type 2 diabetes	False	PPARG	TIMP4	3_12351626_C_G	True	True
+26.12	dbe0f86f47bdc6eb97ce29743114c2a0	GCST90043627	Diabetes mellitus (UKB data field 2443)	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	e33bb6e8c95e39c745d0305a2a89fb76	GCST002352	Type 2 diabetes	False	PPARG	TIMP4	3_12351626_C_G	True	True
+26.12	e345efb6a0e90de71cea46c572dc38d1	GCST90668072	T2D (2+ condition: 201826)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	e98cd9afc26bb507d38cca006006d6f8	GCST90693000	Type 2 diabetes (PheCode 250.2)	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	eaf8500dff8a4f9a496b7161fae8ff5f	FINNGEN_R12_T2D_WIDE	Type 2 diabetes, wide definition	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	f681d88082a2019c94c8e2329de23038	GCST90693212	Type 2 diabetes	False	PPARG	TIMP4	3_12295008_G_A	True	True
+26.12	fad60972c404471e50124e1617bb7fa7	GCST90692987	ICD10 E11: Non-insulin-dependent diabetes mellitus	False	PPARG	TIMP4	3_12303231_C_G	True	True
+26.12	fd84d87c3c43b136153793a8ba2c26ad	GCST010555	Type 2 diabetes	False	PPARG	TIMP4	3_12288284_C_T	True	True
+26.12	fdb8626c771b071cfdaee04d4c1ebbcd	GCST011337	Body fat percentage and type 2 diabetes (pairwise)	False	PPARG	TIMP4	3_12355456_G_A	True	True

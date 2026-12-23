@@ -1,0 +1,49 @@
+{
+  "n_cell_lines": 1183,
+  "n_genes_depmap": 17916,
+  "n_genes_with_loeuf": 16578,
+  "n_rescued_tested": 24,
+  "rescued_median_chronos": -0.0973084411401083,
+  "matched_pool_median_chronos": -0.0397442647638542,
+  "global_pool_median_chronos": -0.03037424371104755,
+  "mannwhitney_u_vs_matched": {
+    "U": 97319.0,
+    "P_two_sided": 0.12186116313346847,
+    "cliffs_delta": -0.18255048214225722,
+    "n_matched": 9921
+  },
+  "mannwhitney_u_vs_global": {
+    "U": 151427.0,
+    "P_two_sided": 0.043851246600085284,
+    "n_global": 16554
+  },
+  "loeuf_decile_bootstrap_matched": {
+    "n_iter": 1000,
+    "boot_median_of_medians": -0.04827153372857243,
+    "boot_P_rescued_more_essential": 0.103,
+    "boot_P_rescued_less_essential": 0.897,
+    "boot_P_two_sided": 0.206,
+    "boot_median_p05": -0.13598368848172523,
+    "boot_median_p95": 0.005582459872747153
+  },
+  "essentiality_fisher_strong_lt_minus1": {
+    "rescued_essential": 2,
+    "rescued_total": 24,
+    "matched_essential": 658,
+    "matched_total": 9921,
+    "rescued_rate": 0.08333333333333333,
+    "matched_rate": 0.06632395927829855,
+    "OR": 1.2797734180712903,
+    "P": 0.6715697491352121
+  },
+  "essentiality_fisher_weak_lt_minus05": {
+    "rescued_essential": 3,
+    "rescued_total": 24,
+    "matched_essential": 1146,
+    "matched_total": 9921,
+    "rescued_rate": 0.125,
+    "matched_rate": 0.11551254913819171,
+    "OR": 1.093866866118175,
+    "P": 0.7524980873606499
+  }
+}

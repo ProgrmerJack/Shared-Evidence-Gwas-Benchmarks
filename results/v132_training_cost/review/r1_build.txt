@@ -1,0 +1,7 @@
+protein-coding 20097
+feature rows 3016151 loci 74750 of 74750 dup 0
+kept rows 898674 loci 74645
+{'EQTL': 18527, 'SQTL': 14876, 'PQTL': 5595}
+EQTL theirs 18498 mine 18527 both 18435 same gene 18435
+SQTL theirs 14847 mine 14876 both 14834 same gene 14832
+PQTL theirs 4842 mine 5595 both 4820 same gene 4819

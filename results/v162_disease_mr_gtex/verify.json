@@ -1,0 +1,187 @@
+{
+ "status": "VERIFIED",
+ "differences": [],
+ "recomputed": {
+  "PRIMARY: GTEx 49 tissues, pooled clean labels (a)": {
+   "loci": 862,
+   "genes": 177,
+   "pick wrong": 48.976259640844816,
+   "nearest wrong": 37.2715514142059,
+   "difference": 11.704708226638918,
+   "ci95": [
+    2.6048837805414453,
+    20.490756938085525
+   ],
+   "differ": 386,
+   "protocol right": 95,
+   "nearest right": 171,
+   "both wrong": 120,
+   "wrong word": "more"
+  },
+  "PRIMARY: GTEx 49 tissues, pooled clean labels (b)": {
+   "loci": 659,
+   "genes": 162,
+   "pick wrong": 44.25183923721935,
+   "nearest wrong": 34.23799010020255,
+   "difference": 10.013849137016795,
+   "ci95": [
+    0.41747593374817193,
+    19.248764443862562
+   ],
+   "differ": 286,
+   "protocol right": 95,
+   "nearest right": 154,
+   "both wrong": 37,
+   "wrong word": "more"
+  },
+  "union of eQTLGen and GTEx nominations, pooled clean labels (a)": {
+   "loci": 925,
+   "genes": 192,
+   "pick wrong": 51.31081044321175,
+   "nearest wrong": 38.67215271936957,
+   "difference": 12.638657723842185,
+   "ci95": [
+    4.300653177899391,
+    20.572842956537183
+   ],
+   "differ": 448,
+   "protocol right": 91,
+   "nearest right": 200,
+   "both wrong": 157,
+   "wrong word": "more"
+  },
+  "union of eQTLGen and GTEx nominations, pooled clean labels (b)": {
+   "loci": 728,
+   "genes": 182,
+   "pick wrong": 48.635580247783835,
+   "nearest wrong": 36.95084242922504,
+   "difference": 11.68473781855879,
+   "ci95": [
+    3.164917046937613,
+    19.836373502445102
+   ],
+   "differ": 353,
+   "protocol right": 91,
+   "nearest right": 191,
+   "both wrong": 71,
+   "wrong word": "more"
+  },
+  "GTEx, pooled labels with coincidental share <= 0.10 (a)": {
+   "loci": 664,
+   "genes": 132,
+   "pick wrong": 45.28619528619528,
+   "nearest wrong": 36.16672679172679,
+   "difference": 9.119468494468494,
+   "ci95": [
+    -1.3135716592838687,
+    19.1273594141604
+   ],
+   "differ": 289,
+   "protocol right": 79,
+   "nearest right": 139,
+   "both wrong": 71,
+   "wrong word": "not distinguishable"
+  },
+  "GTEx, pooled labels with coincidental share <= 0.10 (b)": {
+   "loci": 525,
+   "genes": 120,
+   "pick wrong": 39.81481481481481,
+   "nearest wrong": 33.11825905575905,
+   "difference": 6.696555759055759,
+   "ci95": [
+    -4.339251387473605,
+    17.240683702859677
+   ],
+   "differ": 233,
+   "protocol right": 79,
+   "nearest right": 127,
+   "both wrong": 27,
+   "wrong word": "not distinguishable"
+  },
+  "POST HOC: eQTLGen protocol of v153, pooled clean labels (a)": {
+   "loci": 203,
+   "genes": 80,
+   "pick wrong": 72.60416666666667,
+   "nearest wrong": 48.950892857142854,
+   "difference": 23.653273809523803,
+   "ci95": [
+    9.56187707641196,
+    37.22102673475212
+   ],
+   "differ": 175,
+   "protocol right": 17,
+   "nearest right": 68,
+   "both wrong": 90,
+   "wrong word": "more"
+  },
+  "POST HOC: eQTLGen protocol of v153, pooled clean labels (b)": {
+   "loci": 131,
+   "genes": 56,
+   "pick wrong": 60.86309523809524,
+   "nearest wrong": 50.51020408163266,
+   "difference": 10.352891156462585,
+   "ci95": [
+    -7.211947278911562,
+    27.199401906589305
+   ],
+   "differ": 108,
+   "protocol right": 17,
+   "nearest right": 47,
+   "both wrong": 44,
+   "wrong word": "not distinguishable"
+  },
+  "PROTEIN (a)": {
+   "loci": 847,
+   "genes": 699,
+   "pick wrong": 37.827849308536,
+   "nearest wrong": 26.859799713876967,
+   "difference": 10.968049594659036,
+   "ci95": [
+    6.956493210087869,
+    14.898658176401035
+   ],
+   "differ": 350,
+   "protocol right": 95,
+   "nearest right": 187,
+   "both wrong": 68,
+   "wrong word": "more"
+  },
+  "PROTEIN (b)": {
+   "loci": 815,
+   "genes": 670,
+   "pick wrong": 35.13681592039801,
+   "nearest wrong": 25.33582089552239,
+   "difference": 9.80099502487562,
+   "ci95": [
+    5.743720100429445,
+    13.771298424811198
+   ],
+   "differ": 326,
+   "protocol right": 95,
+   "nearest right": 175,
+   "both wrong": 56,
+   "wrong word": "more"
+  }
+ },
+ "m": {
+  "recomputed": 227941,
+  "stored": 227941,
+  "tissues differing (stored, recomputed)": {}
+ },
+ "smr_statistic_check (best genes, pooled loci)": {
+  "rows": 862,
+  "printed as 0": 0,
+  "max abs difference in log10 p_SMR": 9.291988988024968e-05,
+  "off by more than 0.01": 0
+ },
+ "exposure_check": {
+  "best genes checked against the original BESD": 862,
+  "differing": 0
+ },
+ "raw_outcome_check": {
+  "best genes checked": 862,
+  "differing": 0,
+  "top SNP not found once": 0
+ },
+ "tolerances": "estimates 0.05 points, interval ends 1.0 point, counts and words equal; own seed, 20,000 draws"
+}

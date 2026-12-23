@@ -1,0 +1,11 @@
+metric	value
+N	45.0
+p_flames	0.425
+p_distance	0.244
+diff_pp	0.181
+power_exact_binomial	0.7846863535171912
+power_normal_approx	0.5706957039984306
+critical_value	17.0
+p_value_observed	0.006456897205294864
+n_for_80pct_power_18pp	43.0
+n_for_80pct_power_10pp	132.0

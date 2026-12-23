@@ -1,0 +1,32 @@
+{
+ "registration": "analysis notes, Amendment 26",
+ "sha256": {
+  "results/v119_external/panel_UKB.parquet": "b00c0f90617abc21231ffcdbd6bb85f122bf5a1b3d4221b887f295dfddd796c2",
+  "results/v119_external/panel_FinnGen.parquet": "261fafed01e295c57467c78cf64863c402e3b2a925adc4e4d67e4653461c7e3d",
+  "results/v119_external/fm_UKB.parquet": "64fd6cfe217e69c356cf775e54ce39bb39b0ea24aa06530e1b706cb8b0682b59",
+  "results/v119_external/fm_FinnGen.parquet": "d7b4e6c7df0f8f84b50d43599ed0b4039abd027ece8c54db5277a1c327ea20fd",
+  "results/v119_external/map.parquet": "29cb32ff2f28f823f14bc262652b0add2a7e67132250ba546f4e4ac234e6ca30",
+  "Data/ot_l2g_model_26_12/train.parquet": "831c9fb352a856a108cf5f8faf76eca4fa70e00748778b4962522198eb2b3cad",
+  "Data/ot_l2g_model_26_12/test.parquet": "bffdcd4ec0488307a8b1e2d2cec3aa9b214bea2003a71604bdb69973ff4e8af2",
+  "Data/ot_l2g_model_26_12/classifier.skops": "b3977c9ffeb24f107c380d85d9db3cfd95b51acda9482936fb4f62299c29934a",
+  "Data/ot_l2g_model_26_12/metrics.json": "f8a70221e0a12fa609ba713e214c965397db342cb5b34ee1aef98f425199f35a",
+  "Data/ot_l2g_model_26_12/config.json": "f2898dc403dc8ed8eeba26addcd3bee05f6bcf8a16fe418b667bd0cb51e8503b"
+ },
+ "primary_rows_UKB": {
+  "eqtl_coloc": 12641,
+  "sqtl_coloc": 10197,
+  "pqtl_coloc": 2792,
+  "coding_own": 1640,
+  "coding_ind": 913,
+  "burden": 499,
+  "crispri": 117
+ },
+ "primary_rows_FinnGen": {
+  "eqtl_coloc": 2263,
+  "sqtl_coloc": 1746,
+  "pqtl_coloc": 349,
+  "coding_own": 164,
+  "coding_ind": 34,
+  "crispri": 17
+ }
+}

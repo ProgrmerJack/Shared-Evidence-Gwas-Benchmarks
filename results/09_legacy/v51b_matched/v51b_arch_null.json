@@ -1,0 +1,67 @@
+{
+  "rescued_genes": [
+    "CDK6",
+    "LARP1",
+    "MEIS1",
+    "ALDH2",
+    "FLI1",
+    "NFE2",
+    "NFE2L2",
+    "SH2B3",
+    "KLF1",
+    "GATA2",
+    "HMBS",
+    "ZFP36L2",
+    "ATP2B4",
+    "FGFR3",
+    "EEF2",
+    "EED",
+    "JAK2",
+    "PRKAA1",
+    "RUNX1",
+    "CTR9",
+    "IKZF1",
+    "NCOR1",
+    "CBFB",
+    "SMAD5",
+    "ARNT"
+  ],
+  "n_rescued": 25,
+  "architectural_features": {
+    "pchic": {
+      "observed": 0.6,
+      "null_mean": 0.48608000000000007,
+      "null_std": 0.0965392852677085,
+      "null_ci": [
+        0.31900000000000006,
+        0.68
+      ],
+      "p_value": 0.17
+    },
+    "abc": {
+      "observed": 1.0,
+      "null_mean": 0.9644400000000001,
+      "null_std": 0.03636875582144652,
+      "null_ci": [
+        0.88,
+        1.0
+      ],
+      "p_value": 0.397
+    },
+    "egene": {
+      "observed": 1.0,
+      "null_mean": 0.82576,
+      "null_std": 0.07452531382020473,
+      "null_ci": [
+        0.68,
+        0.96
+      ],
+      "p_value": 0.01
+    }
+  },
+  "data_sources": {
+    "pchic": "C:\\Users\\Jack0\\New-Bio-analysis\\data\\raw\\encode\\PCHiC_peak_matrix.txt.gz",
+    "abc": "C:\\Users\\Jack0\\New-Bio-analysis\\data\\external\\abc\\AllPredictions.AvgHiC.ABC0.015.minus150.ForABCPaperV3.txt.gz",
+    "egenes": "GTEx_v8 (path search)"
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "sets": 7958,
+ "gtex": {
+  "loci with a call, full sets": 1673,
+  "cut sets": 1573,
+  "same genes": 1545,
+  "single calls, full": 1171,
+  "of these the same single call after the cut": 1096,
+  "another single gene after the cut": 0,
+  "single after the cut, not before": 18
+ },
+ "eother": {
+  "loci with a call, full sets": 1920,
+  "cut sets": 1862,
+  "same genes": 1809,
+  "single calls, full": 1292,
+  "of these the same single call after the cut": 1242,
+  "another single gene after the cut": 0,
+  "single after the cut, not before": 30
+ },
+ "eqtl": {
+  "loci with a call, full sets": 2431,
+  "cut sets": 2355,
+  "same genes": 2287,
+  "single calls, full": 1518,
+  "of these the same single call after the cut": 1456,
+  "another single gene after the cut": 0,
+  "single after the cut, not before": 41
+ },
+ "sqtl": {
+  "loci with a call, full sets": 1507,
+  "cut sets": 1450,
+  "same genes": 1413,
+  "single calls, full": 1136,
+  "of these the same single call after the cut": 1087,
+  "another single gene after the cut": 0,
+  "single after the cut, not before": 25
+ }
+}

@@ -1,0 +1,31 @@
+OVERSTATEMENT (reported - true, single calls): nearest fill | silence = no answer
+all            1568 +3.2 [1.8, 4.7] | +3.3 [2.0, 4.7]   reported +8.3 [6.7, 10.0] true +5.0 [3.4, 6.7] (silence = no answer)
+strongest       458 +3.5 [0.9, 6.3] | +3.7 [1.3, 6.4]   reported +8.5 [5.8, 11.2] true +4.8 [1.8, 7.6] (silence = no answer)
+nearest right  1016 +3.4 [1.8, 5.1] | +1.9 [0.6, 3.4]   reported +7.3 [5.4, 9.3] true +5.4 [3.2, 7.5] (silence = no answer)
+nearest wrong   552 +3.9 [1.0, 6.9] | +6.5 [3.5, 9.5]   reported +11.6 [8.3, 15.0] true +5.1 [2.4, 8.1] (silence = no answer)
+UKB-PPP        1308 +3.9 [2.3, 5.6] | +4.0 [2.6, 5.6]   reported +8.9 [6.9, 10.8] true +4.9 [3.0, 6.7] (silence = no answer)
+Sun 2018        260 +0.1 [-1.8, 2.1] | +0.6 [-1.4, 2.7]   reported +6.0 [2.6, 9.8] true +5.4 [2.1, 9.3] (silence = no answer)
+clpp>=.1        742 +1.8 [0.3, 3.3] | +3.1 [1.5, 4.7]   reported +9.9 [7.6, 12.4] true +6.8 [4.7, 9.2] (silence = no answer)
+
+AGREEMENT as evidence: single GTEx call; share wrong
+all others agree 662 wrong +25.4 [21.7, 29.1]
+all others name one other gene 100 wrong +67.8 [56.8, 78.0]
+all others name several 275 wrong +45.5 [39.0, 51.7]
+all others silent 531 wrong +45.6 [40.2, 50.6]
+strongest others agree 225 wrong +14.7 [10.2, 19.6]
+strongest others name one other gene 30 wrong +60.0 [40.0, 78.1]
+strongest others name several 85 wrong +29.4 [19.0, 40.0]
+strongest others silent 118 wrong +34.7 [25.0, 44.8]
+chance that a random non-encoding candidate is the same gene: 10.0 %
+
+STRICTER: clpp >= .1 in both sources (Tambets uses CLPP .1)
+clpp>=0.004: single 1571 wrong +37.8 [34.5, 41.0] strongest 459 +25.5 [20.9, 30.1]; nearest wrong there +35.5 [32.4, 38.6]; A|wrong +6.2 [3.7, 8.8] B|wrong -2.7 [-4.8, -0.8]; reported +4.0 [2.5, 5.5] true +0.9 [-0.6, 2.3]; repeat|wrong n 229 +72.6 [66.2, 79.1] repeat|right +94.1 [91.5, 96.4]; pair precision 40%
+clpp>=0.1: single 952 wrong +32.6 [28.8, 36.2] strongest 319 +25.4 [20.5, 30.3]; nearest wrong there +34.1 [30.2, 37.9]; A|wrong +7.6 [4.2, 11.4] B|wrong -3.8 [-7.0, -0.9]; reported +4.7 [3.0, 6.7] true +1.7 [-0.0, 3.5]; repeat|wrong n 108 +69.6 [60.1, 78.6] repeat|right +96.4 [94.0, 98.5]; pair precision 56%
+clpp>=0.5: single 406 wrong +26.9 [22.0, 31.7] strongest 134 +21.6 [14.3, 29.1]; nearest wrong there +29.3 [24.5, 34.2]; A|wrong +5.6 [-1.4, 12.8] B|wrong -2.2 [-7.2, 2.8]; reported +4.0 [1.4, 6.9] true +2.5 [0.6, 4.9]; repeat|wrong n 37 +83.8 [67.6, 95.8] repeat|right +98.4 [96.0, 100.0]; pair precision 64%
+
+NEIGHBOUR ACTS, coding estimate without paralogues
+signals 981 encoding 924 only neighbour, paralogue 20 only neighbour, not a paralogue 37
+all wrong calls neighbour-acting share of signals 5.8% -> expected among 8,368: 486; named alone by GTEx at the rate of the encoding gene (11.8%): 58 = 10.0% of 578 wrong calls
+primary neighbour-acting share of signals 3.8% -> expected among 8,368: 316; named alone by GTEx at the rate of the encoding gene (11.8%): 37 = 8.8% of 426 wrong calls
+hand-read: could be true 11 of 70; likely 5 | clean rows in sample 54 could be true among clean 1
+paralogue or altering variant among the 578: 152

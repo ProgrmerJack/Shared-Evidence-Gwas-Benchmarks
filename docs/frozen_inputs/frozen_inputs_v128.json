@@ -1,0 +1,14 @@
+{
+ "registration": "analysis notes, Amendment 35",
+ "sha256": {
+  "results/v128_third_method/genes.parquet": "0554bebe326e2ec70ae920e8769511815d3181666fab84dfb9445cdf2cc933f0",
+  "results/v128_third_method/inputs.json": "008aeab7494ee24d9172a9a5f10cd105a2f2ee960c0b6784f345b0531b343a3a",
+  "results/v128_third_method/annotate_check.json": "075806b1a5aae5e39154b0a60ac1d2a72f06c4a171feba88e86fc1e9846a9fe4",
+  "results/v128_third_method/counts.json": "031defbb8550b32d3998b989df69f5e937815e1b35919c16baf94281910c61b7",
+  "results/v122_second_method/rows.parquet": "64ea993958a6a3fe5ffc02bf2a6498246888eecfe7f8a4bc724da536e86d242d",
+  "results/v124_crispr_labels/labels.parquet": "7986ff5ba07ef033e466deb46708f9d8dc02c691e06bb286e7b732fb217fbf11",
+  "results/v123_swap_2612/map.parquet": "8a181810bbefd62ce3f2855cb90cea31ed37500e92236a7848f9c23c84814ff4",
+  "results/v102/loci_UKB.parquet": "e1074860ea7825937c1c41e323bbc38e1d540844a7607dd982d1bade50a77a76",
+  "results/v102/loci_FinnGen.parquet": "13ac20a071f46058d4b87cf55f5c56ff65f1694de95294f3a1fd5aaf17e88ef7"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "PRIMARY: GWAS credible sets containing an error-map lead variant": {
+  "GWAS credible sets": 13669,
+  "GWAS studies": 6751,
+  "error-map signals hit": 690,
+  "(GWAS set, error-map signal) pairs": 22088,
+  "pairs with an L2G prediction": 22064,
+  "pairs where the L2G top gene is the wrongly called gene": 3114,
+  "pairs where the L2G top gene is the encoding gene": 11950,
+  "GWAS sets where the L2G top gene is a wrongly called gene of a signal they contain": 2482,
+  "GWAS sets where the L2G top gene is the encoding gene of a signal they contain": 5526,
+  "distinct GWAS sets with an L2G prediction": 13654
+ },
+ "GWAS credible sets containing any variant of an error-map pQTL credible set": {
+  "GWAS credible sets": 19019,
+  "GWAS studies": 7465,
+  "error-map signals hit": 750,
+  "(GWAS set, error-map signal) pairs": 28734,
+  "pairs with an L2G prediction": 28708,
+  "pairs where the L2G top gene is the wrongly called gene": 5616,
+  "pairs where the L2G top gene is the encoding gene": 14358,
+  "GWAS sets where the L2G top gene is a wrongly called gene of a signal they contain": 4683,
+  "GWAS sets where the L2G top gene is the encoding gene of a signal they contain": 7576,
+  "distinct GWAS sets with an L2G prediction": 19003
+ },
+ "named examples": {
+  "distinct (error-map signal, GWAS trait) loci meeting the rules": 29,
+  "evidence rows": 433,
+  "go (at least 3 loci)": true,
+  "encoding genes": 14,
+  "post hoc: loci with a strict ontology match": 5,
+  "post hoc: encoding genes with a strict ontology match": [
+   "ANGPTL3",
+   "APOE",
+   "COL2A1"
+  ],
+  "loci where the L2G top gene is the wrongly called gene": 2,
+  "loci where the L2G top gene is the encoding gene": 26
+ },
+ "post hoc: disease GWAS (trait in a non-generic therapeutic area), lead variant": {
+  "GWAS credible sets": 329,
+  "GWAS studies": 245,
+  "error-map signals hit": 109,
+  "(GWAS set, error-map signal) pairs": 435,
+  "pairs where the L2G top gene is the wrongly called gene": 61,
+  "pairs where the L2G top gene is the encoding gene": 216,
+  "GWAS sets where the L2G top gene is a wrongly called gene of a signal they contain": 55
+ }
+}
